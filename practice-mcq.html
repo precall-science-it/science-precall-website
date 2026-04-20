@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Practice MCQ — Science PreCall</title>
+  <meta name="description" content="Interactive MCQ practice for MPSC General Science with instant feedback and score tracking." />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body class="page-body">
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-brand">
+        <div class="nav-logo">SP</div>
+        <div>
+          <span class="nav-brand-text">Science PreCall</span>
+          <span class="nav-brand-sub">MPSC General Science</span>
+        </div>
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="topics.html">Topics</a>
+        <a href="pyq-bank.html">PYQ Bank</a>
+        <a href="practice-mcq.html">Practice MCQ</a>
+        <a href="study-modules.html">Study Modules</a>
+        <a href="about-mentor.html">About Mentor</a>
+      </div>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" title="Toggle theme">🌙</button>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">🏠 Home</a>
+    <a href="topics.html">📚 Topics</a>
+    <a href="pyq-bank.html">📝 PYQ Bank</a>
+    <a href="practice-mcq.html">🎯 Practice MCQ</a>
+    <a href="study-modules.html">📖 Study Modules</a>
+    <a href="about-mentor.html">👨‍🏫 About Mentor</a>
+  </div>
+
+  <!-- Page Header -->
+  <div class="page-header">
+    <div class="container">
+      <div class="page-header-content">
+        <div class="breadcrumb">
+          <a href="index.html">Home</a><span>›</span><span>Practice MCQ</span>
+        </div>
+        <h1>🎯 Practice MCQ</h1>
+        <p>Test your knowledge with randomised questions, instant feedback, and detailed explanations.</p>
+      </div>
+    </div>
+  </div>
+
+  <section class="section" id="mcq-section">
+    <div class="container" style="max-width: 760px;">
+
+      <!-- Quiz Setup -->
+      <div id="quiz-setup">
+        <div class="card" style="text-align: center; padding: 2.5rem;">
+          <div style="font-size: 3rem; margin-bottom: 1rem;">🧠</div>
+          <h2 style="margin-bottom: 0.5rem;">Ready to Test Yourself?</h2>
+          <p style="margin-bottom: 2rem;">Select a topic and start your MPSC General Science quiz. Questions are randomised for every session.</p>
+
+          <div style="display: flex; flex-direction: column; gap: 1rem; max-width: 400px; margin: 0 auto 2rem;">
+            <div style="text-align: left;">
+              <label style="font-size: 0.88rem; font-weight: 600; color: var(--text-muted); display: block; margin-bottom: 0.4rem;">Select Topic</label>
+              <select id="topicFilter" style="width: 100%; padding: 0.65rem 1rem; border-radius: var(--radius-sm); border: 2px solid var(--border); background: var(--bg-card); color: var(--text); font-size: 0.95rem; cursor: pointer; outline: none;">
+                <option value="all">🌐 All Topics (Mixed)</option>
+                <option value="Light">💡 Light</option>
+                <option value="Sound">🔊 Sound</option>
+                <option value="Heat">🔥 Heat</option>
+                <option value="Electricity">⚡ Electricity</option>
+                <option value="Plant Classification">🌿 Plant Classification</option>
+                <option value="Animal Classification">🦁 Animal Classification</option>
+                <option value="Plant Diseases">🍂 Plant Diseases</option>
+                <option value="Human Body">❤️ Human Body Systems</option>
+                <option value="Nutrition">🥗 Nutrition</option>
+              </select>
+            </div>
+            <div style="text-align: left;">
+              <label style="font-size: 0.88rem; font-weight: 600; color: var(--text-muted); display: block; margin-bottom: 0.4rem;">Number of Questions</label>
+              <select id="numQuestions" style="width: 100%; padding: 0.65rem 1rem; border-radius: var(--radius-sm); border: 2px solid var(--border); background: var(--bg-card); color: var(--text); font-size: 0.95rem; cursor: pointer; outline: none;">
+                <option value="5">5 Questions (Quick)</option>
+                <option value="10" selected>10 Questions (Standard)</option>
+                <option value="15">15 Questions (Extended)</option>
+                <option value="20">20 Questions (Full Test)</option>
+              </select>
+            </div>
+          </div>
+
+          <button class="btn btn-primary btn-lg" id="startQuiz">🚀 Start Quiz</button>
+
+          <div style="display: flex; gap: 2rem; justify-content: center; margin-top: 2rem; flex-wrap: wrap;">
+            <div style="text-align: center;">
+              <div style="font-size: 1.4rem; font-weight: 800; color: var(--primary);">28+</div>
+              <div style="font-size: 0.78rem; color: var(--text-muted);">Questions Available</div>
+            </div>
+            <div style="text-align: center;">
+              <div style="font-size: 1.4rem; font-weight: 800; color: var(--success);">Instant</div>
+              <div style="font-size: 0.78rem; color: var(--text-muted);">Feedback</div>
+            </div>
+            <div style="text-align: center;">
+              <div style="font-size: 1.4rem; font-weight: 800; color: var(--accent);">9</div>
+              <div style="font-size: 0.78rem; color: var(--text-muted);">Topics</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tips -->
+        <div class="card mt-3">
+          <h4 style="margin-bottom: 1rem;">💡 Quiz Tips</h4>
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem;">
+            <div style="display: flex; align-items: flex-start; gap: 0.6rem;">
+              <span style="font-size: 1rem;">✅</span>
+              <p style="font-size: 0.85rem;">Read every option carefully before selecting</p>
+            </div>
+            <div style="display: flex; align-items: flex-start; gap: 0.6rem;">
+              <span style="font-size: 1rem;">📖</span>
+              <p style="font-size: 0.85rem;">Read the explanation even for correct answers</p>
+            </div>
+            <div style="display: flex; align-items: flex-start; gap: 0.6rem;">
+              <span style="font-size: 1rem;">🎯</span>
+              <p style="font-size: 0.85rem;">Eliminate clearly wrong options first</p>
+            </div>
+            <div style="display: flex; align-items: flex-start; gap: 0.6rem;">
+              <span style="font-size: 1rem;">🔄</span>
+              <p style="font-size: 0.85rem;">Retake quizzes — questions are randomised</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quiz Area -->
+      <div id="quiz-area" style="display: none;">
+        <div class="mcq-card">
+          <div class="mcq-header">
+            <div>
+              <span class="question-counter" id="qCounter">Question 1 of 10</span>
+              <br>
+              <span class="badge badge-blue mt-1" id="qTopic">Topic</span>
+            </div>
+            <div style="flex: 1; margin: 0 1.5rem;">
+              <div style="font-size: 0.75rem; color: var(--text-muted); margin-bottom: 0.3rem;">Progress</div>
+              <div class="progress-bar" style="height: 8px;">
+                <div class="progress-fill" id="quizProgress" style="width: 0%"></div>
+              </div>
+            </div>
+          </div>
+          <div class="mcq-body">
+            <div class="question-text" id="qText"></div>
+            <div class="options" id="optionsList"></div>
+            <div class="explanation" id="explanation"></div>
+          </div>
+          <div class="mcq-footer">
+            <button class="btn btn-outline-primary" onclick="restartQuiz()">⟵ Restart</button>
+            <div style="display: flex; gap: 0.75rem;">
+              <button class="btn btn-primary" id="nextBtn" style="display: none;" onclick="nextQuestion()">Next Question →</button>
+              <button class="btn btn-primary" id="submitBtn" style="display: none;" onclick="submitQuiz()">🏁 Finish Quiz</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Results -->
+      <div class="results-card" id="quiz-results">
+        <div class="score-circle">
+          <div class="score-num" id="finalScore">0/10</div>
+          <div class="score-label">Score</div>
+        </div>
+        <h2 style="margin-bottom: 0.5rem;">Quiz Complete!</h2>
+        <p id="scoreMsg" style="font-size: 1.05rem; margin-bottom: 0.5rem;"></p>
+        <p id="finalPct" style="font-size: 2rem; font-weight: 800; color: var(--primary); margin: 0.5rem 0 1.5rem;"></p>
+        <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+          <button class="btn btn-primary btn-lg" onclick="restartQuiz()">🔄 Try Again</button>
+          <a href="pyq-bank.html" class="btn btn-outline-primary btn-lg">📝 View PYQs</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <div class="footer-logo">SP</div>
+            <span class="footer-brand-name">Science PreCall</span>
+          </div>
+          <p class="footer-desc">Your dedicated MPSC General Science preparation platform.</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="topics.html">Topics</a></li>
+            <li><a href="pyq-bank.html">PYQ Bank</a></li>
+            <li><a href="practice-mcq.html">Practice MCQ</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="study-modules.html">Study Modules</a></li>
+            <li><a href="about-mentor.html">About Mentor</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2024 Science PreCall. Crafted by Akash Jadhav.</span>
+        <span>Built for MPSC Aspirants 🎯</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>
+    // Wire up numQuestions select
+    document.getElementById('numQuestions').addEventListener('change', function() {
+      quizState.total = parseInt(this.value);
+    });
+  </script>
+</body>
+</html>

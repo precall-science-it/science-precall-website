@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PYQ Bank — Science PreCall</title>
+  <meta name="description" content="MPSC General Science Previous Year Questions Bank with detailed answers and explanations." />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body class="page-body">
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-brand">
+        <div class="nav-logo">SP</div>
+        <div>
+          <span class="nav-brand-text">Science PreCall</span>
+          <span class="nav-brand-sub">MPSC General Science</span>
+        </div>
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="topics.html">Topics</a>
+        <a href="pyq-bank.html">PYQ Bank</a>
+        <a href="practice-mcq.html">Practice MCQ</a>
+        <a href="study-modules.html">Study Modules</a>
+        <a href="about-mentor.html">About Mentor</a>
+      </div>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" title="Toggle theme">🌙</button>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">🏠 Home</a>
+    <a href="topics.html">📚 Topics</a>
+    <a href="pyq-bank.html">📝 PYQ Bank</a>
+    <a href="practice-mcq.html">🎯 Practice MCQ</a>
+    <a href="study-modules.html">📖 Study Modules</a>
+    <a href="about-mentor.html">👨‍🏫 About Mentor</a>
+  </div>
+
+  <!-- Page Header -->
+  <div class="page-header">
+    <div class="container">
+      <div class="page-header-content">
+        <div class="breadcrumb">
+          <a href="index.html">Home</a><span>›</span><span>PYQ Bank</span>
+        </div>
+        <h1>📝 Previous Year Questions</h1>
+        <p>Exam-pattern questions from past MPSC papers — study, analyse, and master them.</p>
+      </div>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container">
+
+      <!-- Stats row -->
+      <div class="grid grid-4 mb-3">
+        <div class="card text-center" style="padding: 1.25rem;">
+          <div style="font-size: 1.8rem; font-weight: 800; color: var(--primary);">200+</div>
+          <div style="font-size: 0.82rem; color: var(--text-muted);">Total Questions</div>
+        </div>
+        <div class="card text-center" style="padding: 1.25rem;">
+          <div style="font-size: 1.8rem; font-weight: 800; color: var(--success);">9</div>
+          <div style="font-size: 0.82rem; color: var(--text-muted);">Topics Covered</div>
+        </div>
+        <div class="card text-center" style="padding: 1.25rem;">
+          <div style="font-size: 1.8rem; font-weight: 800; color: var(--accent);">2018–2024</div>
+          <div style="font-size: 0.82rem; color: var(--text-muted);">Year Range</div>
+        </div>
+        <div class="card text-center" style="padding: 1.25rem;">
+          <div style="font-size: 1.8rem; font-weight: 800; color: var(--secondary);">100%</div>
+          <div style="font-size: 0.82rem; color: var(--text-muted);">With Explanations</div>
+        </div>
+      </div>
+
+      <!-- Filters -->
+      <div style="display: flex; gap: 1rem; flex-wrap: wrap; align-items: flex-start; margin-bottom: 1.5rem;">
+        <div style="flex: 1; min-width: 220px;">
+          <div class="search-box">
+            <span class="search-icon">🔍</span>
+            <input type="text" id="pyqSearch" placeholder="Search questions..." />
+          </div>
+        </div>
+      </div>
+      <div class="pyq-filters">
+        <button class="filter-btn active" data-filter="all">All Topics</button>
+        <button class="filter-btn" data-filter="Light">💡 Light</button>
+        <button class="filter-btn" data-filter="Sound">🔊 Sound</button>
+        <button class="filter-btn" data-filter="Heat">🔥 Heat</button>
+        <button class="filter-btn" data-filter="Electricity">⚡ Electricity</button>
+        <button class="filter-btn" data-filter="Plants">🌿 Plants</button>
+        <button class="filter-btn" data-filter="Animals">🦁 Animals</button>
+        <button class="filter-btn" data-filter="Human Body">❤️ Human Body</button>
+        <button class="filter-btn" data-filter="Nutrition">🥗 Nutrition</button>
+      </div>
+
+      <!-- PYQ Items -->
+      <div id="pyq-list">
+
+        <div class="pyq-item" data-topic="Light">
+          <div class="pyq-meta">
+            <span class="badge badge-amber">💡 Light</span>
+            <span class="badge badge-blue">MPSC 2022</span>
+            <span class="badge badge-green">Easy</span>
+          </div>
+          <div class="pyq-q">1. Which phenomenon is responsible for the formation of a rainbow?</div>
+          <div class="pyq-options">
+            <div class="pyq-option">(A) Reflection and Refraction</div>
+            <div class="pyq-option answer">(B) Dispersion and Total Internal Reflection ✓</div>
+            <div class="pyq-option">(C) Diffraction and Interference</div>
+            <div class="pyq-option">(D) Scattering and Absorption</div>
+          </div>
+          <button class="pyq-toggle">👁 Show Answer</button>
+          <div class="pyq-answer">
+            <div class="explanation show">
+              💡 <strong>Correct Answer: (B)</strong> — A rainbow is formed by the dispersion (splitting of white light into its component colours) and total internal reflection inside water droplets in the atmosphere. Sunlight enters the droplet, refracts, internally reflects, and refracts again as it exits, separating colours by wavelength.
+            </div>
+          </div>
+        </div>
+
+        <div class="pyq-item" data-topic="Light">
+          <div class="pyq-meta">
+            <span class="badge badge-amber">💡 Light</span>
+            <span class="badge badge-blue">MPSC 2021</span>
+            <span class="badge badge-amber">Medium</span>
+          </div>
+          <div class="pyq-q">2. The refractive index of glass with respect to water is 9/8. If the speed of light in water is 2.25 × 10⁸ m/s, what is the speed of light in glass?</div>
+          <div class="pyq-options">
+            <div class="pyq-option">(A) 2.5 × 10⁸ m/s</div>
+            <div class="pyq-option answer">(B) 2.0 × 10⁸ m/s ✓</div>
+            <div class="pyq-option">(C) 3.0 × 10⁸ m/s</div>
+            <div class="pyq-option">(D) 1.5 × 10⁸ m/s</div>
+          </div>
+          <button class="pyq-toggle">👁 Show Answer</button>
+          <div class="pyq-answer">
+            <div class="explanation show">
+              💡 <strong>Correct Answer: (B)</strong> — μ (glass w.r.t water) = v_water / v_glass = 9/8. So v_glass = v_water × (8/9) = 2.25 × 10⁸ × (8/9) = 2.0 × 10⁸ m/s.
+            </div>
+          </div>
+        </div>
+
+        <div class="pyq-item" data-topic="Sound">
+          <div class="pyq-meta">
+            <span class="badge badge-cyan">🔊 Sound</span>
+            <span class="badge badge-blue">MPSC 2023</span>
+            <span class="badge badge-green">Easy</span>
+          </div>
+          <div class="pyq-q">3. Sound cannot travel through:</div>
+          <div class="pyq-options">
+            <div class="pyq-option">(A) Solids</div>
+            <div class="pyq-option">(B) Liquids</div>
+            <div class="pyq-option answer">(C) Vacuum ✓</div>
+            <div class="pyq-option">(D) Gases</div>
+          </div>
+          <button class="pyq-toggle">👁 Show Answer</button>
+          <div class="pyq-answer">
+            <div class="explanation show">
+              💡 <strong>Correct Answer: (C)</strong> — Sound is a mechanical wave that requires a material medium (solid, liquid, or gas) to propagate. It cannot travel through vacuum as there are no particles to carry the vibration.
+            </div>
+          </div>
+        </div>
+
+        <div class="pyq-item" data-topic="Sound">
+          <div class="pyq-meta">
+            <span class="badge badge-cyan">🔊 Sound</span>
+            <span class="badge badge-blue">MPSC 2020</span>
+            <span class="badge badge-amber">Medium</span>
+          </div>
+          <div class="pyq-q">4. The speed of sound is maximum in which medium at the same temperature?</div>
+          <div class="pyq-options">
+            <div class="pyq-option answer">(A) Steel ✓</div>
+            <div class="pyq-option">(B) Water</div>
+            <div class="pyq-option">(C) Air</div>
+            <div class="pyq-option">(D) Hydrogen gas</div>
+          </div>
+          <button class="pyq-toggle">👁 Show Answer</button>
+          <div class="pyq-answer">
+            <div class="explanation show">
+              💡 <strong>Correct Answer: (A)</strong> — Speed of sound in steel ≈ 5,960 m/s, water ≈ 1,480 m/s, air ≈ 343 m/s. Sound travels fastest in solids because molecules are closely packed, allowing faster transmission of vibration.
+            </div>
+          </div>
+        </div>
+
+        <div class="pyq-item" data-topic="Heat">
+          <div class="pyq-meta">
+            <span class="badge badge-red">🔥 Heat</span>
+            <span class="badge badge-blue">MPSC 2022</span>
+            <span class="badge badge-green">Easy</span>
+          </div>
+          <div class="pyq-q">5. A cooking vessel's bottom is made black on the outside because black colour:</div>
+          <div class="pyq-options">
+            <div class="pyq-option">(A) Is a poor absorber of heat</div>
+            <div class="pyq-option answer">(B) Is a good absorber and emitter of radiant heat ✓</div>
+            <div class="pyq-option">(C) Makes the vessel look clean</div>
+            <div class="pyq-option">(D) Prevents rusting of the vessel</div>
+          </div>
+          <button class="pyq-toggle">👁 Show Answer</button>
+          <div class="pyq-answer">
+            <div class="explanation show">
+              💡 <strong>Correct Answer: (B)</strong> — Black surfaces are good absorbers and emitters of radiant heat (they have high emissivity ≈ 1). A black bottom absorbs maximum heat from the flame, improving cooking efficiency.
+            </div>
+          </div>
+        </div>
+
+        <div class="pyq-item" data-topic="Heat">
+          <div class="pyq-meta">
+            <span class="badge badge-red">🔥 Heat</span>
+            <span class="badge badge-blue">MPSC 2019</span>
+            <span class="badge badge-red">Hard</span>
+          </div>
+          <div class="pyq-q">6. Which law states that "Heat cannot spontaneously flow from a colder body to a warmer body"?</div>
+          <div class="pyq-options">
+            <div class="pyq-option">(A) Zeroth Law of Thermodynamics</div>
+            <div class="pyq-option">(B) First Law of Thermodynamics</div>
+            <div class="pyq-option answer">(C) Second Law of Thermodynamics ✓</div>
+            <div class="pyq-option">(D) Third Law of Thermodynamics</div>
+          </div>
+          <button class="pyq-toggle">👁 Show Answer</button>
+          <div class="pyq-answer">
+            <div class="explanation show">
+              💡 <strong>Correct Answer: (C)</strong> — The Second Law of Thermodynamics (Clausius statement) states that heat cannot spontaneously flow from a colder to a hotter body. This is the basis of entropy and irreversibility in nature.
+            </div>
+          </div>
+        </div>
+
+        <div class="pyq-item" data-topic="Electricity">
+          <div class="pyq-meta">
+            <span class="badge badge-blue">⚡ Electricity</span>
+            <span class="badge badge-blue">MPSC 2023</span>
+            <span class="badge badge-amber">Medium</span>
+          </div>
+          <div class="pyq-q">7. Three resistors of 2Ω, 3Ω and 6Ω are connected in parallel. The equivalent resistance of the combination is:</div>
+          <div class="pyq-options">
+            <div class="pyq-option answer">(A) 1 Ω ✓</div>
+            <div class="pyq-option">(B) 11 Ω</div>
+            <div class="pyq-option">(C) 5.5 Ω</div>
+            <div class="pyq-option">(D) 2.5 Ω</div>
+          </div>
+          <button class="pyq-toggle">👁 Show Answer</button>
+          <div class="pyq-answer">
+            <div class="explanation show">
+              💡 <strong>Correct Answer: (A)</strong> — For parallel: 1/R = 1/2 + 1/3 + 1/6 = 3/6 + 2/6 + 1/6 = 6/6 = 1. Therefore R = 1 Ω. The equivalent resistance in parallel is always less than the smallest individual resistance.
+            </div>
+          </div>
+        </div>
+
+        <div class="pyq-item" data-topic="Plants">
+          <div class="pyq-meta">
+            <span class="badge badge-green">🌿 Plants</span>
+            <span class="badge badge-blue">MPSC 2021</span>
+            <span class="badge badge-green">Easy</span>
+          </div>
+          <div class="pyq-q">8. Which of the following is NOT a characteristic of Gymnosperms?</div>
+          <div class="pyq-options">
+            <div class="pyq-option">(A) Seeds are naked (not enclosed in fruit)</div>
+            <div class="pyq-option answer">(B) They bear flowers ✓</div>
+            <div class="pyq-option">(C) They are mostly evergreen</div>
+            <div class="pyq-option">(D) They have vascular tissue</div>
+          </div>
+          <button class="pyq-toggle">👁 Show Answer</button>
+          <div class="pyq-answer">
+            <div class="explanation show">
+              💡 <strong>Correct Answer: (B)</strong> — Gymnosperms (like pine, cycas, Ginkgo) do NOT bear flowers. They bear cones instead. Flowers are the defining characteristic of Angiosperms (flowering plants). Gymnosperms have naked seeds on cone scales.
+            </div>
+          </div>
+        </div>
+
+        <div class="pyq-item" data-topic="Plants">
+          <div class="pyq-meta">
+            <span class="badge badge-green">🌿 Plants</span>
+            <span class="badge badge-blue">MPSC 2020</span>
+            <span class="badge badge-amber">Medium</span>
+          </div>
+          <div class="pyq-q">9. Late blight of potato is caused by:</div>
+          <div class="pyq-options">
+            <div class="pyq-option">(A) Bacteria — Erwinia carotovora</div>
+            <div class="pyq-option">(B) Virus — PVX (Potato Virus X)</div>
+            <div class="pyq-option answer">(C) Oomycete — Phytophthora infestans ✓</div>
+            <div class="pyq-option">(D) Fungus — Alternaria solani</div>
+          </div>
+          <button class="pyq-toggle">👁 Show Answer</button>
+          <div class="pyq-answer">
+            <div class="explanation show">
+              💡 <strong>Correct Answer: (C)</strong> — Late blight of potato is caused by Phytophthora infestans, a water mold (Oomycete). This disease caused the Great Irish Famine (1845–49). It causes dark lesions on leaves, stems, and tubers.
+            </div>
+          </div>
+        </div>
+
+        <div class="pyq-item" data-topic="Animals">
+          <div class="pyq-meta">
+            <span class="badge badge-purple">🦁 Animals</span>
+            <span class="badge badge-blue">MPSC 2022</span>
+            <span class="badge badge-green">Easy</span>
+          </div>
+          <div class="pyq-q">10. Which phylum includes animals with a water vascular system?</div>
+          <div class="pyq-options">
+            <div class="pyq-option">(A) Mollusca</div>
+            <div class="pyq-option">(B) Arthropoda</div>
+            <div class="pyq-option answer">(C) Echinodermata ✓</div>
+            <div class="pyq-option">(D) Annelida</div>
+          </div>
+          <button class="pyq-toggle">👁 Show Answer</button>
+          <div class="pyq-answer">
+            <div class="explanation show">
+              💡 <strong>Correct Answer: (C)</strong> — Echinodermata (starfish, sea urchins, sea cucumbers) are uniquely characterized by a water vascular system used for locomotion, feeding, and gas exchange. They also have radial symmetry and a calcareous endoskeleton.
+            </div>
+          </div>
+        </div>
+
+        <div class="pyq-item" data-topic="Human Body">
+          <div class="pyq-meta">
+            <span class="badge badge-red">❤️ Human Body</span>
+            <span class="badge badge-blue">MPSC 2023</span>
+            <span class="badge badge-green">Easy</span>
+          </div>
+          <div class="pyq-q">11. Which part of the brain controls balance and coordination of body movements?</div>
+          <div class="pyq-options">
+            <div class="pyq-option">(A) Cerebrum</div>
+            <div class="pyq-option">(B) Medulla oblongata</div>
+            <div class="pyq-option answer">(C) Cerebellum ✓</div>
+            <div class="pyq-option">(D) Hypothalamus</div>
+          </div>
+          <button class="pyq-toggle">👁 Show Answer</button>
+          <div class="pyq-answer">
+            <div class="explanation show">
+              💡 <strong>Correct Answer: (C)</strong> — The cerebellum coordinates voluntary movements, balance, posture, and motor learning. Damage to it causes ataxia (loss of coordination). Cerebrum handles higher thinking; medulla controls involuntary functions like breathing and heartbeat.
+            </div>
+          </div>
+        </div>
+
+        <div class="pyq-item" data-topic="Human Body">
+          <div class="pyq-meta">
+            <span class="badge badge-red">❤️ Human Body</span>
+            <span class="badge badge-blue">MPSC 2021</span>
+            <span class="badge badge-amber">Medium</span>
+          </div>
+          <div class="pyq-q">12. Normal blood pressure in a healthy adult is approximately:</div>
+          <div class="pyq-options">
+            <div class="pyq-option answer">(A) 120/80 mmHg ✓</div>
+            <div class="pyq-option">(B) 140/90 mmHg</div>
+            <div class="pyq-option">(C) 100/60 mmHg</div>
+            <div class="pyq-option">(D) 160/100 mmHg</div>
+          </div>
+          <button class="pyq-toggle">👁 Show Answer</button>
+          <div class="pyq-answer">
+            <div class="explanation show">
+              💡 <strong>Correct Answer: (A)</strong> — Normal blood pressure is 120/80 mmHg (systolic/diastolic). Systolic (120) is pressure during heart contraction; diastolic (80) is pressure during relaxation. Hypertension is defined as ≥140/90 mmHg.
+            </div>
+          </div>
+        </div>
+
+        <div class="pyq-item" data-topic="Nutrition">
+          <div class="pyq-meta">
+            <span class="badge badge-cyan">🥗 Nutrition</span>
+            <span class="badge badge-blue">MPSC 2022</span>
+            <span class="badge badge-green">Easy</span>
+          </div>
+          <div class="pyq-q">13. Which vitamin is essential for blood clotting?</div>
+          <div class="pyq-options">
+            <div class="pyq-option">(A) Vitamin A</div>
+            <div class="pyq-option">(B) Vitamin C</div>
+            <div class="pyq-option">(C) Vitamin D</div>
+            <div class="pyq-option answer">(D) Vitamin K ✓</div>
+          </div>
+          <button class="pyq-toggle">👁 Show Answer</button>
+          <div class="pyq-answer">
+            <div class="explanation show">
+              💡 <strong>Correct Answer: (D)</strong> — Vitamin K (Phylloquinone/Menaquinone) is essential for the synthesis of clotting factors II, VII, IX, and X in the liver. Deficiency leads to haemorrhagic disease. "K" comes from the German word "Koagulation."
+            </div>
+          </div>
+        </div>
+
+        <div class="pyq-item" data-topic="Nutrition">
+          <div class="pyq-meta">
+            <span class="badge badge-cyan">🥗 Nutrition</span>
+            <span class="badge badge-blue">MPSC 2020</span>
+            <span class="badge badge-amber">Medium</span>
+          </div>
+          <div class="pyq-q">14. Goitre is caused by deficiency of which mineral?</div>
+          <div class="pyq-options">
+            <div class="pyq-option">(A) Iron</div>
+            <div class="pyq-option">(B) Calcium</div>
+            <div class="pyq-option answer">(C) Iodine ✓</div>
+            <div class="pyq-option">(D) Zinc</div>
+          </div>
+          <button class="pyq-toggle">👁 Show Answer</button>
+          <div class="pyq-answer">
+            <div class="explanation show">
+              💡 <strong>Correct Answer: (C)</strong> — Goitre (enlarged thyroid gland) is caused by iodine deficiency. The thyroid gland needs iodine to produce thyroxine. Without enough iodine, it compensates by enlarging. Prevention: iodised salt. Other iodine deficiency effects include hypothyroidism and cretinism.
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="text-center mt-3">
+        <a href="practice-mcq.html" class="btn btn-primary btn-lg">🎯 Practice Interactive MCQs →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <div class="footer-logo">SP</div>
+            <span class="footer-brand-name">Science PreCall</span>
+          </div>
+          <p class="footer-desc">Your dedicated MPSC General Science preparation platform.</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="topics.html">Topics</a></li>
+            <li><a href="pyq-bank.html">PYQ Bank</a></li>
+            <li><a href="practice-mcq.html">Practice MCQ</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="study-modules.html">Study Modules</a></li>
+            <li><a href="about-mentor.html">About Mentor</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2024 Science PreCall. Crafted by Akash Jadhav.</span>
+        <span>Built for MPSC Aspirants 🎯</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>
+    // PYQ Search
+    document.getElementById('pyqSearch').addEventListener('input', function() {
+      const val = this.value.toLowerCase();
+      document.querySelectorAll('.pyq-item').forEach(item => {
+        item.style.display = item.textContent.toLowerCase().includes(val) ? '' : 'none';
+      });
+    });
+  </script>
+</body>
+</html>

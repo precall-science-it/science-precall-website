@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Topics — Science PreCall</title>
+  <meta name="description" content="Explore all MPSC General Science topics including Physics, Biology, Chemistry and more." />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body class="page-body">
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-brand">
+        <div class="nav-logo">SP</div>
+        <div>
+          <span class="nav-brand-text">Science PreCall</span>
+          <span class="nav-brand-sub">MPSC General Science</span>
+        </div>
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="topics.html">Topics</a>
+        <a href="pyq-bank.html">PYQ Bank</a>
+        <a href="practice-mcq.html">Practice MCQ</a>
+        <a href="study-modules.html">Study Modules</a>
+        <a href="about-mentor.html">About Mentor</a>
+      </div>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" title="Toggle theme">🌙</button>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">🏠 Home</a>
+    <a href="topics.html">📚 Topics</a>
+    <a href="pyq-bank.html">📝 PYQ Bank</a>
+    <a href="practice-mcq.html">🎯 Practice MCQ</a>
+    <a href="study-modules.html">📖 Study Modules</a>
+    <a href="about-mentor.html">👨‍🏫 About Mentor</a>
+  </div>
+
+  <!-- Page Header -->
+  <div class="page-header">
+    <div class="container">
+      <div class="page-header-content">
+        <div class="breadcrumb">
+          <a href="index.html">Home</a>
+          <span>›</span>
+          <span>Topics</span>
+        </div>
+        <h1>📚 Science Topics</h1>
+        <p>All MPSC General Science topics — structured, syllabus-aligned, and exam-focused.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Search & Filter Bar -->
+  <section class="section-sm">
+    <div class="container">
+      <div style="display: flex; gap: 1rem; flex-wrap: wrap; align-items: center; margin-bottom: 2rem;">
+        <div class="search-box" style="flex: 1; min-width: 220px;">
+          <span class="search-icon">🔍</span>
+          <input type="text" id="topicSearch" placeholder="Search topics..." />
+        </div>
+        <div class="pyq-filters" style="margin-bottom: 0;">
+          <button class="filter-btn active" onclick="filterTopics(this, 'all')">All</button>
+          <button class="filter-btn" onclick="filterTopics(this, 'physics')">⚛️ Physics</button>
+          <button class="filter-btn" onclick="filterTopics(this, 'biology')">🧬 Biology</button>
+        </div>
+      </div>
+
+      <!-- Physics Topics -->
+      <div class="mb-3">
+        <h3 style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 1.25rem; color: var(--text);">
+          <span style="width: 32px; height: 32px; background: rgba(79,70,229,0.12); border-radius: 8px; display: inline-flex; align-items: center; justify-content: center; font-size: 1rem;">⚛️</span>
+          Physics
+        </h3>
+        <div class="grid grid-2" id="physics-topics">
+
+          <!-- Light -->
+          <div class="topic-card" data-category="physics">
+            <div class="topic-card-header">
+              <div class="topic-icon bg-amber">💡</div>
+              <div>
+                <h3>Light</h3>
+                <p class="text-muted" style="font-size: 0.85rem;">Optics, Reflection, Refraction, Lenses</p>
+              </div>
+            </div>
+            <div class="topic-card-body">
+              <p style="font-size: 0.88rem; margin-bottom: 1rem;">Light is electromagnetic radiation visible to the human eye. Study the behaviour of light as it travels, reflects, refracts, and disperses through different media.</p>
+              <div class="tag-list">
+                <span class="tag">Reflection</span>
+                <span class="tag">Refraction</span>
+                <span class="tag">Total Internal Reflection</span>
+                <span class="tag">Lenses & Mirrors</span>
+                <span class="tag">Dispersion</span>
+                <span class="tag">Scattering</span>
+              </div>
+            </div>
+            <div class="topic-card-footer">
+              <span class="badge badge-amber">Physics</span>
+              <div class="progress-bar"><div class="progress-fill" style="width:75%"></div></div>
+              <a href="practice-mcq.html" class="btn btn-sm btn-primary">Practice</a>
+            </div>
+          </div>
+
+          <!-- Sound -->
+          <div class="topic-card" data-category="physics">
+            <div class="topic-card-header">
+              <div class="topic-icon bg-cyan">🔊</div>
+              <div>
+                <h3>Sound</h3>
+                <p class="text-muted" style="font-size: 0.85rem;">Waves, Frequency, Pitch, Resonance</p>
+              </div>
+            </div>
+            <div class="topic-card-body">
+              <p style="font-size: 0.88rem; margin-bottom: 1rem;">Sound is a mechanical longitudinal wave that propagates through elastic media. Understand frequency, amplitude, speed, and applications of sound waves.</p>
+              <div class="tag-list">
+                <span class="tag">Longitudinal Waves</span>
+                <span class="tag">Frequency & Pitch</span>
+                <span class="tag">Amplitude & Loudness</span>
+                <span class="tag">Resonance</span>
+                <span class="tag">Ultrasound</span>
+                <span class="tag">Doppler Effect</span>
+              </div>
+            </div>
+            <div class="topic-card-footer">
+              <span class="badge badge-cyan">Physics</span>
+              <div class="progress-bar"><div class="progress-fill" style="width:60%"></div></div>
+              <a href="practice-mcq.html" class="btn btn-sm btn-primary">Practice</a>
+            </div>
+          </div>
+
+          <!-- Heat -->
+          <div class="topic-card" data-category="physics">
+            <div class="topic-card-header">
+              <div class="topic-icon bg-red">🔥</div>
+              <div>
+                <h3>Heat</h3>
+                <p class="text-muted" style="font-size: 0.85rem;">Thermodynamics, Transfer, Expansion</p>
+              </div>
+            </div>
+            <div class="topic-card-body">
+              <p style="font-size: 0.88rem; margin-bottom: 1rem;">Heat is the transfer of thermal energy between systems. Learn about modes of heat transfer, specific heat capacity, thermal expansion, and the laws of thermodynamics.</p>
+              <div class="tag-list">
+                <span class="tag">Conduction</span>
+                <span class="tag">Convection</span>
+                <span class="tag">Radiation</span>
+                <span class="tag">Specific Heat</span>
+                <span class="tag">Thermal Expansion</span>
+                <span class="tag">Thermometers</span>
+              </div>
+            </div>
+            <div class="topic-card-footer">
+              <span class="badge badge-red">Physics</span>
+              <div class="progress-bar"><div class="progress-fill" style="width:50%"></div></div>
+              <a href="practice-mcq.html" class="btn btn-sm btn-primary">Practice</a>
+            </div>
+          </div>
+
+          <!-- Electricity -->
+          <div class="topic-card" data-category="physics">
+            <div class="topic-card-header">
+              <div class="topic-icon bg-blue">⚡</div>
+              <div>
+                <h3>Electricity</h3>
+                <p class="text-muted" style="font-size: 0.85rem;">Current, Circuits, Magnetism, Power</p>
+              </div>
+            </div>
+            <div class="topic-card-body">
+              <p style="font-size: 0.88rem; margin-bottom: 1rem;">Electricity involves the study of electric charges, their motion, and their effects. Cover Ohm's Law, circuits, resistance, power, and electromagnetism.</p>
+              <div class="tag-list">
+                <span class="tag">Ohm's Law</span>
+                <span class="tag">Series & Parallel</span>
+                <span class="tag">Resistance</span>
+                <span class="tag">Electric Power</span>
+                <span class="tag">Magnetism</span>
+                <span class="tag">Electromagnetic Induction</span>
+              </div>
+            </div>
+            <div class="topic-card-footer">
+              <span class="badge badge-blue">Physics</span>
+              <div class="progress-bar"><div class="progress-fill" style="width:40%"></div></div>
+              <a href="practice-mcq.html" class="btn btn-sm btn-primary">Practice</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Biology Topics -->
+      <div>
+        <h3 style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 1.25rem; color: var(--text);">
+          <span style="width: 32px; height: 32px; background: rgba(16,185,129,0.12); border-radius: 8px; display: inline-flex; align-items: center; justify-content: center; font-size: 1rem;">🧬</span>
+          Biology
+        </h3>
+        <div class="grid grid-2" id="biology-topics">
+
+          <!-- Plant Classification -->
+          <div class="topic-card" data-category="biology">
+            <div class="topic-card-header">
+              <div class="topic-icon bg-green">🌿</div>
+              <div>
+                <h3>Plant Classification</h3>
+                <p class="text-muted" style="font-size: 0.85rem;">Kingdom Plantae, Taxonomy, Groups</p>
+              </div>
+            </div>
+            <div class="topic-card-body">
+              <p style="font-size: 0.88rem; margin-bottom: 1rem;">The classification of the plant kingdom from simple algae to complex angiosperms. Understand the characteristics and differences of each major group.</p>
+              <div class="tag-list">
+                <span class="tag">Algae</span>
+                <span class="tag">Bryophytes</span>
+                <span class="tag">Pteridophytes</span>
+                <span class="tag">Gymnosperms</span>
+                <span class="tag">Angiosperms</span>
+                <span class="tag">Taxonomy</span>
+              </div>
+            </div>
+            <div class="topic-card-footer">
+              <span class="badge badge-green">Biology</span>
+              <div class="progress-bar"><div class="progress-fill" style="width:65%"></div></div>
+              <a href="practice-mcq.html" class="btn btn-sm btn-primary">Practice</a>
+            </div>
+          </div>
+
+          <!-- Animal Classification -->
+          <div class="topic-card" data-category="biology">
+            <div class="topic-card-header">
+              <div class="topic-icon bg-purple">🦁</div>
+              <div>
+                <h3>Animal Classification</h3>
+                <p class="text-muted" style="font-size: 0.85rem;">Kingdom Animalia, Phyla, Orders</p>
+              </div>
+            </div>
+            <div class="topic-card-body">
+              <p style="font-size: 0.88rem; margin-bottom: 1rem;">Systematically study the animal kingdom from the simplest sponges (Porifera) to the most complex chordates. Learn key phyla with examples and distinguishing features.</p>
+              <div class="tag-list">
+                <span class="tag">Porifera</span>
+                <span class="tag">Cnidaria</span>
+                <span class="tag">Arthropoda</span>
+                <span class="tag">Mollusca</span>
+                <span class="tag">Chordata</span>
+                <span class="tag">Vertebrates</span>
+              </div>
+            </div>
+            <div class="topic-card-footer">
+              <span class="badge badge-purple">Biology</span>
+              <div class="progress-bar"><div class="progress-fill" style="width:55%"></div></div>
+              <a href="practice-mcq.html" class="btn btn-sm btn-primary">Practice</a>
+            </div>
+          </div>
+
+          <!-- Plant Diseases -->
+          <div class="topic-card" data-category="biology">
+            <div class="topic-card-header">
+              <div class="topic-icon bg-orange">🍂</div>
+              <div>
+                <h3>Plant Diseases & Disorders</h3>
+                <p class="text-muted" style="font-size: 0.85rem;">Pathogens, Symptoms, Control</p>
+              </div>
+            </div>
+            <div class="topic-card-body">
+              <p style="font-size: 0.88rem; margin-bottom: 1rem;">Learn about diseases affecting major crops, causative agents (fungal, bacterial, viral), symptoms, and control measures important for MPSC agriculture questions.</p>
+              <div class="tag-list">
+                <span class="tag">Fungal Diseases</span>
+                <span class="tag">Bacterial Diseases</span>
+                <span class="tag">Viral Diseases</span>
+                <span class="tag">Rice Blast</span>
+                <span class="tag">Wheat Rust</span>
+                <span class="tag">Nutrient Deficiencies</span>
+              </div>
+            </div>
+            <div class="topic-card-footer">
+              <span class="badge badge-amber">Biology</span>
+              <div class="progress-bar"><div class="progress-fill" style="width:45%"></div></div>
+              <a href="practice-mcq.html" class="btn btn-sm btn-primary">Practice</a>
+            </div>
+          </div>
+
+          <!-- Human Body Systems -->
+          <div class="topic-card" data-category="biology">
+            <div class="topic-card-header">
+              <div class="topic-icon bg-red">❤️</div>
+              <div>
+                <h3>Human Body Systems</h3>
+                <p class="text-muted" style="font-size: 0.85rem;">Organs, Systems, Physiology</p>
+              </div>
+            </div>
+            <div class="topic-card-body">
+              <p style="font-size: 0.88rem; margin-bottom: 1rem;">A comprehensive study of human organ systems — digestive, respiratory, circulatory, nervous, endocrine, and more. High-weightage topic in MPSC exams.</p>
+              <div class="tag-list">
+                <span class="tag">Digestive System</span>
+                <span class="tag">Circulatory System</span>
+                <span class="tag">Respiratory System</span>
+                <span class="tag">Nervous System</span>
+                <span class="tag">Endocrine System</span>
+                <span class="tag">Reproductive System</span>
+              </div>
+            </div>
+            <div class="topic-card-footer">
+              <span class="badge badge-red">Biology</span>
+              <div class="progress-bar"><div class="progress-fill" style="width:70%"></div></div>
+              <a href="practice-mcq.html" class="btn btn-sm btn-primary">Practice</a>
+            </div>
+          </div>
+
+          <!-- Nutrition -->
+          <div class="topic-card" data-category="biology" style="grid-column: 1 / -1;">
+            <div class="topic-card-header">
+              <div class="topic-icon bg-teal">🥗</div>
+              <div>
+                <h3>Nutrition</h3>
+                <p class="text-muted" style="font-size: 0.85rem;">Vitamins, Minerals, Macronutrients, Deficiency Diseases</p>
+              </div>
+            </div>
+            <div class="topic-card-body">
+              <p style="font-size: 0.88rem; margin-bottom: 1rem;">Study essential nutrients — carbohydrates, proteins, fats, vitamins, and minerals. Learn deficiency diseases, their symptoms, and food sources. One of the highest-scoring topics in MPSC.</p>
+              <div class="tag-list">
+                <span class="tag">Vitamins A–K</span>
+                <span class="tag">Minerals</span>
+                <span class="tag">Carbohydrates</span>
+                <span class="tag">Proteins & Amino Acids</span>
+                <span class="tag">Fats</span>
+                <span class="tag">Deficiency Diseases</span>
+                <span class="tag">Balanced Diet</span>
+                <span class="tag">BMI</span>
+              </div>
+            </div>
+            <div class="topic-card-footer">
+              <span class="badge badge-cyan">Biology</span>
+              <div class="progress-bar"><div class="progress-fill" style="width:80%"></div></div>
+              <a href="practice-mcq.html" class="btn btn-sm btn-primary">Practice</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <div class="footer-logo">SP</div>
+            <span class="footer-brand-name">Science PreCall</span>
+          </div>
+          <p class="footer-desc">Your dedicated MPSC General Science preparation platform.</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="topics.html">Topics</a></li>
+            <li><a href="pyq-bank.html">PYQ Bank</a></li>
+            <li><a href="practice-mcq.html">Practice MCQ</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="study-modules.html">Study Modules</a></li>
+            <li><a href="about-mentor.html">About Mentor</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2024 Science PreCall. Crafted by Akash Jadhav.</span>
+        <span>Built for MPSC Aspirants 🎯</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>
+    function filterTopics(btn, cat) {
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      document.querySelectorAll('.topic-card').forEach(card => {
+        if (cat === 'all') { card.closest('.grid') && (card.style.display = ''); card.style.display = ''; }
+        else { card.style.display = card.dataset.category === cat ? '' : 'none'; }
+      });
+    }
+  </script>
+</body>
+</html>
