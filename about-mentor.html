@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Mentor — Science PreCall</title>
+  <meta name="description" content="Meet Akash Jadhav — Expert MPSC General Science mentor and founder of Science PreCall." />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    .timeline { position: relative; padding-left: 2rem; }
+    .timeline::before { content: ''; position: absolute; left: 0.6rem; top: 0.5rem; bottom: 0.5rem; width: 2px; background: var(--border); }
+    .timeline-item { position: relative; margin-bottom: 1.5rem; }
+    .timeline-item::before {
+      content: ''; position: absolute; left: -1.55rem; top: 0.35rem;
+      width: 12px; height: 12px; border-radius: 50%;
+      background: var(--primary); border: 2px solid var(--bg-card);
+      box-shadow: 0 0 0 3px rgba(79,70,229,0.2);
+    }
+    .timeline-year { font-size: 0.78rem; font-weight: 700; color: var(--primary); margin-bottom: 0.2rem; text-transform: uppercase; letter-spacing: 0.5px; }
+    .timeline-title { font-size: 0.95rem; font-weight: 700; color: var(--text); margin-bottom: 0.2rem; }
+    .timeline-desc { font-size: 0.87rem; color: var(--text-muted); }
+    .testimonial-card {
+      background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 1.5rem;
+      transition: all var(--transition);
+    }
+    .testimonial-card:hover { box-shadow: var(--shadow); }
+    .stars { color: #f59e0b; font-size: 0.9rem; margin-bottom: 0.75rem; }
+    .testimonial-text { font-size: 0.92rem; color: var(--text-muted); font-style: italic; margin-bottom: 1rem; line-height: 1.6; }
+    .testimonial-author { display: flex; align-items: center; gap: 0.75rem; }
+    .author-avatar { width: 40px; height: 40px; border-radius: 50%; background: var(--bg-hero); display: flex; align-items: center; justify-content: center; font-size: 1.1rem; flex-shrink: 0; }
+    .author-name { font-size: 0.9rem; font-weight: 700; color: var(--text); }
+    .author-sub { font-size: 0.78rem; color: var(--text-muted); }
+    .subject-chip {
+      display: inline-flex; align-items: center; gap: 0.4rem;
+      padding: 0.5rem 0.9rem; border-radius: var(--radius-sm);
+      background: var(--bg); border: 1px solid var(--border);
+      font-size: 0.88rem; font-weight: 500; color: var(--text-muted);
+    }
+    .contact-card {
+      display: flex; align-items: center; gap: 1rem;
+      background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 1.25rem;
+      transition: all var(--transition);
+    }
+    .contact-card:hover { border-color: var(--primary); box-shadow: var(--shadow-sm); }
+    .contact-icon { width: 44px; height: 44px; border-radius: var(--radius-sm); display: flex; align-items: center; justify-content: center; font-size: 1.2rem; flex-shrink: 0; }
+    .contact-label { font-size: 0.78rem; color: var(--text-muted); margin-bottom: 0.1rem; }
+    .contact-value { font-size: 0.92rem; font-weight: 600; color: var(--text); }
+  </style>
+</head>
+<body class="page-body">
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-brand">
+        <div class="nav-logo">SP</div>
+        <div>
+          <span class="nav-brand-text">Science PreCall</span>
+          <span class="nav-brand-sub">MPSC General Science</span>
+        </div>
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="topics.html">Topics</a>
+        <a href="pyq-bank.html">PYQ Bank</a>
+        <a href="practice-mcq.html">Practice MCQ</a>
+        <a href="study-modules.html">Study Modules</a>
+        <a href="about-mentor.html">About Mentor</a>
+      </div>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" title="Toggle theme">🌙</button>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">🏠 Home</a>
+    <a href="topics.html">📚 Topics</a>
+    <a href="pyq-bank.html">📝 PYQ Bank</a>
+    <a href="practice-mcq.html">🎯 Practice MCQ</a>
+    <a href="study-modules.html">📖 Study Modules</a>
+    <a href="about-mentor.html">👨‍🏫 About Mentor</a>
+  </div>
+
+  <!-- Page Header -->
+  <div class="page-header">
+    <div class="container">
+      <div class="page-header-content">
+        <div class="breadcrumb">
+          <a href="index.html">Home</a><span>›</span><span>About Mentor</span>
+        </div>
+        <h1>👨‍🏫 About the Mentor</h1>
+        <p>Meet the expert behind Science PreCall — dedicated to your MPSC success.</p>
+      </div>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container">
+      <div class="grid grid-2" style="gap: 2.5rem; align-items: start;">
+
+        <!-- Left: Mentor Card -->
+        <div>
+          <div class="mentor-card">
+            <div class="mentor-header">
+              <div class="mentor-avatar">👨‍🏫</div>
+              <h2>Akash Jadhav</h2>
+              <p>Founder & Lead Educator — Science PreCall</p>
+              <div style="display: flex; gap: 0.5rem; justify-content: center; margin-top: 1rem; flex-wrap: wrap;">
+                <span style="background: rgba(255,255,255,0.15); padding: 0.25rem 0.75rem; border-radius: 100px; font-size: 0.78rem;">MPSC Expert</span>
+                <span style="background: rgba(255,255,255,0.15); padding: 0.25rem 0.75rem; border-radius: 100px; font-size: 0.78rem;">General Science</span>
+                <span style="background: rgba(255,255,255,0.15); padding: 0.25rem 0.75rem; border-radius: 100px; font-size: 0.78rem;">Maharashtra</span>
+              </div>
+            </div>
+            <div class="mentor-body">
+              <div class="stat-grid">
+                <div class="stat-item">
+                  <div class="val">5+</div>
+                  <div class="lbl">Years Teaching</div>
+                </div>
+                <div class="stat-item">
+                  <div class="val">2000+</div>
+                  <div class="lbl">Students Guided</div>
+                </div>
+                <div class="stat-item">
+                  <div class="val">95%</div>
+                  <div class="lbl">Student Satisfaction</div>
+                </div>
+              </div>
+
+              <div class="divider"></div>
+
+              <h4 style="margin-bottom: 1rem;">🏆 Achievements</h4>
+              <div class="achievement-list">
+                <div class="achievement-item">
+                  <span class="achievement-icon">🎓</span>
+                  <div>
+                    <div style="font-size: 0.9rem; font-weight: 600; color: var(--text);">MSc in Life Sciences</div>
+                    <div style="font-size: 0.82rem; color: var(--text-muted);">Specialisation in Biology & Environmental Science</div>
+                  </div>
+                </div>
+                <div class="achievement-item">
+                  <span class="achievement-icon">🏅</span>
+                  <div>
+                    <div style="font-size: 0.9rem; font-weight: 600; color: var(--text);">MPSC Prelims Cleared</div>
+                    <div style="font-size: 0.82rem; color: var(--text-muted);">First-hand experience with the exam pattern</div>
+                  </div>
+                </div>
+                <div class="achievement-item">
+                  <span class="achievement-icon">📱</span>
+                  <div>
+                    <div style="font-size: 0.9rem; font-weight: 600; color: var(--text);">Science PreCall Platform</div>
+                    <div style="font-size: 0.82rem; color: var(--text-muted);">Founder — built from scratch for MPSC aspirants</div>
+                  </div>
+                </div>
+                <div class="achievement-item">
+                  <span class="achievement-icon">⭐</span>
+                  <div>
+                    <div style="font-size: 0.9rem; font-weight: 600; color: var(--text);">Top-Rated MPSC Science Educator</div>
+                    <div style="font-size: 0.82rem; color: var(--text-muted);">Recognised in Maharashtra's coaching community</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="divider"></div>
+
+              <h4 style="margin-bottom: 0.75rem;">📚 Subjects Covered</h4>
+              <div style="display: flex; flex-wrap: wrap; gap: 0.5rem;">
+                <span class="subject-chip">💡 Light</span>
+                <span class="subject-chip">🔊 Sound</span>
+                <span class="subject-chip">🔥 Heat</span>
+                <span class="subject-chip">⚡ Electricity</span>
+                <span class="subject-chip">🌿 Botany</span>
+                <span class="subject-chip">🦁 Zoology</span>
+                <span class="subject-chip">❤️ Human Body</span>
+                <span class="subject-chip">🥗 Nutrition</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: About + Timeline -->
+        <div style="display: flex; flex-direction: column; gap: 2rem;">
+
+          <!-- About Me -->
+          <div class="card">
+            <h3 style="margin-bottom: 1rem;">About Me</h3>
+            <p style="margin-bottom: 1rem;">Hello! I'm <strong style="color: var(--text);">Akash Jadhav</strong>, an educator passionate about making General Science accessible and scoring for every MPSC aspirant in Maharashtra.</p>
+            <p style="margin-bottom: 1rem;">After personally navigating the challenges of MPSC preparation, I realised that most aspirants struggle not because they lack intelligence, but because they lack the <em>right resources</em> — resources that are <strong style="color: var(--text);">concise, exam-focused, and in the right language of understanding</strong>.</p>
+            <p style="margin-bottom: 1rem;">That's why I founded <strong style="color: var(--primary);">Science PreCall</strong> — a dedicated platform where every MCQ, every study note, and every PYQ is crafted with one goal in mind: <strong style="color: var(--text);">your success in MPSC.</strong></p>
+            <p>I believe that <em>consistent, targeted practice</em> beats endless passive reading. My teaching philosophy: <strong style="color: var(--text);">"Understand the concept, master the application, score in the exam."</strong></p>
+          </div>
+
+          <!-- Teaching Philosophy -->
+          <div class="card">
+            <h3 style="margin-bottom: 1rem;">🎯 My Teaching Approach</h3>
+            <div style="display: flex; flex-direction: column; gap: 0.9rem;">
+              <div style="display: flex; align-items: flex-start; gap: 0.75rem;">
+                <div style="width: 32px; height: 32px; border-radius: 8px; background: rgba(79,70,229,0.1); display: flex; align-items: center; justify-content: center; flex-shrink: 0; font-size: 1rem;">1️⃣</div>
+                <div><strong style="color: var(--text);">Concept First</strong><p style="font-size: 0.87rem; margin-top: 0.15rem;">Build a strong conceptual foundation before moving to MCQs and PYQs.</p></div>
+              </div>
+              <div style="display: flex; align-items: flex-start; gap: 0.75rem;">
+                <div style="width: 32px; height: 32px; border-radius: 8px; background: rgba(16,185,129,0.1); display: flex; align-items: center; justify-content: center; flex-shrink: 0; font-size: 1rem;">2️⃣</div>
+                <div><strong style="color: var(--text);">PYQ Analysis</strong><p style="font-size: 0.87rem; margin-top: 0.15rem;">Analyse past exam patterns to understand what MPSC actually tests year after year.</p></div>
+              </div>
+              <div style="display: flex; align-items: flex-start; gap: 0.75rem;">
+                <div style="width: 32px; height: 32px; border-radius: 8px; background: rgba(245,158,11,0.1); display: flex; align-items: center; justify-content: center; flex-shrink: 0; font-size: 1rem;">3️⃣</div>
+                <div><strong style="color: var(--text);">Active Recall Practice</strong><p style="font-size: 0.87rem; margin-top: 0.15rem;">Regular MCQ practice with instant feedback to reinforce and retain knowledge.</p></div>
+              </div>
+              <div style="display: flex; align-items: flex-start; gap: 0.75rem;">
+                <div style="width: 32px; height: 32px; border-radius: 8px; background: rgba(239,68,68,0.1); display: flex; align-items: center; justify-content: center; flex-shrink: 0; font-size: 1rem;">4️⃣</div>
+                <div><strong style="color: var(--text);">Memory Techniques</strong><p style="font-size: 0.87rem; margin-top: 0.15rem;">Mnemonics, tables, and visual aids for quick recall during the exam.</p></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Journey Timeline -->
+          <div class="card">
+            <h3 style="margin-bottom: 1.25rem;">📅 My Journey</h3>
+            <div class="timeline">
+              <div class="timeline-item">
+                <div class="timeline-year">2018</div>
+                <div class="timeline-title">Began MPSC Preparation</div>
+                <div class="timeline-desc">Started my own MPSC journey, discovering the lack of focused General Science resources.</div>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-year">2019</div>
+                <div class="timeline-title">MSc Life Sciences — Completed</div>
+                <div class="timeline-desc">Completed post-graduation, deepening expertise in biological and physical sciences.</div>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-year">2020</div>
+                <div class="timeline-title">Started Teaching MPSC Science</div>
+                <div class="timeline-desc">Began coaching batches for MPSC General Science, helping first-generation aspirants.</div>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-year">2022</div>
+                <div class="timeline-title">Launched Science PreCall</div>
+                <div class="timeline-desc">Founded the platform to reach every aspirant across Maharashtra digitally.</div>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-year">2024</div>
+                <div class="timeline-title">2000+ Students Guided</div>
+                <div class="timeline-desc">Crossed 2,000 students successfully guided in their MPSC preparation journey.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Testimonials -->
+      <div class="section-header mt-3">
+        <h2>What Students Say</h2>
+        <p>Real feedback from real MPSC aspirants who prepared with Science PreCall.</p>
+      </div>
+      <div class="grid grid-3">
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <div class="testimonial-text">"Akash Sir's notes on Nutrition and Human Body are simply the best I've found for MPSC. The vitamin tables with deficiency diseases saved me so much time. Scored 12/15 in Science in prelims!"</div>
+          <div class="testimonial-author">
+            <div class="author-avatar">👩</div>
+            <div>
+              <div class="author-name">Priya Shinde</div>
+              <div class="author-sub">MPSC Prelims 2023 — Cleared</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <div class="testimonial-text">"The PYQ bank is gold! Going through past questions with explanations helped me understand exactly what MPSC expects. The light and electricity modules are crystal clear. Highly recommended for any aspirant."</div>
+          <div class="testimonial-author">
+            <div class="author-avatar">👨</div>
+            <div>
+              <div class="author-name">Rahul Patil</div>
+              <div class="author-sub">MPSC STI Aspirant, Pune</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <div class="testimonial-text">"I used to fear plant and animal classification. After studying Akash Sir's structured modules with memory tips, I look forward to these questions now! The MCQ practice with instant feedback is a game-changer."</div>
+          <div class="testimonial-author">
+            <div class="author-avatar">👩</div>
+            <div>
+              <div class="author-name">Snehal Kulkarni</div>
+              <div class="author-sub">MPSC PSI Aspirant, Nashik</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contact / Connect -->
+      <div style="margin-top: 3rem;">
+        <div class="section-header">
+          <h2>Connect with Akash Jadhav</h2>
+          <p>Have questions about your preparation? Reach out through any of these channels.</p>
+        </div>
+        <div class="grid grid-2">
+          <div class="contact-card">
+            <div class="contact-icon bg-blue">📧</div>
+            <div>
+              <div class="contact-label">Email</div>
+              <div class="contact-value">akash@scienceprecall.in</div>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon bg-green">📱</div>
+            <div>
+              <div class="contact-label">WhatsApp / Phone</div>
+              <div class="contact-value">Available on request</div>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon bg-purple">📺</div>
+            <div>
+              <div class="contact-label">YouTube Channel</div>
+              <div class="contact-value">Science PreCall — MPSC</div>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon bg-cyan">📍</div>
+            <div>
+              <div class="contact-label">Location</div>
+              <div class="contact-value">Maharashtra, India</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CTA -->
+      <div class="card mt-3" style="background: var(--bg-hero); border: none; text-align: center; padding: 2.5rem;">
+        <div style="font-size: 2rem; margin-bottom: 0.75rem;">🎯</div>
+        <h2 style="color: #fff; margin-bottom: 0.5rem;">Start Your Science Journey Today</h2>
+        <p style="color: rgba(255,255,255,0.85); margin-bottom: 1.75rem;">Join 2000+ aspirants already preparing with Science PreCall.</p>
+        <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+          <a href="practice-mcq.html" class="btn btn-outline btn-lg">🎯 Practice MCQ</a>
+          <a href="study-modules.html" class="btn btn-outline btn-lg">📖 Study Modules</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <div class="footer-logo">SP</div>
+            <span class="footer-brand-name">Science PreCall</span>
+          </div>
+          <p class="footer-desc">Your dedicated MPSC General Science preparation platform. Founded by Akash Jadhav.</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="topics.html">Topics</a></li>
+            <li><a href="pyq-bank.html">PYQ Bank</a></li>
+            <li><a href="practice-mcq.html">Practice MCQ</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="study-modules.html">Study Modules</a></li>
+            <li><a href="about-mentor.html">About Mentor</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2024 Science PreCall. Crafted by Akash Jadhav.</span>
+        <span>Built for MPSC Aspirants 🎯</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

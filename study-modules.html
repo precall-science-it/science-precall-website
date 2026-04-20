@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Study Modules — Science PreCall</title>
+  <meta name="description" content="Structured study modules for MPSC General Science — concise notes, key facts, and exam tips." />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    .module-detail { display: none; }
+    .module-detail.open { display: block; }
+    .module-panel {
+      background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 0; overflow: hidden;
+      margin-bottom: 1rem;
+    }
+    .module-panel-header {
+      padding: 1.1rem 1.5rem; cursor: pointer;
+      display: flex; align-items: center; justify-content: space-between;
+      background: var(--bg-card); transition: background var(--transition);
+      gap: 1rem;
+    }
+    .module-panel-header:hover { background: rgba(79,70,229,0.04); }
+    .module-panel-header.active { background: rgba(79,70,229,0.06); }
+    .module-panel-title { font-size: 1rem; font-weight: 600; color: var(--text); display: flex; align-items: center; gap: 0.75rem; }
+    .panel-arrow { color: var(--text-muted); transition: transform var(--transition); font-size: 0.85rem; }
+    .module-panel-header.active .panel-arrow { transform: rotate(180deg); }
+    .module-panel-body { padding: 0 1.5rem; max-height: 0; overflow: hidden; transition: max-height 0.4s ease, padding 0.3s ease; }
+    .module-panel-body.open { max-height: 2000px; padding: 1.25rem 1.5rem; border-top: 1px solid var(--border); }
+    .key-point {
+      display: flex; align-items: flex-start; gap: 0.6rem;
+      padding: 0.5rem 0; border-bottom: 1px solid var(--border);
+      font-size: 0.9rem;
+    }
+    .key-point:last-child { border-bottom: none; }
+    .key-point-icon { font-size: 0.9rem; flex-shrink: 0; margin-top: 0.05rem; }
+    .fact-table { width: 100%; border-collapse: collapse; margin-top: 0.75rem; font-size: 0.88rem; }
+    .fact-table th, .fact-table td { padding: 0.6rem 0.85rem; text-align: left; border-bottom: 1px solid var(--border); }
+    .fact-table th { background: rgba(79,70,229,0.06); font-weight: 700; color: var(--text); }
+    .fact-table tr:last-child td { border-bottom: none; }
+    .memory-tip { background: rgba(245,158,11,0.08); border-left: 4px solid var(--accent); border-radius: 0 var(--radius-sm) var(--radius-sm) 0; padding: 0.75rem 1rem; margin-top: 0.75rem; font-size: 0.88rem; }
+    .memory-tip strong { color: #d97706; }
+  </style>
+</head>
+<body class="page-body">
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-brand">
+        <div class="nav-logo">SP</div>
+        <div>
+          <span class="nav-brand-text">Science PreCall</span>
+          <span class="nav-brand-sub">MPSC General Science</span>
+        </div>
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="topics.html">Topics</a>
+        <a href="pyq-bank.html">PYQ Bank</a>
+        <a href="practice-mcq.html">Practice MCQ</a>
+        <a href="study-modules.html">Study Modules</a>
+        <a href="about-mentor.html">About Mentor</a>
+      </div>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" title="Toggle theme">🌙</button>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">🏠 Home</a>
+    <a href="topics.html">📚 Topics</a>
+    <a href="pyq-bank.html">📝 PYQ Bank</a>
+    <a href="practice-mcq.html">🎯 Practice MCQ</a>
+    <a href="study-modules.html">📖 Study Modules</a>
+    <a href="about-mentor.html">👨‍🏫 About Mentor</a>
+  </div>
+
+  <!-- Page Header -->
+  <div class="page-header">
+    <div class="container">
+      <div class="page-header-content">
+        <div class="breadcrumb">
+          <a href="index.html">Home</a><span>›</span><span>Study Modules</span>
+        </div>
+        <h1>📖 Study Modules</h1>
+        <p>Concise, exam-focused notes for every MPSC General Science topic. Click any section to expand.</p>
+      </div>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container">
+
+      <!-- Module Cards Grid -->
+      <div class="grid grid-3 mb-3">
+        <div class="module-card">
+          <div class="module-cover bg-amber">💡</div>
+          <div class="module-body">
+            <h3>Light</h3>
+            <p>Reflection, refraction, lenses, optical instruments and more.</p>
+            <div class="module-meta">
+              <span>📄 6 Sections</span>
+              <span>⏱ ~25 min</span>
+            </div>
+          </div>
+          <div class="module-footer">
+            <span class="badge badge-amber">Physics</span>
+            <a href="#light-module" class="btn btn-sm btn-primary" onclick="openModule('light-module')">Study Now →</a>
+          </div>
+        </div>
+        <div class="module-card">
+          <div class="module-cover bg-cyan">🔊</div>
+          <div class="module-body">
+            <h3>Sound</h3>
+            <p>Wave nature, frequency, pitch, resonance and applications.</p>
+            <div class="module-meta">
+              <span>📄 5 Sections</span>
+              <span>⏱ ~20 min</span>
+            </div>
+          </div>
+          <div class="module-footer">
+            <span class="badge badge-cyan">Physics</span>
+            <a href="#sound-module" class="btn btn-sm btn-primary" onclick="openModule('sound-module')">Study Now →</a>
+          </div>
+        </div>
+        <div class="module-card">
+          <div class="module-cover bg-red">🔥</div>
+          <div class="module-body">
+            <h3>Heat</h3>
+            <p>Modes of transfer, thermodynamics, temperature scales.</p>
+            <div class="module-meta">
+              <span>📄 5 Sections</span>
+              <span>⏱ ~20 min</span>
+            </div>
+          </div>
+          <div class="module-footer">
+            <span class="badge badge-red">Physics</span>
+            <a href="#heat-module" class="btn btn-sm btn-primary" onclick="openModule('heat-module')">Study Now →</a>
+          </div>
+        </div>
+        <div class="module-card">
+          <div class="module-cover bg-blue">⚡</div>
+          <div class="module-body">
+            <h3>Electricity</h3>
+            <p>Current, resistance, circuits, power and magnetism.</p>
+            <div class="module-meta">
+              <span>📄 6 Sections</span>
+              <span>⏱ ~30 min</span>
+            </div>
+          </div>
+          <div class="module-footer">
+            <span class="badge badge-blue">Physics</span>
+            <a href="#electricity-module" class="btn btn-sm btn-primary" onclick="openModule('electricity-module')">Study Now →</a>
+          </div>
+        </div>
+        <div class="module-card">
+          <div class="module-cover bg-green">🌿</div>
+          <div class="module-body">
+            <h3>Plant Classification</h3>
+            <p>Algae to Angiosperms — hierarchy and key features.</p>
+            <div class="module-meta">
+              <span>📄 5 Sections</span>
+              <span>⏱ ~25 min</span>
+            </div>
+          </div>
+          <div class="module-footer">
+            <span class="badge badge-green">Biology</span>
+            <a href="#plant-class-module" class="btn btn-sm btn-primary" onclick="openModule('plant-class-module')">Study Now →</a>
+          </div>
+        </div>
+        <div class="module-card">
+          <div class="module-cover bg-teal">🥗</div>
+          <div class="module-body">
+            <h3>Nutrition</h3>
+            <p>Vitamins, minerals, macronutrients and deficiency diseases.</p>
+            <div class="module-meta">
+              <span>📄 7 Sections</span>
+              <span>⏱ ~35 min</span>
+            </div>
+          </div>
+          <div class="module-footer">
+            <span class="badge badge-cyan">Biology</span>
+            <a href="#nutrition-module" class="btn btn-sm btn-primary" onclick="openModule('nutrition-module')">Study Now →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Detailed Modules (Accordion Style) -->
+
+      <!-- LIGHT MODULE -->
+      <div class="card" id="light-module" style="margin-bottom: 2rem;">
+        <div style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1.5rem; padding-bottom: 1rem; border-bottom: 1px solid var(--border);">
+          <div class="topic-icon bg-amber" style="width: 44px; height: 44px; font-size: 1.3rem;">💡</div>
+          <div><h2 style="font-size: 1.4rem;">Light</h2><p style="font-size: 0.85rem;">Physics — Optics</p></div>
+          <span class="badge badge-amber" style="margin-left: auto;">6 Sections</span>
+        </div>
+
+        <div class="module-panel">
+          <div class="module-panel-header" onclick="togglePanel(this)">
+            <span class="module-panel-title">🔵 1. Nature of Light</span>
+            <span class="panel-arrow">▼</span>
+          </div>
+          <div class="module-panel-body">
+            <div class="key-point"><span class="key-point-icon">•</span><span>Light is electromagnetic radiation visible to human eye (wavelength: 400–700 nm)</span></div>
+            <div class="key-point"><span class="key-point-icon">•</span><span>Speed of light in vacuum: c = 3 × 10⁸ m/s (approximately 3 lakh km/s)</span></div>
+            <div class="key-point"><span class="key-point-icon">•</span><span>Light has dual nature — wave-particle duality (behaves as wave AND particle/photon)</span></div>
+            <div class="key-point"><span class="key-point-icon">•</span><span>Visible spectrum: VIBGYOR — Violet (400nm) to Red (700nm)</span></div>
+            <div class="memory-tip"><strong>💡 Memory Tip:</strong> "VIBGYOR" — Violet Indigo Blue Green Yellow Orange Red</div>
+          </div>
+        </div>
+
+        <div class="module-panel">
+          <div class="module-panel-header" onclick="togglePanel(this)">
+            <span class="module-panel-title">🪞 2. Reflection of Light</span>
+            <span class="panel-arrow">▼</span>
+          </div>
+          <div class="module-panel-body">
+            <div class="key-point"><span class="key-point-icon">•</span><span><strong>Laws of Reflection:</strong> Angle of incidence = Angle of reflection; incident ray, normal, and reflected ray are coplanar</span></div>
+            <div class="key-point"><span class="key-point-icon">•</span><span><strong>Concave Mirror:</strong> Converging mirror; focal point in front; used in telescopes, headlights, solar cookers</span></div>
+            <div class="key-point"><span class="key-point-icon">•</span><span><strong>Convex Mirror:</strong> Diverging mirror; always forms virtual, diminished, erect image; used as rear-view mirror</span></div>
+            <div class="key-point"><span class="key-point-icon">•</span><span>Mirror formula: 1/f = 1/v + 1/u; Magnification m = -v/u</span></div>
+          </div>
+        </div>
+
+        <div class="module-panel">
+          <div class="module-panel-header" onclick="togglePanel(this)">
+            <span class="module-panel-title">🔭 3. Refraction of Light</span>
+            <span class="panel-arrow">▼</span>
+          </div>
+          <div class="module-panel-body">
+            <div class="key-point"><span class="key-point-icon">•</span><span>Refraction: bending of light when it passes from one medium to another</span></div>
+            <div class="key-point"><span class="key-point-icon">•</span><span><strong>Snell's Law:</strong> n₁ sin θ₁ = n₂ sin θ₂</span></div>
+            <div class="key-point"><span class="key-point-icon">•</span><span>Refractive index (μ) = Speed in vacuum / Speed in medium = c/v</span></div>
+            <div class="key-point"><span class="key-point-icon">•</span><span>Light bends towards normal when going from rare to dense medium (e.g., air → glass)</span></div>
+            <div class="key-point"><span class="key-point-icon">•</span><span><strong>Total Internal Reflection:</strong> Occurs at critical angle when light goes from dense to rare medium (basis of optical fibre)</span></div>
+            <div class="memory-tip"><strong>💡 Memory Tip:</strong> "Dense to Rare — bends away from normal; Rare to Dense — bends towards normal"</div>
+          </div>
+        </div>
+
+        <div class="module-panel">
+          <div class="module-panel-header" onclick="togglePanel(this)">
+            <span class="module-panel-title">👁 4. Lenses & Human Eye</span>
+            <span class="panel-arrow">▼</span>
+          </div>
+          <div class="module-panel-body">
+            <table class="fact-table">
+              <tr><th>Defect</th><th>Cause</th><th>Correction</th></tr>
+              <tr><td>Myopia (Nearsightedness)</td><td>Image forms before retina</td><td>Concave lens</td></tr>
+              <tr><td>Hypermetropia (Farsightedness)</td><td>Image forms behind retina</td><td>Convex lens</td></tr>
+              <tr><td>Presbyopia (Old age)</td><td>Loss of eye lens flexibility</td><td>Bifocal lens</td></tr>
+              <tr><td>Astigmatism</td><td>Irregular cornea curvature</td><td>Cylindrical lens</td></tr>
+            </table>
+            <div class="key-point" style="margin-top: 0.75rem;"><span class="key-point-icon">•</span><span>Convex lens: Converging; real & inverted image (except when object is between F and lens)</span></div>
+            <div class="key-point"><span class="key-point-icon">•</span><span>Concave lens: Diverging; always forms virtual, erect, diminished image</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- NUTRITION MODULE -->
+      <div class="card" id="nutrition-module" style="margin-bottom: 2rem;">
+        <div style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1.5rem; padding-bottom: 1rem; border-bottom: 1px solid var(--border);">
+          <div class="topic-icon bg-teal" style="width: 44px; height: 44px; font-size: 1.3rem;">🥗</div>
+          <div><h2 style="font-size: 1.4rem;">Nutrition</h2><p style="font-size: 0.85rem;">Biology — Essential Nutrients</p></div>
+          <span class="badge badge-cyan" style="margin-left: auto;">7 Sections</span>
+        </div>
+
+        <div class="module-panel">
+          <div class="module-panel-header" onclick="togglePanel(this)">
+            <span class="module-panel-title">🔴 1. Fat-Soluble Vitamins (A, D, E, K)</span>
+            <span class="panel-arrow">▼</span>
+          </div>
+          <div class="module-panel-body">
+            <table class="fact-table">
+              <tr><th>Vitamin</th><th>Chemical Name</th><th>Deficiency Disease</th><th>Source</th></tr>
+              <tr><td>A</td><td>Retinol</td><td>Night Blindness, Xerophthalmia</td><td>Carrot, Liver</td></tr>
+              <tr><td>D</td><td>Calciferol</td><td>Rickets (children), Osteomalacia (adults)</td><td>Sunlight, Fish oil</td></tr>
+              <tr><td>E</td><td>Tocopherol</td><td>Sterility, Muscle weakness</td><td>Vegetable oils, Nuts</td></tr>
+              <tr><td>K</td><td>Phylloquinone</td><td>Haemorrhage, Poor blood clotting</td><td>Leafy greens, Gut bacteria</td></tr>
+            </table>
+            <div class="memory-tip"><strong>💡 Memory Tip:</strong> "Fat-soluble: A, D, E, K" — "All Dogs Eat Kibble"</div>
+          </div>
+        </div>
+
+        <div class="module-panel">
+          <div class="module-panel-header" onclick="togglePanel(this)">
+            <span class="module-panel-title">🟡 2. Water-Soluble Vitamins (B-Complex, C)</span>
+            <span class="panel-arrow">▼</span>
+          </div>
+          <div class="module-panel-body">
+            <table class="fact-table">
+              <tr><th>Vitamin</th><th>Chemical Name</th><th>Deficiency Disease</th></tr>
+              <tr><td>B₁</td><td>Thiamine</td><td>Beriberi</td></tr>
+              <tr><td>B₂</td><td>Riboflavin</td><td>Ariboflavinosis (cracks at mouth)</td></tr>
+              <tr><td>B₃</td><td>Niacin</td><td>Pellagra (3 D's: Dermatitis, Diarrhoea, Dementia)</td></tr>
+              <tr><td>B₆</td><td>Pyridoxine</td><td>Anaemia, Peripheral neuropathy</td></tr>
+              <tr><td>B₁₂</td><td>Cyanocobalamin</td><td>Pernicious Anaemia</td></tr>
+              <tr><td>C</td><td>Ascorbic Acid</td><td>Scurvy (bleeding gums)</td></tr>
+              <tr><td>B₉</td><td>Folic Acid</td><td>Megaloblastic Anaemia, Neural tube defects</td></tr>
+            </table>
+          </div>
+        </div>
+
+        <div class="module-panel">
+          <div class="module-panel-header" onclick="togglePanel(this)">
+            <span class="module-panel-title">⚙️ 3. Essential Minerals</span>
+            <span class="panel-arrow">▼</span>
+          </div>
+          <div class="module-panel-body">
+            <table class="fact-table">
+              <tr><th>Mineral</th><th>Function</th><th>Deficiency</th></tr>
+              <tr><td>Iron (Fe)</td><td>Haemoglobin synthesis</td><td>Anaemia</td></tr>
+              <tr><td>Iodine (I)</td><td>Thyroxine hormone synthesis</td><td>Goitre, Hypothyroidism</td></tr>
+              <tr><td>Calcium (Ca)</td><td>Bone/tooth formation, blood clotting</td><td>Osteoporosis, Rickets</td></tr>
+              <tr><td>Phosphorus (P)</td><td>ATP energy, bone formation</td><td>Bone softening</td></tr>
+              <tr><td>Sodium (Na)</td><td>Nerve impulse, fluid balance</td><td>Hyponatremia</td></tr>
+              <tr><td>Zinc (Zn)</td><td>Enzyme cofactor, immunity</td><td>Growth retardation</td></tr>
+            </table>
+          </div>
+        </div>
+
+        <div class="module-panel">
+          <div class="module-panel-header" onclick="togglePanel(this)">
+            <span class="module-panel-title">🍞 4. Macronutrients Overview</span>
+            <span class="panel-arrow">▼</span>
+          </div>
+          <div class="module-panel-body">
+            <div class="key-point"><span class="key-point-icon">🍚</span><span><strong>Carbohydrates:</strong> Primary energy source (4 kcal/g); include sugars, starch, fibre; stored as glycogen in liver/muscle</span></div>
+            <div class="key-point"><span class="key-point-icon">🥩</span><span><strong>Proteins:</strong> Made of amino acids (4 kcal/g); 20 amino acids (8 essential must come from diet); function as enzymes, hormones, structural proteins</span></div>
+            <div class="key-point"><span class="key-point-icon">🧈</span><span><strong>Fats:</strong> Most energy-dense (9 kcal/g); essential fatty acids (Omega-3, Omega-6); fat-soluble vitamin carriers</span></div>
+            <div class="memory-tip"><strong>💡 Memory Tip:</strong> Energy content — "Carbs/Protein = 4 kcal/g, Fat = 9 kcal/g" (Fat has more than double!)</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PLANT CLASSIFICATION MODULE -->
+      <div class="card" id="plant-class-module" style="margin-bottom: 2rem;">
+        <div style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1.5rem; padding-bottom: 1rem; border-bottom: 1px solid var(--border);">
+          <div class="topic-icon bg-green" style="width: 44px; height: 44px; font-size: 1.3rem;">🌿</div>
+          <div><h2 style="font-size: 1.4rem;">Plant Classification</h2><p style="font-size: 0.85rem;">Biology — Kingdom Plantae</p></div>
+          <span class="badge badge-green" style="margin-left: auto;">5 Sections</span>
+        </div>
+
+        <div class="module-panel">
+          <div class="module-panel-header" onclick="togglePanel(this)">
+            <span class="module-panel-title">🗂️ 1. Classification Overview</span>
+            <span class="panel-arrow">▼</span>
+          </div>
+          <div class="module-panel-body">
+            <table class="fact-table">
+              <tr><th>Group</th><th>Key Feature</th><th>Examples</th><th>Vascular?</th></tr>
+              <tr><td>Algae (Thallophyta)</td><td>No true roots/stem/leaves</td><td>Spirogyra, Chlamydomonas, Fucus</td><td>No</td></tr>
+              <tr><td>Bryophyta</td><td>Non-vascular; need water for reproduction</td><td>Moss (Funaria), Liverwort (Marchantia)</td><td>No</td></tr>
+              <tr><td>Pteridophyta</td><td>Vascular; reproduce by spores; no seeds</td><td>Ferns, Horsetails, Club mosses</td><td>Yes</td></tr>
+              <tr><td>Gymnosperms</td><td>Naked seeds (in cones); no flowers</td><td>Pine, Cedar, Cycas, Ginkgo</td><td>Yes</td></tr>
+              <tr><td>Angiosperms</td><td>Seeds enclosed in fruit; bear flowers</td><td>Most crops, trees, grasses</td><td>Yes</td></tr>
+            </table>
+            <div class="memory-tip"><strong>💡 Memory Tip:</strong> "A Beautiful Purple Gentleman Always" — Algae, Bryophytes, Pteridophytes, Gymnosperms, Angiosperms</div>
+          </div>
+        </div>
+
+        <div class="module-panel">
+          <div class="module-panel-header" onclick="togglePanel(this)">
+            <span class="module-panel-title">🌸 2. Angiosperms — Monocots vs Dicots</span>
+            <span class="panel-arrow">▼</span>
+          </div>
+          <div class="module-panel-body">
+            <table class="fact-table">
+              <tr><th>Feature</th><th>Monocots</th><th>Dicots</th></tr>
+              <tr><td>Seed leaves (cotyledons)</td><td>1</td><td>2</td></tr>
+              <tr><td>Leaf venation</td><td>Parallel</td><td>Reticulate (network)</td></tr>
+              <tr><td>Flower parts</td><td>Multiple of 3</td><td>Multiple of 4 or 5</td></tr>
+              <tr><td>Root system</td><td>Fibrous</td><td>Tap root</td></tr>
+              <tr><td>Examples</td><td>Wheat, Rice, Maize, Grass</td><td>Mango, Rose, Bean, Pea</td></tr>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- HUMAN BODY MODULE -->
+      <div class="card" id="human-body-module" style="margin-bottom: 2rem;">
+        <div style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1.5rem; padding-bottom: 1rem; border-bottom: 1px solid var(--border);">
+          <div class="topic-icon bg-red" style="width: 44px; height: 44px; font-size: 1.3rem;">❤️</div>
+          <div><h2 style="font-size: 1.4rem;">Human Body Systems</h2><p style="font-size: 0.85rem;">Biology — Physiology & Anatomy</p></div>
+          <span class="badge badge-red" style="margin-left: auto;">6 Sections</span>
+        </div>
+
+        <div class="module-panel">
+          <div class="module-panel-header" onclick="togglePanel(this)">
+            <span class="module-panel-title">🩸 1. Circulatory System — Key Facts</span>
+            <span class="panel-arrow">▼</span>
+          </div>
+          <div class="module-panel-body">
+            <div class="key-point"><span class="key-point-icon">•</span><span>Heart has 4 chambers: 2 Atria (upper) + 2 Ventricles (lower)</span></div>
+            <div class="key-point"><span class="key-point-icon">•</span><span>Normal heart rate: 60–100 beats/min; Normal BP: 120/80 mmHg</span></div>
+            <div class="key-point"><span class="key-point-icon">•</span><span><strong>Blood Groups (ABO):</strong> A, B, AB (Universal Recipient), O (Universal Donor)</span></div>
+            <div class="key-point"><span class="key-point-icon">•</span><span>RBCs contain Haemoglobin (Fe-containing protein that carries O₂); lifespan ~120 days</span></div>
+            <div class="key-point"><span class="key-point-icon">•</span><span>WBCs (leucocytes) — immunity; Platelets (thrombocytes) — blood clotting</span></div>
+            <div class="key-point"><span class="key-point-icon">•</span><span>Arteries carry oxygenated blood (except pulmonary artery); Veins carry deoxygenated blood</span></div>
+            <div class="memory-tip"><strong>💡 Memory Tip:</strong> "AB is the universal RECIPIENT; O is the universal DONOR"</div>
+          </div>
+        </div>
+
+        <div class="module-panel">
+          <div class="module-panel-header" onclick="togglePanel(this)">
+            <span class="module-panel-title">🫁 2. Respiratory System</span>
+            <span class="panel-arrow">▼</span>
+          </div>
+          <div class="module-panel-body">
+            <div class="key-point"><span class="key-point-icon">•</span><span>Normal breathing rate: 12–20 breaths/min</span></div>
+            <div class="key-point"><span class="key-point-icon">•</span><span>Lung capacity: ~6 litres total; Tidal volume ~500 mL (normal breath)</span></div>
+            <div class="key-point"><span class="key-point-icon">•</span><span>Respiration equation: C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + 38 ATP</span></div>
+            <div class="key-point"><span class="key-point-icon">•</span><span>Diaphragm: dome-shaped muscle that controls breathing movements</span></div>
+            <div class="key-point"><span class="key-point-icon">•</span><span>Gas exchange occurs in alveoli (tiny air sacs with large surface area ~70 m²)</span></div>
+          </div>
+        </div>
+
+        <div class="module-panel">
+          <div class="module-panel-header" onclick="togglePanel(this)">
+            <span class="module-panel-title">🧠 3. Nervous System</span>
+            <span class="panel-arrow">▼</span>
+          </div>
+          <div class="module-panel-body">
+            <div class="key-point"><span class="key-point-icon">•</span><span><strong>CNS:</strong> Brain + Spinal Cord; <strong>PNS:</strong> All nerves outside CNS</span></div>
+            <div class="key-point"><span class="key-point-icon">•</span><span><strong>Cerebrum:</strong> Largest part; controls thinking, memory, voluntary movement, speech</span></div>
+            <div class="key-point"><span class="key-point-icon">•</span><span><strong>Cerebellum:</strong> Controls balance, coordination and fine motor skills</span></div>
+            <div class="key-point"><span class="key-point-icon">•</span><span><strong>Medulla oblongata:</strong> Controls involuntary actions — breathing, heartbeat, swallowing</span></div>
+            <div class="key-point"><span class="key-point-icon">•</span><span>Neurons are the basic functional unit; synapse = junction between neurons</span></div>
+            <div class="key-point"><span class="key-point-icon">•</span><span>Human brain: ~86 billion neurons; weighs ~1.4 kg</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center">
+        <a href="practice-mcq.html" class="btn btn-primary btn-lg">🎯 Test Your Knowledge →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <div class="footer-logo">SP</div>
+            <span class="footer-brand-name">Science PreCall</span>
+          </div>
+          <p class="footer-desc">Your dedicated MPSC General Science preparation platform.</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="topics.html">Topics</a></li>
+            <li><a href="pyq-bank.html">PYQ Bank</a></li>
+            <li><a href="practice-mcq.html">Practice MCQ</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="study-modules.html">Study Modules</a></li>
+            <li><a href="about-mentor.html">About Mentor</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2024 Science PreCall. Crafted by Akash Jadhav.</span>
+        <span>Built for MPSC Aspirants 🎯</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>
+    function togglePanel(header) {
+      const body = header.nextElementSibling;
+      const isOpen = body.classList.contains('open');
+      header.classList.toggle('active', !isOpen);
+      body.classList.toggle('open', !isOpen);
+    }
+
+    function openModule(id) {
+      setTimeout(() => {
+        const el = document.getElementById(id);
+        if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }, 100);
+    }
+  </script>
+</body>
+</html>

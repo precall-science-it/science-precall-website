@@ -1,0 +1,345 @@
+/* ===== Theme Toggle ===== */
+(function () {
+  const saved = localStorage.getItem('sp-theme') || 'light';
+  document.documentElement.setAttribute('data-theme', saved);
+})();
+
+function initTheme() {
+  const btn = document.getElementById('themeToggle');
+  if (!btn) return;
+  const update = () => {
+    const dark = document.documentElement.getAttribute('data-theme') === 'dark';
+    btn.textContent = dark ? '☀️' : '🌙';
+  };
+  update();
+  btn.addEventListener('click', () => {
+    const current = document.documentElement.getAttribute('data-theme');
+    const next = current === 'dark' ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-theme', next);
+    localStorage.setItem('sp-theme', next);
+    update();
+  });
+}
+
+/* ===== Mobile Menu ===== */
+function initMobileMenu() {
+  const hamburger = document.getElementById('hamburger');
+  const mobileMenu = document.getElementById('mobileMenu');
+  if (!hamburger || !mobileMenu) return;
+  hamburger.addEventListener('click', () => {
+    hamburger.classList.toggle('open');
+    mobileMenu.classList.toggle('open');
+  });
+  mobileMenu.querySelectorAll('a').forEach(a => {
+    a.addEventListener('click', () => {
+      hamburger.classList.remove('open');
+      mobileMenu.classList.remove('open');
+    });
+  });
+  document.addEventListener('click', (e) => {
+    if (!hamburger.contains(e.target) && !mobileMenu.contains(e.target)) {
+      hamburger.classList.remove('open');
+      mobileMenu.classList.remove('open');
+    }
+  });
+}
+
+/* ===== Active Nav Link ===== */
+function initActiveNav() {
+  const page = location.pathname.split('/').pop() || 'index.html';
+  document.querySelectorAll('.nav-links a, .mobile-menu a').forEach(a => {
+    const href = a.getAttribute('href');
+    if (href === page || (page === '' && href === 'index.html')) {
+      a.classList.add('active');
+    }
+  });
+}
+
+/* ===== MCQ Engine ===== */
+const MCQ_DATA = {
+  all: [
+    // Light
+    { id: 1, topic: 'Light', year: null, q: 'Which phenomenon causes the sky to appear blue?', opts: ['Reflection', 'Refraction', 'Scattering', 'Diffraction'], ans: 2, exp: 'Rayleigh scattering causes shorter blue wavelengths to scatter more in all directions, making the sky appear blue.' },
+    { id: 2, topic: 'Light', year: null, q: 'The speed of light in vacuum is approximately:', opts: ['3×10⁶ m/s', '3×10⁸ m/s', '3×10¹⁰ m/s', '3×10⁴ m/s'], ans: 1, exp: 'The speed of light in vacuum is approximately 3×10⁸ m/s (299,792,458 m/s exactly).' },
+    { id: 3, topic: 'Light', year: null, q: 'Which type of lens is used to correct myopia?', opts: ['Convex lens', 'Concave lens', 'Bifocal lens', 'Cylindrical lens'], ans: 1, exp: 'A concave (diverging) lens is used to correct myopia (nearsightedness) by diverging light before it enters the eye.' },
+    { id: 4, topic: 'Light', year: null, q: 'Total internal reflection occurs when light travels from:', opts: ['Rare to dense medium', 'Dense to rare medium', 'Air to water', 'Vacuum to glass'], ans: 1, exp: 'Total internal reflection occurs when light moves from a denser to a rarer medium at an angle greater than the critical angle.' },
+    // Sound
+    { id: 5, topic: 'Sound', year: null, q: 'Sound waves are what type of waves?', opts: ['Transverse waves', 'Longitudinal waves', 'Electromagnetic waves', 'Standing waves'], ans: 1, exp: 'Sound waves are longitudinal mechanical waves — particles vibrate parallel to the direction of wave propagation.' },
+    { id: 6, topic: 'Sound', year: null, q: 'The range of human hearing is approximately:', opts: ['20 Hz – 20 kHz', '200 Hz – 200 kHz', '2 Hz – 2 kHz', '20 kHz – 200 kHz'], ans: 0, exp: 'Humans can typically hear frequencies between 20 Hz and 20,000 Hz (20 kHz).' },
+    { id: 7, topic: 'Sound', year: null, q: 'Which property of sound determines its loudness?', opts: ['Frequency', 'Wavelength', 'Amplitude', 'Velocity'], ans: 2, exp: 'The amplitude of a sound wave determines its loudness — greater amplitude means louder sound.' },
+    // Heat
+    { id: 8, topic: 'Heat', year: null, q: 'Heat transfer through vacuum is possible by:', opts: ['Conduction', 'Convection', 'Radiation', 'All of the above'], ans: 2, exp: 'Radiation does not require a medium and can transfer heat through vacuum (e.g., solar radiation reaching Earth).' },
+    { id: 9, topic: 'Heat', year: null, q: 'The SI unit of heat is:', opts: ['Calorie', 'Joule', 'Watt', 'Kelvin'], ans: 1, exp: 'The SI unit of heat energy is the joule (J). Calorie is a non-SI unit (1 cal = 4.184 J).' },
+    { id: 10, topic: 'Heat', year: null, q: 'Which metal is the best conductor of heat?', opts: ['Copper', 'Iron', 'Silver', 'Aluminium'], ans: 2, exp: 'Silver has the highest thermal conductivity among metals (429 W/m·K), making it the best conductor of heat.' },
+    // Electricity
+    { id: 11, topic: 'Electricity', year: null, q: 'Ohm\'s Law states that current is:', opts: ['I = V/R', 'I = V×R', 'I = R/V', 'I = V+R'], ans: 0, exp: 'Ohm\'s Law: V = IR, so current I = V/R, where V is voltage (volts) and R is resistance (ohms).' },
+    { id: 12, topic: 'Electricity', year: null, q: 'The SI unit of electric resistance is:', opts: ['Ampere', 'Volt', 'Ohm', 'Watt'], ans: 2, exp: 'The SI unit of electrical resistance is the ohm (Ω), named after Georg Ohm.' },
+    { id: 13, topic: 'Electricity', year: null, q: 'In a parallel circuit, the voltage across each component is:', opts: ['Different', 'Same', 'Zero', 'Additive'], ans: 1, exp: 'In a parallel circuit, all components share the same voltage across their terminals.' },
+    // Plant Classification
+    { id: 14, topic: 'Plant Classification', year: null, q: 'Plants that bear seeds inside fruits are called:', opts: ['Gymnosperms', 'Angiosperms', 'Pteridophytes', 'Bryophytes'], ans: 1, exp: 'Angiosperms (flowering plants) bear seeds enclosed within fruits, unlike gymnosperms which have naked seeds.' },
+    { id: 15, topic: 'Plant Classification', year: null, q: 'Which group of plants is called "Amphibians of the plant kingdom"?', opts: ['Algae', 'Fungi', 'Bryophytes', 'Pteridophytes'], ans: 2, exp: 'Bryophytes (mosses, liverworts, hornworts) are called plant kingdom amphibians as they need water for reproduction but live on land.' },
+    { id: 16, topic: 'Plant Classification', year: null, q: 'Ferns belong to which plant group?', opts: ['Bryophytes', 'Gymnosperms', 'Angiosperms', 'Pteridophytes'], ans: 3, exp: 'Ferns belong to Pteridophyta — vascular plants that reproduce via spores and lack seeds or flowers.' },
+    // Animal Classification
+    { id: 17, topic: 'Animal Classification', year: null, q: 'Which phylum do insects belong to?', opts: ['Mollusca', 'Annelida', 'Arthropoda', 'Echinodermata'], ans: 2, exp: 'Insects belong to Phylum Arthropoda, characterized by exoskeletons, segmented bodies, and jointed appendages.' },
+    { id: 18, topic: 'Animal Classification', year: null, q: 'Dolphins are classified as:', opts: ['Fish', 'Reptiles', 'Amphibians', 'Mammals'], ans: 3, exp: 'Dolphins are mammals (Order Cetacea) — they are warm-blooded, breathe air, give birth to live young, and nurse with milk.' },
+    { id: 19, topic: 'Animal Classification', year: null, q: 'Which is the largest phylum in the animal kingdom?', opts: ['Chordata', 'Arthropoda', 'Mollusca', 'Annelida'], ans: 1, exp: 'Arthropoda is the largest phylum with over 1 million described species including insects, spiders, and crustaceans.' },
+    // Plant Diseases
+    { id: 20, topic: 'Plant Diseases', year: null, q: 'Rice blast disease is caused by:', opts: ['Bacteria', 'Virus', 'Fungus', 'Nematode'], ans: 2, exp: 'Rice blast is caused by the fungus Magnaporthe oryzae, one of the most destructive rice diseases worldwide.' },
+    { id: 21, topic: 'Plant Diseases', year: null, q: 'Tobacco mosaic virus (TMV) affects which crop?', opts: ['Rice', 'Wheat', 'Tobacco', 'Sugarcane'], ans: 2, exp: 'TMV primarily infects tobacco plants, causing mosaic-like discoloration of leaves. It was the first virus ever discovered.' },
+    // Human Body Systems
+    { id: 22, topic: 'Human Body', year: null, q: 'The largest organ of the human body is:', opts: ['Liver', 'Lung', 'Skin', 'Brain'], ans: 2, exp: 'The skin is the largest organ by area and weight, covering approximately 2 square meters in an average adult.' },
+    { id: 23, topic: 'Human Body', year: null, q: 'Which blood group is called the "Universal Donor"?', opts: ['A', 'B', 'AB', 'O'], ans: 3, exp: 'Blood group O negative (O−) is called the universal donor as its red blood cells can be given to any blood type in emergencies.' },
+    { id: 24, topic: 'Human Body', year: null, q: 'The number of bones in the adult human body is:', opts: ['206', '213', '186', '225'], ans: 0, exp: 'An adult human has 206 bones. Babies are born with about 270-300 bones that fuse as they grow.' },
+    // Nutrition
+    { id: 25, topic: 'Nutrition', year: null, q: 'Vitamin C deficiency causes which disease?', opts: ['Rickets', 'Scurvy', 'Night blindness', 'Pellagra'], ans: 1, exp: 'Vitamin C (ascorbic acid) deficiency causes scurvy, characterized by bleeding gums, fatigue, and skin problems.' },
+    { id: 26, topic: 'Nutrition', year: null, q: 'Which vitamin is synthesized by the human body on exposure to sunlight?', opts: ['Vitamin A', 'Vitamin B', 'Vitamin C', 'Vitamin D'], ans: 3, exp: 'Vitamin D (calciferol) is synthesized in the skin when exposed to ultraviolet B (UVB) rays from sunlight.' },
+    { id: 27, topic: 'Nutrition', year: null, q: 'Proteins are made up of:', opts: ['Fatty acids', 'Amino acids', 'Nucleotides', 'Monosaccharides'], ans: 1, exp: 'Proteins are polymers composed of amino acid monomers linked by peptide bonds. There are 20 standard amino acids.' },
+    { id: 28, topic: 'Nutrition', year: null, q: 'Which mineral is essential for the formation of haemoglobin?', opts: ['Calcium', 'Iodine', 'Iron', 'Zinc'], ans: 2, exp: 'Iron is essential for haemoglobin synthesis. It forms the heme group that binds to oxygen in red blood cells.' },
+  ]
+};
+
+let quizState = {
+  questions: [],
+  current: 0,
+  score: 0,
+  answered: false,
+  total: 10,
+  filter: 'all'
+};
+
+function initMCQ() {
+  if (!document.getElementById('mcq-section')) return;
+
+  const topicFilter = document.getElementById('topicFilter');
+  const startBtn = document.getElementById('startQuiz');
+  const nextBtn = document.getElementById('nextBtn');
+  const submitBtn = document.getElementById('submitBtn');
+  const restartBtn = document.getElementById('restartBtn');
+
+  if (topicFilter) {
+    topicFilter.addEventListener('change', () => {
+      quizState.filter = topicFilter.value;
+    });
+  }
+
+  if (startBtn) startBtn.addEventListener('click', startQuiz);
+  if (nextBtn) nextBtn.addEventListener('click', nextQuestion);
+  if (submitBtn) submitBtn.addEventListener('click', submitQuiz);
+  if (restartBtn) restartBtn.addEventListener('click', restartQuiz);
+}
+
+function startQuiz() {
+  const setup = document.getElementById('quiz-setup');
+  const quiz = document.getElementById('quiz-area');
+  const results = document.getElementById('quiz-results');
+
+  let pool = MCQ_DATA.all;
+  if (quizState.filter !== 'all') {
+    pool = pool.filter(q => q.topic.toLowerCase().includes(quizState.filter.toLowerCase()));
+  }
+
+  quizState.questions = shuffle(pool).slice(0, Math.min(quizState.total, pool.length));
+  quizState.current = 0;
+  quizState.score = 0;
+  quizState.answered = false;
+
+  if (setup) setup.style.display = 'none';
+  if (results) results.classList.remove('show');
+  if (quiz) quiz.style.display = 'block';
+
+  renderQuestion();
+}
+
+function renderQuestion() {
+  const q = quizState.questions[quizState.current];
+  if (!q) return;
+
+  document.getElementById('qCounter').textContent = `Question ${quizState.current + 1} of ${quizState.questions.length}`;
+  document.getElementById('qText').textContent = q.q;
+  document.getElementById('qTopic').textContent = q.topic;
+
+  const optList = document.getElementById('optionsList');
+  optList.innerHTML = q.opts.map((opt, i) => `
+    <div class="option" data-index="${i}" onclick="selectOption(${i})">
+      <div class="option-label">${String.fromCharCode(65+i)}</div>
+      <span>${opt}</span>
+    </div>
+  `).join('');
+
+  const exp = document.getElementById('explanation');
+  if (exp) { exp.textContent = ''; exp.classList.remove('show'); }
+
+  const nextBtn = document.getElementById('nextBtn');
+  const submitBtn = document.getElementById('submitBtn');
+  if (nextBtn) nextBtn.style.display = 'none';
+  if (submitBtn) submitBtn.style.display = 'none';
+
+  quizState.answered = false;
+  updateProgress();
+}
+
+function selectOption(index) {
+  if (quizState.answered) return;
+  quizState.answered = true;
+
+  const q = quizState.questions[quizState.current];
+  const options = document.querySelectorAll('.option');
+
+  options.forEach((opt, i) => {
+    if (i === q.ans) opt.classList.add('correct');
+    else if (i === index && index !== q.ans) opt.classList.add('wrong');
+    if (i === index) opt.classList.add('selected');
+  });
+
+  if (index === q.ans) quizState.score++;
+
+  const exp = document.getElementById('explanation');
+  if (exp) { exp.textContent = '💡 ' + q.exp; exp.classList.add('show'); }
+
+  const isLast = quizState.current === quizState.questions.length - 1;
+  const nextBtn = document.getElementById('nextBtn');
+  const submitBtn = document.getElementById('submitBtn');
+  if (isLast) { if (submitBtn) submitBtn.style.display = 'flex'; }
+  else { if (nextBtn) nextBtn.style.display = 'flex'; }
+}
+
+function nextQuestion() {
+  quizState.current++;
+  renderQuestion();
+}
+
+function submitQuiz() {
+  const quiz = document.getElementById('quiz-area');
+  const results = document.getElementById('quiz-results');
+  if (quiz) quiz.style.display = 'none';
+  if (results) results.classList.add('show');
+
+  const total = quizState.questions.length;
+  const score = quizState.score;
+  const pct = Math.round((score / total) * 100);
+
+  document.getElementById('finalScore').textContent = `${score}/${total}`;
+  document.getElementById('finalPct').textContent = `${pct}%`;
+
+  let msg = '';
+  if (pct >= 80) msg = '🏆 Excellent! You\'re well prepared!';
+  else if (pct >= 60) msg = '👍 Good effort! Keep practicing!';
+  else if (pct >= 40) msg = '📚 Keep studying — you\'ll improve!';
+  else msg = '💪 Don\'t give up! Revision is key!';
+  document.getElementById('scoreMsg').textContent = msg;
+}
+
+function restartQuiz() {
+  const setup = document.getElementById('quiz-setup');
+  const quiz = document.getElementById('quiz-area');
+  const results = document.getElementById('quiz-results');
+  if (setup) setup.style.display = 'block';
+  if (quiz) quiz.style.display = 'none';
+  if (results) results.classList.remove('show');
+}
+
+function updateProgress() {
+  const bar = document.getElementById('quizProgress');
+  if (bar) {
+    const pct = ((quizState.current) / quizState.questions.length) * 100;
+    bar.style.width = pct + '%';
+  }
+}
+
+function shuffle(arr) {
+  const a = [...arr];
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
+/* ===== PYQ Filter ===== */
+function initPYQ() {
+  if (!document.querySelector('.pyq-filters')) return;
+
+  document.querySelectorAll('.filter-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const filter = btn.dataset.filter;
+      document.querySelectorAll('.pyq-item').forEach(item => {
+        const match = filter === 'all' || item.dataset.topic === filter || item.dataset.year === filter;
+        item.style.display = match ? '' : 'none';
+      });
+    });
+  });
+
+  document.querySelectorAll('.pyq-toggle').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const ans = btn.nextElementSibling;
+      if (ans) {
+        const showing = ans.classList.contains('show');
+        ans.classList.toggle('show');
+        btn.textContent = showing ? '👁 Show Answer' : '🙈 Hide Answer';
+      }
+    });
+  });
+}
+
+/* ===== Search ===== */
+function initSearch() {
+  const input = document.getElementById('topicSearch');
+  if (!input) return;
+  input.addEventListener('input', () => {
+    const val = input.value.toLowerCase();
+    document.querySelectorAll('.topic-card').forEach(card => {
+      const text = card.textContent.toLowerCase();
+      card.style.display = text.includes(val) ? '' : 'none';
+    });
+  });
+}
+
+/* ===== Tab Switcher ===== */
+function initTabs() {
+  document.querySelectorAll('.tab-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const group = btn.closest('.tab-list');
+      group.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const target = btn.dataset.tab;
+      document.querySelectorAll('.tab-panel').forEach(panel => {
+        panel.style.display = panel.id === target ? '' : 'none';
+      });
+    });
+  });
+}
+
+/* ===== Animate on scroll ===== */
+function initAnimations() {
+  if (!('IntersectionObserver' in window)) return;
+  const cards = document.querySelectorAll('.card, .topic-card, .module-card, .pyq-item');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.style.opacity = '1';
+        entry.target.style.transform = 'translateY(0)';
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.1 });
+  cards.forEach((card, i) => {
+    card.style.opacity = '0';
+    card.style.transform = 'translateY(20px)';
+    card.style.transition = `opacity 0.4s ease ${i * 0.05}s, transform 0.4s ease ${i * 0.05}s, box-shadow 0.25s ease`;
+    observer.observe(card);
+  });
+}
+
+/* ===== Init All ===== */
+document.addEventListener('DOMContentLoaded', () => {
+  initTheme();
+  initMobileMenu();
+  initActiveNav();
+  initMCQ();
+  initPYQ();
+  initSearch();
+  initTabs();
+  initAnimations();
+});
