@@ -1,0 +1,220 @@
+#P4-1|4|2
+How much heat is needed to change 10 g of ice at 0 °C into water at 20 °C? (Latent heat 80 cal/g)
+0 °C च्या 10 g बर्फाचे 20 °C च्या पाण्यात रूपांतर करण्यासाठी किती उष्णता लागेल? (अप्रकट ऊष्मा 80 cal/g)
+800 cal|1000 cal|200 cal|1600 cal
+=
+Melting: 10 × 80 = 800 cal. Heating the water from 0 to 20 °C: 10 × 1 × 20 = 200 cal. Total = 1000 cal.
+वितळणे: 10 × 80 = 800 cal. पाणी 0 वरून 20 °C ला नेणे: 10 × 1 × 20 = 200 cal. एकूण = 1000 cal.
+Melting (वितळणे): m × L | 800 cal || Heating (तापवणे): m × c × ΔT | 200 cal || Total (एकूण): 1000 cal
+800 and 200 are both options. Each is only one step of the sum; add the two.
+800 आणि 200 दोन्ही पर्यायांत आहेत. प्रत्येक ही गणिताची एकच पायरी; दोन्ही मिळवा.
+Turning 1 g of water at 100 °C into steam needs 540 cal. | 100 °C च्या 1 g पाण्याची वाफ करण्यासाठी 540 cal लागतात. || Temperature stays at 0 °C till all the ice melts. | सर्व बर्फ वितळेपर्यंत तापमान 0 °C च राहते. || Specific heat of ice is about 0.5 cal/g °C. | बर्फाची विशिष्ट उष्माधारकता सुमारे 0.5 cal/g °C.
+#P4-2|4|3
+By which method does the heat of the Sun reach the Earth?
+सूर्याची उष्णता पृथ्वीवर कोणत्या पद्धतीने पोहोचते?
+Conduction|Convection|Radiation|Conduction and convection
+वहन|अभिसरण|प्रारण|वहन आणि अभिसरण
+Between the Sun and the Earth there is almost a vacuum. Conduction and convection need matter, but radiation travels as electromagnetic waves and needs no medium.
+सूर्य आणि पृथ्वी यांमध्ये जवळजवळ निर्वात आहे. वहन आणि अभिसरणासाठी पदार्थ लागतो, पण प्रारण विद्युतचुंबकीय तरंगांच्या रूपात जाते आणि त्याला माध्यम लागत नाही.
+Conduction (वहन): Solids | particles stay in place || Convection (अभिसरण): Liquids and gases | particles move | sea breeze || Radiation (प्रारण): No medium | infrared
+Air is heated mostly by convection from the warm ground, so convection seems right. The question is about the journey from the Sun.
+जमिनीपासून हवा अभिसरणाने तापते, म्हणून अभिसरण बरोबर वाटते. प्रश्न सूर्यापासूनच्या प्रवासाचा आहे.
+A thermos flask stops all three ways of heat loss. | थर्मास उष्णता जाण्याचे तिन्ही मार्ग रोखतो. || Radiation is the fastest way of heat transfer. | प्रारण हा उष्णता संक्रमणाचा सर्वात जलद मार्ग. || Mercury in a thermometer is heated by conduction. | तापमापकातील पारा वहनाने तापतो.
+#P4-3|4|1
+Land breeze blows at night from land to sea because:
+रात्री जमिनीकडून समुद्राकडे मतलई वारे वाहतात, कारण:
+land cools faster than water|water cools faster than land|water has a low specific heat|there is no convection at night
+जमीन पाण्यापेक्षा लवकर थंड होते|पाणी जमिनीपेक्षा लवकर थंड होते|पाण्याची विशिष्ट उष्माधारकता कमी असते|रात्री अभिसरण होत नाही
+Water has a specific heat about five times that of land, so it cools slowly. At night the sea is warmer, the air above it rises, and cooler air from the land moves in.
+पाण्याची विशिष्ट उष्माधारकता जमिनीच्या सुमारे पाच पट असल्याने ते हळू थंड होते. रात्री समुद्र उबदार असतो, त्यावरील हवा वर जाते आणि जमिनीकडील थंड हवा तिकडे वाहते.
+Sea breeze (खारे वारे): Day | sea to land || Land breeze (मतलई वारे): Night | land to sea || Cause (कारण): Difference in specific heat | convection
+A breeze is named after the place it comes <i>from</i>, not where it goes. Land breeze comes from the land.
+वाऱ्याचे नाव तो जेथून <i>येतो</i> त्यावरून असते, जेथे जातो त्यावरून नाही. Land breeze जमिनीकडून येतो.
+Coastal cities such as Mumbai have a small difference between day and night temperature. | मुंबईसारख्या किनारी शहरांत दिवस-रात्रीच्या तापमानात फरक कमी. || The monsoon is like a land and sea breeze on a very large scale. | मोसमी वारे हे मोठ्या प्रमाणावरील खारे-मतलई वारेच. || Deserts become very cold at night, as sand has a low specific heat. | वाळूची विशिष्ट उष्माधारकता कमी असल्याने वाळवंट रात्री खूप थंड होते.
+#P4-4|4|4
+Match the instrument with what it measures:<br>(a) Pyrometer (b) Hydrometer (c) Hygrometer (d) Calorimeter<br>(i) Humidity (ii) Heat (iii) Very high temperature (iv) Relative density
+उपकरण आणि मोजमाप यांच्या जोड्या लावा:<br>(a) पायरोमीटर (b) हायड्रोमीटर (c) हायग्रोमीटर (d) कॅलरीमीटर<br>(i) आर्द्रता (ii) उष्णता (iii) अतिउच्च तापमान (iv) सापेक्ष घनता
+a-iii, b-i, c-iv, d-ii|a-ii, b-iv, c-i, d-iii|a-iv, b-iii, c-i, d-ii|a-iii, b-iv, c-i, d-ii
+=
+A pyrometer measures very high temperatures, such as that of a furnace, from its radiation. A hydrometer floats in a liquid to show relative density. A hygrometer shows humidity and a calorimeter measures heat.
+पायरोमीटर भट्टीसारखे अतिउच्च तापमान प्रारणावरून मोजतो. हायड्रोमीटर द्रवात तरंगून सापेक्ष घनता दाखवतो. हायग्रोमीटर आर्द्रता, तर कॅलरीमीटर उष्णता मोजतो.
+Pyrometer (पायरोमीटर): Furnace, Sun || Clinical thermometer (वैद्यकीय तापमापक): 35 to 42 °C || Thermostat (थर्मोस्टॅट): Keeps temperature constant || Calorimeter (कॅलरीमीटर): Copper vessel | heat exchange
+Pyrometer and calorimeter both deal with heat. One gives temperature, the other the quantity of heat.
+पायरोमीटर आणि कॅलरीमीटर दोन्ही उष्णतेशी संबंधित. एक तापमान, दुसरा उष्णतेचे प्रमाण मोजतो.
+A clinical thermometer has a narrow bend that stops mercury from falling back. | वैद्यकीय तापमापकातील अरुंद वाकण पारा लगेच खाली येऊ देत नाही. || A bimetallic strip bends on heating and is used in thermostats. | द्विधातूपट्टी तापल्यावर वाकते; ती थर्मोस्टॅटमध्ये वापरतात. || Mercury thermometers are being phased out as mercury is poisonous. | पारा विषारी असल्याने पाऱ्याचे तापमापक बंद केले जात आहेत.
+#P4-5|4|1
+Food cooks faster in a pressure cooker because:
+प्रेशर कुकरमध्ये अन्न लवकर शिजते, कारण:
+the boiling point of water rises with pressure|the boiling point of water falls|steam has no heat|the latent heat becomes zero
+दाब वाढल्याने पाण्याचा उत्कलनांक वाढतो|पाण्याचा उत्कलनांक कमी होतो|वाफेत उष्णता नसते|अप्रकट ऊष्मा शून्य होतो
+Steam cannot escape, so the pressure rises to about 2 atmospheres. Under this pressure water boils at about 120 °C, not 100 °C. Food at this higher temperature cooks sooner.
+वाफ बाहेर जाऊ न शकल्याने दाब सुमारे 2 वातावरण होतो. या दाबाला पाणी 100 °C ऐवजी सुमारे 120 °C ला उकळते. जास्त तापमानाला अन्न लवकर शिजते.
+Pressure cooker (प्रेशर कुकर): High pressure | about 120 °C || Sea level (समुद्रसपाटी): 1 atmosphere | 100 °C || High mountain (उंच पर्वत): Low pressure | below 100 °C | cooks slowly
+The word "low" fits mountains, not the cooker. On a mountain water boils early, but the food stays uncooked because the temperature is lower.
+"कमी" हे पर्वतासाठी, कुकरसाठी नाही. पर्वतावर पाणी लवकर उकळते, पण तापमान कमी असल्याने अन्न शिजत नाही.
+Denis Papin made the first pressure cooker in 1679. | पहिला प्रेशर कुकर डेनिस पापिन यांनी 1679 मध्ये बनवला. || On Mount Everest water boils at about 70 °C. | एव्हरेस्टवर पाणी सुमारे 70 °C ला उकळते. || Salt also raises the boiling point of water. | मिठानेही पाण्याचा उत्कलनांक वाढतो.
+#P4-6|4|3
+A gap is left between two rails of a railway track because:
+रेल्वेच्या दोन रुळांमध्ये फट ठेवतात, कारण:
+it saves steel|it reduces friction|rails expand in summer|it reduces noise
+पोलाद वाचते|घर्षण कमी होते|उन्हाळ्यात रुळांचे प्रसरण होते|आवाज कमी होतो
+Steel expands when heated. In summer each rail becomes slightly longer. Without the gap the rails would push each other and bend, and a train could leave the track.
+तापल्यावर पोलाद प्रसरण पावते. उन्हाळ्यात प्रत्येक रूळ किंचित लांब होतो. फट नसल्यास रूळ एकमेकांना ढकलून वाकतील आणि गाडी घसरू शकते.
+Linear expansion (रेषीय प्रसरण): Length | rails, wires || Areal expansion (पृष्ठीय प्रसरण): Area | metal sheet || Volume expansion (घनीय प्रसरण): Volume | liquids and gases || Invar (इन्व्हार): Alloy of iron and nickel | hardly expands | pendulum clocks
+Gaps in fact make more noise. The reason is safety against expansion.
+फटींमुळे उलट आवाज वाढतो. खरे कारण प्रसरणापासून सुरक्षितता.
+Gases expand the most, then liquids, then solids. | वायूंचे प्रसरण सर्वाधिक, नंतर द्रव, नंतर स्थायू. || Electric wires are left loose so that they do not break in winter. | हिवाळ्यात तुटू नयेत म्हणून विजेच्या तारा सैल ठेवतात. || Pyrex glass does not crack on heating as it expands little. | पायरेक्स काच कमी प्रसरण पावते म्हणून तापवल्यावर तडकत नाही.
+#P4-7|4|2
+Consider the statements about evaporation and boiling:<br>(a) Evaporation takes place at all temperatures.<br>(b) Boiling takes place only at the surface.<br>(c) Evaporation causes cooling.<br>Which are correct?
+बाष्पीभवन आणि उत्कलन यांविषयी विधाने:<br>(a) बाष्पीभवन सर्व तापमानांना होते.<br>(b) उत्कलन फक्त पृष्ठभागावर होते.<br>(c) बाष्पीभवनामुळे थंडावा येतो.<br>कोणती बरोबर?
+(a) and (b)|(a) and (c)|(b) and (c)|(a), (b) and (c)
+(a) आणि (b)|(a) आणि (c)|(b) आणि (c)|(a), (b) आणि (c)
+Evaporation goes on at every temperature, at the surface, and takes heat from the surroundings, so it cools. Boiling takes place in the whole liquid at a fixed temperature, so (b) is false.
+बाष्पीभवन प्रत्येक तापमानाला, पृष्ठभागावर होते आणि सभोवतालची उष्णता घेते, म्हणून थंडावा येतो. उत्कलन ठरावीक तापमानाला संपूर्ण द्रवात होते, म्हणून (b) चूक.
+Evaporation (बाष्पीभवन): Any temperature | surface | slow | cools || Boiling (उत्कलन): Boiling point | whole liquid | fast | bubbles
+"Only at the surface" is true of evaporation. It has been put with boiling to mislead.
+"फक्त पृष्ठभागावर" हे बाष्पीभवनाचे लक्षण. ते उत्कलनाला जोडून दिशाभूल केली आहे.
+Wet clothes dry faster on a windy day. | वारा असलेल्या दिवशी कपडे लवकर वाळतात. || Dogs cool themselves by panting. | कुत्रे धापा टाकून शरीर थंड करतात. || Spirit feels colder than water on the skin, as it evaporates faster. | स्पिरिट लवकर उडते म्हणून ते पाण्यापेक्षा थंड लागते.
+#P4-8|4|4
+At constant pressure a gas has a volume of 300 mL at 27 °C. What is its volume at 127 °C?
+स्थिर दाबाला 27 °C वर वायूचे आकारमान 300 mL आहे. 127 °C ला ते किती होईल?
+1411 mL|600 mL|225 mL|400 mL
+=
+Charles's law: V₁/T₁ = V₂/T₂ with T in kelvin. T₁ = 300 K, T₂ = 400 K. V₂ = 300 × 400 ÷ 300 = 400 mL.
+चार्ल्सचा नियम: V₁/T₁ = V₂/T₂, T केल्विनमध्ये. T₁ = 300 K, T₂ = 400 K. V₂ = 300 × 400 ÷ 300 = 400 mL.
+Boyle's law (बॉईलचा नियम): PV constant | temperature constant || Charles's law (चार्ल्सचा नियम): V/T constant | pressure constant || Gay-Lussac's law (गे-ल्युसॅकचा नियम): P/T constant | volume constant
+If °C is used directly, 300 × 127 ÷ 27 gives 1411 mL. Always change to kelvin.
+थेट °C वापरल्यास 300 × 127 ÷ 27 = 1411 mL येते. नेहमी केल्विनमध्ये रूपांतर करा.
+A hot air balloon rises because heated air expands and becomes lighter. | गरम हवा प्रसरण पावून हलकी होते म्हणून उष्ण हवेचा फुगा वर जातो. || At −273 °C the volume of an ideal gas would be zero. | −273 °C ला आदर्श वायूचे आकारमान शून्य होईल. || A bicycle tube may burst in summer as pressure rises. | उन्हाळ्यात दाब वाढल्याने सायकलची ट्यूब फुटू शकते.
+#P4-9|4|1
+A Carnot engine works between 500 K and 300 K. Its greatest possible efficiency is:
+कार्नो इंजिन 500 K आणि 300 K यांदरम्यान काम करते. त्याची कमाल कार्यक्षमता किती?
+40%|60%|66%|100%
+=
+Efficiency = 1 − T₂/T₁ = 1 − 300/500 = 0.4 = 40%.
+कार्यक्षमता = 1 − T₂/T₁ = 1 − 300/500 = 0.4 = 40%.
+T₁ (उष्ण स्रोत): 500 K || T₂ (थंड वस्तू): 300 K || Used as work (कार्यात रूपांतर): 40% || Thrown out (बाहेर टाकलेली): 60%
+60% is T₂/T₁, the part that is lost. Subtract it from 1.
+60% म्हणजे T₂/T₁, वाया जाणारा भाग. तो 1 मधून वजा करा.
+100% efficiency needs a cold body at 0 K, which is impossible. | 100% कार्यक्षमतेसाठी थंड वस्तू 0 K ला हवी, जे अशक्य. || No engine can be better than a Carnot engine between the same temperatures. | त्याच तापमानांत कोणतेही इंजिन कार्नो इंजिनपेक्षा चांगले नसते. || Efficiency rises if the hot source is hotter. | उष्ण स्रोत जास्त तप्त असल्यास कार्यक्षमता वाढते.
+#P4-10|4|3
+Which is the SI unit of heat, and which law gives that work can change into heat?
+उष्णतेचे SI एकक कोणते, आणि कार्याचे उष्णतेत रूपांतर कोणत्या नियमाने कळते?
+Calorie; second law|Kelvin; zeroth law|Joule; first law|Watt; third law
+कॅलरी; दुसरा नियम|केल्विन; शून्यावा नियम|जूल; पहिला नियम|वॅट; तिसरा नियम
+Heat is a form of energy, so its SI unit is joule. The first law of thermodynamics is the conservation of energy, including heat and work. 1 calorie of heat equals 4.186 J of work.
+उष्णता हा ऊर्जेचा प्रकार, म्हणून SI एकक जूल. उष्मागतिकीचा पहिला नियम म्हणजे उष्णता आणि कार्य यांसह ऊर्जेची अक्षय्यता. 1 कॅलरी उष्णता = 4.186 J कार्य.
+Joule (जूल): Heat, work, energy || Kelvin (केल्विन): Temperature || Calorie (कॅलरी): Heat in CGS || Watt (वॅट): Power
+Calorie is the everyday unit of heat, but it is not the SI unit.
+कॅलरी हे उष्णतेचे रोजचे एकक आहे, पण SI एकक नाही.
+The calorie on food packets is a kilocalorie. | खाद्यपदार्थांच्या पाकिटावरील calorie म्हणजे किलोकॅलरी. || Rubbing hands warms them: work into heat. | हात चोळल्यावर गरम होतात: कार्याचे उष्णतेत रूपांतर. || Heat is energy in transit; temperature tells how hot a body is. | उष्णता ही संक्रमित होणारी ऊर्जा; तापमान वस्तू किती गरम ते सांगते.
+#P4-11|4|2
+Equal masses of water, iron and lead are given the same amount of heat. Which becomes the least hot?<br>(Specific heat in cal/g °C: water 1, iron 0.11, lead 0.03)
+समान वस्तुमानाच्या पाणी, लोखंड आणि शिसे यांना सारखीच उष्णता दिली. सर्वात कमी तापमान कशाचे वाढेल?<br>(विशिष्ट उष्माधारकता cal/g °C: पाणी 1, लोखंड 0.11, शिसे 0.03)
+Lead|Water|Iron|All rise equally
+शिसे|पाणी|लोखंड|सर्वांचे सारखेच
+Rise of temperature = Q ÷ (m × c). For the same Q and m, the one with the largest specific heat rises the least. That is water.
+तापमान वाढ = Q ÷ (m × c). Q आणि m सारखे असताना ज्याची विशिष्ट उष्माधारकता सर्वाधिक, त्याचे तापमान सर्वात कमी वाढते. ते पाणी.
+Water (पाणी): c = 1 | smallest rise || Iron (लोखंड): c = 0.11 | 9 times the rise of water || Lead (शिसे): c = 0.03 | 33 times the rise of water
+Lead has the smallest number, so it is marked for "least hot". Smallest specific heat means the largest rise.
+शिशाचा अंक सर्वात लहान असल्याने तो निवडला जातो. विशिष्ट उष्माधारकता कमी म्हणजे तापमान वाढ जास्त.
+Water in the radiator keeps the engine cool for this reason. | याच कारणाने रेडिएटरमधील पाणी इंजिन थंड ठेवते. || Farmers water their fields on frosty nights to save the crop. | थंडीच्या रात्री पीक वाचवण्यासाठी शेतकरी शेताला पाणी देतात. || Heat lost by the hot body = heat gained by the cold body. | उष्ण वस्तूने दिलेली उष्णता = थंड वस्तूने घेतलेली उष्णता.
+#P4-12|4|4
+Which feature of a thermos flask stops heat loss by <b>radiation</b>?
+थर्मासचे कोणते वैशिष्ट्य <b>प्रारणाने</b> होणारा उष्णतेचा ऱ्हास रोखते?
+Vacuum between the walls|Cork stopper|Plastic cover|Silver coating
+भिंतींमधील निर्वात|बुचाचे झाकण|प्लास्टिकचे आवरण|चांदीचा मुलामा
+A shiny silver surface is a poor radiator and a good reflector, so it sends the heat back. The vacuum stops conduction and convection, and the cork stops conduction from the top.
+चकचकीत चांदीचा पृष्ठभाग कमी उत्सर्जक आणि चांगला परावर्तक, म्हणून तो उष्णता परत पाठवतो. निर्वात वहन आणि अभिसरण रोखतो, तर बूच वरून होणारे वहन.
+Silver coating (चांदीचा मुलामा): Radiation || Vacuum (निर्वात): Conduction and convection || Cork (बूच): Conduction and convection from the mouth
+The vacuum is the most famous part of a flask. But radiation passes through a vacuum, as sunlight does.
+निर्वात हा थर्मासचा प्रसिद्ध भाग. पण सूर्यप्रकाशाप्रमाणे प्रारण निर्वातातून जाते.
+The flask was invented by James Dewar in 1892. | थर्मासचा शोध जेम्स ड्यूअर यांनी 1892 मध्ये लावला. || It keeps cold things cold in the same way. | याच पद्धतीने थंड पदार्थ थंड राहतात. || Two thin blankets are warmer than one thick one, as air is trapped between. | दोन पातळ पांघरुणांत हवा अडकते म्हणून ती एका जाड पांघरुणापेक्षा उबदार.
+#P4-13|4|1
+Assertion (A): Frost forms on cold nights when the temperature is below 0 °C.<br>Reason (R): Water vapour can change directly into ice.
+विधान (A): तापमान 0 °C खाली गेलेल्या थंड रात्री हिमकण (frost) तयार होतात.<br>कारण (R): पाण्याची वाफ थेट बर्फात बदलू शकते.
+Both are true and (R) explains (A)|Both are true but (R) does not explain (A)|(A) is true, (R) is false|(A) is false, (R) is true
+दोन्ही बरोबर आणि (R) हे (A) चे स्पष्टीकरण|दोन्ही बरोबर पण (R) हे (A) चे स्पष्टीकरण नाही|(A) बरोबर, (R) चूक|(A) चूक, (R) बरोबर
+When a surface is below 0 °C, vapour touching it does not first become water; it turns straight into ice crystals. This is deposition, the reverse of sublimation, and it explains frost.
+पृष्ठभाग 0 °C खाली असेल तर त्याला लागणारी वाफ आधी पाणी न होता थेट बर्फाचे स्फटिक बनते. हे निक्षेपण, संप्लवनाची उलट प्रक्रिया, आणि त्यानेच हिमकण तयार होतात.
+Dew (दव): Vapour to water | above 0 °C || Frost (हिमकण): Vapour to ice | below 0 °C || Snow (हिमवर्षा): Ice crystals form in clouds || Hail (गारा): Frozen drops in storm clouds
+Frost is not frozen dew. Dew is water first; frost skips the liquid state.
+हिमकण म्हणजे गोठलेले दव नाही. दव आधी पाणी असते; हिमकण द्रव अवस्था वगळतात.
+Frost damages grapes in Nashik in some winters. | काही हिवाळ्यांत नाशिकमध्ये हिमकणांमुळे द्राक्षांचे नुकसान होते. || Ice in the freezer forms partly by deposition. | फ्रीझरमधील बर्फाचा थर अंशतः निक्षेपणाने तयार होतो. || Camphor deposited on a cool lid shows the same change. | थंड झाकणावर जमा होणारा कापूर हाच बदल दाखवतो.
+#P4-14|4|2
+On which scale is absolute zero equal to 0?
+कोणत्या मापनश्रेणीत निरपेक्ष शून्य तापमान 0 असते?
+Celsius|Kelvin|Fahrenheit|Réaumur
+सेल्सिअस|केल्विन|फॅरनहाइट|रोमर
+Absolute zero is the lowest possible temperature, at which particles have the least motion. The kelvin scale begins here: 0 K = −273.15 °C.
+निरपेक्ष शून्य हे शक्य असलेले सर्वात कमी तापमान; येथे कणांची गती किमान असते. केल्विन श्रेणी येथूनच सुरू होते: 0 K = −273.15 °C.
+Kelvin (केल्विन): 0 | water freezes 273 | boils 373 || Celsius (सेल्सिअस): −273.15 | 0 | 100 || Fahrenheit (फॅरनहाइट): −459.67 | 32 | 212
+0 °C is the freezing point of water, not absolute zero. The word "absolute" belongs to kelvin.
+0 °C हा पाण्याचा गोठणबिंदू, निरपेक्ष शून्य नाही. "निरपेक्ष" हा शब्द केल्विनशी जोडा.
+A kelvin temperature is written without the degree sign: 300 K. | केल्विन तापमानात अंश चिन्ह लिहीत नाहीत: 300 K. || Difference of 1 K = difference of 1 °C. | 1 K चा फरक = 1 °C चा फरक. || Helium boils at 4.2 K, the lowest boiling point. | सर्वात कमी उत्कलनांक हीलियमचा, 4.2 K.
+#P4-15|4|3
+A room heater is placed near the floor and an air conditioner near the ceiling because:
+खोलीत हीटर जमिनीजवळ आणि एसी छताजवळ बसवतात, कारण:
+heat travels only downward|cold air is lighter|warm air rises and cold air sinks|air is a good conductor
+उष्णता फक्त खाली जाते|थंड हवा हलकी असते|उष्ण हवा वर जाते आणि थंड हवा खाली येते|हवा चांगली वाहक आहे
+Warm air expands, becomes lighter and rises. Cold air is denser and sinks. So warm air from below and cold air from above spread through the whole room. This is convection.
+उष्ण हवा प्रसरण पावून हलकी होते आणि वर जाते. थंड हवा जास्त घन असल्याने खाली येते. म्हणून खालची उष्ण आणि वरची थंड हवा संपूर्ण खोलीत पसरते. हे अभिसरण.
+Warm air (उष्ण हवा): Lighter | rises || Cold air (थंड हवा): Denser | sinks || Convection current (अभिसरण प्रवाह): Rising and sinking together || Ventilator (झरोका): High up | lets warm air out
+Air is a bad conductor of heat; it carries heat by moving. Wool is warm because it traps air.
+हवा उष्णतेची दुर्वाहक आहे; ती हालचालीने उष्णता नेते. लोकरीत हवा अडकते म्हणून ती उबदार.
+Smoke rises through a chimney by convection. | धूर अभिसरणाने चिमणीतून वर जातो. || Convection cannot take place in solids. | स्थायूत अभिसरण होत नाही. || Heat moves inside the Earth's mantle by convection, which shifts the plates. | पृथ्वीच्या प्रावरणात अभिसरणाने उष्णता वाहते आणि भूपट्ट सरकतात.
+#P4-16|4|2
+A clear night is colder than a cloudy night because:
+निरभ्र रात्र ढगाळ रात्रीपेक्षा थंड असते, कारण:
+clouds bring cold air|clouds send back the heat radiated by the ground|clouds produce heat|there is no humidity on clear nights
+ढग थंड हवा आणतात|जमिनीने उत्सर्जित केलेली उष्णता ढग परत पाठवतात|ढग उष्णता निर्माण करतात|निरभ्र रात्री आर्द्रता नसते
+At night the ground loses heat as infrared radiation. Clouds absorb this and send a part of it back, like a blanket. On a clear night the heat escapes to space.
+रात्री जमीन अवरक्त प्रारणाने उष्णता गमावते. ढग ती शोषून काही भाग परत पाठवतात, पांघरुणासारखे. निरभ्र रात्री ही उष्णता अवकाशात निघून जाते.
+Clear night (निरभ्र रात्र): Heat escapes | cold | more dew || Cloudy night (ढगाळ रात्र): Heat returned | warm | less dew || Greenhouse gases (हरितगृह वायू): CO₂, water vapour | trap infrared
+Clouds make the <i>day</i> cooler by stopping sunlight, so students think they cool the night also.
+ढगांमुळे <i>दिवस</i> थंड होतो, म्हणून रात्रही थंड होते असे वाटते.
+Without the greenhouse effect the Earth would be at about −18 °C. | हरितगृह परिणाम नसता तर पृथ्वीचे सरासरी तापमान सुमारे −18 °C असते. || Water vapour is the most abundant greenhouse gas. | सर्वाधिक प्रमाणात असलेला हरितगृह वायू पाण्याची वाफ. || Temperature inversion: cold air below, warm air above. | तापमानाची विपरीतता: खाली थंड, वर उष्ण हवा.
+#P4-17|4|4
+Air at a certain temperature can hold at most 40 g/m³ of water vapour, and it now holds 10 g/m³. The relative humidity is:
+एका तापमानाला हवा जास्तीत जास्त 40 g/m³ बाष्प धरू शकते आणि आता तिच्यात 10 g/m³ आहे. सापेक्ष आर्द्रता किती?
+40%|400%|10%|25%
+=
+Relative humidity = actual ÷ maximum × 100 = 10 ÷ 40 × 100 = 25%.
+सापेक्ष आर्द्रता = प्रत्यक्ष ÷ कमाल × 100 = 10 ÷ 40 × 100 = 25%.
+Actual vapour (प्रत्यक्ष बाष्प): 10 g/m³ | absolute humidity || Maximum (कमाल): 40 g/m³ | rises with temperature || Above 60% (60% पेक्षा जास्त): Air feels damp || Below 60% (60% पेक्षा कमी): Air feels dry
+Dividing the wrong way gives 400%. Relative humidity cannot normally be above 100%.
+उलटा भागाकार केल्यास 400% येते. सापेक्ष आर्द्रता सहसा 100% पेक्षा जास्त नसते.
+If air is warmed without adding vapour, its relative humidity falls. | बाष्प न वाढवता हवा तापवल्यास सापेक्ष आर्द्रता कमी होते. || Relative humidity has no unit. | सापेक्ष आर्द्रतेला एकक नसते. || Sweat dries slowly in Mumbai as the air there is humid. | मुंबईत हवा दमट असल्याने घाम हळू वाळतो.
+#P4-18|4|1
+Heat radiated by a black body is proportional to which power of its absolute temperature?
+कृष्ण वस्तूने उत्सर्जित केलेली उष्णता तिच्या निरपेक्ष तापमानाच्या कितव्या घाताच्या प्रमाणात असते?
+Fourth|Second|First|Third
+चौथ्या|दुसऱ्या|पहिल्या|तिसऱ्या
+Stefan-Boltzmann law: E = σT⁴. If the kelvin temperature is doubled, the radiation becomes 2⁴ = 16 times.
+स्टीफन-बोल्ट्झमन नियम: E = σT⁴. केल्विन तापमान दुप्पट झाल्यास प्रारण 2⁴ = 16 पट होते.
+Stefan's law (स्टीफनचा नियम): E ∝ T⁴ | how much || Wien's law (व्हीनचा नियम): λ ∝ 1/T | which wavelength || Newton's law of cooling (न्यूटनचा शीतलीकरण नियम): Rate ∝ difference from surroundings
+All these laws have temperature in them. Stefan tells the amount of radiation; Wien tells the wavelength.
+या सर्व नियमांत तापमान आहे. स्टीफन प्रारणाचे प्रमाण सांगतो; व्हीन तरंगलांबी.
+The surface temperature of the Sun was found by these laws, about 5,800 K. | या नियमांनी सूर्याच्या पृष्ठभागाचे तापमान, सुमारे 5,800 K, काढले. || A perfect black body absorbs all radiation that falls on it. | आदर्श कृष्ण वस्तू तिच्यावर पडणारे सर्व प्रारण शोषते. || Tea cools fast at first and slowly later (Newton). | चहा आधी लवकर, नंतर हळू थंड होतो (न्यूटन).
+#P4-19|4|3
+Which change gives out heat (exothermic)?
+कोणत्या बदलात उष्णता बाहेर पडते (उष्मादायी)?
+Melting of ice|Dissolving ammonium chloride in water|Adding water to quicklime|Photosynthesis
+बर्फ वितळणे|पाण्यात अमोनियम क्लोराइड विरघळवणे|कळीच्या चुन्यात पाणी घालणे|प्रकाशसंश्लेषण
+CaO + H₂O → Ca(OH)₂ + heat. The mixture becomes so hot that it boils. The other three take in heat or light energy.
+CaO + H₂O → Ca(OH)₂ + उष्णता. मिश्रण इतके तापते की ते उकळते. इतर तीन उष्णता किंवा प्रकाश ऊर्जा घेतात.
+Exothermic (उष्मादायी): Quicklime + water, burning, respiration, freezing || Endothermic (उष्माग्राही): Melting, evaporation, photosynthesis, ammonium chloride in water
+Photosynthesis takes place in sunlight, so it seems to give energy. It stores energy; respiration gives it out.
+प्रकाशसंश्लेषण सूर्यप्रकाशात होते म्हणून ऊर्जा देते असे वाटते. ते ऊर्जा साठवते; श्वसन ती बाहेर देते.
+Slaked lime is used for whitewash; it becomes calcium carbonate in air. | विरी गेलेला चुना रंगासाठी वापरतात; हवेत त्याचे कॅल्शियम कार्बोनेट होते. || Freezing gives out latent heat. | गोठताना अप्रकट ऊष्मा बाहेर पडतो. || Setting of cement also gives out heat, so it is kept wet. | सिमेंट घट्ट होतानाही उष्णता बाहेर पडते, म्हणून त्यावर पाणी मारतात.
+#P4-20|4|2
+Water at 4 °C fills a bottle to the brim. If it is cooled to 1 °C or heated to 10 °C, the water will:
+4 °C च्या पाण्याने बाटली काठोकाठ भरली आहे. ती 1 °C पर्यंत थंड केली किंवा 10 °C पर्यंत तापवली तर पाणी:
+overflow only on heating|overflow in both cases|overflow only on cooling|not overflow in either case
+फक्त तापवल्यास सांडेल|दोन्ही वेळी सांडेल|फक्त थंड केल्यास सांडेल|कोणत्याही वेळी सांडणार नाही
+At 4 °C water has its least volume. Any change from it, up or down, makes the volume larger. So the water overflows in both cases.
+4 °C ला पाण्याचे आकारमान सर्वात कमी. तेथून तापमान वाढले किंवा कमी झाले तरी आकारमान वाढते. म्हणून दोन्ही वेळी पाणी सांडते.
+4 to 1 °C (4 ते 1 °C): Expands | unusual || 4 to 10 °C (4 ते 10 °C): Expands | usual || 4 °C (4 °C): Least volume
+Common sense says a liquid shrinks on cooling, so option 1 is chosen. Water below 4 °C does the opposite.
+थंड केल्यावर द्रव आकुंचन पावतो असे वाटून पर्याय 1 निवडतात. 4 °C खाली पाणी उलट वागते.
+A full, closed glass bottle breaks in the freezer. | फ्रीझरमध्ये काठोकाठ भरलेली बंद काचेची बाटली फुटते. || The mass does not change; only the volume does. | वस्तुमान बदलत नाही; फक्त आकारमान बदलते. || A lake freezes from the top downward. | तळे वरून खाली गोठत जाते.

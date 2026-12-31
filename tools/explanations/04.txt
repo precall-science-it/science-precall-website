@@ -1,0 +1,196 @@
+#R26-55
+Efficiency = work done ÷ heat taken. By the second law, an engine cannot change all the heat into work; some heat must go to the cold body. So the efficiency is always less than one (less than 100%).
+कार्यक्षमता = केलेले कार्य ÷ घेतलेली उष्णता. दुसऱ्या नियमानुसार इंजिन सर्व उष्णतेचे कार्यात रूपांतर करू शकत नाही; काही उष्णता थंड वस्तूला द्यावीच लागते. म्हणून कार्यक्षमता नेहमी एकपेक्षा कमी (100% पेक्षा कमी).
+Zeroth law (शून्यावा नियम): Idea of temperature || First law (पहिला नियम): Energy is conserved || Second law (दुसरा नियम): Direction of heat flow | efficiency below 1 || Third law (तिसरा नियम): Absolute zero cannot be reached
+The first law alone would allow an efficiency of one, as energy is conserved. It is the second law that forbids it.
+केवळ पहिल्या नियमाने कार्यक्षमता एक होऊ शकली असती. दुसरा नियम ते नाकारतो.
+Carnot efficiency = 1 − T₂/T₁, with T in kelvin. | कार्नो कार्यक्षमता = 1 − T₂/T₁, T केल्विनमध्ये. || Diesel engines are more efficient than petrol engines. | डिझेल इंजिन पेट्रोल इंजिनपेक्षा जास्त कार्यक्षम. || A machine that breaks the second law is called perpetual motion of the second kind. | दुसरा नियम मोडणाऱ्या काल्पनिक यंत्राला दुसऱ्या प्रकारचे शाश्वत गतीयंत्र म्हणतात.
+#R25-51
+Heat flow through a rod = kAΔT ÷ l, so it is proportional to r² ÷ l. First rod: 2² ÷ 1 = 4. Second rod: 3² ÷ 2 = 4.5. Ratio = 4 : 4.5 = 8 : 9.
+कांबीतील उष्णता प्रवाह = kAΔT ÷ l, म्हणून तो r² ÷ l च्या प्रमाणात. पहिली कांब: 2² ÷ 1 = 4. दुसरी: 3² ÷ 2 = 4.5. गुणोत्तर = 4 : 4.5 = 8 : 9.
+Area (क्षेत्रफळ): πr² | larger area, more heat || Length (लांबी): Longer rod, less heat || k (औष्णिक वाहकता): Same material, so same || ΔT (तापमान फरक): Same here
+If r is not squared, 2/1 : 3/2 gives 4 : 3, which is option 2. Area needs the square of the radius.
+r चा वर्ग न केल्यास 2/1 : 3/2 = 4 : 3 येते, आणि तोच पर्याय 2. क्षेत्रफळासाठी त्रिज्येचा वर्ग लागतो.
+SI unit of thermal conductivity is W m⁻¹ K⁻¹. | औष्णिक वाहकतेचे SI एकक W m⁻¹ K⁻¹. || Silver is the best metal conductor of heat; diamond is better still. | उष्णतेचा सर्वोत्तम धातू वाहक चांदी; हिरा त्याहून चांगला. || Heat flows only when there is a difference of temperature. | तापमानात फरक असेल तरच उष्णता वाहते.
+#B25-68
+While a solid melts, the heat given is used to loosen the bonds between its particles, not to raise the temperature. The heat needed to melt unit mass at the melting point is the latent heat of fusion. For ice it is 80 cal/g.
+स्थायू वितळताना दिलेली उष्णता कणांमधील बंध सैल करण्यासाठी वापरली जाते, तापमान वाढवण्यासाठी नाही. द्रवणांकाला एकक वस्तुमान वितळवण्यासाठी लागणारी उष्णता म्हणजे वितळणाचा अप्रकट ऊष्मा. बर्फासाठी 80 cal/g.
+Latent heat of fusion (वितळणाचा अप्रकट ऊष्मा): Solid to liquid | ice 80 cal/g || Latent heat of vaporisation (बाष्पनाचा अप्रकट ऊष्मा): Liquid to gas | water 540 cal/g || Specific heat (विशिष्ट उष्माधारकता): Raises unit mass by 1 °C | water 1 cal/g °C
+Option 2 is the definition of specific heat. Look for "without rise of temperature"; that phrase means latent heat.
+पर्याय 2 ही विशिष्ट उष्माधारकतेची व्याख्या आहे. "तापमान न वाढता" हे शब्द अप्रकट ऊष्मा दाखवतात.
+Steam at 100 °C burns more than water at 100 °C because of its latent heat. | अप्रकट ऊष्म्यामुळे 100 °C च्या वाफेने 100 °C च्या पाण्यापेक्षा जास्त भाजते. || Latent heat was discovered by Joseph Black. | अप्रकट ऊष्म्याचा शोध जोसेफ ब्लॅक यांनी लावला. || Salt lowers the melting point of ice; used in making kulfi. | मिठामुळे बर्फाचा द्रवणांक कमी होतो; कुल्फी बनवताना वापरतात.
+#R24-53
+Wien's law: λ × T = 2.9 × 10⁻³ m K. At 300 K, λ = 2.9 × 10⁻³ ÷ 300 ≈ 9.7 × 10⁻⁶ m, about 9,600 nm. The nearest option is 9550 nm, which is infrared.
+व्हीनचा नियम: λ × T = 2.9 × 10⁻³ m K. 300 K ला λ = 2.9 × 10⁻³ ÷ 300 ≈ 9.7 × 10⁻⁶ m, सुमारे 9,600 nm. जवळचा पर्याय 9550 nm, जो अवरक्त भागात येतो.
+Body at 300 K (300 K वरील वस्तू): About 9,600 nm | infrared || Sun, about 5,800 K (सूर्य): About 500 nm | visible || Red hot iron, about 1,000 K (तापलेले लोखंड): About 2,900 nm | mostly infrared
+500 nm is the peak for the Sun, a well-known figure. A body at room temperature is far cooler, so its wavelength is far longer.
+500 nm ही सूर्यासाठीची प्रसिद्ध संख्या आहे. खोलीच्या तापमानाची वस्तू खूप थंड, म्हणून तिची तरंगलांबी खूप जास्त.
+Hotter body, shorter wavelength: a flame that turns from red to blue is hotter. | वस्तू जास्त तप्त तर तरंगलांबी कमी: लाल ज्योतीपेक्षा निळी ज्योत जास्त तप्त. || Night-vision cameras detect infrared from warm bodies. | रात्री पाहणारे कॅमेरे उबदार शरीरातील अवरक्त किरण टिपतात. || Stefan's law: heat radiated is proportional to T⁴. | स्टीफनचा नियम: उत्सर्जित उष्णता T⁴ च्या प्रमाणात.
+#R23-40
+C = (F − 32) × 5/9 = (104 − 32) × 5/9 = 72 × 5/9 = 40 °C.
+C = (F − 32) × 5/9 = (104 − 32) × 5/9 = 72 × 5/9 = 40 °C.
+98.6 °F (सामान्य शरीर): 37 °C || 100.4 °F (ताप): 38 °C || 104 °F (जास्त ताप): 40 °C || 212 °F (पाणी उकळते): 100 °C
+Subtract 32 first and then multiply. If 104 × 5/9 is done first, the answer goes wrong.
+आधी 32 वजा करा, मग गुणा. आधी 104 × 5/9 केल्यास उत्तर चुकते.
+A rise of 1 °C is equal to a rise of 1.8 °F. | 1 °C ची वाढ म्हणजे 1.8 °F ची वाढ. || Kelvin = °C + 273. | केल्विन = °C + 273. || Heat stroke begins when body temperature passes about 40 °C. | शरीराचे तापमान सुमारे 40 °C वर गेल्यास उष्माघात होतो.
+#R23-66
+PV = nRT, so R = PV ÷ nT = (1 atm × 22.4 L) ÷ (1 mol × 273 K) = 0.0821 atm L mol⁻¹ K⁻¹.
+PV = nRT, म्हणून R = PV ÷ nT = (1 atm × 22.4 L) ÷ (1 mol × 273 K) = 0.0821 atm L mol⁻¹ K⁻¹.
+Litre atmosphere (लिटर-वातावरण): 0.0821 || SI (एसआय): 8.314 J K⁻¹ mol⁻¹ || CGS (सीजीएस): 8.314 × 10⁷ erg K⁻¹ mol⁻¹ || Calorie (कॅलरी): About 2 cal K⁻¹ mol⁻¹
+Options 2 and 4 have the known figure 8.314, but the units are exchanged: 8.314 goes with joule and 8.314 × 10⁷ with erg.
+पर्याय 2 आणि 4 मध्ये ओळखीचा 8.314 आहे, पण एकके बदलली आहेत: 8.314 जूलबरोबर, 8.314 × 10⁷ अर्गबरोबर.
+STP: 0 °C (273 K) and 1 atmosphere. | STP: 0 °C (273 K) आणि 1 वातावरण. || Boyle: P ∝ 1/V; Charles: V ∝ T. | बॉईल: P ∝ 1/V; चार्ल्स: V ∝ T. || R ÷ Avogadro's number = Boltzmann constant. | R ÷ अ‍ॅव्होगॅड्रो अंक = बोल्ट्झमन स्थिरांक.
+#B23-73
+Specific heat is the heat needed to raise unit mass by one degree. In CGS heat is in calories, mass in grams and temperature in °C. So the unit is cal/g °C.
+विशिष्ट उष्माधारकता म्हणजे एकक वस्तुमानाचे तापमान एक अंशाने वाढवण्यासाठी लागणारी उष्णता. CGS मध्ये उष्णता कॅलरी, वस्तुमान ग्रॅम, तापमान °C. म्हणून एकक cal/g °C.
+Specific heat (विशिष्ट उष्माधारकता): cal/g °C | SI J/kg K || Latent heat (अप्रकट ऊष्मा): cal/g | SI J/kg || Heat (उष्णता): calorie | SI joule || Heat capacity (उष्माधारकता): cal/°C
+Calorie/gram is the unit of latent heat, where temperature does not change. Specific heat must have °C in it.
+कॅलरी/ग्रॅम हे अप्रकट ऊष्म्याचे एकक आहे, कारण तेथे तापमान बदलत नाही. विशिष्ट उष्माधारकतेत °C असलेच पाहिजे.
+Water has a high specific heat, 1 cal/g °C (4186 J/kg K). | पाण्याची विशिष्ट उष्माधारकता जास्त, 1 cal/g °C (4186 J/kg K). || So water is used in car radiators and hot water bags. | म्हणून पाणी गाडीच्या रेडिएटरमध्ये आणि शेकण्याच्या पिशवीत वापरतात. || 1 calorie = 4.186 joule. | 1 कॅलरी = 4.186 जूल.
+#B22-71
+Metals carry heat well because of their free electrons. Among all metals silver has the highest thermal conductivity, about 429 W/m K. Glass and wood have no free electrons, so they are poor conductors.
+मुक्त इलेक्ट्रॉनमुळे धातू उष्णतेचे चांगले वाहक असतात. सर्व धातूंत चांदीची औष्णिक वाहकता सर्वाधिक, सुमारे 429 W/m K. काच आणि लाकडात मुक्त इलेक्ट्रॉन नसल्याने ते दुर्वाहक.
+Silver (चांदी): About 429 || Copper (तांबे): About 400 || Gold (सोने): About 318 || Aluminium (ॲल्युमिनियम): About 237 || Glass, wood (काच, लाकूड): About 1 and 0.1
+Kitchen vessels are of aluminium, so it seems the best. They are used because aluminium is cheap and light, not because it is the best conductor.
+स्वयंपाकाची भांडी ॲल्युमिनियमची असतात, म्हणून तो सर्वोत्तम वाटतो. तो स्वस्त आणि हलका असल्याने वापरतात, सर्वोत्तम वाहक म्हणून नाही.
+Order of conduction: silver, copper, gold, aluminium. | वाहकतेचा क्रम: चांदी, तांबे, सोने, ॲल्युमिनियम. || Lead and mercury are poor conductors among metals. | धातूंत शिसे आणि पारा हे कमी वाहक. || Diamond, a non-metal, conducts heat better than silver. | हिरा अधातू असूनही चांदीपेक्षा चांगला उष्णतावाहक.
+#B21-57
+By itself heat flows only from hot to cold. To carry it from cold to hot, work must be done from outside. A refrigerator does this: its compressor, run by electricity, takes heat from inside and throws it out into the room.
+उष्णता आपोआप फक्त उष्ण वस्तूकडून थंड वस्तूकडे वाहते. थंडकडून उष्णकडे नेण्यासाठी बाहेरून कार्य करावे लागते. शीतकपाट हेच करते: विजेवरचा कंप्रेसर आतील उष्णता घेऊन बाहेर खोलीत टाकतो.
+Heat engine (उष्णता इंजिन): Hot to cold | gives work || Refrigerator, AC (शीतकपाट, एसी): Cold to hot | needs work || Contact alone (केवळ संपर्क): Only hot to cold
+The second law is often remembered as "impossible". It says impossible <i>by itself</i>; with outside work it is possible.
+दुसरा नियम "अशक्य" असा लक्षात राहतो. तो म्हणतो <i>आपोआप</i> अशक्य; बाह्य कार्य केल्यास शक्य.
+A room cannot be cooled by keeping the refrigerator door open. | शीतकपाटाचे दार उघडे ठेवून खोली थंड होत नाही. || This statement of the second law is by Clausius. | दुसऱ्या नियमाचे हे विधान क्लॉसियस यांचे. || The freezer is at the top because cold air sinks. | थंड हवा खाली येते म्हणून फ्रीझर वर असतो.
+#R18-41
+Efficiency = work ÷ heat taken = (5.4 × 10⁸) ÷ (3.6 × 10⁹) = 0.15 = 15%. Both values are for the same one minute, so no change of time is needed.
+कार्यक्षमता = कार्य ÷ घेतलेली उष्णता = (5.4 × 10⁸) ÷ (3.6 × 10⁹) = 0.15 = 15%. दोन्ही मूल्ये एकाच मिनिटाची असल्याने वेळ बदलण्याची गरज नाही.
+Work (कार्य): 5.4 × 10⁸ J | 15% || Heat wasted (वाया गेलेली उष्णता): 36 − 5.4 = 30.6 × 10⁸ J | 85% || Heat taken (घेतलेली उष्णता): 36 × 10⁸ J | 100%
+85% is the part of heat that is wasted. It is kept as an option for those who subtract and stop.
+85% हा वाया गेलेल्या उष्णतेचा भाग आहे. वजाबाकी करून थांबणाऱ्यांसाठी तो पर्याय दिला आहे.
+James Watt greatly improved the steam engine. | जेम्स वॅट यांनी वाफेच्या इंजिनात मोठी सुधारणा केली. || Steam engine is an external combustion engine. | वाफेचे इंजिन हे बाह्यज्वलन इंजिन. || Heat wasted per second here = 30.6 × 10⁸ ÷ 60 = 5.1 × 10⁷ J. | येथे प्रति सेकंद वाया जाणारी उष्णता = 30.6 × 10⁸ ÷ 60 = 5.1 × 10⁷ J.
+#R17-67
+In the van der Waals equation (P + an²/V²)(V − nb) = nRT, the term an²/V² is a pressure. So a = pressure × V² ÷ n² = kPa × (dm³)² ÷ mol² = kPa dm⁶ mol⁻².
+व्हॅन डर वाल्स समीकरणात (P + an²/V²)(V − nb) = nRT, an²/V² हे पद दाब आहे. म्हणून a = दाब × V² ÷ n² = kPa × (dm³)² ÷ mol² = kPa dm⁶ mol⁻².
+Constant a (स्थिरांक a): Attraction between molecules | kPa dm⁶ mol⁻² || Constant b (स्थिरांक b): Volume of the molecules | dm³ mol⁻¹ || R (वायू स्थिरांक): kPa dm³ K⁻¹ mol⁻¹
+Option 3 has volume only once. The volume is squared in the equation, so dm³ becomes dm⁶.
+पर्याय 3 मध्ये आकारमान एकदाच आहे. समीकरणात आकारमानाचा वर्ग असल्याने dm³ चे dm⁶ होते.
+A larger "a" means the gas is easier to liquefy. | "a" जास्त म्हणजे वायूचे द्रवीकरण सोपे. || Real gases behave ideally at low pressure and high temperature. | कमी दाब आणि जास्त तापमानाला वास्तव वायू आदर्श वायूसारखे वागतात. || Van der Waals won the 1910 Nobel Prize in Physics. | व्हॅन डर वाल्स यांना 1910 चे भौतिकशास्त्राचे नोबेल मिळाले.
+#A14-73
+When air is cooled it can hold less water vapour. The temperature at which the vapour present becomes enough to saturate it is the dew point. Below this, dew drops form.
+हवा थंड होत गेली की तिची बाष्प धरण्याची क्षमता कमी होते. ज्या तापमानाला आहे त्या बाष्पाने हवा संपृक्त होते, तो दवबिंदू. त्याखाली दव तयार होते.
+Dew point (दवबिंदू): Air becomes saturated | temperature || Absolute humidity (निरपेक्ष आर्द्रता): Mass of vapour in unit volume | g/m³ || Relative humidity (सापेक्ष आर्द्रता): Actual ÷ maximum × 100 | % || Boiling point (उत्कलनांक): Liquid boils
+Absolute humidity is also about water vapour, but it is an amount, not a temperature. The question asks for a temperature.
+निरपेक्ष आर्द्रताही बाष्पाबद्दल आहे, पण ती राशी आहे, तापमान नाही. प्रश्न तापमानाचा आहे.
+At the dew point the relative humidity is 100%. | दवबिंदूला सापेक्ष आर्द्रता 100% असते. || Clear, calm nights give more dew. | निरभ्र, शांत रात्री दव जास्त पडते. || Drops on the outside of a cold glass come from the air. | थंड ग्लासाबाहेरील थेंब हवेतील बाष्पाचे असतात.
+#R13-68
+By Graham's law, rate of effusion ∝ 1 ÷ √(molar mass). N₂ (28) is lighter than O₂ (32), so nitrogen comes out faster. So only statement (b) is right.
+ग्रॅहॅमच्या नियमानुसार निःसरणाचा दर ∝ 1 ÷ √(मोलर वस्तुमान). N₂ (28) हा O₂ (32) पेक्षा हलका, म्हणून नायट्रोजन आधी आणि जलद बाहेर पडतो. म्हणून फक्त (b) बरोबर.
+N₂ (नायट्रोजन): 28 g/mol | faster || O₂ (ऑक्सिजन): 32 g/mol | slower || H₂ (हायड्रोजन): 2 g/mol | fastest of all gases || Effusion (निःसरण): Escape through a tiny hole
+Statement (a) says oxygen comes out first because it is heavier. Its reason is a true fact, but heavier means slower.
+विधान (a) म्हणते की जड असल्याने ऑक्सिजन आधी जातो. तो जड आहे हे खरे, पण जड म्हणजे हळू.
+A balloon filled with hydrogen or helium shrinks quickly. | हायड्रोजन किंवा हीलियमचा फुगा लवकर लहान होतो. || Uranium isotopes were separated using this law with UF₆ gas. | UF₆ वायू वापरून याच नियमाने युरेनियमचे समस्थानिक वेगळे केले गेले. || Diffusion is mixing of gases by their own motion. | विसरण म्हणजे स्वतःच्या गतीने वायूंचे मिसळणे.
+#A13-71
+In a physical change only the state or form changes, and no new substance is formed. Melting, vaporisation and liquefaction are such changes. In degradation the matter breaks into new substances, so it is a chemical change.
+भौतिक बदलात फक्त अवस्था किंवा रूप बदलते; नवीन पदार्थ तयार होत नाही. वितळणे, बाष्पीभवन आणि द्रवीकरण असे बदल. अवनतीत (degradation) पदार्थाचे नवीन पदार्थांत विघटन होते, म्हणून तो रासायनिक बदल.
+Physical change (भौतिक बदल): No new substance | melting, dissolving, magnetising || Chemical change (रासायनिक बदल): New substance | burning, rusting, rotting, cooking
+A change of state looks big, as when water becomes steam. But the molecules are still H₂O, so it is physical.
+पाण्याची वाफ होणे मोठा बदल वाटतो. पण रेणू H₂O च राहतात, म्हणून तो भौतिक.
+Burning of a candle shows both: wax melts (physical) and burns (chemical). | मेणबत्ती जळताना दोन्ही होतात: मेण वितळते (भौतिक) आणि जळते (रासायनिक). || Rusting needs both oxygen and water. | गंजण्यासाठी ऑक्सिजन आणि पाणी दोन्ही लागतात. || Most physical changes can be reversed. | बहुतेक भौतिक बदल उलट करता येतात.
+#I13-30
+Some solids change straight into gas on heating without melting. This is sublimation. Camphor, naphthalene, iodine, ammonium chloride and dry ice show it.
+काही स्थायू तापवल्यावर न वितळता थेट वायूत बदलतात. याला संप्लवन म्हणतात. कापूर, नॅफ्थॅलिन, आयोडीन, अमोनियम क्लोराइड आणि शुष्क बर्फ ही उदाहरणे.
+Sublimation (संप्लवन): Solid to gas || Deposition (निक्षेपण): Gas to solid | frost || Evaporation (बाष्पीभवन): Liquid to gas at any temperature || Solidification (घनीकरण): Liquid to solid
+Evaporation also ends in gas, but it starts from a liquid. Notice the starting state.
+बाष्पीभवनाचा शेवटही वायूत होतो, पण सुरुवात द्रवापासून. सुरुवातीची अवस्था पाहा.
+Dry ice is solid CO₂; it sublimes at −78.5 °C. | शुष्क बर्फ म्हणजे स्थायू CO₂; तो −78.5 °C ला संप्लवन पावतो. || Sublimation is used to separate camphor from salt or sand. | मीठ किंवा वाळूतून कापूर वेगळा करण्यासाठी संप्लवन वापरतात. || Snow on high mountains also sublimes a little. | उंच पर्वतांवरील बर्फाचेही थोडे संप्लवन होते.
+#S13-74
+Naphthalene is a solid that slowly changes straight into vapour at room temperature. This is sublimation, so the balls become smaller. The vapour keeps insects away from clothes.
+नॅफ्थॅलिन हा स्थायू खोलीच्या तापमानालाच हळूहळू थेट वाफ बनतो. हे संप्लवन, म्हणून गोळ्या लहान होतात. ही वाफ कपड्यांपासून कीटक दूर ठेवते.
+Naphthalene (नॅफ्थॅलिन): C₁₀H₈ | sublimes || Camphor (कापूर): C₁₀H₁₆O | sublimes || Water (पाणी): Evaporates || Steam (वाफ): Condenses
+"Becoming less" reminds students of water drying up, so evaporation is marked. No liquid is seen around the balls, so it is not evaporation.
+"कमी होणे" यावरून पाणी आटणे आठवते आणि बाष्पीभवन निवडतात. गोळ्यांभोवती द्रव दिसत नाही, म्हणून ते बाष्पीभवन नाही.
+Naphthalene is obtained from coal tar. | नॅफ्थॅलिन डांबरापासून (coal tar) मिळते. || It has two benzene rings joined together. | त्यात दोन बेंझिन वलये जोडलेली असतात. || Solid air fresheners work by sublimation. | स्थायू सुगंधी वड्या संप्लवनाने काम करतात.
+#R12-48
+This is the law of conservation of energy, and in thermodynamics it is the first law. Heat given to a system goes partly to raise its internal energy and partly to do work: Q = ΔU + W.
+हा ऊर्जा अक्षय्यतेचा नियम, आणि उष्मागतिकीत तोच पहिला नियम. दिलेली उष्णता काही अंशी आंतरिक ऊर्जा वाढवते आणि काही अंशी कार्य करते: Q = ΔU + W.
+Zeroth (शून्यावा): If A = B and B = C in temperature, A = C | thermometer || First (पहिला): Energy conserved | Q = ΔU + W || Second (दुसरा): Heat flows hot to cold | entropy increases || Third (तिसरा): Entropy is zero at 0 K for a perfect crystal
+The zeroth law comes before the first in number, but it is about temperature, not energy.
+शून्यावा नियम क्रमाने आधी येतो, पण तो तापमानाबद्दल आहे, ऊर्जेबद्दल नाही.
+Einstein's E = mc² joins mass and energy conservation. | आइनस्टाइन यांचे E = mc² वस्तुमान आणि ऊर्जा अक्षय्यता जोडते. || A fan changes electrical energy into mechanical energy. | पंखा विद्युत ऊर्जेचे यांत्रिक ऊर्जेत रूपांतर करतो. || Joule showed that heat and work are equivalent. | उष्णता आणि कार्य तुल्य आहेत हे जूल यांनी दाखवले.
+#R12-49
+Put C = F = x in F = 9C/5 + 32. Then x = 9x/5 + 32, so −4x/5 = 32 and x = −40. So −40 °C = −40 °F.
+F = 9C/5 + 32 मध्ये C = F = x ठेवा. x = 9x/5 + 32, म्हणून −4x/5 = 32 आणि x = −40. म्हणजे −40 °C = −40 °F.
+−40 (उणे 40): Celsius = Fahrenheit || 574.25 (574.25): Fahrenheit = Kelvin || No temperature (कोणतेही नाही): Celsius = Kelvin | they always differ by 273.15
+−32 looks right because 32 appears in the formula. Check it: −32 °C = −25.6 °F, so they are not equal.
+सूत्रात 32 असल्याने −32 बरोबर वाटते. तपासा: −32 °C = −25.6 °F, म्हणून समान नाही.
+Absolute zero is −273.15 °C. | निरपेक्ष शून्य −273.15 °C. || Mercury freezes at −39 °C, so alcohol thermometers are used in very cold places. | पारा −39 °C ला गोठतो, म्हणून अतिथंड ठिकाणी अल्कोहोलचे तापमापक वापरतात. || Water freezes at 32 °F and boils at 212 °F. | पाणी 32 °F ला गोठते आणि 212 °F ला उकळते.
+#R12-50
+When a metal is heated, its temperature usually increases. But at its melting point the heat is used only to melt it, and the temperature stays constant until all has melted. So it increases or remains constant.
+धातूला उष्णता दिल्यास सहसा तापमान वाढते. पण द्रवणांकाला उष्णता फक्त वितळण्यासाठी वापरली जाते आणि संपूर्ण धातू वितळेपर्यंत तापमान स्थिर राहते. म्हणून ते वाढते किंवा स्थिर राहते.
+Heating below the melting point (द्रवणांकाखाली तापवणे): Temperature rises || At the melting point (द्रवणांकाला): Constant | latent heat || Liquid metal (द्रव धातू): Rises again || At the boiling point (उत्कलनांकाला): Constant
+"Always increases" feels natural. The word "always" is wrong because of the change of state.
+"नेहमी वाढते" स्वाभाविक वाटते. अवस्थांतरामुळे "नेहमी" हा शब्द चूक ठरतो.
+Tungsten has the highest melting point among metals, about 3,422 °C. | धातूंत टंगस्टनचा द्रवणांक सर्वाधिक, सुमारे 3,422 °C. || Gallium melts in the palm, at about 30 °C. | गॅलियम तळहातावर, सुमारे 30 °C ला वितळतो. || Mercury is the only metal liquid at 25 °C. | 25 °C ला द्रव असलेला एकमेव धातू पारा.
+#A12-23
+A hygrometer measures the relative humidity of air, that is, how much water vapour the air has compared with the most it can hold at that temperature.
+हायग्रोमीटर हवेची सापेक्ष आर्द्रता मोजतो, म्हणजे त्या तापमानाला हवा जास्तीत जास्त जितके बाष्प धरू शकते त्याच्या तुलनेत किती बाष्प आहे ते.
+Hygrometer (हायग्रोमीटर): Humidity || Hydrometer (हायड्रोमीटर): Relative density of liquids || Lactometer (लॅक्टोमीटर): Purity of milk || Barometer (बॅरोमीटर): Air pressure || Anemometer (ॲनिमोमीटर): Wind speed
+Hygrometer and hydrometer differ by one letter. Hy<b>g</b>ro = moisture; hy<b>d</b>ro = water, density of liquids.
+Hygrometer आणि hydrometer यांत एका अक्षराचा फरक. Hy<b>g</b>ro = ओलावा; hy<b>d</b>ro = पाणी, द्रवाची घनता.
+A human hair hygrometer works because hair becomes longer in moist air. | दमट हवेत केस लांब होतात, या तत्त्वावर केसाचा हायग्रोमीटर चालतो. || Cotton mills need humid air so that the thread does not break. | सूत तुटू नये म्हणून कापड गिरण्यांना दमट हवा लागते. || Clothes dry slowly when humidity is high. | आर्द्रता जास्त असल्यास कपडे हळू वाळतात.
+#A12-24
+When salt dissolves in water it takes in a little heat from the water, so the solution becomes slightly cooler. A process that takes in heat is endothermic. A cooler strip takes away more heat from the forehead.
+मीठ पाण्यात विरघळताना पाण्यातील थोडी उष्णता घेते, म्हणून द्रावण किंचित थंड होते. उष्णता घेणारी प्रक्रिया उष्माग्राही. जास्त थंड पट्टी कपाळाची जास्त उष्णता घेते.
+Endothermic (उष्माग्राही): Takes in heat | salt in water, photosynthesis, melting || Exothermic (उष्मादायी): Gives out heat | quicklime in water, burning, respiration
+Exothermic would make the water warmer, which is no help in fever. "Exo" means out, "endo" means in.
+उष्मादायी अभिक्रियेने पाणी गरम झाले असते; तापात त्याचा उपयोग नाही. "Exo" म्हणजे बाहेर, "endo" म्हणजे आत.
+Evaporation of the water in the strip also cools the skin. | पट्टीतील पाण्याच्या बाष्पीभवनानेही त्वचा थंड होते. || Ammonium nitrate in water is used in instant cold packs. | झटपट थंड पिशव्यांत अमोनियम नायट्रेट आणि पाणी वापरतात. || Salt with ice makes a freezing mixture, down to about −21 °C. | मीठ आणि बर्फाचे मिश्रण सुमारे −21 °C पर्यंत थंड होते.
+#A12-37
+Eau-de-cologne has alcohol, which evaporates very quickly. For this it takes heat from the skin, so the skin feels cool and pleasant.
+Eau-de-cologne मध्ये अल्कोहोल असते, जे फार लवकर बाष्पीभवन पावते. त्यासाठी ते त्वचेतील उष्णता घेते, म्हणून त्वचेला थंड आणि बरे वाटते.
+Evaporation (बाष्पीभवन): At any temperature | only at the surface | cools || Boiling (उत्कलन): At a fixed temperature | in the whole liquid || Sweat (घाम): Cools the body by evaporation
+Its smell also feels good, but no option speaks of the smell. The scientific reason is cooling by evaporation.
+त्याचा वासही छान वाटतो, पण पर्यायांत वासाचा उल्लेख नाही. शास्त्रीय कारण बाष्पीभवनाने थंडावा.
+Evaporation is faster with heat, wind, larger surface and dry air. | उष्णता, वारा, मोठे पृष्ठ आणि कोरडी हवा यांमुळे बाष्पीभवन जलद. || Water in an earthen pot stays cool by the same process. | याच प्रक्रियेने माठातील पाणी थंड राहते. || Desert coolers work well in dry air, badly in humid air. | कूलर कोरड्या हवेत चांगला, दमट हवेत कमी काम करतो.
+#I12-33
+Ice needs 80 cal per gram to melt. For 20 g, heat = 20 × 80 = 1600 cal. All the heat given is used up in melting, and nothing is left to raise the temperature. So water at 0 °C is formed.
+बर्फ वितळण्यासाठी प्रति ग्रॅम 80 cal लागतात. 20 g साठी उष्णता = 20 × 80 = 1600 cal. दिलेली सर्व उष्णता वितळण्यातच जाते; तापमान वाढवण्यासाठी काही उरत नाही. म्हणून 0 °C चे पाणी तयार होते.
+1600 cal (1600 कॅलरी): All ice melts | 0 °C || 1800 cal (1800 कॅलरी): 200 cal left | 200 ÷ 20 = 10 °C || 800 cal (800 कॅलरी): Half the ice melts | 0 °C
+Those who use Q = mcT directly get 1600 ÷ 20 = 80 °C or some other rise. Melt the ice first, then heat the water.
+थेट Q = mcT वापरल्यास 1600 ÷ 20 = 80 °C असे चुकीचे उत्तर येते. आधी बर्फ वितळवा, मग पाणी तापवा.
+Ice at 0 °C cools a drink better than water at 0 °C. | 0 °C चे बर्फ 0 °C च्या पाण्यापेक्षा पेय जास्त थंड करते. || Latent heat of ice is 80 cal/g = 334 J/g. | बर्फाचा अप्रकट ऊष्मा 80 cal/g = 334 J/g. || Ice floats because its density (0.92 g/cm³) is less than water's. | बर्फाची घनता (0.92 g/cm³) पाण्यापेक्षा कमी असल्याने तो तरंगतो.
+#I12-34
+Black, rough surfaces are the best absorbers of heat radiation. In a solar cooker the black inner surface takes in the sun's heat, and the glass lid does not let it go out.
+काळे, खडबडीत पृष्ठभाग उष्णता प्रारणाचे सर्वोत्तम शोषक. सौर चुलीत आतील काळा पृष्ठभाग सूर्याची उष्णता शोषतो आणि काचेचे झाकण ती बाहेर जाऊ देत नाही.
+Black surface (काळा पृष्ठभाग): Good absorber, good radiator || White or shiny surface (पांढरा, चकचकीत): Good reflector, poor absorber || Glass lid (काचेचे झाकण): Lets sunlight in, stops infrared | greenhouse effect || Mirror (आरसा): Reflects sunlight into the box
+Black surfaces also emit well, so option 1 is tempting. The purpose here is to collect heat, so "absorbs" is the answer.
+काळे पृष्ठभाग चांगले उत्सर्जकही असतात, म्हणून पर्याय 1 फसवतो. येथे हेतू उष्णता गोळा करणे, म्हणून "शोषते".
+Kirchhoff: good absorbers are good emitters. | किर्चहॉफ: चांगले शोषक चांगले उत्सर्जक असतात. || A box cooker reaches about 100 to 140 °C. | पेटी प्रकारच्या सौर चुलीत सुमारे 100 ते 140 °C तापमान होते. || We wear light colours in summer because they reflect heat. | उन्हाळ्यात फिकट कपडे घालतो, कारण ते उष्णता परावर्तित करतात.
+#A11-31
+Dew point is the temperature at which air is saturated with the water vapour it has. If it cools further, the extra vapour becomes water drops, that is, dew.
+दवबिंदू म्हणजे ज्या तापमानाला हवा तिच्यातील बाष्पाने संपृक्त होते ते तापमान. आणखी थंड झाल्यास जादा बाष्पाचे पाण्याचे थेंब, म्हणजे दव होते.
+Dew (दव): Vapour condenses above 0 °C || Frost (हिमकण): Vapour becomes ice below 0 °C || Fog (धुके): Tiny drops hang in the air near the ground || Boiling point (उत्कलनांक): Whole liquid turns to gas
+Saturation of vapour sounds like boiling. Boiling is about the liquid; dew point is about the air.
+बाष्प आणि संपृक्त या शब्दांनी उत्कलनांक आठवतो. उत्कलनांक द्रवाचा; दवबिंदू हवेचा.
+The more humid the air, the higher is its dew point. | हवा जितकी दमट तितका दवबिंदू जास्त. || When dew point and air temperature are close, fog may form. | दवबिंदू आणि हवेचे तापमान जवळ असल्यास धुके पडू शकते. || Condensation gives out latent heat; this gives power to storms. | सांद्रीभवनात अप्रकट ऊष्मा बाहेर पडतो; त्यातून वादळांना ऊर्जा मिळते.
+#I11-24
+Water shrinks when cooled down to 4 °C, but expands again when cooled from 4 °C to 0 °C. So its volume is least and density greatest (1 g/cm³) at 4 °C.
+पाणी 4 °C पर्यंत थंड करताना आकुंचन पावते, पण 4 °C वरून 0 °C कडे जाताना प्रसरण पावते. म्हणून 4 °C ला आकारमान सर्वात कमी आणि घनता सर्वाधिक (1 g/cm³).
+4 °C (4 °C ला): Density 1 g/cm³ | greatest || 0 °C water (0 °C चे पाणी): 0.9998 g/cm³ || 0 °C ice (0 °C चा बर्फ): 0.917 g/cm³ | floats || 25 °C (25 °C ला): 0.997 g/cm³
+Most liquids are densest when coldest, so 0 °C looks right. Water is an exception.
+बहुतेक द्रव जितके थंड तितके घन, म्हणून 0 °C बरोबर वाटते. पाणी अपवाद आहे.
+Fish live under the ice because water at 4 °C stays at the bottom. | तळाशी 4 °C चे पाणी राहत असल्याने बर्फाखाली मासे जगतात. || Hope's apparatus shows this property. | होपचे उपकरण हा गुणधर्म दाखवते. || Water pipes burst in very cold places as water expands on freezing. | गोठताना पाणी प्रसरण पावत असल्याने अतिथंड ठिकाणी नळ फुटतात.
+#I11-40
+Between 4 °C and 0 °C water behaves in an unusual way: it expands on cooling. From 4 °C to 3 °C its volume increases, and as the mass is the same, the density decreases.
+4 °C ते 0 °C दरम्यान पाण्याचे वर्तन असंगत असते: थंड केल्यावर ते प्रसरण पावते. 4 °C वरून 3 °C ला आकारमान वाढते, आणि वस्तुमान तेच असल्याने घनता कमी होते.
+Cooling above 4 °C (4 °C च्या वर थंड करणे): Volume falls | density rises || Cooling 4 to 0 °C (4 ते 0 °C थंड करणे): Volume rises | density falls || Freezing at 0 °C (0 °C ला गोठणे): Volume rises by about 9%
+Cooling usually means contraction, so option 1 is chosen. Look at the range: both temperatures are at or below 4 °C.
+थंड करणे म्हणजे आकुंचन असे वाटून पर्याय 1 निवडतात. तापमानाची मर्यादा पाहा: दोन्ही 4 °C किंवा त्याखाली.
+Density = mass ÷ volume, so if volume rises, density falls. | घनता = वस्तुमान ÷ आकारमान, म्हणून आकारमान वाढले की घनता कमी. || Hydrogen bonds make an open structure in ice. | हायड्रोजन बंधांमुळे बर्फाची रचना पोकळ होते. || Rocks crack when water freezes in them. | खडकातील पाणी गोठल्याने खडक फुटतात.
+#S11-38
+From 0 °C to 4 °C water contracts on heating instead of expanding. This is the anomalous (unusual) behaviour of water. Above 4 °C it expands like other liquids.
+0 °C ते 4 °C दरम्यान तापवल्यावर पाणी प्रसरण न पावता आकुंचन पावते. हे पाण्याचे असंगत वर्तन. 4 °C नंतर ते इतर द्रवांप्रमाणे प्रसरण पावते.
+0 to 4 °C (0 ते 4 °C): Heating contracts it || Above 4 °C (4 °C च्या वर): Heating expands it || 4 °C (4 °C ला): Least volume, greatest density
+Option 4 describes heating from 0 °C to a temperature <i>above</i> 4 °C. The question stops at 4 °C, so only contraction occurs.
+पर्याय 4 हा 0 °C पासून 4 °C च्या <i>पुढे</i> तापवल्यास लागू. प्रश्न 4 °C ला थांबतो, म्हणून फक्त आकुंचन.
+On cooling the order is reversed: 4 °C to 0 °C gives expansion. | थंड करताना उलट: 4 °C ते 0 °C प्रसरण. || Bismuth, antimony and cast iron also expand on solidifying. | बिस्मथ, अँटिमनी आणि बीड हेही घनीकरणावेळी प्रसरण पावतात. || This property protects life in lakes in winter. | या गुणधर्मामुळे हिवाळ्यात तळ्यांतील सजीव वाचतात.
