@@ -1,0 +1,220 @@
+#P10-1|10|2
+Which acid is matched <b>wrongly</b> with its source?
+कोणत्या आम्लाची आणि त्याच्या स्रोताची जोडी <b>चूक</b> आहे?
+Tamarind: tartaric acid|Ant sting: oxalic acid|Curd: lactic acid|Vinegar: acetic acid
+चिंच: टार्टरिक आम्ल|मुंगीचा दंश: ऑक्झॅलिक आम्ल|दही: लॅक्टिक आम्ल|व्हिनेगर: ॲसेटिक आम्ल
+The sting of an ant has formic acid (HCOOH), also called methanoic acid. Oxalic acid is found in spinach and tomatoes.
+मुंगीच्या दंशात फॉर्मिक आम्ल (HCOOH), म्हणजेच मेथॅनॉइक आम्ल असते. ऑक्झॅलिक आम्ल पालक आणि टोमॅटोत असते.
+Formic acid (फॉर्मिक आम्ल): Ant, nettle || Citric acid (सायट्रिक आम्ल): Lemon, orange || Malic acid (मॅलिक आम्ल): Apple || Oxalic acid (ऑक्झॅलिक आम्ल): Spinach, tomato
+Formic and oxalic are both small organic acids and are easily exchanged. <i>Formica</i> is Latin for ant.
+फॉर्मिक आणि ऑक्झॅलिक यांची सहज अदलाबदल होते. लॅटिन भाषेत <i>formica</i> म्हणजे मुंगी.
+Baking soda relieves the pain of an ant or bee sting. | मुंगी किंवा मधमाशीच्या दंशावर खाण्याचा सोडा लावल्यास आराम मिळतो. || Kidney stones are often calcium oxalate. | मूतखडे अनेकदा कॅल्शियम ऑक्झॅलेटचे असतात. || Vitamin C is ascorbic acid. | जीवनसत्त्व C म्हणजे ॲस्कॉर्बिक आम्ल.
+#P10-2|10|3
+Solution A has pH 3 and solution B has pH 5. The concentration of H⁺ ions in A is how many times that in B?
+द्रावण A चा pH 3 आणि B चा pH 5 आहे. A मधील H⁺ ची संहती B च्या किती पट?
+2|20|100|1000
+=
+[H⁺] in A is 10⁻³ M and in B is 10⁻⁵ M. Ratio = 10⁻³ ÷ 10⁻⁵ = 10² = 100.
+A मध्ये [H⁺] 10⁻³ M आणि B मध्ये 10⁻⁵ M. गुणोत्तर = 10⁻³ ÷ 10⁻⁵ = 10² = 100.
+Difference 1 (फरक 1): 10 times || Difference 2 (फरक 2): 100 times || Difference 3 (फरक 3): 1000 times
+2 is only the difference of the pH values. The scale is logarithmic, so raise 10 to that difference.
+2 हा फक्त pH मधील फरक आहे. श्रेणी लॉगरिदमिक असल्याने 10 चा तो घात घ्यावा लागतो.
+The solution with the lower pH is more acidic. | ज्याचा pH कमी ते द्रावण जास्त आम्लधर्मी. || pH of lemon juice is about 2; of the stomach 1.5 to 3. | लिंबाच्या रसाचा pH सुमारे 2; जठराचा 1.5 ते 3. || Richter and decibel scales are also logarithmic. | रिश्टर आणि डेसिबल श्रेणीही लॉगरिदमिक आहेत.
+#P10-3|10|1
+Match the salt with its formula:<br>(a) Gypsum (b) Plaster of Paris (c) Washing soda (d) Baking soda<br>(i) CaSO₄·½H₂O (ii) NaHCO₃ (iii) CaSO₄·2H₂O (iv) Na₂CO₃·10H₂O
+क्षार आणि सूत्र यांच्या जोड्या लावा:<br>(a) जिप्सम (b) प्लास्टर ऑफ पॅरिस (c) धुण्याचा सोडा (d) खाण्याचा सोडा<br>(i) CaSO₄·½H₂O (ii) NaHCO₃ (iii) CaSO₄·2H₂O (iv) Na₂CO₃·10H₂O
+a-iii, b-i, c-iv, d-ii|a-i, b-iii, c-iv, d-ii|a-iii, b-i, c-ii, d-iv|a-iv, b-i, c-iii, d-ii
+=
+Gypsum has 2 molecules of water; on heating to about 125 °C it loses most of it and becomes plaster of Paris with half a molecule. Washing soda is the carbonate, baking soda the bicarbonate.
+जिप्सममध्ये पाण्याचे 2 रेणू; सुमारे 125 °C ला तापवल्यास बरेच पाणी जाऊन अर्धा रेणू पाणी असलेले प्लास्टर ऑफ पॅरिस तयार होते. धुण्याचा सोडा कार्बोनेट, खाण्याचा बायकार्बोनेट.
+Gypsum (जिप्सम): 2 H₂O | cement, alkaline soil || Plaster of Paris (प्लास्टर ऑफ पॅरिस): ½ H₂O | bones, statues || Washing soda (धुण्याचा सोडा): 10 H₂O || Blue vitriol (मोरचूद): 5 H₂O
+Option 2 only exchanges gypsum and plaster of Paris. Plaster is dry, so it has less water.
+पर्याय 2 मध्ये फक्त जिप्सम आणि प्लास्टर बदलले आहेत. प्लास्टर कोरडे असते, म्हणून त्यात पाणी कमी.
+Gypsum is added to cement to slow its setting. | सिमेंट लवकर घट्ट होऊ नये म्हणून त्यात जिप्सम घालतात. || Heated too much, gypsum becomes dead burnt plaster, which does not set. | जास्त तापवल्यास जिप्समचे dead burnt प्लास्टर होते; ते घट्ट होत नाही. || Water fixed in a crystal is called water of crystallisation. | स्फटिकातील ठरावीक पाण्याला स्फटिकजल म्हणतात.
+#P10-4|10|4
+Permanent hardness of water is due to:
+पाण्याचा कायम दुष्फेनपणा कशामुळे असतो?
+bicarbonates of calcium and magnesium|sodium chloride|carbon dioxide dissolved in water|chlorides and sulphates of calcium and magnesium
+कॅल्शियम आणि मॅग्नेशियमची बायकार्बोनेट|सोडियम क्लोराइड|पाण्यात विरघळलेला कार्बन डायऑक्साइड|कॅल्शियम आणि मॅग्नेशियमची क्लोराइड आणि सल्फेट
+Chlorides and sulphates of calcium and magnesium are not removed by boiling, so the hardness is called permanent. Bicarbonates break up on boiling, so theirs is temporary.
+कॅल्शियम आणि मॅग्नेशियमची क्लोराइड आणि सल्फेट उकळून जात नाहीत, म्हणून दुष्फेनपणा कायम. बायकार्बोनेटचे उकळल्यावर विघटन होते, म्हणून त्यांचा तात्पुरता.
+Temporary (तात्पुरता): Bicarbonates | removed by boiling || Permanent (कायम): Chlorides, sulphates | removed by washing soda, ion exchange || Soft water (सुफेन पाणी): Lathers easily | rain water
+"Permanent" does not mean it can never be removed. It only means boiling does not remove it.
+"कायम" म्हणजे कधीच जाणार नाही असे नाही. उकळल्याने जात नाही एवढाच अर्थ.
+Hard water forms scum with soap, but detergents work in it. | दुष्फेन पाण्यात साबणाचा फेस होत नाही; अपमार्जके (detergents) काम करतात. || Clark's method uses lime for temporary hardness. | तात्पुरत्या दुष्फेनपणासाठी क्लार्क पद्धतीत चुना वापरतात. || The white layer inside a kettle is mostly calcium carbonate. | किटलीतील पांढरा थर मुख्यतः कॅल्शियम कार्बोनेट.
+#P10-5|10|2
+Which indicator is colourless in an acid and pink in a base?
+कोणता दर्शक आम्लात रंगहीन आणि आम्लारीत गुलाबी असतो?
+Litmus|Phenolphthalein|Methyl orange|Turmeric
+लिटमस|फेनॉल्फ्थॅलिन|मिथिल ऑरेंज|हळद
+Phenolphthalein has no colour up to about pH 8.2 and becomes pink above it. The others show one colour in acid and another in base.
+फेनॉल्फ्थॅलिन सुमारे pH 8.2 पर्यंत रंगहीन, त्यानंतर गुलाबी. इतर दर्शक आम्लात एक आणि आम्लारीत दुसरा रंग दाखवतात.
+Litmus (लिटमस): Red | blue || Phenolphthalein (फेनॉल्फ्थॅलिन): Colourless | pink || Methyl orange (मिथिल ऑरेंज): Red | yellow || Turmeric (हळद): Yellow | reddish brown
+Colours above are written acid first, base second. Students remember both colours but exchange the order.
+वरील रंग आधी आम्ल, नंतर आम्लारी असे आहेत. विद्यार्थ्यांना रंग आठवतात, पण क्रम उलटा होतो.
+In a neutral solution phenolphthalein is also colourless. | उदासीन द्रावणातही फेनॉल्फ्थॅलिन रंगहीन असते. || Hibiscus petals are a natural indicator. | जास्वंदाच्या पाकळ्या हा नैसर्गिक दर्शक. || Universal indicator shows many colours over the pH scale. | वैश्विक दर्शक pH नुसार अनेक रंग दाखवतो.
+#P10-6|10|1
+Consider the statements:<br>(a) All alkalis are bases.<br>(b) All bases are alkalis.<br>(c) Copper oxide is a base but not an alkali.<br>Which are correct?
+विधानांचा विचार करा:<br>(a) सर्व अल्के आम्लारी आहेत.<br>(b) सर्व आम्लारी अल्के आहेत.<br>(c) कॉपर ऑक्साइड आम्लारी आहे पण अल्क नाही.<br>कोणती बरोबर?
+(a) and (c)|(a) and (b)|(b) and (c)|(a), (b) and (c)
+(a) आणि (c)|(a) आणि (b)|(b) आणि (c)|(a), (b) आणि (c)
+An alkali is a base that dissolves in water, such as NaOH and KOH. Copper oxide neutralises acids, so it is a base, but it does not dissolve in water, so it is not an alkali.
+पाण्यात विरघळणाऱ्या आम्लारीला अल्क म्हणतात, जसे NaOH, KOH. कॉपर ऑक्साइड आम्लाचे उदासिनीकरण करतो म्हणून आम्लारी, पण पाण्यात विरघळत नाही म्हणून अल्क नाही.
+Alkali (अल्क): Soluble base | NaOH, KOH, Ca(OH)₂ || Insoluble base (अविद्राव्य आम्लारी): CuO, Fe(OH)₃ || Amphoteric (उभयधर्मी): Al₂O₃, ZnO | react with acid and base
+Read "all A are B" with care. It does not mean "all B are A". All mangoes are fruits, not the reverse.
+"सर्व A हे B" म्हणजे "सर्व B हे A" असे होत नाही. सर्व आंबे फळे आहेत, उलट नाही.
+Metal oxides are mostly basic; non-metal oxides are acidic. | धातूंची ऑक्साइड बहुतेक आम्लारिधर्मी; अधातूंची आम्लधर्मी. || CO and NO are neutral oxides. | CO आणि NO ही उदासीन ऑक्साइड. || NaOH is caustic soda; KOH is caustic potash. | NaOH म्हणजे कॉस्टिक सोडा; KOH म्हणजे कॉस्टिक पोटॅश.
+#P10-7|10|3
+A farmer finds that the soil has become too acidic. Which should be added?
+शेतकऱ्याच्या शेतातील माती फार आम्लधर्मी झाली आहे. त्यात काय मिसळावे?
+Ammonium sulphate|Gypsum|Slaked lime|Common salt
+अमोनियम सल्फेट|जिप्सम|विरी गेलेला चुना|मीठ
+Slaked lime, Ca(OH)₂, is a base. It neutralises the acid of the soil and brings the pH near 7.
+विरी गेलेला चुना, Ca(OH)₂, आम्लारी आहे. तो मातीतील आम्लाचे उदासिनीकरण करून pH 7 जवळ आणतो.
+Acidic soil (आम्लधर्मी माती): Add lime || Alkaline soil (अल्कधर्मी माती): Add gypsum || Ammonium sulphate (अमोनियम सल्फेट): Makes soil more acidic || Common salt (मीठ): Harms most crops
+Lime and gypsum are both calcium compounds. Lime is for acidic soil, gypsum for alkaline soil.
+चुना आणि जिप्सम दोन्ही कॅल्शियमची संयुगे. चुना आम्लधर्मी मातीसाठी, जिप्सम अल्कधर्मी मातीसाठी.
+Tea grows well in acidic soil. | चहा आम्लधर्मी मातीत चांगला वाढतो. || Laterite soil of Konkan is acidic. | कोकणातील जांभी माती आम्लधर्मी. || Hydrangea flowers are blue in acidic soil and pink in alkaline. | हायड्रेंजियाची फुले आम्लधर्मी मातीत निळी, अल्कधर्मीत गुलाबी.
+#P10-8|10|4
+An antacid tablet usually has:
+आम्लपित्तावरील (antacid) गोळीत सहसा काय असते?
+Sodium chloride|Citric acid|Calcium sulphate|Magnesium hydroxide
+सोडियम क्लोराइड|सायट्रिक आम्ल|कॅल्शियम सल्फेट|मॅग्नेशियम हायड्रॉक्साइड
+Acidity is too much hydrochloric acid in the stomach. Magnesium hydroxide is a weak base, so it neutralises the acid without harming the stomach. Its suspension is called milk of magnesia.
+आम्लपित्त म्हणजे जठरात हायड्रोक्लोरिक आम्ल जास्त होणे. मॅग्नेशियम हायड्रॉक्साइड सौम्य आम्लारी असल्याने जठराला इजा न करता आम्लाचे उदासिनीकरण करते. त्याच्या निलंबनाला milk of magnesia म्हणतात.
+Mg(OH)₂ (मॅग्नेशियम हायड्रॉक्साइड): Milk of magnesia | mild || Al(OH)₃ (ॲल्युमिनियम हायड्रॉक्साइड): Antacid | mild || NaHCO₃ (खाण्याचा सोडा): Quick, but makes gas || NaOH (कॉस्टिक सोडा): Strong | burns, never eaten
+Some antacid powders have citric acid with baking soda to make bubbles. The acid is not the part that cures acidity.
+काही antacid पावडरमध्ये बुडबुड्यांसाठी सायट्रिक आम्ल असते. आम्लपित्त कमी करणारा तो भाग नाही.
+Mg(OH)₂ + 2HCl → MgCl₂ + 2H₂O. | Mg(OH)₂ + 2HCl → MgCl₂ + 2H₂O. || Stomach acid kills germs and helps pepsin work. | जठरातील आम्ल जंतू मारते आणि पेप्सिनला काम करण्यास मदत करते. || Many stomach ulcers are due to <i>Helicobacter pylori</i>. | जठरातील अनेक व्रण <i>Helicobacter pylori</i> मुळे होतात.
+#P10-9|10|2
+Which gas is formed when zinc reacts with dilute sulphuric acid?
+जस्ताची सौम्य सल्फ्युरिक आम्लाशी अभिक्रिया झाल्यास कोणता वायू मिळतो?
+Oxygen|Hydrogen|Sulphur dioxide|Carbon dioxide
+ऑक्सिजन|हायड्रोजन|सल्फर डायऑक्साइड|कार्बन डायऑक्साइड
+A metal above hydrogen in the activity series pushes hydrogen out of a dilute acid. Zn + H₂SO₄ → ZnSO₄ + H₂. The gas burns with a "pop" sound.
+क्रियाशीलता श्रेणीत हायड्रोजनच्या वर असलेला धातू सौम्य आम्लातून हायड्रोजन बाहेर काढतो. Zn + H₂SO₄ → ZnSO₄ + H₂. हा वायू "पॉप" आवाज करून जळतो.
+Metal + dilute acid (धातू + सौम्य आम्ल): Salt + H₂ || Carbonate + acid (कार्बोनेट + आम्ल): Salt + water + CO₂ || Base + acid (आम्लारी + आम्ल): Salt + water || Copper + dilute acid (तांबे + सौम्य आम्ल): No reaction
+With hot concentrated sulphuric acid zinc gives sulphur dioxide. The word "dilute" decides the gas.
+उष्ण संहत सल्फ्युरिक आम्लाबरोबर जस्त सल्फर डायऑक्साइड देते. "सौम्य" हा शब्द वायू ठरवतो.
+Hydrogen is the lightest gas. | हायड्रोजन हा सर्वात हलका वायू. || Zinc also gives hydrogen with sodium hydroxide. | सोडियम हायड्रॉक्साइडबरोबरही जस्त हायड्रोजन देते. || Curd is not kept in brass or copper pots, as the acid reacts. | दही पितळी किंवा तांब्याच्या भांड्यात ठेवत नाहीत, कारण आम्लाची अभिक्रिया होते.
+#P10-10|10|1
+Assertion (A): Concentrated acid should be added slowly to water, not water to acid.<br>Reason (R): Mixing acid with water gives out a lot of heat.
+विधान (A): संहत आम्ल पाण्यात हळूहळू घालावे, आम्लात पाणी घालू नये.<br>कारण (R): आम्ल आणि पाणी मिसळल्यावर खूप उष्णता बाहेर पडते.
+Both are true and (R) explains (A)|Both are true but (R) does not explain (A)|(A) is true, (R) is false|(A) is false, (R) is true
+दोन्ही बरोबर आणि (R) हे (A) चे स्पष्टीकरण|दोन्ही बरोबर पण (R) हे (A) चे स्पष्टीकरण नाही|(A) बरोबर, (R) चूक|(A) चूक, (R) बरोबर
+If a little water falls on acid, the heat makes it boil at once and the acid splashes out. When acid is added slowly to much water, the water takes up the heat safely. So the reason explains the rule.
+आम्लावर थोडे पाणी पडल्यास उष्णतेने ते लगेच उकळते आणि आम्ल उडते. भरपूर पाण्यात आम्ल हळूहळू घातल्यास पाणी उष्णता सामावून घेते. म्हणून कारण हे नियमाचे स्पष्टीकरण.
+Acid into water (पाण्यात आम्ल): Safe | heat spreads || Water into acid (आम्लात पाणी): Dangerous | splashes || Exothermic (उष्मादायी): Gives out heat | dilution, burning || Endothermic (उष्माग्राही): Takes in heat | ammonium chloride in water
+Memory line: add acid to water, as "A" comes before "W".
+लक्षात ठेवा: Acid to Water; वर्णमालेत A आधी, W नंतर.
+First wash an acid burn with plenty of water. | आम्लाने भाजल्यास आधी भरपूर पाण्याने धुवा. || Concentrated sulphuric acid takes water out of sugar and leaves black carbon. | संहत सल्फ्युरिक आम्ल साखरेतील पाणी काढून काळा कार्बन शिल्लक ठेवते. || Car batteries have dilute sulphuric acid. | गाडीच्या बॅटरीत सौम्य सल्फ्युरिक आम्ल असते.
+#P10-11|10|3
+50 mL of 0.2 M NaOH exactly neutralises 25 mL of HCl. The molarity of HCl is:
+0.2 M NaOH चे 50 mL द्रावण 25 mL HCl चे अचूक उदासिनीकरण करते. HCl ची मोलरता किती?
+0.1 M|0.2 M|0.4 M|1.0 M
+=
+NaOH and HCl react 1 : 1, so M₁V₁ = M₂V₂. 0.2 × 50 = M × 25, so M = 10 ÷ 25 = 0.4 M.
+NaOH आणि HCl यांची अभिक्रिया 1 : 1, म्हणून M₁V₁ = M₂V₂. 0.2 × 50 = M × 25, म्हणून M = 10 ÷ 25 = 0.4 M.
+NaOH (सोडियम हायड्रॉक्साइड): 0.2 M × 50 mL = 10 millimoles || HCl (हायड्रोक्लोरिक आम्ल): 0.4 M × 25 mL = 10 millimoles || If the acid were H₂SO₄ (आम्ल H₂SO₄ असते तर): 0.2 M would be enough | 2 H⁺ each
+Half the volume of acid was needed, so the acid must be stronger, not weaker. This removes 0.1 M at once.
+आम्लाचे आकारमान निम्मे लागले, म्हणजे ते जास्त संहत असले पाहिजे. यामुळे 0.1 M लगेच बाद.
+NaOH + HCl → NaCl + H₂O. | NaOH + HCl → NaCl + H₂O. || Finding strength in this way is called titration. | अशा प्रकारे संहती काढण्याला अनुमापन (titration) म्हणतात. || Molarity = moles of solute per litre of solution. | मोलरता = प्रति लिटर द्रावणातील द्राव्याचे मोल.
+#P10-12|10|4
+The pH of rain water becomes less than 5.6 mainly due to:
+पावसाच्या पाण्याचा pH मुख्यतः कशामुळे 5.6 पेक्षा कमी होतो?
+ozone|methane|carbon monoxide|oxides of sulphur and nitrogen
+ओझोन|मिथेन|कार्बन मोनॉक्साइड|गंधक आणि नायट्रोजनची ऑक्साइड
+SO₂ and oxides of nitrogen from coal, factories and vehicles join water and oxygen in the air to form sulphuric and nitric acids. These fall with rain as acid rain.
+कोळसा, कारखाने आणि वाहने यांतून येणारे SO₂ आणि नायट्रोजनची ऑक्साइड हवेतील पाणी आणि ऑक्सिजनशी मिळून सल्फ्युरिक आणि नायट्रिक आम्ल तयार करतात. ती पावसाबरोबर खाली येतात, हीच आम्लवर्षा.
+SO₂, NOₓ (सल्फर आणि नायट्रोजन ऑक्साइड): Acid rain || CO₂ (कार्बन डायऑक्साइड): Clean rain pH 5.6 | greenhouse gas || CFC (सीएफसी): Ozone layer || CO (कार्बन मोनॉक्साइड): Joins haemoglobin
+Normal rain is itself slightly acidic (5.6) because of CO₂. Acid rain begins below this, not below 7.
+CO₂ मुळे साधा पाऊसही किंचित आम्लधर्मी (5.6) असतो. आम्लवर्षा 7 खाली नाही, 5.6 खाली सुरू होते.
+The term acid rain was first used by Robert Angus Smith. | आम्लवर्षा ही संज्ञा रॉबर्ट अँगस स्मिथ यांनी प्रथम वापरली. || Yellowing of the Taj Mahal is called "marble cancer". | ताजमहाल पिवळा पडण्याला "marble cancer" म्हणतात. || Acid rain washes useful minerals out of the soil. | आम्लवर्षेमुळे मातीतील उपयुक्त खनिजे वाहून जातात.
+#P10-13|10|2
+Which salt solution is basic?
+कोणत्या क्षाराचे द्रावण आम्लारिधर्मी असते?
+NaCl|Na₂CO₃|NH₄Cl|KNO₃
+=
+Na₂CO₃ is made from a strong base (NaOH) and a weak acid (H₂CO₃), so its solution is basic. The stronger parent decides the nature.
+Na₂CO₃ तीव्र आम्लारी (NaOH) आणि सौम्य आम्ल (H₂CO₃) यांपासून बनतो, म्हणून त्याचे द्रावण आम्लारिधर्मी. जास्त तीव्र असलेला घटक स्वरूप ठरवतो.
+Strong acid + strong base (तीव्र आम्ल + तीव्र आम्लारी): Neutral | NaCl, KNO₃ || Weak acid + strong base (सौम्य आम्ल + तीव्र आम्लारी): Basic | Na₂CO₃, soap || Strong acid + weak base (तीव्र आम्ल + सौम्य आम्लारी): Acidic | NH₄Cl
+Many think every salt is neutral. Only salts of equally strong acid and base are.
+सर्व क्षार उदासीन असतात असे वाटते. आम्ल आणि आम्लारी सारखेच तीव्र असतील तरच क्षार उदासीन.
+This behaviour of salts in water is called hydrolysis. | क्षारांच्या पाण्यातील या वर्तनाला जलविच्छेदन (hydrolysis) म्हणतात. || Ammonium chloride is used in dry cells. | अमोनियम क्लोराइड शुष्क घटात वापरतात. || Potassium nitrate is used in gunpowder. | पोटॅशियम नायट्रेट बंदुकीच्या दारूत वापरतात.
+#P10-14|10|1
+The process of removing salts from sea water by pushing it through a fine membrane under pressure is:
+दाब देऊन सूक्ष्म पडद्यातून समुद्राचे पाणी ढकलून क्षार काढण्याची प्रक्रिया कोणती?
+reverse osmosis|distillation|chlorination|sedimentation
+व्यस्त परासरण (reverse osmosis)|ऊर्ध्वपातन|क्लोरीनीकरण|अवसादन
+In normal osmosis water moves from the dilute to the concentrated side. If pressure greater than the osmotic pressure is applied on the salty side, water moves the opposite way and the salts stay behind. RO filters work like this.
+नेहमीच्या परासरणात पाणी विरल बाजूकडून संहत बाजूकडे जाते. खाऱ्या बाजूवर परासरण दाबापेक्षा जास्त दाब दिल्यास पाणी उलट दिशेने जाते आणि क्षार मागे राहतात. RO फिल्टर असेच काम करतात.
+Reverse osmosis (व्यस्त परासरण): Pressure + membrane | removes dissolved salts || Distillation (ऊर्ध्वपातन): Boil and cool || Chlorination (क्लोरीनीकरण): Kills germs only || Sedimentation (अवसादन): Mud settles
+Distillation also gives salt-free water. The words "membrane" and "pressure" point to reverse osmosis.
+ऊर्ध्वपातनानेही क्षाररहित पाणी मिळते. "पडदा" आणि "दाब" हे शब्द व्यस्त परासरण दाखवतात.
+Total dissolved solids (TDS) in drinking water should be up to 500 mg per litre (BIS). | पिण्याच्या पाण्यातील TDS 500 mg प्रति लिटरपर्यंत असावे (BIS). || RO wastes a part of the water. | RO मध्ये पाण्याचा काही भाग वाया जातो. || Chennai has large desalination plants. | चेन्नईत समुद्राचे पाणी गोडे करणारे मोठे प्रकल्प आहेत.
+#P10-15|10|3
+Common salt, NaCl, is the raw material for which of these?<br>(a) Caustic soda (b) Washing soda (c) Bleaching powder
+मीठ (NaCl) हा पुढीलपैकी कशासाठी कच्चा माल आहे?<br>(a) कॉस्टिक सोडा (b) धुण्याचा सोडा (c) ब्लीचिंग पावडर
+Only (a)|(a) and (b)|(a), (b) and (c)|Only (b)
+फक्त (a)|(a) आणि (b)|(a), (b) आणि (c)|फक्त (b)
+Electrolysis of brine gives NaOH, chlorine and hydrogen (chlor-alkali process). The Solvay process uses brine, ammonia and CO₂ for washing soda. The chlorine from brine, with slaked lime, gives bleaching powder.
+मिठाच्या संपृक्त द्रावणाच्या विद्युत अपघटनातून NaOH, क्लोरीन आणि हायड्रोजन मिळतात (chlor-alkali). सॉल्व्हे प्रक्रियेत मिठाचे द्रावण, अमोनिया आणि CO₂ पासून धुण्याचा सोडा. मिठापासून मिळालेला क्लोरीन विरी गेलेल्या चुन्याबरोबर ब्लीचिंग पावडर देतो.
+Caustic soda (कॉस्टिक सोडा): Electrolysis of brine || Washing and baking soda (धुण्याचा व खाण्याचा सोडा): Solvay process || Bleaching powder (ब्लीचिंग पावडर): Cl₂ + Ca(OH)₂ || Soap (साबण): Oil + NaOH
+Bleaching powder has no sodium, so many reject (c). Salt supplies its chlorine.
+ब्लीचिंग पावडरमध्ये सोडियम नाही, म्हणून अनेक जण (c) नाकारतात. मीठ त्याचा क्लोरीन पुरवते.
+In the electrolysis of brine chlorine comes at the anode and hydrogen at the cathode. | मिठाच्या द्रावणाच्या अपघटनात क्लोरीन धनाग्रावर, हायड्रोजन ऋणाग्रावर मिळतो. || Gujarat makes the most salt in India. | भारतात सर्वाधिक मीठ गुजरातमध्ये तयार होते. || Iodised salt has potassium iodate. | आयोडीनयुक्त मिठात पोटॅशियम आयोडेट असते.
+#P10-16|10|4
+A buffer solution is one which:
+बफर द्रावण म्हणजे असे द्रावण जे:
+has pH exactly 7|has no ions|changes colour with pH|resists a change in pH when a little acid or base is added
+ज्याचा pH नेमका 7 असतो|ज्यात आयन नसतात|pH नुसार रंग बदलते|थोडे आम्ल किंवा आम्लारी घातल्यावरही pH फारसा बदलू देत नाही
+A buffer has a weak acid with its salt, or a weak base with its salt. One part takes up added acid and the other takes up added base, so the pH hardly changes.
+बफरमध्ये सौम्य आम्ल आणि त्याचा क्षार, किंवा सौम्य आम्लारी आणि तिचा क्षार असतो. एक भाग घातलेले आम्ल आणि दुसरा आम्लारी सामावून घेतो, म्हणून pH फारसा बदलत नाही.
+Buffer (बफर): Holds the pH steady | blood || Indicator (दर्शक): Shows pH by colour || Neutral solution (उदासीन द्रावण): pH 7 | can change easily
+A buffer need not be neutral. Acetic acid with sodium acetate is a buffer near pH 4.7.
+बफर उदासीनच असले पाहिजे असे नाही. ॲसेटिक आम्ल आणि सोडियम ॲसिटेट हे pH 4.7 जवळचे बफर.
+Blood is buffered by carbonic acid and bicarbonate. | रक्ताचा बफर कार्बोनिक आम्ल आणि बायकार्बोनेट. || Blood pH below 7.35 is acidosis; above 7.45 is alkalosis. | रक्ताचा pH 7.35 खाली म्हणजे acidosis; 7.45 वर म्हणजे alkalosis. || Eye drops and many medicines are buffered. | डोळ्यांचे थेंब आणि अनेक औषधांत बफर वापरतात.
+#P10-17|10|2
+Which oxide reacts with both acids and bases?
+कोणते ऑक्साइड आम्ल आणि आम्लारी दोन्हींशी अभिक्रिया करते?
+Na₂O|Al₂O₃|CO₂|SO₂
+=
+Aluminium oxide reacts with acids to give aluminium salts and with sodium hydroxide to give sodium aluminate. Such oxides are amphoteric.
+ॲल्युमिनियम ऑक्साइड आम्लाशी अभिक्रिया करून ॲल्युमिनियमचे क्षार आणि सोडियम हायड्रॉक्साइडशी सोडियम ॲल्युमिनेट देते. अशा ऑक्साइडला उभयधर्मी म्हणतात.
+Basic (आम्लारिधर्मी): Na₂O, MgO, CaO || Acidic (आम्लधर्मी): CO₂, SO₂, P₂O₅ || Amphoteric (उभयधर्मी): Al₂O₃, ZnO, PbO || Neutral (उदासीन): CO, NO, N₂O
+Aluminium is a metal, so its oxide is taken as basic. Remember Al, Zn, Pb and Sn as the exceptions.
+ॲल्युमिनियम धातू असल्याने त्याचे ऑक्साइड आम्लारिधर्मी वाटते. Al, Zn, Pb, Sn हे अपवाद लक्षात ठेवा.
+Water can also act as an acid and a base. | पाणीही आम्ल आणि आम्लारी दोन्हींसारखे वागू शकते. || Bauxite is the ore of aluminium. | बॉक्साइट हे ॲल्युमिनियमचे धातुक. || Magnesium oxide in water turns red litmus blue. | मॅग्नेशियम ऑक्साइडचे पाण्यातील द्रावण लाल लिटमस निळा करते.
+#P10-18|10|1
+Which one is <b>not</b> a use of baking soda?
+खाण्याच्या सोड्याचा उपयोग <b>नसलेला</b> पर्याय कोणता?
+Making glass|Fire extinguisher|Antacid|Baking powder
+काच तयार करणे|अग्निशामक|आम्लपित्तावरील औषध|बेकिंग पावडर
+Glass is made from sand, limestone and sodium <i>carbonate</i> (soda ash). Baking soda gives CO₂, so it is used in fire extinguishers and baking; as a mild base it is an antacid.
+काच वाळू, चुनखडी आणि सोडियम <i>कार्बोनेट</i> (soda ash) पासून बनवतात. खाण्याच्या सोड्यातून CO₂ मिळतो, म्हणून तो अग्निशामक आणि बेकिंगसाठी; सौम्य आम्लारी असल्याने आम्लपित्तावर.
+Baking soda NaHCO₃ (खाण्याचा सोडा): Baking, antacid, fire || Soda ash Na₂CO₃ (सोडा ॲश): Glass, paper, detergent || Caustic soda NaOH (कॉस्टिक सोडा): Soap, paper, rayon
+All three are called "soda" in daily life. Add the second name each time: baking, washing, caustic.
+तिन्हींना रोजच्या बोलण्यात "सोडा" म्हणतात. दुसरा शब्दही लक्षात ठेवा: खाण्याचा, धुण्याचा, कॉस्टिक.
+Soda-lime glass is the common glass of bottles and windows. | बाटल्या आणि खिडक्यांची साधी काच म्हणजे soda-lime काच. || CO₂ puts out fire by cutting off oxygen. | CO₂ ऑक्सिजनचा पुरवठा तोडून आग विझवतो. || Do not use soda-acid or water extinguishers on electrical fires. | विजेच्या आगीवर पाण्याचे किंवा सोडा-आम्ल अग्निशामक वापरू नये.
+#P10-19|10|3
+The best germ killer formed when chlorine is added to water, HOCl, is most effective when the water is:
+पाण्यात क्लोरीन घातल्यावर तयार होणारे HOCl हे जंतुनाशक कोणत्या पाण्यात सर्वात प्रभावी असते?
+strongly alkaline (pH 10)|muddy|slightly acidic to neutral (pH 6 to 7)|very salty
+तीव्र अल्कधर्मी (pH 10)|गढूळ|किंचित आम्लधर्मी ते उदासीन (pH 6 ते 7)|फार खारट
+At high pH, HOCl changes into OCl⁻, which kills germs far more slowly. So chlorination works better at pH 6 to 7. Mud must be removed first, because germs hide in it.
+जास्त pH ला HOCl चे OCl⁻ होते, जे जंतू खूप हळू मारते. म्हणून pH 6 ते 7 ला क्लोरीनीकरण जास्त प्रभावी. गाळ आधी काढावा लागतो, कारण जंतू त्यात लपतात.
+HOCl (हायपोक्लोरस आम्ल): Strong germ killer | low pH || OCl⁻ (हायपोक्लोराइट आयन): Weak germ killer | high pH || Contact time (संपर्क काळ): At least 30 minutes || Orthotolidine test (ऑर्थोटोलिडिन चाचणी): Shows residual chlorine
+Chlorine is added last, after settling and filtering. Adding it to muddy water wastes it.
+क्लोरीन शेवटी, अवसादन आणि गाळण्यानंतर घालतात. गढूळ पाण्यात घातल्यास तो वाया जातो.
+Boiling for some minutes is the simplest way to make water safe. | काही मिनिटे उकळणे हा पाणी सुरक्षित करण्याचा सोपा मार्ग. || Potassium permanganate was used to treat well water. | विहिरीच्या पाण्यासाठी पोटॅशियम परमँगनेट वापरत. || <i>E. coli</i> in water shows contamination by faeces. | पाण्यातील <i>E. coli</i> विष्ठेचे प्रदूषण दाखवतो.
+#P10-20|10|2
+A colourless solution turns blue litmus red and gives a gas with sodium carbonate that turns lime water milky. The solution is of:
+एक रंगहीन द्रावण निळा लिटमस लाल करते आणि सोडियम कार्बोनेटबरोबर असा वायू देते जो चुन्याची निवळी दुधाळ करतो. हे द्रावण कशाचे?
+sodium hydroxide|hydrochloric acid|sodium chloride|ammonia
+सोडियम हायड्रॉक्साइड|हायड्रोक्लोरिक आम्ल|सोडियम क्लोराइड|अमोनिया
+Blue litmus turning red shows an acid. Acids set free carbon dioxide from a carbonate, and CO₂ makes lime water milky by forming calcium carbonate. Only hydrochloric acid fits.
+निळा लिटमस लाल होणे आम्ल दाखवते. आम्ले कार्बोनेटमधून कार्बन डायऑक्साइड मुक्त करतात आणि CO₂ मुळे कॅल्शियम कार्बोनेट तयार होऊन चुन्याची निवळी दुधाळ होते. फक्त हायड्रोक्लोरिक आम्ल जुळते.
+HCl (हायड्रोक्लोरिक आम्ल): Blue litmus to red | CO₂ with carbonate || NaOH, NH₃ (सोडियम हायड्रॉक्साइड, अमोनिया): Red litmus to blue || NaCl (सोडियम क्लोराइड): No change in litmus
+The two tests together are needed only to be sure; the litmus test alone removes the three wrong options here.
+दोन चाचण्या खात्रीसाठी आहेत; येथे केवळ लिटमस चाचणीनेच तीन चुकीचे पर्याय बाद होतात.
+Too much CO₂ makes the milky lime water clear again, as calcium bicarbonate forms. | CO₂ जास्त झाल्यास कॅल्शियम बायकार्बोनेट होऊन दुधाळ निवळी पुन्हा स्वच्छ होते. || Caves with stalactites form by the reverse of this reaction. | चुनखडीच्या गुहांतील लवणस्तंभ याच्या उलट अभिक्रियेने बनतात. || Hydrogen burns with a pop; oxygen relights a glowing splint. | हायड्रोजन "पॉप" आवाजाने जळतो; ऑक्सिजन धुमसती काडी पेटवतो.

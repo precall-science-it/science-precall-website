@@ -1,0 +1,168 @@
+#R26-66
+Mineral acids are made from minerals, not from living things. Sulphuric (H₂SO₄), nitric (HNO₃) and hydrochloric (HCl) acids are mineral acids. Oxalic acid is found in tomatoes and spinach, so it is an organic acid.
+खनिजांपासून मिळणारी आम्ले म्हणजे खनिज आम्ले. सल्फ्युरिक (H₂SO₄), नायट्रिक (HNO₃) आणि हायड्रोक्लोरिक (HCl) ही खनिज आम्ले. ऑक्झॅलिक आम्ल टोमॅटो आणि पालकात असते, म्हणून ते सेंद्रिय आम्ल.
+Mineral acids (खनिज आम्ले): HCl, H₂SO₄, HNO₃ | strong || Organic acids (सेंद्रिय आम्ले): Oxalic, citric, acetic, lactic | weak || Carbonic acid (कार्बोनिक आम्ल): H₂CO₃ | mineral but weak
+Hydrochloric acid is also made in our stomach, so some call it organic. Origin in the body does not matter; it has no carbon.
+हायड्रोक्लोरिक आम्ल आपल्या जठरातही तयार होते, म्हणून काहींना ते सेंद्रिय वाटते. त्यात कार्बन नाही, म्हणून ते खनिज आम्ल.
+Sulphuric acid is called the king of chemicals. | सल्फ्युरिक आम्लाला रसायनांचा राजा म्हणतात. || Lemon: citric; tamarind: tartaric; curd: lactic acid. | लिंबू: सायट्रिक; चिंच: टार्टरिक; दही: लॅक्टिक आम्ल. || Aqua regia is 3 parts HCl and 1 part HNO₃; it dissolves gold. | अम्लराज = 3 भाग HCl + 1 भाग HNO₃; त्यात सोने विरघळते.
+#MB24-74
+Alum is K₂SO₄·Al₂(SO₄)₃·24H₂O, with molar mass 948. Oxygen atoms = 4 + 12 + 24 = 40, so its mass is 640, about 67.5%. Sulphur is 128 (13.5%), potassium 78 (8.2%) and aluminium 54 (5.7%).
+तुरटी K₂SO₄·Al₂(SO₄)₃·24H₂O, मोलर वस्तुमान 948. ऑक्सिजनचे अणू = 4 + 12 + 24 = 40, वस्तुमान 640, म्हणजे सुमारे 67.5%. गंधक 128 (13.5%), पोटॅशियम 78 (8.2%), ॲल्युमिनियम 54 (5.7%).
+Oxygen (ऑक्सिजन): 67.5% || Sulphur (गंधक): 13.5% || Potassium (पोटॅशियम): 8.2% || Aluminium (ॲल्युमिनियम): 5.7%
+Potassium has the largest atomic mass (39), so it is marked quickly. The number of atoms matters as much as the mass of each.
+पोटॅशियमचे अणुवस्तुमान सर्वाधिक (39) असल्याने घाईत तो निवडतात. अणूच्या वस्तुमानाइतकीच अणूंची संख्याही महत्त्वाची.
+Alum joins fine mud particles so that they settle (coagulation). | तुरटीमुळे मातीचे बारीक कण एकत्र येऊन तळाशी बसतात (coagulation). || Alum does not kill germs; chlorine does. | तुरटी जंतू मारत नाही; क्लोरीन मारतो. || Alum is a double salt. | तुरटी हा दुहेरी क्षार (double salt) आहे.
+#MC24-76
+Calcium oxychloride, CaOCl₂, is bleaching powder. So only (d) is correct. It is made by passing chlorine over dry slaked lime, and it smells of chlorine.
+कॅल्शियम ऑक्सिक्लोराइड, CaOCl₂, म्हणजे ब्लीचिंग पावडर. म्हणून फक्त (d) बरोबर. कोरड्या विरी गेलेल्या चुन्यावरून क्लोरीन सोडून ती तयार करतात; तिला क्लोरीनचा वास येतो.
+Blue vitriol (मोरचूद): CuSO₄·5H₂O || Green vitriol (हिराकस): FeSO₄·7H₂O || White vitriol (व्हाइट व्हिट्रिऑल): ZnSO₄·7H₂O || Borax (बोरॅक्स): Na₂B₄O₇·10H₂O || Bleaching powder (ब्लीचिंग पावडर): CaOCl₂
+Option 1 says a and b are incorrect, which is true in itself. But it says "only", and (c) is also incorrect, so option 1 fails.
+पर्याय 1 मध्ये a आणि b चूक म्हटले आहे, ते खरे आहे. पण "फक्त" म्हटले आहे आणि (c) सुद्धा चूक असल्याने पर्याय 1 चालत नाही.
+Slaked lime is Ca(OH)₂; quicklime is CaO. | विरी गेलेला चुना Ca(OH)₂; कळीचा चुना CaO. || Bleaching powder is used to disinfect water and bleach cotton. | पाणी निर्जंतुक करण्यासाठी आणि कापूस विरंजनासाठी ब्लीचिंग पावडर वापरतात. || Borax is used in carrom powder and in glass. | बोरॅक्स कॅरम पावडर आणि काचेत वापरतात.
+#R23-61
+pH = −log₁₀[H⁺]. HCl is a strong acid and splits fully, so [H⁺] = 0.10 M = 1.0 × 10⁻¹ M. So pH = −log₁₀(1.0 × 10⁻¹) = 1.
+pH = −log₁₀[H⁺]. HCl तीव्र आम्ल असल्याने त्याचे पूर्ण विचरण होते, म्हणून [H⁺] = 0.10 M = 1.0 × 10⁻¹ M. म्हणून pH = −log₁₀(1.0 × 10⁻¹) = 1.
+0.1 M HCl (0.1 M हायड्रोक्लोरिक आम्ल): pH 1 || 0.01 M HCl (0.01 M हायड्रोक्लोरिक आम्ल): pH 2 || Pure water (शुद्ध पाणी): 10⁻⁷ M | pH 7 || 0.1 M NaOH (0.1 M सोडियम हायड्रॉक्साइड): pOH 1 | pH 13
+Two options have the right figure without the minus sign, and one has 0.10 × 10¹, which is 1, not 0.1. Check the sign and the power both.
+दोन पर्यायांत ऋण चिन्ह नाही, आणि एकात 0.10 × 10¹ म्हणजे 1 आहे, 0.1 नाही. चिन्ह आणि घातांक दोन्ही तपासा.
+The pH scale was given by Sørensen in 1909. | pH श्रेणी सोरेनसन यांनी 1909 मध्ये दिली. || One unit of pH means a tenfold change in H⁺. | pH मधील एका एककाचा फरक म्हणजे H⁺ मध्ये 10 पट फरक. || pH + pOH = 14 at 25 °C. | 25 °C ला pH + pOH = 14.
+#R23-62
+H₂SO₄ gives 2 H⁺, so normality = 2 × 1.5 = 3 N. When water is added, N₁V₁ = N₂V₂: 3 × 10 = 1 × V₂, so V₂ = 30 dm³. Water to be added = 30 − 10 = 20 dm³.
+H₂SO₄ मधून 2 H⁺ मिळतात, म्हणून नॉर्मलता = 2 × 1.5 = 3 N. पाणी मिसळताना N₁V₁ = N₂V₂: 3 × 10 = 1 × V₂, म्हणून V₂ = 30 dm³. मिसळायचे पाणी = 30 − 10 = 20 dm³.
+Molarity M (मोलरता): Moles per litre || Normality N (नॉर्मलता): Equivalents per litre | N = M × basicity || Basicity of H₂SO₄ (H₂SO₄ ची आम्लारिधर्मता): 2 || Basicity of HCl (HCl ची आम्लारिधर्मता): 1
+If 1.5 M is taken as 1.5 N, the final volume is 15 and the water is 5 dm³, which is option 1.
+1.5 M हेच 1.5 N धरल्यास अंतिम आकारमान 15 आणि पाणी 5 dm³ येते, आणि तोच पर्याय 1 आहे.
+1 dm³ = 1 litre. | 1 dm³ = 1 लिटर. || Always add acid to water slowly, never water to acid. | नेहमी पाण्यात आम्ल हळूहळू घाला, आम्लात पाणी नाही. || Adding acid cannot make a solution weaker, so options 2 and 4 go. | आम्ल घालून द्रावण सौम्य होत नाही, म्हणून पर्याय 2 आणि 4 बाद.
+#MB23-48
+Blue vitriol is copper sulphate, CuSO₄·5H₂O. A drop of blood is let fall into its solution of fixed density (1.053). If the drop sinks, haemoglobin is enough; if it floats, haemoglobin is low, which means anaemia.
+मोरचूद म्हणजे कॉपर सल्फेट, CuSO₄·5H₂O. ठरावीक घनतेच्या (1.053) द्रावणात रक्ताचा थेंब टाकतात. थेंब बुडाला तर हिमोग्लोबिन पुरेसे; तरंगला तर कमी, म्हणजे रक्तक्षय (anaemia).
+Anaemia (रक्तक्षय): Copper sulphate drop test || Typhoid (विषमज्वर): Widal test || Malaria (हिवताप): Blood smear | rapid test || Pneumonia (न्यूमोनिया): Chest X-ray
+Copper sulphate is also known from Benedict's solution for sugar in urine. Here the word is <i>blood</i> test, so think of haemoglobin.
+कॉपर सल्फेट मूत्रातील साखर तपासणाऱ्या बेनेडिक्ट द्रावणातही असते. येथे <i>रक्त</i> तपासणी म्हटले आहे, म्हणून हिमोग्लोबिन आठवा.
+This test is used at blood donation camps. | ही चाचणी रक्तदान शिबिरांत वापरतात. || Copper sulphate loses water on heating and turns white. | तापवल्यावर मोरचूदातील पाणी जाऊन तो पांढरा होतो. || Bordeaux mixture = copper sulphate + lime + water. | बोर्डो मिश्रण = मोरचूद + चुना + पाणी.
+#MC23-76
+Washing soda, Na₂CO₃·10H₂O, is alkaline. In refining petroleum it neutralises acidic impurities. It is also used in making glass, paper and soap, and for softening hard water.
+धुण्याचा सोडा, Na₂CO₃·10H₂O, अल्कधर्मी आहे. पेट्रोलियम शुद्धीकरणात तो आम्लधर्मी अशुद्धी उदासीन करतो. काच, कागद, साबण निर्मितीत आणि दुष्फेन पाणी सुफेन करण्यासाठीही तो वापरतात.
+Washing soda (धुण्याचा सोडा): Na₂CO₃·10H₂O | petroleum refining, glass || Baking soda (खाण्याचा सोडा): NaHCO₃ | cakes, antacid, fire extinguisher || Bleaching powder (ब्लीचिंग पावडर): CaOCl₂ | disinfectant || Soap (साबण): Sodium salt of a fatty acid
+Washing soda and baking soda look alike in name. Washing is the carbonate; baking is the bicarbonate.
+धुण्याचा सोडा आणि खाण्याचा सोडा यांत गोंधळ होतो. धुण्याचा कार्बोनेट; खाण्याचा बायकार्बोनेट.
+Washing soda is made by the Solvay process. | धुण्याचा सोडा सॉल्व्हे प्रक्रियेने तयार करतात. || On standing in air it loses water and becomes powder (efflorescence). | हवेत ठेवल्यास त्यातील पाणी जाऊन भुकटी होते (efflorescence). || Hard water has calcium and magnesium salts. | दुष्फेन पाण्यात कॅल्शियम आणि मॅग्नेशियमचे क्षार असतात.
+#B23-80
+Ralph Pearson gave the Hard and Soft Acids and Bases (HSAB) idea in 1963. Small ions with high charge are "hard"; large, easily deformed ones are "soft". Hard acids prefer hard bases, and soft acids prefer soft bases.
+राल्फ पिअर्सन यांनी 1963 मध्ये Hard and Soft Acids and Bases (HSAB) ही संकल्पना दिली. लहान आणि जास्त प्रभाराचे आयन "कठीण"; मोठे आणि सहज आकार बदलणारे "मृदू". कठीण आम्ल कठीण आम्लारीशी, मृदू आम्ल मृदू आम्लारीशी जुळते.
+Arrhenius (अर्हेनियस): Acid gives H⁺, base gives OH⁻ in water || Brønsted-Lowry (ब्रॉन्स्टेड-लॉरी): Acid gives a proton, base takes it || Lewis (लुईस): Acid takes an electron pair, base gives it || Pearson (पिअर्सन): Hard and soft acids and bases
+Lewis is the nearest wrong option, because HSAB is built on Lewis acids and bases. The words "hard and soft" belong to Pearson.
+लुईस हा जवळचा चुकीचा पर्याय, कारण HSAB लुईस आम्ल-आम्लारींवर आधारित आहे. "कठीण आणि मृदू" हे शब्द पिअर्सन यांचे.
+Hard acids: H⁺, Na⁺, Al³⁺. Soft acids: Ag⁺, Hg²⁺. | कठीण आम्ले: H⁺, Na⁺, Al³⁺. मृदू आम्ले: Ag⁺, Hg²⁺. || HSAB explains why aluminium occurs as oxide and mercury as sulphide. | ॲल्युमिनियम ऑक्साइड आणि पारा सल्फाइड रूपात का आढळतो हे HSAB स्पष्ट करते. || Arrhenius won the Nobel Prize in Chemistry in 1903. | अर्हेनियस यांना 1903 चे रसायनशास्त्राचे नोबेल मिळाले.
+#R19-17
+A Lewis acid can accept a pair of electrons. In BCl₃ and BF₃ boron has only 6 outer electrons, and in BeCl₂ beryllium has only 4, so they accept electron pairs. BaCl₂ is an ionic salt; Ba²⁺ already has a full outer shell, so it does not act as a Lewis acid.
+लुईस आम्ल इलेक्ट्रॉनची जोडी स्वीकारते. BCl₃ आणि BF₃ मध्ये बोरॉनच्या बाह्य कवचात फक्त 6, तर BeCl₂ मध्ये बेरिलियमच्या 4 इलेक्ट्रॉन असतात, म्हणून ते जोडी स्वीकारतात. BaCl₂ आयनिक क्षार आहे; Ba²⁺ चे बाह्य कवच पूर्ण असल्याने तो लुईस आम्ल नाही.
+BF₃, BCl₃ (बोरॉनचे हॅलाइड): 6 electrons round B | Lewis acids || BeCl₂ (बेरिलियम क्लोराइड): 4 electrons round Be | Lewis acid || BaCl₂ (बेरियम क्लोराइड): Ionic salt | not a Lewis acid || NH₃, H₂O (अमोनिया, पाणी): Have a lone pair | Lewis bases
+Beryllium and barium are both in group 2, so they seem alike. Beryllium is tiny and forms covalent bonds; barium is large and ionic.
+बेरिलियम आणि बेरियम दोन्ही गण 2 मध्ये असल्याने सारखे वाटतात. बेरिलियम फार लहान आणि सहसंयुज बंध करतो; बेरियम मोठा आणि आयनिक.
+AlCl₃ is also a Lewis acid, used as a catalyst. | AlCl₃ हेही लुईस आम्ल; उत्प्रेरक म्हणून वापरतात. || BF₃ + NH₃ form a coordinate bond. | BF₃ + NH₃ मध्ये समन्वय बंध तयार होतो. || Barium sulphate is given as a "barium meal" before a stomach X-ray. | पोटाच्या क्ष-किरण तपासणीपूर्वी बेरियम सल्फेट ("barium meal") देतात.
+#R18-52
+Chlorine reacts with water to form hypochlorous acid (HOCl), which gives nascent oxygen. This kills germs such as those of cholera and typhoid. So water is chlorinated to make it safe to drink.
+क्लोरीनची पाण्याशी अभिक्रिया होऊन हायपोक्लोरस आम्ल (HOCl) तयार होते आणि त्यातून नवजात ऑक्सिजन मिळतो. त्यामुळे कॉलरा, विषमज्वर इत्यादींचे जंतू मरतात. म्हणून पिण्याच्या पाण्यात क्लोरीन मिसळतात.
+Chlorine (क्लोरीन): Kills germs || Alum (तुरटी): Settles fine mud || Sand filter (वाळूचा गाळणा): Removes insoluble particles || Aeration (वायुवीजन): Adds oxygen, removes bad smell
+Sedimentation, filtering and chlorination are all steps of water treatment. Give each step its own work.
+अवसादन, गाळणे आणि क्लोरीनीकरण हे सर्व पाणी शुद्धीकरणाचे टप्पे आहेत. प्रत्येक टप्प्याचे काम वेगळे लक्षात ठेवा.
+Residual chlorine in drinking water should be at least 0.2 mg per litre (BIS). | पिण्याच्या पाण्यात किमान 0.2 mg प्रति लिटर शेष क्लोरीन असावा (BIS). || Ozone and ultraviolet light also kill germs in water. | ओझोन आणि अतिनील प्रकाशही पाण्यातील जंतू मारतात. || More than 1.5 mg per litre of fluoride harms teeth and bones. | फ्लुओराइड 1.5 mg प्रति लिटरपेक्षा जास्त असल्यास दात आणि हाडांना हानी.
+#R17-69
+A protein has both acidic (−COOH) and basic (−NH₂) groups. In acid it is positive, in alkali negative. At one particular pH the two charges are equal and the net charge is zero. This is the isoelectric point, where the charge turns over.
+प्रथिनात आम्लधर्मी (−COOH) आणि आम्लारिधर्मी (−NH₂) गट असतात. आम्लात ते धनप्रभारित, अल्कात ऋणप्रभारित. एका विशिष्ट pH ला दोन्ही प्रभार समान होऊन निव्वळ प्रभार शून्य होतो. हाच समविद्युत बिंदू (isoelectric point); येथे प्रभार बदलतो.
+Below the isoelectric point (समविद्युत बिंदूच्या खाली): Protein positive || At the point (त्या बिंदूला): Net charge zero | least soluble || Above it (त्याच्या वर): Protein negative || Casein of milk (दुधातील केसीन): Isoelectric at pH 4.6
+At this point proteins also settle easily, so "coagulation point" seems right. The question is about the change of charge, not about settling.
+या बिंदूला प्रथिने सहज साकळतात, म्हणून "coagulation point" बरोबर वाटते. प्रश्न प्रभार बदलण्याचा आहे, साकळण्याचा नाही.
+Milk curdles because lactic acid brings it to pH 4.6. | लॅक्टिक आम्लामुळे pH 4.6 झाल्याने दूध फाटते. || Electrophoresis separates proteins by their charge. | विद्युतकण-संचलन (electrophoresis) प्रभारानुसार प्रथिने वेगळी करते. || Lyophilic colloids are more stable than lyophobic ones. | द्रवस्नेही कलिले द्रवद्वेषी कलिलांपेक्षा जास्त स्थिर.
+#R16-32
+Human blood has a pH of 7.35 to 7.45, so it is slightly alkaline. Milk is about 6.6, bananas about 5 and tomatoes about 4.5; all these are acidic.
+मानवी रक्ताचा pH 7.35 ते 7.45, म्हणजे ते किंचित अल्कधर्मी. दूध सुमारे 6.6, केळे सुमारे 5, टोमॅटो सुमारे 4.5; हे सर्व आम्लधर्मी.
+Blood (रक्त): 7.35 to 7.45 | slightly alkaline || Milk (दूध): About 6.6 | slightly acidic || Tomato (टोमॅटो): About 4.5 || Gastric juice (जठररस): 1.5 to 3 || Sea water (समुद्राचे पाणी): About 8.1
+Milk is taken to reduce acidity, so people think it is alkaline. Its pH is a little below 7.
+आम्लपित्तावर दूध घेतात, म्हणून ते अल्कधर्मी वाटते. त्याचा pH 7 पेक्षा थोडा कमी असतो.
+Bicarbonate is the main buffer of blood. | रक्तातील मुख्य बफर बायकार्बोनेट. || Rain with pH below 5.6 is acid rain. | pH 5.6 पेक्षा कमी असलेला पाऊस म्हणजे आम्लवर्षा. || Tooth decay starts when the mouth's pH falls below 5.5. | तोंडातील pH 5.5 पेक्षा कमी झाल्यास दात किडू लागतात.
+#R15-66
+A hygroscopic substance takes in water vapour from the air. So it can dry gases and other substances; it is a good drying agent. Examples are concentrated sulphuric acid, quicklime, silica gel and anhydrous calcium chloride.
+आर्द्रताशोषक (hygroscopic) पदार्थ हवेतील पाण्याची वाफ शोषतो. म्हणून तो वायू आणि इतर पदार्थ कोरडे करू शकतो; तो चांगला शुष्कक. उदाहरणे: संहत सल्फ्युरिक आम्ल, कळीचा चुना, सिलिका जेल, निर्जल कॅल्शियम क्लोराइड.
+Hygroscopic (आर्द्रताशोषक): Takes moisture | silica gel || Deliquescent (प्रस्वेद्य): Takes moisture and dissolves in it | NaOH, CaCl₂ || Efflorescent (उत्फुल्ल): Gives out its water | washing soda || Oxidising agent (ऑक्सिडीकारक): Gives oxygen or takes electrons
+Concentrated sulphuric acid is both a drying and an oxidising agent, so option 1 may tempt. The word hygroscopic is only about moisture.
+संहत सल्फ्युरिक आम्ल शुष्कक आणि ऑक्सिडीकारक दोन्ही आहे, म्हणून पर्याय 1 फसवतो. Hygroscopic हा शब्द फक्त ओलाव्याबद्दल आहे.
+Small silica gel packets are kept with shoes, bags and medicines. | बूट, पिशव्या आणि औषधांबरोबर सिलिका जेलच्या पुड्या ठेवतात. || Ammonia is dried with quicklime, not with sulphuric acid. | अमोनिया कळीच्या चुन्याने कोरडा करतात, सल्फ्युरिक आम्लाने नाही. || Salt becomes wet in the rains because of magnesium chloride in it. | पावसाळ्यात मिठातील मॅग्नेशियम क्लोराइडमुळे मीठ ओलसर होते.
+#A15-74
+pH = −log[H⁺], so when pH rises, [H⁺] falls. At pH 1 it is 10⁻¹ M; at pH 4 it is 10⁻⁴ M. The concentration becomes 1000 times less.
+pH = −log[H⁺], म्हणून pH वाढला की [H⁺] कमी होते. pH 1 ला 10⁻¹ M; pH 4 ला 10⁻⁴ M. संहती 1000 पट कमी होते.
+pH 1 (pH 1 ला): 0.1 M H⁺ | strongly acidic || pH 4 (pH 4 ला): 0.0001 M H⁺ | weakly acidic || Change (बदल): 3 units | 10³ = 1000 times less
+The number goes up from 1 to 4, so "increases" comes to mind. The minus sign in the formula makes the two go opposite ways.
+संख्या 1 वरून 4 होते, म्हणून "वाढते" असे वाटते. सूत्रातील ऋण चिन्हामुळे दोन्ही उलट दिशेने बदलतात.
+Lower pH means a stronger acid nature. | pH कमी म्हणजे आम्लता जास्त. || Even at pH 4 the solution is still acidic. | pH 4 ला सुद्धा द्रावण आम्लधर्मीच असते. || On dilution the pH of an acid rises towards 7. | पाणी मिसळल्यास आम्लाचा pH 7 कडे वाढतो.
+#R14-67
+Water, H₂O, is a compound: hydrogen and oxygen are joined chemically in a fixed ratio (1 : 8 by mass). Air is a mixture of gases, and soil a mixture of minerals, humus, water and air. MPSC's key gives water.
+पाणी, H₂O, हे संयुग आहे: हायड्रोजन आणि ऑक्सिजन ठरावीक प्रमाणात (वस्तुमानाने 1 : 8) रासायनिकरीत्या जोडलेले असतात. हवा हे वायूंचे, तर माती हे खनिजे, ह्युमस, पाणी आणि हवेचे मिश्रण. MPSC च्या उत्तरतालिकेत पाणी.
+Element (मूलद्रव्य): One kind of atom | gold, oxygen || Compound (संयुग): Fixed ratio | water, salt, sugar || Mixture (मिश्रण): Any ratio | air, soil, milk, brass
+Pure chalk is calcium carbonate, also a compound. But natural or classroom chalk has other substances mixed in it, so water is the better answer.
+शुद्ध खडू म्हणजे कॅल्शियम कार्बोनेट, तेही संयुग. पण नैसर्गिक किंवा फळ्यावरील खडूत इतर पदार्थ मिसळलेले असतात, म्हणून पाणी हे जास्त योग्य उत्तर.
+Air: nitrogen 78%, oxygen 21%, argon 0.93%. | हवा: नायट्रोजन 78%, ऑक्सिजन 21%, आर्गॉन 0.93%. || Parts of a mixture are separated by physical methods. | मिश्रणाचे घटक भौतिक पद्धतींनी वेगळे करतात. || Water is densest at 4 °C. | पाण्याची घनता 4 °C ला सर्वाधिक.
+#I14-76
+Bleaching powder with water gives chlorine (Cl₂). Chlorine and water form hypochlorous acid (HOCl), which breaks up to give nascent oxygen [O]. All three kill germs. Carbon dioxide does not.
+ब्लीचिंग पावडरपासून पाण्यात क्लोरीन (Cl₂) मिळतो. क्लोरीन आणि पाण्यापासून हायपोक्लोरस आम्ल (HOCl) तयार होते आणि त्यातून नवजात ऑक्सिजन [O] मिळतो. तिन्ही जंतू मारतात. कार्बन डायऑक्साइड मारत नाही.
+Cl₂ (क्लोरीन): From CaOCl₂ + water || HOCl (हायपोक्लोरस आम्ल): Main germ killer || [O] (नवजात ऑक्सिजन): Strong oxidiser || CO₂ (कार्बन डायऑक्साइड): Helps set chlorine free | does not kill germs
+CO₂ of the air does react with bleaching powder and sets chlorine free. It helps, but the killing itself is not by CO₂.
+हवेतील CO₂ ब्लीचिंग पावडरशी अभिक्रिया करून क्लोरीन मुक्त करतो. तो मदत करतो, पण जंतू CO₂ मुळे मरत नाहीत.
+Cl₂ + H₂O → HOCl + HCl; HOCl → HCl + [O]. | Cl₂ + H₂O → HOCl + HCl; HOCl → HCl + [O]. || TCL powder is bleaching powder used in village wells. | गावातील विहिरीत वापरली जाणारी TCL पावडर म्हणजे ब्लीचिंग पावडर. || Good bleaching powder has about 33% available chlorine. | चांगल्या ब्लीचिंग पावडरमध्ये सुमारे 33% उपलब्ध क्लोरीन असतो.
+#R13-67
+Curry has turmeric, which is a natural indicator. It is yellow in acid and neutral solutions and reddish brown in basic ones. Soap is basic, so the stain turns reddish brown. Water washes the soap away, and the stain becomes yellow again.
+रश्श्यात हळद असते, आणि हळद हा नैसर्गिक दर्शक आहे. आम्ल आणि उदासीन द्रावणात ती पिवळी, आम्लारीत तांबूस तपकिरी. साबण आम्लारिधर्मी असल्याने डाग तांबूस होतो. पाण्याने साबण निघून गेल्यावर तो पुन्हा पिवळा.
+Turmeric (हळद): Acid yellow | base reddish brown || Litmus (लिटमस): Acid red | base blue || Phenolphthalein (फेनॉल्फ्थॅलिन): Acid colourless | base pink || Methyl orange (मिथिल ऑरेंज): Acid red | base yellow
+Red reminds students of the red colour of litmus in acid. Turmeric behaves differently: its red shows a base.
+लाल रंग पाहून आम्लातील लिटमस आठवतो. हळदीचे वेगळे आहे: तिचा लाल रंग आम्लारी दाखवतो.
+The yellow substance of turmeric is curcumin. | हळदीतील पिवळा पदार्थ म्हणजे कर्क्युमिन. || Onion and vanilla are smell-based (olfactory) indicators. | कांदा आणि व्हॅनिला हे वासावर आधारित दर्शक. || Litmus is obtained from lichens. | लिटमस दगडफुलापासून (lichen) मिळतो.
+#R13-84
+Phenolphthalein is colourless in acid and pink to purple in a base. Sodium carbonate solution is basic. When the hands or notes with the powder are dipped in it, the solution becomes pink-purple. This is the proof used in trap cases.
+फेनॉल्फ्थॅलिन आम्लात रंगहीन, आम्लारीत गुलाबी ते जांभळे. सोडियम कार्बोनेटचे द्रावण आम्लारिधर्मी असते. पावडर लागलेले हात किंवा नोटा त्यात बुडवल्यास द्रावण गुलाबी-जांभळे होते. सापळा प्रकरणात हाच पुरावा.
+Phenolphthalein (फेनॉल्फ्थॅलिन): Colourless below pH 8.2 | pink above || Sodium carbonate (सोडियम कार्बोनेट): Basic salt | pH about 11 || Blue in base (आम्लारीत निळा): Litmus || Red in acid (आम्लात लाल): Litmus, methyl orange
+Most of us learn "pink", but pink is not in the options. Purple is the nearest; blue belongs to litmus.
+आपण "गुलाबी" शिकतो, पण तो पर्यायात नाही. जांभळा सर्वात जवळचा; निळा रंग लिटमसचा.
+The Anti-Corruption Bureau uses this test. | लाचलुचपत प्रतिबंधक विभाग ही चाचणी वापरतो. || Phenolphthalein is used in titration of a strong base. | तीव्र आम्लारीच्या अनुमापनात (titration) फेनॉल्फ्थॅलिन वापरतात. || The Prevention of Corruption Act is of 1988. | भ्रष्टाचार प्रतिबंधक कायदा 1988 चा.
+#A12-27
+Air gaps in laboratory apparatus are sealed with plaster of Paris, CaSO₄·½H₂O, which sets hard with water. Calcium carbonate does not set. So statement 3 is the wrong statement.
+प्रयोगशाळेतील उपकरणांतील हवेच्या फटी प्लास्टर ऑफ पॅरिसने, CaSO₄·½H₂O, बंद करतात; ते पाण्याने घट्ट होते. कॅल्शियम कार्बोनेट घट्ट होत नाही. म्हणून विधान 3 चूक.
+Plaster of Paris (प्लास्टर ऑफ पॅरिस): CaSO₄·½H₂O | sealing, broken bones || Gypsum (जिप्सम): CaSO₄·2H₂O || Copper sulphate (मोरचूद): In Benedict's and Fehling's solution | sugar test || Ferrous sulphate (फेरस सल्फेट): Blue-black ink
+Copper sulphate is linked with fungus on crops, so its use in the urine test looks false. It is part of Benedict's solution.
+मोरचूद पिकांवरील बुरशीसाठी प्रसिद्ध असल्याने मूत्र तपासणीतील वापर चूक वाटतो. तो बेनेडिक्ट द्रावणाचा घटक आहे.
+Benedict's solution: blue turns green, yellow or brick red with sugar. | साखर असल्यास बेनेडिक्ट द्रावण निळ्याचे हिरवे, पिवळे किंवा विटकरी होते. || Plaster of Paris is made by heating gypsum at 120 to 130 °C. | जिप्सम 120 ते 130 °C ला तापवून प्लास्टर ऑफ पॅरिस बनवतात. || Marble, limestone and chalk are calcium carbonate. | संगमरवर, चुनखडी आणि खडू म्हणजे कॅल्शियम कार्बोनेट.
+#A12-39
+At pH 7 (25 °C) H⁺ and OH⁻ are equal, each 10⁻⁷ M. Such a solution is neutral. Pure water is an example.
+pH 7 ला (25 °C) H⁺ आणि OH⁻ समान, प्रत्येकी 10⁻⁷ M. असे द्रावण उदासीन. शुद्ध पाणी हे उदाहरण.
+pH below 7 (7 पेक्षा कमी): Acidic | lemon juice about 2 || pH 7 (7): Neutral | pure water, salt solution || pH above 7 (7 पेक्षा जास्त): Alkaline | soap about 9 to 10
+"Mixture" is an odd option; a solution is always a mixture, but pH does not tell that. The question asks the nature of the solution.
+"मिश्रण" हा वेगळाच पर्याय आहे; द्रावण नेहमी मिश्रणच असते, पण pH ते सांगत नाही. प्रश्न द्रावणाच्या स्वरूपाचा आहे.
+Universal indicator is green at pH 7. | वैश्विक दर्शक pH 7 ला हिरवा असतो. || Most crops grow best at soil pH 6 to 7.5. | बहुतेक पिकांसाठी मातीचा pH 6 ते 7.5 उत्तम. || Our body works at about pH 7.4. | आपले शरीर सुमारे pH 7.4 ला काम करते.
+#I12-36
+Sodium bicarbonate, NaHCO₃, is baking soda. On heating, or with an acid, it gives carbon dioxide. The gas makes small holes in the dough, and the cake becomes light and spongy.
+सोडियम बायकार्बोनेट, NaHCO₃, म्हणजे खाण्याचा सोडा. तापवल्यावर किंवा आम्लाबरोबर त्यातून कार्बन डायऑक्साइड निघतो. या वायूने पिठात छिद्रे पडून केक हलका आणि जाळीदार होतो.
+Baking soda (खाण्याचा सोडा): NaHCO₃ | cakes, antacid || Baking powder (बेकिंग पावडर): NaHCO₃ + tartaric acid || Washing soda (धुण्याचा सोडा): Na₂CO₃ | laundry, glass || Yeast (यीस्ट): Makes CO₂ in bread by fermentation
+Sodium carbonate also has "sodium" and "carbonate" and tastes bitter; it is not used in food in this way. Look for "bi".
+सोडियम कार्बोनेटचे नाव जवळचे आहे, पण तो कडू असून असा खाद्यपदार्थांत वापरत नाहीत. "Bi" हा शब्द पाहा.
+2NaHCO₃ → Na₂CO₃ + H₂O + CO₂ on heating. | तापवल्यावर 2NaHCO₃ → Na₂CO₃ + H₂O + CO₂. || Tartaric acid removes the bitter taste of the carbonate. | टार्टरिक आम्लामुळे कार्बोनेटची कडवट चव जाते. || Baking soda is used in soda-acid fire extinguishers. | सोडा-आम्ल अग्निशामकात खाण्याचा सोडा वापरतात.
+#A11-28
+A solution with pH 7 is neutral: it has as many H⁺ ions as OH⁻ ions. Basic and alkaline solutions have pH above 7, and acidic ones below 7.
+pH 7 असलेले द्रावण उदासीन: त्यात जितके H⁺ तितकेच OH⁻ आयन. आम्लारिधर्मी आणि अल्कधर्मी द्रावणांचा pH 7 पेक्षा जास्त, आम्लधर्मींचा कमी.
+Acidic (आम्लधर्मी): H⁺ more than OH⁻ || Neutral (उदासीन): H⁺ = OH⁻ || Alkaline (अल्कधर्मी): OH⁻ more than H⁺ | a base that dissolves in water
+Basic and alkaline mean nearly the same. As only one option can be right, both of them can be dropped at once.
+Basic आणि alkaline यांचा अर्थ जवळजवळ एकच. एकच पर्याय बरोबर असू शकतो, म्हणून दोन्ही लगेच बाद करता येतात.
+A strong acid and a strong base give a neutral salt such as NaCl. | तीव्र आम्ल आणि तीव्र आम्लारीपासून NaCl सारखा उदासीन क्षार मिळतो. || Neutralisation gives salt + water + heat. | उदासिनीकरणातून क्षार + पाणी + उष्णता मिळते. || All alkalis are bases, but not all bases are alkalis. | सर्व अल्के आम्लारी असतात, पण सर्व आम्लारी अल्के नसतात.
+#I11-36
+Calcium has valency 2, so its chloride is CaCl₂. CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂. Each side has 1 Ca, 1 C, 3 O, 2 H and 2 Cl, so it is balanced.
+कॅल्शियमची संयुजा 2, म्हणून त्याचा क्लोराइड CaCl₂. CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂. दोन्ही बाजूंना 1 Ca, 1 C, 3 O, 2 H आणि 2 Cl, म्हणून समीकरण संतुलित.
+Option 1 (पर्याय 1): CaCl₃ | wrong formula || Option 2 (पर्याय 2): Right formulae, HCl not balanced || Option 3 (पर्याय 3): Correct and balanced || Option 4 (पर्याय 4): CaCl | wrong formula
+Option 2 has every formula right, but only one HCl. It is correct in substances but not balanced; the question asks for both.
+पर्याय 2 मध्ये सर्व सूत्रे बरोबर, पण HCl एकच. पदार्थ बरोबर असले तरी समीकरण संतुलित नाही; प्रश्नात दोन्ही विचारले आहे.
+Carbon dioxide turns lime water milky. | कार्बन डायऑक्साइडमुळे चुन्याची निवळी दुधाळ होते. || Acid rain spoils marble in this way, as at the Taj Mahal. | आम्लवर्षेमुळे संगमरवराची अशीच झीज होते, जसे ताजमहाल. || The equation follows the law of conservation of mass. | समीकरण वस्तुमान अक्षय्यतेचा नियम पाळते.
+#S11-32
+Alum shrinks the small blood vessels and makes the proteins of blood clot, so bleeding from a small cut stops. That is why it is rubbed on the face after shaving.
+तुरटीमुळे लहान रक्तवाहिन्या आकुंचन पावतात आणि रक्तातील प्रथिने साकळतात, म्हणून लहान जखमेतील रक्तस्राव थांबतो. म्हणूनच दाढीनंतर ती चेहऱ्यावर फिरवतात.
+Alum (तुरटी): Stops bleeding, clears water, fixes dyes || Plaster of Paris (प्लास्टर ऑफ पॅरिस): Statues || Silica, soda, lime (सिलिका, सोडा, चुना): Glass || Copper sulphate, gold or silver salts (कॉपर सल्फेट, सोने-चांदीचे क्षार): Electroplating
+Statues look possible because alum also comes as white lumps. Statues are made with plaster of Paris.
+तुरटीचेही पांढरे खडे असतात, म्हणून पुतळे हा पर्याय शक्य वाटतो. पुतळे प्लास्टर ऑफ पॅरिसचे बनवतात.
+Alum is used as a mordant to fix colour on cloth. | कापडावर रंग पक्का करण्यासाठी तुरटी (mordant) वापरतात. || Potash alum contains potassium and aluminium sulphates. | पोटॅश तुरटीत पोटॅशियम आणि ॲल्युमिनियमची सल्फेट असतात. || Vitamin K is needed for the normal clotting of blood. | रक्त गोठण्यासाठी जीवनसत्त्व K लागते.

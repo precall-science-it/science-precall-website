@@ -104,7 +104,7 @@ def explain(q):
     li = lambda xs: '<ul>' + ''.join(f'<li>{x}</li>' for x in xs) + '</ul>'
     def term(x):
         t, sep, rest = x.partition(':')
-        assert sep and re.search('[\u0900-\u097f]', t), f'{q["id"]}: {x}'
+        assert sep and '(' in t, f'{q["id"]}: {x}'
         return f'<b>{t}:</b>{rest}'
     def pair(x):
         en, sep, mr = x.partition(' | ')
