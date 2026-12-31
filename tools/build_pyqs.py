@@ -8,7 +8,12 @@ Input:  tools/pyq-source/*.txt, five lines per question:
           English options, separated by |
           Marathi options, separated by |   (or a single = when same as English)
         <br> <b> <i> <sup> <sub> are allowed in the text. [fig:name] shows pyq/img/name.svg.
-Output: pyq.html, pyq/NN-*.html, data/pyqs.json (used by the search box). Do not edit these by hand.
+        tools/explanations/NN.txt (NN = topic), seven lines per PYQ: #CODE-number, then
+          concept English, concept Marathi, comparison (Term (मराठी): fact | fact || next term ...),
+          exam trap English, exam trap Marathi, three FYQ points (English | Marathi || ...)
+        tools/practice-source/NN.txt, our own practice questions: the five question lines (ids PNN-1...)
+          followed by the same six explanation lines
+Output: practice/NN-*.html and pyq/NN-*.html, data/pyqs.json (used by the search box). Do not edit these by hand.
 """
 import glob, html, json, os, re, sys
 
@@ -64,8 +69,58 @@ def safe(s):
     s = re.sub(r'\[fig:([\w-]+)\]', r'<img class="fig" src="pyq/img/\1.svg" alt="Figure for this question" width="420" height="300" loading="lazy" />', s)
     return re.sub(r'&lt;(/?(?:br|b|i|sup|sub))&gt;', r'<\1>', s)
 
+def points(l): return [safe(x) for x in l.split('||')]
+
+def load_explanations():
+    ex = {}
+    for f in sorted(glob.glob('tools/explanations/*.txt')):
+        L = [l for l in open(f, encoding='utf8').read().split('\n') if l.strip()]
+        if len(L) % 7: sys.exit(f'{f}: line count is not a multiple of 7')
+        for i in range(0, len(L), 7):
+            qid = L[i][1:].strip()
+            assert L[i][0] == '#' and qid not in ex, qid
+            ex[qid] = [points(l) for l in L[i+1:i+7]]
+    return ex
+
+def load_practice():
+    ps = []
+    for f in sorted(glob.glob('tools/practice-source/*.txt')):
+        L = [l for l in open(f, encoding='utf8').read().split('\n') if l.strip()]
+        if len(L) % 11: sys.exit(f'{f}: line count is not a multiple of 11')
+        for i in range(0, len(L), 11):
+            qid, t, a = L[i].lstrip('#').split('|')
+            oe = [safe(x) for x in L[i+3].split('|')]
+            om = oe if L[i+4].strip() == '=' else [safe(x) for x in L[i+4].split('|')]
+            assert L[i][0] == '#' and len(oe) == len(om) == 4 and 1 <= int(a) <= 4, qid
+            ps.append(dict(id=qid, c='P', n=int(qid.split('-')[1]), x='Practice', g='p', t=int(t), a=int(a),
+                           q=[safe(L[i+1]), safe(L[i+2])], o=[oe, om], e=[points(l) for l in L[i+5:i+11]]))
+    assert len({p['id'] for p in ps}) == len(ps), 'duplicate practice id'
+    return ps
+
+def explain(q):
+    e = q['e']
+    if not e: return ''
+    oe, om = q['o']; k = q['a'] - 1
+    li = lambda xs: '<ul>' + ''.join(f'<li>{x}</li>' for x in xs) + '</ul>'
+    def term(x):
+        t, sep, rest = x.partition(':')
+        assert sep and re.search('[\u0900-\u097f]', t), f'{q["id"]}: {x}'
+        return f'<b>{t}:</b>{rest}'
+    def pair(x):
+        en, sep, mr = x.partition(' | ')
+        assert sep and ' | ' not in mr, f'{q["id"]}: {x}'
+        if en == mr: return en
+        return f'<span class="en">{en}</span><span class="sep"> | </span><span class="mr" lang="mr">{mr}</span>'
+    sec = lambda c, h, body: f'<section class="ex-{c}"><h3>{h}</h3>{body}</section>'
+    two = lambda en, mr: f'<p class="en">{en[0]}</p><p class="mr" lang="mr">{mr[0]}</p>'
+    assert len(e[2]) >= 2 and len(e[5]) == 3 and all(len(e[i]) == 1 for i in (0, 1, 3, 4)), q['id']
+    return ('<div class="expl">' + sec('why', '💡 Concept | संकल्पना', two(e[0], e[1]))
+        + sec('cmp', '📊 Quick comparison | तुलना', li(term(x) for x in e[2]))
+        + sec('trap', '⚠️ Exam trap | सापळा', two(e[3], e[4]))
+        + sec('fyq', '🔮 FYQ | संभाव्य प्रश्न', li(pair(x) for x in e[5])) + '</div>')
+
 def load():
-    qs, seen = [], set()
+    qs, seen, EX = [], set(), load_explanations()
     for f in sorted(glob.glob('tools/pyq-source/*.txt')):
         L = [l for l in open(f, encoding='utf8').read().split('\n') if l.strip()]
         if len(L) % 5: sys.exit(f'{f}: line count is not a multiple of 5')
@@ -79,13 +134,14 @@ def load():
             seen.add(qid)
             code, n = qid.split('-')
             name, g, y = exam(code)
-            qs.append(dict(id=qid, c=code, n=int(n), x=name, g=g, y=y, t=int(t), a=int(a), q=[en, mr], o=[oe, om]))
+            qs.append(dict(e=EX.pop(qid, None), id=qid, c=code, n=int(n), x=name, g=g, y=y, t=int(t), a=int(a), q=[en, mr], o=[oe, om]))
+    assert not EX, f'explanations without a question: {list(EX)[:5]}'
     order = {'raj':0,'mains':1,'b':2,'c':3}
     qs.sort(key=lambda q: (-q['y'], order[q['g']], q['c'], q['n']))
     return qs
 
 def both(en, mr, tag='span'):
-    return en if en == mr else f'<{tag} class="mr" lang="mr">{mr}</{tag}><{tag} class="en">{en}</{tag}>'
+    return en if en == mr else f'<{tag} class="en">{en}</{tag}><{tag} class="mr" lang="mr">{mr}</{tag}>'
 
 def page(title, desc, body, up, active):
     nav = [('index.html','🏠','Home'),('topics.html','📚','Topics'),('pyq.html','🗂️','PYQs'),('pyq-bank.html','📝','Question Bank'),
@@ -106,7 +162,7 @@ def page(title, desc, body, up, active):
   <link rel="stylesheet" href="{up}css/style.css" />
   <link rel="stylesheet" href="{up}css/pyq.css" />
 </head>
-<body class="page-body lang-mr" data-up="{up}">
+<body class="page-body lang-both" data-up="{up}">
   <!-- Generated by tools/build_pyqs.py. Edit tools/pyq-source/*.txt and run the script instead of editing this file. -->
   <nav class="navbar">
     <div class="nav-inner">
@@ -195,10 +251,10 @@ def card(q, i):
     note = ' <em>(MPSC final key not available for this paper)</em>' if q['c'] == 'A15' else ''
     a = q['a'] - 1
     return f'''        <article class="q" id="{q['id']}" data-g="{q['g']}" data-a="{q['a']}">
-          <div class="q-meta"><span class="q-no">{i}</span><span class="badge badge-blue">{html.escape(q['x'])}</span><span class="q-src">Q. {q['n']}</span></div>
+          <div class="q-meta"><span class="q-no">{i}</span><span class="badge badge-blue">{html.escape(q['x'])}</span><span class="q-src">{'MCQ' if q['g'] == 'p' else 'Q.'} {q['n']}</span></div>
           <div class="q-text">{both(*q['q'], tag='div').replace('src="pyq/img/', 'src="img/')}</div>
           <div class="opts">{opts}</div>
-          <details><summary>उत्तर पहा / Show answer</summary><p class="ans"><strong>({q['a']})</strong> {both(q['o'][0][a], q['o'][1][a])}{note}</p></details>
+          <details><summary>{'उत्तर आणि स्पष्टीकरण / Answer and explanation' if q['e'] else 'उत्तर पहा / Show answer'}</summary><p class="ans"><strong>✅ Answer: ({q['a']})</strong> {both(q['o'][0][a], q['o'][1][a])}{note}</p>{explain(q)}</details>
         </article>
 '''
 
@@ -209,6 +265,13 @@ def main():
     T = {t[0]: t for t in TOPICS}; S = {s[0]: s for s in SUBJECTS}
     by = {t: [q for q in qs if q['t'] == t] for t in T}
     years = sorted({q['y'] for q in qs})
+    ps = load_practice(); pby = {t: [p for p in ps if p['t'] == t] for t in T}
+    os.makedirs('practice', exist_ok=True)
+    for f in glob.glob('practice/*.html'): os.remove(f)
+    def tabs(t, cur):
+        if not pby[t[0]]: return ''
+        a = lambda k, d, n: f'<a{" aria-current=page" if cur == k else ""} href="../{d}/{slug(t)}.html">{n}</a>'
+        return f'<div class="q-tabs">{a("pyq", "pyq", f"PYQs ({len(by[t[0]])})")}{a("prac", "practice", f"Practice MCQs ({len(pby[t[0]])})")}</div>'
     for t in TOPICS:
         Q = by[t[0]]; s = S[t[1]]
         flt = ''.join(f'<button type="button" class="filter-btn{" active" if g=="all" else ""}" data-g="{g}">{en} ({len(Q) if g=="all" else sum(q["g"]==g for q in Q)})</button>'
@@ -225,6 +288,7 @@ def main():
   </div>
   <section class="section pyq-page subj-{t[1]}">
     <div class="container pyq-narrow">
+      {tabs(t, 'pyq')}
       <div class="pyq-bar">
         {LANG}
         <div class="score" id="score" aria-live="polite">Tap an option to check your answer</div>
@@ -239,6 +303,38 @@ def main():
         open(f'pyq/{slug(t)}.html', 'w', encoding='utf8').write(page(
             f'{t[2]} PYQs: MPSC Science | Science PreCall',
             f'{len(Q)} MPSC previous year questions on {t[2]} ({t[3]}) with answers, in Marathi and English.', body, '../', True))
+
+    for t in TOPICS:
+        Q = pby[t[0]]
+        if not Q: continue
+        s = S[t[1]]
+        body = f'''  <div class="page-header">
+    <div class="container"><div class="page-header-content">
+      <div class="breadcrumb"><a href="../index.html">Home</a><span>›</span><a href="../practice-mcq.html">Practice MCQ</a><span>›</span><span>{s[1]}</span></div>
+      <h1>{t[2]}: practice MCQs</h1>
+      <p><span lang="mr">{t[3]}</span> · {len(Q)} new questions in the MPSC pattern, written by Science PreCall. These are not previous year questions.</p>
+    </div></div>
+  </div>
+  <section class="section pyq-page subj-{t[1]}">
+    <div class="container pyq-narrow">
+      {tabs(t, 'prac')}
+      <div class="pyq-bar">
+        {LANG}
+        <div class="score" id="score" aria-live="polite">Tap an option to check your answer</div>
+      </div>
+      <div id="list">
+{''.join(card(q, i) for i, q in enumerate(Q, 1))}      </div>
+{CTA}
+    </div>
+  </section>'''
+        open(f'practice/{slug(t)}.html', 'w', encoding='utf8').write(page(
+            f'{t[2]} practice MCQs: MPSC Science | Science PreCall',
+            f'{len(Q)} practice MCQs on {t[2]} ({t[3]}) with detailed explanations, in Marathi and English.', body, '../', False))
+    pl = ''.join(f'''          <a class="t-card" href="practice/{slug(t)}.html"><span class="t-no">{t[0]}</span><span class="t-name"><strong>{t[2]}</strong><span lang="mr">{t[3]}</span></span><span class="t-n">{len(pby[t[0]])}</span></a>
+''' for t in TOPICS if pby[t[0]])
+    h = open('practice-mcq.html', encoding='utf8').read()
+    h = re.sub(r'(<!--practice-->).*?(<!--/practice-->)', lambda m: f'{m[1]}\n{pl}        {m[2]}', h, flags=re.S)
+    open('practice-mcq.html', 'w', encoding='utf8').write(h)
 
     cards = ''
     for sid, en, mr, ic in SUBJECTS:

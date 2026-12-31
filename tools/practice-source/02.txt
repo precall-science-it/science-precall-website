@@ -1,0 +1,220 @@
+#P2-1|2|3
+Consider the following statements about waves:<br>(a) Sound waves in air are longitudinal.<br>(b) Sound waves are electromagnetic waves.<br>(c) A sound wave carries energy from one place to another.<br>Which of the above statements are correct?
+तरंगांविषयी पुढील विधानांचा विचार करा:<br>(a) हवेतील ध्वनी तरंग अनुतरंग असतात.<br>(b) ध्वनी तरंग विद्युतचुंबकीय तरंग आहेत.<br>(c) ध्वनी तरंग ऊर्जा एका ठिकाणाहून दुसऱ्या ठिकाणी नेतात.<br>वरीलपैकी कोणती विधाने बरोबर आहेत?
+Only (a)|(a) and (b)|(a) and (c)|(a), (b) and (c)
+फक्त (a)|(a) आणि (b)|(a) आणि (c)|(a), (b) आणि (c)
+(a) is true, because air particles vibrate in the direction of the wave. (c) is true, because every wave carries energy while the particles stay near their own places. (b) is false: sound is a mechanical wave.
+(a) बरोबर, कारण हवेचे कण तरंगाच्या दिशेतच कंप पावतात. (c) बरोबर, कारण प्रत्येक तरंग ऊर्जा नेतो आणि कण आपल्या जागेजवळच राहतात. (b) चूक: ध्वनी यांत्रिक तरंग आहे.
+Sound in air (हवेतील ध्वनी): Mechanical | longitudinal | needs a medium || Light (प्रकाश): Electromagnetic | transverse | no medium needed || Wave on a string (दोरीवरील तरंग): Mechanical | transverse
+"Carries energy" makes some students think the air also moves from the source to the ear. Energy travels; the particles only vibrate.
+"ऊर्जा नेतो" म्हणजे हवाही स्रोतापासून कानापर्यंत जाते असे काहींना वाटते. प्रवास ऊर्जेचा होतो; कण फक्त कंप पावतात.
+Light is electromagnetic and transverse; sound in air is mechanical and longitudinal. | प्रकाश विद्युतचुंबकीय आणि अवतरंग; हवेतील ध्वनी यांत्रिक आणि अनुतरंग. || Longitudinal waves cannot be polarised; transverse waves can. | अनुतरंगाचे ध्रुवीकरण होत नाही; अवतरंगाचे होते. || In a longitudinal wave, compression means high pressure and density; rarefaction means low. | अनुतरंगात संपीडन म्हणजे दाब आणि घनता जास्त; विरलन म्हणजे कमी.
+#P2-2|2|2
+The speed of sound in air is 340 m/s. A person claps in front of a cliff and hears the echo after 3 seconds. How far is the cliff?
+हवेतील ध्वनीचा वेग 340 m/s आहे. एक व्यक्ती कड्यासमोर टाळी वाजवते आणि 3 सेकंदांनंतर प्रतिध्वनी ऐकते. कडा किती दूर आहे?
+1020 m|510 m|113 m|340 m
+=
+In 3 seconds sound covers 340 × 3 = 1020 m. This is the way to the cliff and back. So the cliff is 1020 ÷ 2 = 510 m away.
+3 सेकंदांत ध्वनी 340 × 3 = 1020 m जातो. हे कड्यापर्यंत जाऊन परत येण्याचे अंतर आहे. म्हणून कडा 1020 ÷ 2 = 510 m दूर आहे.
+Total path (एकूण मार्ग): v × t | 340 × 3 = 1020 m || Distance of cliff (कड्याचे अंतर): (v × t) ÷ 2 | 510 m || Lightning sum (विजेचे गणित): v × t | sound comes one way, no division by 2
+1020 m is given as option 1 for those who forget that the sound goes to the cliff and comes back.
+ध्वनी कड्यापर्यंत जाऊन परत येतो हे विसरणाऱ्यांसाठी 1020 m हा पर्याय 1 मध्ये दिला आहे.
+Echo formula: d = (v × t) ÷ 2. | प्रतिध्वनीचे सूत्र: d = (v × t) ÷ 2. || SONAR uses the same formula with the speed in water. | सोनारमध्ये हेच सूत्र, फक्त पाण्यातील वेग घेतात. || The least distance for an echo is about 17 m. | प्रतिध्वनीसाठी किमान अंतर सुमारे 17 m.
+#P2-3|2|4
+Arrange the following in increasing order of the speed of sound in them: steel, air, water.
+ध्वनीच्या वेगाच्या चढत्या क्रमाने मांडणी करा: पोलाद, हवा, पाणी.
+Steel, water, air|Water, air, steel|Air, steel, water|Air, water, steel
+पोलाद, पाणी, हवा|पाणी, हवा, पोलाद|हवा, पोलाद, पाणी|हवा, पाणी, पोलाद
+Sound is slowest in gases, faster in liquids and fastest in solids: air about 343 m/s, water about 1,480 m/s, steel about 5,960 m/s. Increasing order means from the smallest to the largest.
+ध्वनीचा वेग वायूत सर्वात कमी, द्रवात त्याहून जास्त आणि स्थायूत सर्वाधिक: हवा सुमारे 343 m/s, पाणी सुमारे 1,480 m/s, पोलाद सुमारे 5,960 m/s. चढता क्रम म्हणजे लहानाकडून मोठ्याकडे.
+Air (हवा): Gas | about 343 m/s | slowest || Water (पाणी): Liquid | about 1,480 m/s || Steel (पोलाद): Solid | about 5,960 m/s | fastest
+Option 1 has the correct order in reverse. Read whether the question says increasing or decreasing.
+पर्याय 1 मध्ये बरोबर क्रम उलटा दिला आहे. प्रश्नात चढता की उतरता हे वाचा.
+A train is heard through the rail before it is heard through the air. | रेल्वेचा आवाज हवेपेक्षा रुळातून आधी ऐकू येतो. || The elasticity of the medium decides the speed more than its density. | वेग ठरवण्यात माध्यमाच्या घनतेपेक्षा स्थितिस्थापकतेचा वाटा मोठा असतो. || Speed of sound in sea water is about 1,500 m/s. | समुद्राच्या पाण्यात ध्वनीचा वेग सुमारे 1,500 m/s.
+#P2-4|2|1
+Assertion (A): Two astronauts standing on the Moon cannot hear each other directly.<br>Reason (R): Sound needs a material medium to travel.
+विधान (A): चंद्रावर उभे असलेले दोन अंतराळवीर एकमेकांचा आवाज थेट ऐकू शकत नाहीत.<br>कारण (R): ध्वनीच्या प्रसारणासाठी पदार्थाचे माध्यम आवश्यक असते.
+Both (A) and (R) are true and (R) explains (A)|Both (A) and (R) are true but (R) does not explain (A)|(A) is true but (R) is false|(A) is false but (R) is true
+(A) आणि (R) दोन्ही बरोबर आणि (R) हे (A) चे स्पष्टीकरण|(A) आणि (R) दोन्ही बरोबर पण (R) हे (A) चे स्पष्टीकरण नाही|(A) बरोबर पण (R) चूक|(A) चूक पण (R) बरोबर
+The Moon has almost no atmosphere. With no air between them, the vibrations of one astronaut's voice have nothing to move through. This is exactly what the reason says, so (R) explains (A).
+चंद्रावर जवळजवळ वातावरण नाही. दोघांमध्ये हवा नसल्याने एकाच्या आवाजाची कंपने पुढे जाऊ शकत नाहीत. कारणात नेमके हेच सांगितले आहे, म्हणून (R) हे (A) चे स्पष्टीकरण आहे.
+Sound (ध्वनी): Needs a medium | not heard on the Moon || Radio waves (रेडिओ तरंग): No medium needed | used by astronauts || Light (प्रकाश): No medium needed | astronauts can see each other
+In assertion and reason questions, first check that both are true. Then put "because" between them to see if the reason fits.
+विधान-कारण प्रश्नात आधी दोन्ही बरोबर आहेत का ते पाहा. मग मध्ये "कारण" शब्द ठेवून अर्थ जुळतो का ते तपासा.
+Astronauts talk by radio, because radio waves cross a vacuum. | अंतराळवीर रेडिओद्वारे बोलतात, कारण रेडिओ तरंग निर्वातातून जातात. || If their helmets touch, faint sound can pass through the solid. | हेल्मेट एकमेकांना टेकवल्यास स्थायूतून क्षीण आवाज जाऊ शकतो. || Robert Boyle showed with a bell in a jar that sound needs air. | हंडीतील घंटेच्या प्रयोगाने रॉबर्ट बॉईल यांनी ध्वनीला हवा लागते हे दाखवले.
+#P2-5|2|2
+A tuning fork makes 512 vibrations in 2 seconds. What is its frequency?
+एक नादकाटा 2 सेकंदांत 512 कंपने करतो. त्याची वारंवारता किती?
+512 Hz|256 Hz|1024 Hz|128 Hz
+=
+Frequency is the number of vibrations in one second: 512 ÷ 2 = 256 Hz.
+एका सेकंदातील कंपनांची संख्या म्हणजे वारंवारता: 512 ÷ 2 = 256 Hz.
+Frequency (वारंवारता): Vibrations ÷ time | 512 ÷ 2 = 256 Hz || Time period (आवर्तकाल): 1 ÷ f | about 0.0039 s || Amplitude (आयाम): Largest displacement | decides loudness
+Tuning forks of 512 Hz are common in laboratories, so 512 Hz looks right. Here 512 is the count for two seconds.
+प्रयोगशाळेत 512 Hz चे नादकाटे असतात, म्हणून 512 Hz बरोबर वाटते. येथे 512 ही दोन सेकंदांची संख्या आहे.
+Frequency = vibrations ÷ time. | वारंवारता = कंपने ÷ वेळ. || Time period = 1 ÷ 256 ≈ 0.0039 s. | आवर्तकाल = 1 ÷ 256 ≈ 0.0039 s. || 256 Hz is audible, as it lies between 20 and 20,000 Hz. | 256 Hz श्रवणीय आहे, कारण ती 20 ते 20,000 Hz मध्ये आहे.
+#P2-6|2|3
+Match the pairs:<br>(a) Pitch (b) Loudness (c) Quality (timbre)<br>(i) Shape of the wave (ii) Frequency (iii) Amplitude
+जोड्या लावा:<br>(a) स्वराची उंची (b) आवाजाची तीव्रता (c) गुणप्रत (timbre)<br>(i) तरंगाचा आकार (ii) वारंवारता (iii) आयाम
+a-iii, b-ii, c-i|a-i, b-iii, c-ii|a-ii, b-iii, c-i|a-ii, b-i, c-iii
+=
+Pitch, how high or low a note is, depends on frequency. Loudness depends on amplitude. Quality, by which we know a flute from a sitar playing the same note, depends on the shape of the wave.
+स्वर किती उंच किंवा खालचा हे वारंवारतेवर अवलंबून असते. आवाजाची तीव्रता आयामावर अवलंबून असते. एकच स्वर वाजवणारी बासरी आणि सतार ज्यामुळे वेगळी ओळखता येते ती गुणप्रत तरंगाच्या आकारावर अवलंबून असते.
+Pitch (स्वराची उंची): Frequency | mosquito high, lion low || Loudness (तीव्रता): Amplitude | whisper low, shout high || Quality (गुणप्रत): Shape of the wave | flute or sitar
+Pitch and loudness are exchanged in option 1. A mosquito's sound is high in pitch but not loud.
+पर्याय 1 मध्ये स्वराची उंची आणि तीव्रता बदलली आहे. डासाचा स्वर उंच असतो, पण आवाज मोठा नसतो.
+A mosquito's buzz has high pitch but low loudness. A lion's roar has low pitch but high loudness. | डासाची गुणगुण: स्वर उंच, तीव्रता कमी. सिंहाची गर्जना: स्वर खालचा, तीव्रता जास्त. || We know a friend's voice on the phone by its quality. | फोनवर मित्राचा आवाज आपण गुणप्रतीवरून ओळखतो. || Women and children have a higher pitch because their vocal cords are shorter. | स्त्रिया आणि मुलांच्या स्वरतंतू आखूड असल्याने त्यांचा स्वर उंच.
+#P2-7|2|4
+Which of the following does <b>not</b> change when a sound wave passes from air into water?
+ध्वनी तरंग हवेतून पाण्यात जाताना पुढीलपैकी काय बदलत <b>नाही</b>?
+Speed|Wavelength|Direction (if it enters at an angle)|Frequency
+वेग|तरंगलांबी|दिशा (तिरकस प्रवेश केल्यास)|वारंवारता
+Frequency is decided by the source. As many vibrations as reach the water surface each second must pass on into the water, so the frequency stays the same.
+वारंवारता स्रोत ठरवतो. पाण्याच्या पृष्ठभागावर दर सेकंदाला जितकी कंपने पोहोचतात, तितकीच पाण्यात पुढे जातात, म्हणून वारंवारता तीच राहते.
+Frequency (वारंवारता): Stays the same | fixed by the source || Speed (वेग): Changes | about 343 to 1,480 m/s || Wavelength (तरंगलांबी): Changes | λ = v ÷ f || Direction (दिशा): Changes if it enters at an angle | refraction
+The speed increases in water, and students think the frequency must also increase. It is the wavelength that increases.
+पाण्यात वेग वाढतो, म्हणून वारंवारताही वाढते असे वाटते. वाढते ती तरंगलांबी.
+The same rule holds for light: its frequency, and so its colour, stays the same in water. | प्रकाशालाही हाच नियम: पाण्यात वारंवारता, म्हणून रंगही तोच राहतो. || Sound becomes faster in water; light becomes slower. | पाण्यात ध्वनीचा वेग वाढतो; प्रकाशाचा कमी होतो. || v = f × λ holds for sound, light and every other wave. | v = f × λ हे सूत्र ध्वनी, प्रकाश आणि इतर सर्व तरंगांना लागू.
+#P2-8|2|1
+Bats fly safely in the dark because they:
+वटवाघळे अंधारात सुरक्षित उडतात, कारण ती:
+send out ultrasonic waves and hear their echoes|send out infrasonic waves|see infrared rays from objects|sense the magnetic field of the Earth
+श्राव्यातीत तरंग सोडतात आणि त्यांचे प्रतिध्वनी ऐकतात|अवश्राव्य तरंग सोडतात|वस्तूंपासून येणारे अवरक्त किरण पाहतात|पृथ्वीचे चुंबकीय क्षेत्र ओळखतात
+A bat sends out short ultrasonic pulses. They strike a wall or an insect and return. From the time and direction of the echo, the bat knows how far and where the object is. This is called echolocation.
+वटवाघूळ श्राव्यातीत ध्वनीचे छोटे स्पंद सोडते. ते भिंतीवर किंवा कीटकावर आदळून परत येतात. प्रतिध्वनीची वेळ आणि दिशा यावरून वस्तू किती दूर आणि कोठे आहे हे त्याला कळते. यालाच echolocation म्हणतात.
+Bat, dolphin (वटवाघूळ, डॉल्फिन): Ultrasonic | find way and food || Elephant, whale (हत्ती, देवमासा): Infrasonic | call over long distance || Pit viper (पिट व्हायपर): Senses infrared | finds warm prey || Migrating birds (स्थलांतरित पक्षी): Sense the Earth's magnetic field
+Bats are not blind; that is a popular belief. In the dark they depend on echoes of ultrasonic sound.
+वटवाघूळ आंधळे असते हा गैरसमज आहे. अंधारात ते श्राव्यातीत ध्वनीच्या प्रतिध्वनीवर अवलंबून असते.
+A bat is a mammal, the only one that truly flies. | वटवाघूळ सस्तन प्राणी आहे आणि खऱ्या अर्थाने उडणारा एकमेव सस्तन. || Dolphins and porpoises also use echolocation. | डॉल्फिन आणि पॉरपॉईजही हेच तंत्र वापरतात. || SONAR works on the same idea. | सोनार याच तत्त्वावर चालते.
+#P2-9|2|3
+The speed of sound in air depends on which of the following?<br>(a) Temperature (b) Humidity (c) Pressure alone, at constant temperature (d) Loudness of the sound
+हवेतील ध्वनीचा वेग पुढीलपैकी कशावर अवलंबून असतो?<br>(a) तापमान (b) आर्द्रता (c) तापमान स्थिर असताना केवळ दाब (d) आवाजाची तीव्रता
+Only (a)|(a), (b) and (c)|(a) and (b)|(a), (b) and (d)
+फक्त (a)|(a), (b) आणि (c)|(a) आणि (b)|(a), (b) आणि (d)
+Warm air particles move faster, so the speed rises by about 0.61 m/s for each 1 °C. Moist air is lighter than dry air, so the speed also rises a little with humidity.
+उष्ण हवेचे कण वेगाने हलतात, म्हणून दर 1 °C ला वेग सुमारे 0.61 m/s ने वाढतो. दमट हवा कोरड्या हवेपेक्षा हलकी असल्याने आर्द्रता वाढली की वेग थोडा वाढतो.
+Temperature (तापमान): Rises, speed rises | 0.61 m/s per 1 °C || Humidity (आर्द्रता): Rises, speed rises a little || Pressure alone (केवळ दाब): No effect || Loudness and frequency (तीव्रता आणि वारंवारता): No effect
+Pressure seems important for a sound wave, so (c) looks right. At constant temperature the density rises along with pressure, and the two cancel.
+ध्वनीसाठी दाब महत्त्वाचा वाटतो, म्हणून (c) बरोबर वाटते. पण तापमान स्थिर असताना दाबाबरोबर घनताही वाढते आणि परिणाम शून्य होतो.
+At a concert, notes of all pitches reach you together, which shows that speed does not depend on frequency. | संगीत कार्यक्रमात सर्व स्वर एकाच वेळी पोहोचतात; म्हणजे वेग वारंवारतेवर अवलंबून नाही. || Laplace corrected Newton's formula for the speed of sound. | ध्वनीच्या वेगाचे न्यूटनचे सूत्र लाप्लास यांनी दुरुस्त केले. || Speed of sound in air is about 331 m/s at 0 °C and 343 m/s at 20 °C. | हवेतील ध्वनीचा वेग 0 °C ला सुमारे 331 m/s आणि 20 °C ला 343 m/s.
+#P2-10|2|2
+We see lightning before we hear thunder because:
+वीज आधी दिसते आणि गडगडाट नंतर ऐकू येतो, कारण:
+thunder is produced later than lightning|light travels much faster than sound|sound is absorbed by clouds|light is a longitudinal wave
+गडगडाट विजेनंतर निर्माण होतो|प्रकाशाचा वेग ध्वनीपेक्षा खूप जास्त असतो|ढग ध्वनी शोषून घेतात|प्रकाश अनुतरंग आहे
+Both are produced at almost the same moment. Light travels at 3 × 10⁸ m/s and reaches us at once, while sound travels at only about 340 m/s. The flash therefore comes first.
+दोन्ही जवळजवळ एकाच क्षणी निर्माण होतात. प्रकाशाचा वेग 3 × 10⁸ m/s असल्याने तो लगेच पोहोचतो, तर ध्वनीचा वेग फक्त सुमारे 340 m/s. म्हणून चमक आधी दिसते.
+Light (प्रकाश): 3 × 10⁸ m/s | reaches at once || Sound (ध्वनी): About 340 m/s | reaches later || Distance rule (अंतराचा नियम): About 3 seconds of gap = 1 km
+Lightning and thunder are produced almost together. What differs is the time each takes to reach us.
+वीज आणि गडगडाट जवळजवळ एकाच वेळी निर्माण होतात. फरक असतो तो आपल्यापर्यंत पोहोचण्याच्या वेळेत.
+Count the seconds between flash and thunder: about 3 seconds means about 1 km. | चमक आणि गडगडाट यांतील सेकंद मोजा: सुमारे 3 सेकंद म्हणजे सुमारे 1 km. || Example: a gap of 5 s means 340 × 5 = 1,700 m. | उदाहरण: 5 सेकंदांचे अंतर म्हणजे 340 × 5 = 1,700 m. || Lightning heats the air suddenly; the air expands and makes thunder. | विजेमुळे हवा अचानक तापून प्रसरण पावते आणि गडगडाट होतो.
+#P2-11|2|4
+A sound has a time period of 0.1 second. This sound is:
+एका ध्वनीचा आवर्तकाल 0.1 सेकंद आहे. हा ध्वनी:
+audible, frequency 100 Hz|ultrasonic, frequency 25,000 Hz|audible, frequency 1000 Hz|infrasonic, frequency 10 Hz
+श्रवणीय, वारंवारता 100 Hz|श्राव्यातीत, वारंवारता 25,000 Hz|श्रवणीय, वारंवारता 1000 Hz|अवश्राव्य, वारंवारता 10 Hz
+Frequency = 1 ÷ time period = 1 ÷ 0.1 = 10 Hz. This is below 20 Hz, so it is infrasonic and we cannot hear it.
+वारंवारता = 1 ÷ आवर्तकाल = 1 ÷ 0.1 = 10 Hz. ही 20 Hz पेक्षा कमी आहे, म्हणून ध्वनी अवश्राव्य आणि आपल्याला ऐकू येत नाही.
+T = 0.1 s (आवर्तकाल 0.1 s): 10 Hz | infrasonic || T = 0.05 s (आवर्तकाल 0.05 s): 20 Hz | lower limit of hearing || T = 0.001 s (आवर्तकाल 0.001 s): 1000 Hz | audible || T = 0.00005 s (आवर्तकाल 0.00005 s): 20,000 Hz | upper limit of hearing
+1 ÷ 0.1 is 10, not 100. Many slip in the decimal and choose 100 Hz.
+1 ÷ 0.1 = 10, 100 नाही. दशांशाची चूक करून अनेक जण 100 Hz निवडतात.
+f = 1 ÷ T. | f = 1 ÷ T. || Limit of hearing: T = 0.05 s for 20 Hz. | श्रवणमर्यादा: 20 Hz साठी T = 0.05 s. || A larger time period means a smaller frequency. | आवर्तकाल जास्त म्हणजे वारंवारता कमी.
+#P2-12|2|1
+Which part of the human ear changes sound vibrations into electrical signals?
+मानवी कानाचा कोणता भाग ध्वनीच्या कंपनांचे विद्युत संकेतांत रूपांतर करतो?
+Cochlea|Eardrum|Stapes|Eustachian tube
+कॉक्लिया|कर्णपटल|स्टेप्स|युस्टेशियन नलिका
+The cochlea is a coiled, fluid-filled tube in the inner ear. Its tiny hair cells bend when the fluid vibrates and produce electrical signals. The auditory nerve carries these to the brain.
+कॉक्लिया ही आंतरकर्णातील द्रवाने भरलेली, शंखासारखी वळलेली नलिका आहे. द्रव कंप पावला की तिच्यातील सूक्ष्म केस असलेल्या पेशी वाकतात आणि विद्युत संकेत तयार होतात. श्रवणचेता ते मेंदूकडे नेते.
+Eardrum (कर्णपटल): Vibrates when sound strikes || Malleus, incus, stapes (हातोडी, ऐरण, रिकीब): Pass on and increase the vibration || Cochlea (कॉक्लिया): Vibration to electrical signals || Semicircular canals (अर्धवर्तुळाकार नलिका): Balance of the body
+The eardrum and the cochlea are mixed up. The eardrum only vibrates; the signals for the brain are made in the cochlea.
+कर्णपटल आणि कॉक्लिया यांत गोंधळ होतो. कर्णपटल फक्त कंप पावते; मेंदूसाठी संकेत कॉक्लियात तयार होतात.
+Path of sound: pinna, ear canal, eardrum, malleus, incus, stapes, cochlea, nerve, brain. | ध्वनीचा मार्ग: कर्णपाळी, कर्णनलिका, कर्णपटल, मॅलियस, इन्कस, स्टेप्स, कॉक्लिया, चेता, मेंदू. || Semicircular canals: balance of the body. | अर्धवर्तुळाकार नलिका: शरीराचा तोल. || Yawning in a plane or on a ghat road opens the Eustachian tube. | विमानात किंवा घाटात जांभई दिल्याने युस्टेशियन नलिका उघडते.
+#P2-13|2|3
+The amplitude of a sound wave is doubled while its frequency stays the same. Its intensity becomes:
+ध्वनी तरंगाची वारंवारता तीच ठेवून आयाम दुप्पट केला. त्याची तीव्रता किती होईल?
+Half|Double|Four times|The same
+निम्मी|दुप्पट|चौपट|तेवढीच
+Intensity is proportional to the square of the amplitude. When the amplitude becomes 2 times, the intensity becomes 2² = 4 times.
+तीव्रता आयामाच्या वर्गाच्या प्रमाणात असते. आयाम 2 पट झाला की तीव्रता 2² = 4 पट होते.
+Amplitude 2 times (आयाम 2 पट): Intensity 4 times || Amplitude 3 times (आयाम 3 पट): Intensity 9 times || Amplitude half (आयाम निम्मा): Intensity one fourth
+"Double" is the first thought. Intensity depends on the square of amplitude, so always square the number.
+पहिला विचार "दुप्पट" असाच येतो. तीव्रता आयामाच्या वर्गावर अवलंबून असते, म्हणून संख्येचा वर्ग करा.
+Amplitude 3 times: intensity 9 times. | आयाम 3 पट: तीव्रता 9 पट. || Four times the intensity is only about 6 dB more. | तीव्रता चौपट म्हणजे फक्त सुमारे 6 dB वाढ. || Energy of a wave also rises with the square of the frequency. | तरंगाची ऊर्जा वारंवारतेच्या वर्गाच्या प्रमाणातही वाढते.
+#P2-14|2|2
+Soldiers are told to break step while crossing a suspension bridge. This is to avoid:
+झुलता पूल ओलांडताना सैनिकांना एकसाथ पावले न टाकण्यास सांगतात. हे काय टाळण्यासाठी?
+reverberation|resonance|the Doppler effect|refraction of sound
+निनाद|अनुस्पंदन (resonance)|डॉप्लर परिणाम|ध्वनीचे अपवर्तन
+Every bridge has a natural frequency. If the regular beat of marching feet matches it, the bridge takes in energy with each step and swings more and more. This large vibration is called resonance and can damage the bridge.
+प्रत्येक पुलाची एक नैसर्गिक वारंवारता असते. एकसाथ पडणाऱ्या पावलांची वारंवारता तिच्याशी जुळली तर प्रत्येक पावलाला पूल ऊर्जा घेतो आणि अधिकाधिक हलतो. या मोठ्या कंपनाला अनुस्पंदन म्हणतात आणि त्याने पूल तुटू शकतो.
+Resonance (अनुस्पंदन): Outside frequency = natural frequency | large vibration || Reverberation (निनाद): Sound lingers in a hall || Doppler effect (डॉप्लर परिणाम): Frequency changes with motion || Refraction (अपवर्तन): Sound bends when its speed changes
+It is not the weight of the soldiers that harms the bridge. It is the regular beat matching the natural frequency of the bridge.
+पुलाला धोका सैनिकांच्या वजनामुळे नसतो. एकसारख्या पावलांची वारंवारता पुलाच्या नैसर्गिक वारंवारतेशी जुळल्याने असतो.
+Resonance is useful too: tuning a radio, the hollow box of a sitar. | अनुस्पंदन उपयोगीही आहे: रेडिओवर स्टेशन लावणे, सतारीचा भोपळा. || Condition: frequency of the outside force = natural frequency of the body. | अट: बाह्य बलाची वारंवारता = वस्तूची नैसर्गिक वारंवारता. || The Tacoma Narrows Bridge in the USA fell in 1940 because of wind-driven oscillations. | अमेरिकेतील टॅकोमा नॅरोज पूल 1940 मध्ये वाऱ्यामुळे झालेल्या दोलनांनी कोसळला.
+#P2-15|2|4
+An aircraft flying faster than sound is called:
+ध्वनीपेक्षा जास्त वेगाने उडणाऱ्या विमानाला काय म्हणतात?
+Subsonic|Ultrasonic|Infrasonic|Supersonic
+सबसॉनिक|अल्ट्रासॉनिक|इन्फ्रासॉनिक|सुपरसॉनिक
+"Supersonic" is used for speed greater than the speed of sound, that is, a Mach number above 1.
+ध्वनीच्या वेगापेक्षा जास्त वेगासाठी "सुपरसॉनिक" हा शब्द वापरतात, म्हणजे मॅक अंक 1 पेक्षा जास्त.
+Subsonic (सबसॉनिक): Speed below sound | Mach below 1 || Supersonic (सुपरसॉनिक): Speed above sound | Mach above 1 || Hypersonic (हायपरसॉनिक): Mach above 5 || Ultrasonic (अल्ट्रासॉनिक): Frequency above 20,000 Hz | not a speed
+Ultrasonic and supersonic look alike. Ultrasonic is about frequency; supersonic is about speed.
+Ultrasonic आणि supersonic सारखे दिसतात. Ultrasonic वारंवारतेबद्दल; supersonic वेगाबद्दल.
+Mach number = speed of object ÷ speed of sound. | मॅक अंक = वस्तूचा वेग ÷ ध्वनीचा वेग. || Above Mach 5: hypersonic. | मॅक 5 च्या वर: हायपरसॉनिक. || A supersonic plane makes a shock wave heard as a sonic boom. | सुपरसॉनिक विमानामुळे आघात तरंग तयार होऊन मोठा धमाका (sonic boom) ऐकू येतो.
+#P2-16|2|1
+Match the pairs:<br>(a) SONAR (b) RADAR (c) LIDAR<br>(i) Laser light (ii) Sound waves (iii) Radio waves
+जोड्या लावा:<br>(a) सोनार (b) रडार (c) लिडार<br>(i) लेसर प्रकाश (ii) ध्वनी तरंग (iii) रेडिओ तरंग
+a-ii, b-iii, c-i|a-iii, b-ii, c-i|a-ii, b-i, c-iii|a-i, b-iii, c-ii
+=
+All three find distance by sending out a signal and timing its return, but the signal differs. SONAR: Sound Navigation and Ranging. RADAR: Radio Detection and Ranging. LIDAR: Light Detection and Ranging.
+तिन्ही तंत्रे संकेत पाठवून तो परत येण्याच्या वेळेवरून अंतर काढतात, पण संकेत वेगळा असतो. SONAR: Sound Navigation and Ranging. RADAR: Radio Detection and Ranging. LIDAR: Light Detection and Ranging.
+SONAR (सोनार): Sound | under water || RADAR (रडार): Radio waves | aircraft, weather, vehicle speed || LIDAR (लिडार): Laser light | land maps, atmosphere
+RADAR and SONAR end alike and both use echoes. Look at the first letter: S for sound, R for radio, L for light.
+रडार आणि सोनार दोन्ही परावर्तन वापरतात, म्हणून गोंधळ होतो. पहिले अक्षर पाहा: S म्हणजे sound, R म्हणजे radio, L म्हणजे light.
+Under water SONAR is used, because radio waves are quickly absorbed there. | पाण्याखाली सोनार वापरतात, कारण तेथे रेडिओ तरंग लवकर शोषले जातात. || RADAR: aircraft, weather, speed of vehicles. | रडार: विमाने, हवामान, वाहनांचा वेग. || LIDAR: mapping of land and study of the atmosphere. | लिडार: जमिनीचे नकाशे आणि वातावरणाचा अभ्यास.
+#P2-17|2|2
+In which of the following is the reflection of sound <b>not</b> used?
+पुढीलपैकी कशात ध्वनीच्या परावर्तनाचा वापर होत <b>नाही</b>?
+Stethoscope|Electric bell|Megaphone|Curved ceiling of a concert hall
+स्टेथोस्कोप|विद्युत घंटा|मेगाफोन|सभागृहाचे वक्र छत
+In an electric bell, an electromagnet pulls a hammer again and again, and the hammer strikes the gong. The sound comes from this vibration; reflection has no part in it.
+विद्युत घंटेत विद्युतचुंबक हातोडीला पुन्हा पुन्हा खेचतो आणि ती घंटेवर आदळते. ध्वनी या कंपनातून निर्माण होतो; त्यात परावर्तनाचा संबंध नाही.
+Stethoscope (स्टेथोस्कोप): Many reflections in the tube || Megaphone (मेगाफोन): Cone sends sound forward || Curved ceiling (वक्र छत): Spreads sound evenly || Electric bell (विद्युत घंटा): Electromagnet + vibration | no reflection needed
+The word "not" is easy to miss. Three options do use reflection, and any of them looks correct at first.
+"नाही" हा शब्द नजरेतून सुटतो. तीन पर्यायांत परावर्तन वापरतात, म्हणून ते पहिल्या नजरेत बरोबर वाटतात.
+Laennec invented the stethoscope in 1816. | स्टेथोस्कोपचा शोध लेनेक यांनी 1816 मध्ये लावला. || Sound follows the laws of reflection just as light does. | ध्वनी प्रकाशाप्रमाणेच परावर्तनाचे नियम पाळतो. || The electric bell uses the magnetic effect of current. | विद्युत घंटेत विद्युतधारेचा चुंबकीय परिणाम वापरतात.
+#P2-18|2|3
+Sound in air has a frequency of 170 Hz and a speed of 340 m/s. The distance between a compression and the <b>next rarefaction</b> is:
+हवेतील ध्वनीची वारंवारता 170 Hz आणि वेग 340 m/s आहे. संपीडन आणि त्याच्या <b>लगतचे विरलन</b> यांतील अंतर किती?
+2 m|4 m|1 m|0.5 m
+=
+Wavelength = 340 ÷ 170 = 2 m. One wavelength is the distance from one compression to the next compression. The rarefaction lies halfway between, so the distance is 2 ÷ 2 = 1 m.
+तरंगलांबी = 340 ÷ 170 = 2 m. एका संपीडनापासून पुढच्या संपीडनापर्यंतचे अंतर म्हणजे एक तरंगलांबी. विरलन बरोबर मध्ये असते, म्हणून अंतर 2 ÷ 2 = 1 m.
+Compression to next compression (संपीडन ते पुढचे संपीडन): λ | 2 m || Compression to next rarefaction (संपीडन ते लगतचे विरलन): λ/2 | 1 m || Crest to next trough (उंचवटा ते खळगा): λ/2 | along the wave
+The sum gives a wavelength of 2 m, and 2 m is waiting as option 1. Finish the last step: halve it.
+गणितातून तरंगलांबी 2 m येते, आणि 2 m हाच पर्याय 1 आहे. शेवटची पायरी विसरू नका: निम्मे करा.
+Compression to compression: λ. Compression to rarefaction: λ/2. | संपीडन ते संपीडन: λ. संपीडन ते विरलन: λ/2. || In a transverse wave, crest to trough (along the wave) is also λ/2. | अवतरंगात उंचवटा ते खळगा (तरंगाच्या दिशेने) हेही λ/2. || Compressions are regions of high pressure; rarefactions are regions of low pressure. | संपीडन म्हणजे जास्त दाबाचा भाग; विरलन म्हणजे कमी दाबाचा भाग.
+#P2-19|2|4
+Which statement about the Doppler effect is <b>incorrect</b>?
+डॉप्लर परिणामाविषयी कोणते विधान <b>चूक</b> आहे?
+The pitch seems higher when the source comes nearer|It is used to study the flow of blood|It is seen with light waves too|It occurs even when both source and listener are at rest
+स्रोत जवळ येत असताना स्वर उंच भासतो|रक्तप्रवाहाच्या अभ्यासासाठी त्याचा उपयोग होतो|तो प्रकाश तरंगांतही दिसतो|स्रोत आणि ऐकणारा दोन्ही स्थिर असतानाही तो घडतो
+The Doppler effect needs relative motion between source and listener. If both are at rest, the number of waves reaching the ear each second equals the number produced, so there is no change. Statement 4 is wrong and is the answer.
+डॉप्लर परिणामासाठी स्रोत आणि ऐकणारा यांच्यात सापेक्ष गती हवी. दोन्ही स्थिर असतील तर जितके तरंग निर्माण होतात तितकेच कानात पोहोचतात, म्हणून बदल होत नाही. विधान 4 चूक आणि तेच उत्तर.
+Coming nearer (जवळ येताना): Higher frequency | light shifts to blue || Going away (दूर जाताना): Lower frequency | light shifts to red || No relative motion (सापेक्ष गती नाही): No change || Uses (उपयोग): Speed gun, blood flow, galaxies
+Many believe the Doppler effect is only for sound. It occurs with light and radio waves too.
+डॉप्लर परिणाम फक्त ध्वनीसाठी आहे असे अनेकांना वाटते. तो प्रकाश आणि रेडिओ तरंगांतही होतो.
+Same speed in the same direction also gives no change. | दोघे एकाच दिशेने सारख्याच वेगाने जात असतील तरी बदल होत नाही. || Light from an object moving away shifts to red; coming nearer, it shifts to blue. | दूर जाणाऱ्या वस्तूचा प्रकाश लाल बाजूला, जवळ येणाऱ्याचा निळ्या बाजूला सरकतो. || Christian Doppler explained the effect in 1842. | ख्रिश्चन डॉप्लर यांनी 1842 मध्ये हा परिणाम स्पष्ट केला.
+#P2-20|2|2
+Consider the following uses:<br>(a) Breaking of kidney stones<br>(b) Finding cracks in metal blocks<br>(c) Communication with satellites<br>In which of these are ultrasonic waves used?
+पुढील उपयोगांचा विचार करा:<br>(a) मूतखडा फोडणे<br>(b) धातूच्या ठोकळ्यातील भेगा शोधणे<br>(c) उपग्रहांशी संपर्क<br>यांपैकी कशासाठी श्राव्यातीत तरंग वापरतात?
+Only (a)|(a) and (b)|(b) and (c)|(a), (b) and (c)
+फक्त (a)|(a) आणि (b)|(b) आणि (c)|(a), (b) आणि (c)
+(a) Strong ultrasonic waves can break a kidney stone into fine grains that pass out with urine. (b) If a block has a crack, the ultrasonic wave is reflected from it and the fault is found.
+(a) शक्तिशाली श्राव्यातीत तरंगांनी मूतखड्याचे बारीक कण होतात आणि ते मूत्रावाटे बाहेर पडतात. (b) ठोकळ्यात भेग असेल तर श्राव्यातीत तरंग तिच्यावरून परावर्तित होतो आणि दोष सापडतो.
+Ultrasonic (श्राव्यातीत): Kidney stones, cracks in metal, sonography, SONAR || Microwaves (मायक्रोवेव्ह): Satellite communication, RADAR || Infrared (अवरक्त): TV remote, night vision || X-ray (क्ष-किरण): Bones, CT scan
+Satellites send signals from space, and there is no medium there. Any option that uses sound for satellites is wrong.
+उपग्रह अवकाशातून संकेत पाठवतात आणि तेथे माध्यम नसते. उपग्रहासाठी ध्वनी वापरणारा कोणताही पर्याय चूक.
+Other uses: sonography, echocardiography, SONAR, cleaning fine parts and ornaments. | इतर उपयोग: सोनोग्राफी, इकोकार्डिओग्राफी, सोनार, बारीक भाग आणि दागिने स्वच्छ करणे. || Ultrasonic waves work here because their short wavelength is reflected even by small objects. | तरंगलांबी लहान असल्याने हे तरंग लहान वस्तूंवरूनही परावर्तित होतात, म्हणून ते येथे उपयोगी. || Finding the sex of a foetus by sonography is banned by the PCPNDT Act, 1994. | सोनोग्राफीने गर्भलिंग निदानास PCPNDT कायदा, 1994 नुसार बंदी.

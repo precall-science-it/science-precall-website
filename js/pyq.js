@@ -8,14 +8,13 @@
   };
 
   function setLang(l) {
-    if (!['mr', 'en', 'both'].includes(l)) l = 'mr';
+    if (!['mr', 'en', 'both'].includes(l)) l = 'both';
     body.classList.remove('lang-mr', 'lang-en', 'lang-both');
     body.classList.add('lang-' + l);
     document.querySelectorAll('.lang-switch button').forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === l));
-    store.set('sp-pyq-lang', l);
-  }
-  setLang(store.get('sp-pyq-lang') || 'mr');
-  document.querySelectorAll('.lang-switch button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
+    }
+  setLang(store.get('sp-pyq-lang2') || 'both');
+  document.querySelectorAll('.lang-switch button').forEach(b => b.addEventListener('click', () => { setLang(b.dataset.lang); store.set('sp-pyq-lang2', b.dataset.lang); }));
 
   let done = 0, right = 0;
   const reveal = q => { const o = q.querySelector(`.opt[data-i="${q.dataset.a}"]`); if (o) o.classList.add('ok'); };
@@ -28,6 +27,8 @@
     const good = opt.dataset.i === q.dataset.a;
     if (!good) opt.classList.add('no');
     reveal(q);
+    const d = q.querySelector('details');
+    if (d && d.querySelector('.expl')) d.open = true;
     done++; if (good) right++;
     const s = $('#score');
     if (s) s.textContent = `${right} right out of ${done} answered`;
@@ -58,7 +59,7 @@
     d.q.forEach(q => { q.s = plain([q[4], q[5], q[6].join(' '), q[7] ? q[7].join(' ') : '', q[1]].join(' ')); });
     data = d;
   }).catch(err => { loading = null; throw err; }));
-  const both = (en, mr, tag) => en === mr ? en : `<${tag} class="mr" lang="mr">${mr}</${tag}><${tag} class="en">${en}</${tag}>`;
+  const both = (en, mr, tag) => en === mr ? en : `<${tag} class="en">${en}</${tag}><${tag} class="mr" lang="mr">${mr}</${tag}>`;
 
   function show() {
     const words = input.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
@@ -77,7 +78,7 @@
       return `<article class="q" data-a="${q[3]}"><div class="q-meta"><span class="badge badge-blue">${q[1].replace('&', '&amp;')}</span><span class="q-src">Q. ${q[0].split('-')[1]} · <a href="pyq/${t[2]}.html#${q[0]}">${t[0]}</a></span></div>
         <div class="q-text">${both(q[4], q[5], 'div')}</div>
         <div class="opts">${q[6].map((o, i) => `<button type="button" class="opt" data-i="${i + 1}"><b>${i + 1}</b><span>${both(o, om[i], 'span')}</span></button>`).join('')}</div>
-        <details><summary>उत्तर पहा / Show answer</summary><p class="ans"><strong>(${q[3]})</strong> ${both(q[6][q[3] - 1], om[q[3] - 1], 'span')}</p></details></article>`;
+        <details><summary>उत्तर पहा / Show answer</summary><p class="ans"><strong>✅ Answer: (${q[3]})</strong> ${both(q[6][q[3] - 1], om[q[3] - 1], 'span')}</p><p><a href="pyq/${t[2]}.html#${q[0]}">विषयाच्या पानावर पहा / Open on the topic page</a></p></details></article>`;
     }).join('');
   }
   input.addEventListener('focus', () => load().catch(() => {}), { once: true });

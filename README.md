@@ -4,3 +4,8 @@ Official website for Science PreCall – General Science learning platform for M
 ## Topic-wise PYQs
 
 `pyq.html`, the pages in `pyq/` and `data/pyqs.json` are generated. To add or correct a question, edit the text files in `tools/pyq-source/` and run `python3 tools/build_pyqs.py`.
+
+### Explanations and practice MCQs
+- `tools/explanations/NN.txt`: explanations for the PYQs of topic NN. `tools/practice-source/NN.txt`: 20 of our own practice MCQs for topic NN, with explanations. The line format is at the top of `tools/build_pyqs.py`.
+- Pattern (same as the Classplus test series): Answer, Concept, Quick comparison, Exam trap, three FYQ points; English first, then Marathi.
+- Run `python3 tools/build_pyqs.py` after any change. It writes `pyq/` and `practice/`.
