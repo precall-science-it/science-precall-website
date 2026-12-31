@@ -1,0 +1,210 @@
+#B26-71
+In ₉₂U²³⁸, 92 is the atomic number (protons) and 238 is the mass number (protons + neutrons). Neutrons = 238 − 92 = 146. Here b = 238 and a = 92, so the answer is (b − a).
+₉₂U²³⁸ मध्ये 92 हा अणुक्रमांक (प्रोटॉन) आणि 238 हा वस्तुमानांक (प्रोटॉन + न्यूट्रॉन). न्यूट्रॉन = 238 − 92 = 146. येथे b = 238 आणि a = 92, म्हणून उत्तर (b − a).
+Atomic number Z (अणुक्रमांक): Protons | 92 || Mass number A (वस्तुमानांक): Protons + neutrons | 238 || Neutrons (न्यूट्रॉन): A − Z | 146 || Electrons in a neutral atom (उदासीन अणूतील इलेक्ट्रॉन): Same as protons | 92
+The options are letters, not numbers, so first find 146 and then match. (b − d) = 54 and (c − a) = 238 are there to confuse.
+पर्याय संख्यांत नाहीत, अक्षरांत आहेत; म्हणून आधी 146 काढा, मग जुळवा. (b − d) = 54 आणि (c − a) = 238 गोंधळासाठी दिले आहेत.
+U-235 has 143 neutrons and is fissile. | U-235 मध्ये 143 न्यूट्रॉन असून त्याचे विखंडन होते. || Natural uranium is about 99.3% U-238 and 0.7% U-235. | नैसर्गिक युरेनियममध्ये सुमारे 99.3% U-238 आणि 0.7% U-235. || U-238 changes into plutonium-239 in a fast breeder reactor. | जलद प्रजनक अणुभट्टीत U-238 चे प्लुटोनियम-239 मध्ये रूपांतर होते.
+#R25-70
+All isotopes of hydrogen have one proton. Protium has no neutron (mass 1), deuterium has one (mass 2) and tritium has two (mass 3). So protium, deuterium, tritium are in the ratio 1 : 2 : 3.
+हायड्रोजनच्या सर्व समस्थानिकांत एक प्रोटॉन असतो. प्रोटियममध्ये न्यूट्रॉन नाही (वस्तुमान 1), ड्युटेरियममध्ये एक (वस्तुमान 2), ट्रिटियममध्ये दोन (वस्तुमान 3). म्हणून प्रोटियम : ड्युटेरियम : ट्रिटियम = 1 : 2 : 3.
+Protium ¹H (प्रोटियम): 1 proton, 0 neutron | about 99.98% || Deuterium ²H (ड्युटेरियम): 1 proton, 1 neutron | heavy hydrogen || Tritium ³H (ट्रिटियम): 1 proton, 2 neutrons | radioactive
+Option 1 has the right ratio, 1 : 2 : 3, but the names are in the wrong order. Match each name with its own number.
+पर्याय 1 मध्ये प्रमाण 1 : 2 : 3 बरोबर आहे, पण नावांचा क्रम चुकीचा आहे. प्रत्येक नाव त्याच्या संख्येशी जुळवा.
+Deuterium was discovered by Harold Urey in 1931. | ड्युटेरियमचा शोध हॅरॉल्ड युरी यांनी 1931 मध्ये लावला. || Half-life of tritium is about 12.3 years. | ट्रिटियमचा अर्धायुष्यकाल सुमारे 12.3 वर्षे. || Heavy water is D₂O, used as a moderator in reactors. | जड पाणी म्हणजे D₂O; अणुभट्टीत मंदायक म्हणून वापरतात.
+#B25-71
+Carbon has three natural isotopes: C-12, C-13 and C-14. About 98.9% of natural carbon is C-12, with 6 protons and 6 neutrons. So the mass number of the most abundant isotope is 12.
+कार्बनचे तीन नैसर्गिक समस्थानिक आहेत: C-12, C-13 आणि C-14. नैसर्गिक कार्बनपैकी सुमारे 98.9% C-12 असतो; त्यात 6 प्रोटॉन आणि 6 न्यूट्रॉन. म्हणून सर्वाधिक आढळणाऱ्या समस्थानिकाचा वस्तुमानांक 12.
+C-12 (कार्बन-12): 98.9% | standard for atomic mass || C-13 (कार्बन-13): 1.1% | stable | used in NMR || C-14 (कार्बन-14): Traces | radioactive | used for dating old remains
+6 is the atomic number of carbon, not its mass number. Those who read quickly mark option 1.
+6 हा कार्बनचा अणुक्रमांक आहे, वस्तुमानांक नाही. घाईत वाचणारे पर्याय 1 निवडतात.
+Half-life of C-14 is about 5,730 years. | C-14 चा अर्धायुष्यकाल सुमारे 5,730 वर्षे. || Carbon dating was developed by Willard Libby. | कार्बन डेटिंग पद्धत विलार्ड लिबी यांनी विकसित केली. || 1 atomic mass unit = 1/12 of the mass of a C-12 atom. | 1 अणुवस्तुमान एकक = C-12 अणूच्या वस्तुमानाचा 1/12 भाग.
+#R24-54
+The neutron has no charge; its very name comes from neutral. So (IV) is wrong. The nucleus does contain protons and neutrons, the proton is positive and the electron is negative, so the other three are true.
+न्यूट्रॉनवर प्रभार नसतो; त्याचे नावच neutral वरून आले आहे. म्हणून (IV) चूक. केंद्रकात प्रोटॉन आणि न्यूट्रॉन असतात, प्रोटॉन धनप्रभारित आणि इलेक्ट्रॉन ऋणप्रभारित, म्हणून इतर तीन बरोबर.
+Proton (प्रोटॉन): +1 | 1.6726 × 10⁻²⁷ kg | Rutherford || Neutron (न्यूट्रॉन): 0 | 1.6749 × 10⁻²⁷ kg | Chadwick, 1932 || Electron (इलेक्ट्रॉन): −1 | 9.1 × 10⁻³¹ kg | J.J. Thomson, 1897
+The question asks for the wrong sentence. (I) is true for all atoms except ordinary hydrogen, which has no neutron; do not reject it for that.
+प्रश्नात चूक विधान विचारले आहे. साध्या हायड्रोजनमध्ये न्यूट्रॉन नसतो, पण इतर अणूंसाठी (I) बरोबर आहे; त्यामुळे ते नाकारू नका.
+The neutron is slightly heavier than the proton. | न्यूट्रॉन प्रोटॉनपेक्षा किंचित जड असतो. || An electron is about 1/1836 of a proton in mass. | इलेक्ट्रॉनचे वस्तुमान प्रोटॉनच्या सुमारे 1/1836. || Protons and neutrons are made of quarks. | प्रोटॉन आणि न्यूट्रॉन क्वार्कपासून बनलेले असतात.
+#R24-69
+Deuterium has one proton and one neutron, so its mass is nearly double that of ordinary hydrogen. For this reason it is called heavy hydrogen (symbol D or ²H).
+ड्युटेरियममध्ये एक प्रोटॉन आणि एक न्यूट्रॉन असतो, म्हणून त्याचे वस्तुमान साध्या हायड्रोजनच्या जवळजवळ दुप्पट असते. म्हणून त्याला जड हायड्रोजन म्हणतात (चिन्ह D किंवा ²H).
+Protium (प्रोटियम): Ordinary hydrogen | mass 1 || Deuterium (ड्युटेरियम): Heavy hydrogen | mass 2 | makes D₂O || Tritium (ट्रिटियम): Radioactive hydrogen | mass 3
+Tritium is the heaviest, so many mark it. But the name "heavy hydrogen" is fixed for deuterium, just as heavy water is D₂O.
+ट्रिटियम सर्वात जड असल्याने अनेक जण तो निवडतात. पण "जड हायड्रोजन" हे नाव ड्युटेरियमसाठीच आहे, जसे जड पाणी म्हणजे D₂O.
+Deuterium and tritium are the fuel for nuclear fusion. | ड्युटेरियम आणि ट्रिटियम हे अणु-संमीलनाचे इंधन आहे. || Heavy water plant in Maharashtra: Thal (Raigad). | महाराष्ट्रातील जड पाणी प्रकल्प: थळ (रायगड). || Tritium gives out beta rays. | ट्रिटियम बीटा किरण उत्सर्जित करतो.
+#B24-77
+One molecule of HCHO has 2 hydrogen atoms (one H on each side of C). So 1 mole of HCHO gives 2 moles of H atoms = 2 g. Two moles give 2 × 2 = 4 g.
+HCHO च्या एका रेणूत 2 हायड्रोजन अणू असतात. म्हणून 1 मोल HCHO मधून 2 मोल H अणू = 2 g हायड्रोजन मिळतो. 2 मोलमधून 2 × 2 = 4 g.
+Molar mass of HCHO (HCHO चे मोलर वस्तुमान): 1 + 12 + 1 + 16 = 30 g || Hydrogen in 1 mole (1 मोलमधील हायड्रोजन): 2 g || Hydrogen in 2 moles (2 मोलमधील हायड्रोजन): 4 g || Carbon in 2 moles (2 मोलमधील कार्बन): 24 g
+HCHO shows H at two separate places, and some count only one. Also 30 g is the mass of one mole of the whole compound.
+HCHO मध्ये H दोन वेगळ्या ठिकाणी लिहिला आहे आणि काही जण एकच मोजतात. तसेच 30 g हे संपूर्ण संयुगाच्या एका मोलचे वस्तुमान आहे.
+Formalin is about 40% formaldehyde in water, used to preserve specimens. | फॉर्मॅलिन म्हणजे पाण्यातील सुमारे 40% फॉर्मल्डिहाइड; नमुने टिकवण्यासाठी वापरतात. || Formaldehyde is the simplest aldehyde (methanal). | फॉर्मल्डिहाइड हा सर्वात साधा अल्डिहाइड (methanal). || Moles = mass ÷ molar mass. | मोल = वस्तुमान ÷ मोलर वस्तुमान.
+#R23-65
+Moles of acetic acid = 180 ÷ 60 = 3. Moles of water = 180 ÷ 18 = 10. Mole fraction of acetic acid = 3 ÷ (3 + 10) = 3 ÷ 13 = 0.23.
+ॲसेटिक आम्लाचे मोल = 180 ÷ 60 = 3. पाण्याचे मोल = 180 ÷ 18 = 10. ॲसेटिक आम्लाचा मोल अपूर्णांक = 3 ÷ (3 + 10) = 3 ÷ 13 = 0.23.
+Acetic acid (ॲसेटिक आम्ल): 60 g/mol | 3 mol | fraction 0.23 || Water (पाणी): 18 g/mol | 10 mol | fraction 0.77 || Sum (बेरीज): Always 1
+The masses are equal, so 0.5 looks right. That is the mass fraction; mole fraction needs the number of moles.
+दोघांचे वस्तुमान सारखे असल्याने 0.5 बरोबर वाटते. तो वस्तुमान अपूर्णांक आहे; मोल अपूर्णांकासाठी मोल काढावे लागतात.
+Mole fraction has no unit. | मोल अपूर्णांकाला एकक नसते. || Vinegar is about 4 to 8% acetic acid in water. | व्हिनेगर म्हणजे पाण्यातील सुमारे 4 ते 8% ॲसेटिक आम्ल. || Pure acetic acid freezes at about 17 °C and is called glacial acetic acid. | शुद्ध ॲसेटिक आम्ल सुमारे 17 °C ला गोठते, म्हणून त्याला glacial acetic acid म्हणतात.
+#MC23-74
+Protons = atomic number = 11, so a neutral atom has 11 electrons. Neutrons = mass number − atomic number = 23 − 11 = 12. So 11 electrons and 12 neutrons.
+प्रोटॉन = अणुक्रमांक = 11, म्हणून उदासीन अणूत 11 इलेक्ट्रॉन. न्यूट्रॉन = वस्तुमानांक − अणुक्रमांक = 23 − 11 = 12. म्हणून 11 इलेक्ट्रॉन आणि 12 न्यूट्रॉन.
+Sodium atom Na (सोडियम अणू): 11 p, 12 n, 11 e | 2, 8, 1 || Sodium ion Na⁺ (सोडियम आयन): 11 p, 12 n, 10 e | 2, 8 || Magnesium Mg (मॅग्नेशियम): 12 p, 12 n, 12 e | 2, 8, 2
+All options use 11 and 12, only the places change. Write p, n and e in a line before looking at the options.
+सर्व पर्यायांत 11 आणि 12 हेच अंक आहेत, फक्त जागा बदलल्या आहेत. पर्याय पाहण्यापूर्वी p, n, e लिहून घ्या.
+Sodium is kept in kerosene because it reacts with air and water. | सोडियम हवा आणि पाण्याशी अभिक्रिया करतो, म्हणून रॉकेलमध्ये ठेवतात. || Its symbol Na comes from the Latin <i>natrium</i>. | त्याचे चिन्ह Na लॅटिन <i>natrium</i> वरून आले. || Sodium gives a yellow flame. | सोडियमची ज्योत पिवळी असते.
+#R22-51
+Tritium is an isotope of hydrogen. All isotopes of one element have the same number of protons, so its atomic number is 1, like every hydrogen atom. The 3 in its name is the mass number.
+ट्रिटियम हा हायड्रोजनचा समस्थानिक आहे. एका मूलद्रव्याच्या सर्व समस्थानिकांत प्रोटॉनची संख्या सारखी असते, म्हणून त्याचा अणुक्रमांक 1. नावातील 3 हा वस्तुमानांक आहे.
+Atomic number (अणुक्रमांक): 1 | same for all hydrogen isotopes || Mass number (वस्तुमानांक): 3 | 1 proton + 2 neutrons || Helium-3 (हीलियम-3): Atomic number 2 | mass number 3
+"Tri" means three, so 03 is given first. It stands for mass, not for protons.
+"Tri" म्हणजे तीन, म्हणून 03 पर्याय आधी दिला आहे. तो वस्तुमान सांगतो, प्रोटॉन नाही.
+Tritium changes into helium-3 by beta decay. | ट्रिटियम बीटा क्षयाने हीलियम-3 मध्ये बदलतो. || Tritium and helium-3 are isobars. | ट्रिटियम आणि हीलियम-3 हे समभार (isobars) आहेत. || Changing the number of protons changes the element itself. | प्रोटॉनची संख्या बदलली की मूलद्रव्यच बदलते.
+#R22-54
+More moles means more molecules. Iodine: 250 ÷ 254 ≈ 1 mol. CO₂: 22 ÷ 44 = 0.5 mol. Water: 45 ÷ 18 = 2.5 mol. Hydrogen: 10 ÷ 2 = 5 mol. So hydrogen has the most molecules.
+मोल जास्त म्हणजे रेणू जास्त. आयोडीन: 250 ÷ 254 ≈ 1 मोल. CO₂: 22 ÷ 44 = 0.5 मोल. पाणी: 45 ÷ 18 = 2.5 मोल. हायड्रोजन: 10 ÷ 2 = 5 मोल. म्हणून हायड्रोजनमध्ये सर्वाधिक रेणू.
+Iodine I₂ (आयोडीन): 254 g/mol | about 1 mol || Carbon dioxide CO₂ (कार्बन डायऑक्साइड): 44 g/mol | 0.5 mol || Water H₂O (पाणी): 18 g/mol | 2.5 mol || Hydrogen H₂ (हायड्रोजन): 2 g/mol | 5 mol
+250 g is the largest mass, but iodine molecules are very heavy, so they are few. Always divide by the molar mass.
+250 g हे सर्वात जास्त वस्तुमान आहे, पण आयोडीनचे रेणू फार जड असल्याने ते कमी असतात. नेहमी मोलर वस्तुमानाने भागा.
+Hydrogen, iodine, oxygen and nitrogen exist as two-atom molecules. | हायड्रोजन, आयोडीन, ऑक्सिजन, नायट्रोजन यांचे रेणू द्वि-अणू असतात. || Number of molecules = moles × 6.022 × 10²³. | रेणूंची संख्या = मोल × 6.022 × 10²³. || Iodine crystals change directly to violet vapour (sublimation). | आयोडीनच्या स्फटिकांची थेट जांभळी वाफ होते (संप्लवन).
+#B22-74
+Bohr (1913) said that an electron can move only in those orbits where its angular momentum is a whole-number multiple of h/2π: mvr = nh/2π. In such an orbit the electron does not lose energy, so the atom is stable.
+बोर (1913) यांच्या मते ज्या कक्षेत इलेक्ट्रॉनचा कोनीय संवेग h/2π च्या पूर्णांक पटीत असतो, mvr = nh/2π, फक्त अशाच कक्षेत तो फिरू शकतो. अशा कक्षेत इलेक्ट्रॉन ऊर्जा गमावत नाही, म्हणून अणू स्थिर राहतो.
+Dalton (डाल्टन): Atom cannot be divided | 1808 || Thomson (थॉमसन): Plum pudding | 1904 || Rutherford (रुदरफोर्ड): Nucleus | gold foil | 1911 || Bohr (बोर): Fixed orbits, mvr = nh/2π | 1913
+Both Rutherford and Bohr have electrons going round the nucleus. Rutherford gave no rule for the orbits; the h/2π rule is Bohr's.
+रुदरफोर्ड आणि बोर दोघांच्या प्रारूपात इलेक्ट्रॉन केंद्रकाभोवती फिरतात. रुदरफोर्ड यांनी कक्षांचा नियम दिला नाही; h/2π चा नियम बोर यांचा.
+Bohr's model explains hydrogen well, but not atoms with many electrons. | बोरचे प्रारूप हायड्रोजनसाठी योग्य, पण अनेक इलेक्ट्रॉनच्या अणूंसाठी अपुरे. || Bohr won the Nobel Prize in Physics in 1922. | बोर यांना 1922 चे भौतिकशास्त्राचे नोबेल मिळाले. || Planck's constant h = 6.626 × 10⁻³⁴ J s. | प्लँक स्थिरांक h = 6.626 × 10⁻³⁴ J s.
+#C22-76
+n = 2 is the second shell and l = 0 is the s subshell, so the last electron is in 2s, and there is only one. The configuration is 1s² 2s¹, which has 3 electrons. That is lithium.
+n = 2 म्हणजे दुसरे कवच आणि l = 0 म्हणजे s उपकवच; म्हणून शेवटचा इलेक्ट्रॉन 2s मध्ये आणि तो एकच आहे. इलेक्ट्रॉन संरूपण 1s² 2s¹, एकूण 3 इलेक्ट्रॉन. तो लिथियम.
+Hydrogen (हायड्रोजन): 1s¹ | n = 1 || Lithium (लिथियम): 1s² 2s¹ | n = 2, one electron || Beryllium (बेरिलियम): 1s² 2s² | two valence electrons || Boron (बोरॉन): 1s² 2s² 2p¹ | last electron has l = 1
+Hydrogen also has only one valence electron. But its electron is in the first shell, n = 1.
+हायड्रोजनमध्येही एकच संयुजा इलेक्ट्रॉन आहे. पण तो पहिल्या कवचात, n = 1.
+l = 0, 1, 2, 3 stand for s, p, d, f. | l = 0, 1, 2, 3 म्हणजे अनुक्रमे s, p, d, f. || Lithium is the lightest metal. | लिथियम हा सर्वात हलका धातू आहे. || Pauli: no two electrons in an atom have all four quantum numbers the same. | पाउली: एका अणूतील दोन इलेक्ट्रॉनचे चारही क्वांटम अंक सारखे नसतात.
+#R21-66
+Moles of methane = 32 ÷ 16 = 2. Moles of oxygen = 192 ÷ 32 = 6. Mole fraction of methane = 2 ÷ (2 + 6) = 0.25.
+मिथेनचे मोल = 32 ÷ 16 = 2. ऑक्सिजनचे मोल = 192 ÷ 32 = 6. मिथेनचा मोल अपूर्णांक = 2 ÷ (2 + 6) = 0.25.
+Methane (मिथेन): 2 mol | mole fraction 0.25 || Oxygen (ऑक्सिजन): 6 mol | mole fraction 0.75 || Mass fraction of methane (मिथेनचा वस्तुमान अपूर्णांक): 32 ÷ 224 ≈ 0.14
+0.167 comes from 32 ÷ 192, a ratio of masses. A mole fraction can never be more than 1, so 6 and 4 are ruled out at once.
+0.167 हे 32 ÷ 192 केल्याने येते, ते वस्तुमानांचे गुणोत्तर. मोल अपूर्णांक 1 पेक्षा जास्त कधीच नसतो, म्हणून 6 आणि 4 लगेच बाद.
+Partial pressure of a gas = mole fraction × total pressure (Dalton). | वायूचा आंशिक दाब = मोल अपूर्णांक × एकूण दाब (डाल्टन). || Methane is the main part of natural gas and biogas. | नैसर्गिक वायू आणि बायोगॅसचा मुख्य घटक मिथेन. || Methane is also called marsh gas. | मिथेनला मार्श गॅस असेही म्हणतात.
+#R20-54
+Thomson thought of the atom as a ball of positive charge with electrons set in it, like seeds in a watermelon. The positive and negative charges are equal, so the model explains why the atom is neutral. It could not explain the rest.
+थॉमसन यांच्या मते अणू म्हणजे धनप्रभाराचा गोल आणि त्यात कलिंगडातील बियांसारखे इलेक्ट्रॉन. धन आणि ऋण प्रभार समान असल्याने अणू उदासीन का असतो हे या प्रारूपाने स्पष्ट होते. इतर गोष्टी स्पष्ट झाल्या नाहीत.
+Neutral atom (उदासीन अणू): Thomson's model explains it || Nucleus (केंद्रक): Rutherford's model || Stability and hydrogen spectrum (स्थिरता आणि हायड्रोजन वर्णपट): Bohr's model || Neutron (न्यूट्रॉन): Found only in 1932 by Chadwick
+Option 3 names protons and neutrons. In Thomson's time neither was known, so it cannot be right.
+पर्याय 3 मध्ये प्रोटॉन आणि न्यूट्रॉन आहेत. थॉमसन यांच्या काळात दोन्ही माहीत नव्हते, म्हणून तो चूक.
+Thomson's model is also called the plum pudding model. | थॉमसनच्या प्रारूपाला plum pudding प्रारूप म्हणतात. || Rutherford's gold foil experiment proved it wrong. | रुदरफोर्डच्या सोन्याच्या पत्र्यावरील प्रयोगाने ते चुकीचे ठरवले. || Thomson won the 1906 Nobel Prize in Physics. | थॉमसन यांना 1906 चे भौतिकशास्त्राचे नोबेल मिळाले.
+#R19-3
+In Bohr's hydrogen atom, Eₙ = −13.6 ÷ n² eV. For n = 2 it is −3.4 eV, which matches the question. For n = 3 it is −13.6 ÷ 9 = −1.51 eV.
+बोरच्या हायड्रोजन अणूत Eₙ = −13.6 ÷ n² eV. n = 2 साठी −3.4 eV, जे प्रश्नाशी जुळते. n = 3 साठी −13.6 ÷ 9 = −1.51 eV.
+n = 1 (पहिली कक्षा): −13.6 eV | ground state || n = 2 (दुसरी कक्षा): −3.4 eV || n = 3 (तिसरी कक्षा): −1.51 eV || n = ∞ (अनंत): 0 | electron is free
+Option 1 has the right number, −1.51, with the wrong unit, joule. One eV is only 1.6 × 10⁻¹⁹ J.
+पर्याय 1 मध्ये −1.51 ही संख्या बरोबर, पण एकक जूल चुकीचे. 1 eV म्हणजे फक्त 1.6 × 10⁻¹⁹ J.
+Ionisation energy of hydrogen is 13.6 eV. | हायड्रोजनची आयनीभवन ऊर्जा 13.6 eV. || The minus sign shows that the electron is bound to the nucleus. | ऋण चिन्ह इलेक्ट्रॉन केंद्रकाला बांधलेला असल्याचे दाखवते. || Radius of the orbit increases as n². | कक्षेची त्रिज्या n² च्या प्रमाणात वाढते.
+#B19-74
+The greatest number of electrons in a shell is 2n², where n is the number of the shell. For the third shell (M), 2 × 3² = 18.
+कवचातील इलेक्ट्रॉनची कमाल संख्या 2n², येथे n म्हणजे कवचाचा क्रमांक. तिसऱ्या कवचासाठी (M) 2 × 3² = 18.
+K, n = 1 (K कवच): 2 || L, n = 2 (L कवच): 8 || M, n = 3 (M कवच): 18 || N, n = 4 (N कवच): 32
+8 is the greatest number for the <i>outermost</i> shell. The question asks for the third shell, not the last shell.
+8 ही <i>सर्वात बाहेरच्या</i> कवचाची कमाल मर्यादा आहे. प्रश्न तिसऱ्या कवचाचा आहे, शेवटच्या कवचाचा नाही.
+The third shell has 3s, 3p and 3d: 2 + 6 + 10 = 18. | तिसऱ्या कवचात 3s, 3p, 3d: 2 + 6 + 10 = 18. || Potassium is 2, 8, 8, 1, as 4s fills before 3d. | पोटॅशियम 2, 8, 8, 1, कारण 3d च्या आधी 4s भरते. || The rule 2n² was given by Bohr and Bury. | 2n² हा नियम बोर आणि बरी यांनी दिला.
+#B18-76
+Sir J.J. Thomson discovered the electron in 1897 while studying cathode rays. The rays bent towards the positive plate, so they were made of negative particles, and these were the same for every gas used.
+सर जे. जे. थॉमसन यांनी 1897 मध्ये कॅथोड किरणांचा अभ्यास करताना इलेक्ट्रॉनचा शोध लावला. किरण धन पट्टीकडे वळले, म्हणजे ते ऋणप्रभारित कणांचे बनलेले होते, आणि प्रत्येक वायूसाठी हे कण सारखेच होते.
+J.J. Thomson (जे. जे. थॉमसन): Electron | 1897 || Goldstein (गोल्डस्टाइन): Canal rays (positive rays) | 1886 || Rutherford (रुदरफोर्ड): Nucleus 1911, proton 1919 || Chadwick (चॅडविक): Neutron | 1932
+Goldstein found positive rays before the electron was found, and is confused with Rutherford for the proton. Learn the four names as one set.
+गोल्डस्टाइन यांनी इलेक्ट्रॉनच्या आधी धन किरण शोधले; प्रोटॉनसाठी रुदरफोर्डशी गोंधळ होतो. चारही नावे एकत्र पाठ करा.
+The name electron was given by Stoney. | इलेक्ट्रॉन हे नाव स्टोनी यांनी दिले. || Millikan measured the charge of the electron by the oil-drop experiment. | मिलिकन यांनी तेलाच्या थेंबाच्या प्रयोगाने इलेक्ट्रॉनचा प्रभार मोजला. || Charge of an electron = 1.6 × 10⁻¹⁹ C. | इलेक्ट्रॉनचा प्रभार = 1.6 × 10⁻¹⁹ C.
+#C18-50
+By de Broglie, λ = h ÷ mv. Mass = 0.257 kg, so mv = 0.257 × 257 ≈ 66. Then λ = 6.626 × 10⁻³⁴ ÷ 66 ≈ 1 × 10⁻³⁵ m. This is far too small to notice.
+डी ब्रॉग्लीनुसार λ = h ÷ mv. वस्तुमान = 0.257 kg, म्हणून mv = 0.257 × 257 ≈ 66. मग λ = 6.626 × 10⁻³⁴ ÷ 66 ≈ 1 × 10⁻³⁵ m. ही इतकी लहान आहे की जाणवतच नाही.
+Ball (चेंडू): Large mass | about 10⁻³⁵ m | wave nature not seen || Electron (इलेक्ट्रॉन): Tiny mass | about 10⁻¹⁰ m | wave nature seen || Formula (सूत्र): λ = h ÷ mv | mass in kg
+If 257 g is not changed to 0.257 kg, the answer comes as 10⁻³⁸, which is option 3.
+257 g चे 0.257 kg न केल्यास उत्तर 10⁻³⁸ येते, आणि तोच पर्याय 3 आहे.
+De Broglie won the 1929 Nobel Prize in Physics. | डी ब्रॉग्ली यांना 1929 चे भौतिकशास्त्राचे नोबेल मिळाले. || Davisson and Germer proved the wave nature of electrons. | डेव्हिसन आणि जर्मर यांनी इलेक्ट्रॉनचे तरंग स्वरूप सिद्ध केले. || The electron microscope uses the short wavelength of electrons. | इलेक्ट्रॉन सूक्ष्मदर्शक इलेक्ट्रॉनच्या लहान तरंगलांबीचा उपयोग करतो.
+#R17-66
+Nuclides with the same number of neutrons but different atomic number and mass number are isotones. Example: ₆C¹⁴ and ₈O¹⁶; both have 8 neutrons.
+न्यूट्रॉनची संख्या सारखी, पण अणुक्रमांक आणि वस्तुमानांक वेगळे असलेल्या केंद्रकांना isotones म्हणतात. उदाहरण: ₆C¹⁴ आणि ₈O¹⁶; दोन्हीत 8 न्यूट्रॉन.
+Isotopes (समस्थानिक): Same protons | C-12, C-14 || Isobars (समभार): Same mass number | Ar-40, Ca-40 || Isotones (समन्यूट्रॉनिक): Same neutrons | C-14, O-16 || Isoelectronic (समइलेक्ट्रॉनी): Same electrons | Na⁺, Ne
+The names are alike. Look at one letter: isoto<b>p</b>e = <b>p</b>roton same, isoto<b>n</b>e = <b>n</b>eutron same, isob<b>a</b>r = <b>A</b> (mass number) same.
+नावे सारखी आहेत. एका अक्षराकडे पाहा: isoto<b>p</b>e = <b>p</b>roton सारखे, isoto<b>n</b>e = <b>n</b>eutron सारखे, isob<b>a</b>r = <b>A</b> (वस्तुमानांक) सारखा.
+Isotopes have the same chemical properties. | समस्थानिकांचे रासायनिक गुणधर्म सारखे असतात. || Isobars are different elements, so their chemistry differs. | समभार वेगळी मूलद्रव्ये असल्याने त्यांचे रासायनिक गुणधर्म वेगळे. || Cl-35 and Cl-37 occur nearly 3 : 1, so the atomic mass of chlorine is 35.5. | Cl-35 आणि Cl-37 सुमारे 3 : 1 प्रमाणात असल्याने क्लोरीनचे अणुवस्तुमान 35.5.
+#B17-72
+Isobars are atoms of different elements with the same mass number. The mass number is the sum of protons and neutrons. Example: ₁₈Ar⁴⁰ and ₂₀Ca⁴⁰.
+समभार (isobars) म्हणजे वस्तुमानांक सारखा असलेले वेगवेगळ्या मूलद्रव्यांचे अणू. वस्तुमानांक म्हणजे प्रोटॉन आणि न्यूट्रॉन यांची बेरीज. उदाहरण: ₁₈Ar⁴⁰ आणि ₂₀Ca⁴⁰.
+Same protons (प्रोटॉन सारखे): Isotopes || Same neutrons (न्यूट्रॉन सारखे): Isotones || Same sum (बेरीज सारखी): Isobars || Same electrons (इलेक्ट्रॉन सारखे): Isoelectronic
+In weather maps, isobars are lines of equal air pressure. In chemistry the word means equal mass number.
+हवामान नकाशात isobars म्हणजे समान हवेच्या दाबाच्या रेषा. रसायनशास्त्रात त्याचा अर्थ समान वस्तुमानांक.
+Isobars differ in the number of protons, so they lie at different places in the periodic table. | समभारांत प्रोटॉनची संख्या वेगळी, म्हणून आवर्त सारणीत त्यांच्या जागा वेगळ्या. || Beta decay changes an atom into its isobar. | बीटा क्षयाने अणूचे त्याच्या समभारात रूपांतर होते. || C-14 and N-14 are isobars. | C-14 आणि N-14 हे समभार आहेत.
+#R16-56
+The question asks for the incorrect statement. (a) is right: the number of protons is the atomic number (Z). (b) is right: protons + neutrons is the mass number (A). Neither is incorrect, so the answer is option 4.
+प्रश्नात चूक विधान विचारले आहे. (a) बरोबर: प्रोटॉनची संख्या म्हणजे अणुक्रमांक (Z). (b) बरोबर: प्रोटॉन + न्यूट्रॉन म्हणजे वस्तुमानांक (A). एकही चूक नाही, म्हणून पर्याय 4.
+Atomic number Z (अणुक्रमांक): Protons | identity of the element || Mass number A (वस्तुमानांक): Protons + neutrons | whole number || Atomic mass (अणुवस्तुमान): Average of isotopes | can be a fraction, Cl = 35.5
+Both statements are correct, so many mark "Both a and b". The question asks which are <b>incorrect</b>.
+दोन्ही विधाने बरोबर असल्याने अनेक जण "a व b दोन्ही" निवडतात. प्रश्नात <b>चूक</b> विधाने विचारली आहेत.
+Moseley showed the importance of atomic number, using X-rays, in 1913. | मोसले यांनी 1913 मध्ये क्ष-किरणांच्या मदतीने अणुक्रमांकाचे महत्त्व दाखवले. || The modern periodic table is arranged by atomic number. | आधुनिक आवर्त सारणी अणुक्रमांकानुसार आहे. || Protons and neutrons together are called nucleons. | प्रोटॉन आणि न्यूट्रॉन यांना एकत्र nucleons म्हणतात.
+#A16-75
+John Dalton, an English school teacher, put forward the atomic theory in 1808: matter is made of atoms, atoms of one element are alike, and atoms join in simple whole-number ratios to form compounds.
+इंग्लंडमधील शाळाशिक्षक जॉन डाल्टन यांनी 1808 मध्ये अणुसिद्धांत मांडला: पदार्थ अणूंचे बनलेले असतात, एका मूलद्रव्याचे अणू सारखे असतात, आणि अणू साध्या पूर्णांकी प्रमाणात जुळून संयुगे बनतात.
+Kanada (कणाद): Paramanu | ancient India || Democritus, Leucippus (डेमोक्रिटस, ल्युसिपस): Atomos | ancient Greece | only an idea || Dalton (डाल्टन): Scientific atomic theory | 1808 || Avogadro (अ‍ॅव्होगॅड्रो): Molecule | 1811
+Leucippus did speak of atoms, but about 2,300 years earlier and without experiments. The year 1808 and "school teacher" point to Dalton.
+ल्युसिपस यांनी अणूची कल्पना मांडली होती, पण सुमारे 2,300 वर्षे आधी आणि प्रयोगांशिवाय. 1808 हे वर्ष आणि "शाळाशिक्षक" डाल्टनकडे निर्देश करतात.
+Dalton was wrong that atoms cannot be divided. | अणूचे विभाजन होत नाही हे डाल्टनचे म्हणणे चुकीचे ठरले. || Colour blindness is also called Daltonism. | रंगांधळेपणाला डाल्टनिझम असेही म्हणतात. || Dalton gave the law of partial pressures. | आंशिक दाबाचा नियम डाल्टन यांनी दिला.
+#I16-74
+The atomic number (Z) is the number of protons in the nucleus. It fixes which element the atom is. Hydrogen has 1, helium 2, carbon 6.
+अणुक्रमांक (Z) म्हणजे केंद्रकातील प्रोटॉनची संख्या. तो अणू कोणत्या मूलद्रव्याचा हे ठरवतो. हायड्रोजन 1, हीलियम 2, कार्बन 6.
+Protons (प्रोटॉन): Atomic number || Protons + neutrons (प्रोटॉन + न्यूट्रॉन): Mass number || Electrons (इलेक्ट्रॉन): Equal to protons only in a neutral atom
+In a neutral atom electrons also equal the atomic number. In an ion they do not, so the definition always uses protons.
+उदासीन अणूत इलेक्ट्रॉनही अणुक्रमांकाइतके असतात. आयनात तसे नसते, म्हणून व्याख्येत नेहमी प्रोटॉनच घेतात.
+Z comes from the German word <i>Zahl</i>, number. | Z हे चिन्ह <i>Zahl</i> (संख्या) या जर्मन शब्दावरून आले. || No two elements have the same atomic number. | दोन मूलद्रव्यांचा अणुक्रमांक सारखा नसतो. || Oganesson, 118, has the highest atomic number known. | ज्ञात मूलद्रव्यांत सर्वाधिक अणुक्रमांक ओगानेसनचा, 118.
+#R14-55
+Natural oxygen is a mixture of three stable isotopes: O-16, O-17 and O-18. O-16 is about 99.76% of it. All have 8 protons; the neutrons are 8, 9 and 10.
+नैसर्गिक ऑक्सिजन हे तीन स्थिर समस्थानिकांचे मिश्रण आहे: O-16, O-17 आणि O-18. त्यापैकी सुमारे 99.76% O-16 असतो. सर्वांत 8 प्रोटॉन; न्यूट्रॉन अनुक्रमे 8, 9 आणि 10.
+Oxygen (ऑक्सिजन): 3 | O-16, 17, 18 || Hydrogen (हायड्रोजन): 3 | H-1, 2, 3 || Carbon (कार्बन): 3 | C-12, 13, 14 || Chlorine (क्लोरीन): 2 | Cl-35, 37
+Oxygen has two <i>allotropes</i>, O₂ and ozone O₃. Mixing up allotropes and isotopes gives the wrong answer 2.
+ऑक्सिजनची दोन <i>अपरूपे</i> आहेत: O₂ आणि ओझोन O₃. अपरूप आणि समस्थानिक यांत गोंधळ झाल्यास 2 हे चुकीचे उत्तर येते.
+O-18 was used to show that oxygen in photosynthesis comes from water. | प्रकाशसंश्लेषणातील ऑक्सिजन पाण्यातून येतो हे O-18 वापरून दाखवले. || Tin has the largest number of stable isotopes, 10. | सर्वाधिक स्थिर समस्थानिक कथिलाचे, 10. || Fluorine, sodium and aluminium have only one stable isotope. | फ्लुओरिन, सोडियम आणि ॲल्युमिनियम यांचा एकच स्थिर समस्थानिक आहे.
+#R12-39
+In 1900 Max Planck said that energy is given out or taken in as small packets, quanta, with E = hν. Classical physics had treated energy as continuous. This idea began modern physics.
+1900 मध्ये मॅक्स प्लँक यांनी सांगितले की ऊर्जा लहान पुंजांच्या (quanta) रूपात उत्सर्जित किंवा शोषित होते, E = hν. अभिजात भौतिकशास्त्र ऊर्जेला सलग मानत होते. या कल्पनेने आधुनिक भौतिकशास्त्र सुरू झाले.
+Newton (न्यूटन): Classical physics | laws of motion || Planck (प्लँक): Quantum theory | 1900 || C.V. Raman (सी. व्ही. रामन): Scattering of light | Nobel 1930 || Homi Bhabha (होमी भाभा): Cosmic rays | India's atomic energy programme
+Newton is the greatest name of classical physics, so the word "classical" pulls students to Newton. The question asks who took physics from classical to modern.
+न्यूटन हे अभिजात भौतिकशास्त्रातील सर्वात मोठे नाव असल्याने तो शब्द तिकडे ओढतो. प्रश्न अभिजातकडून आधुनिककडे कोणी नेले हा आहे.
+Planck won the 1918 Nobel Prize in Physics. | प्लँक यांना 1918 चे भौतिकशास्त्राचे नोबेल मिळाले. || Einstein used Planck's idea to explain the photoelectric effect. | आइनस्टाइन यांनी प्लँकची कल्पना वापरून प्रकाशविद्युत परिणाम स्पष्ट केला. || Relativity, 1905, is the other base of modern physics. | सापेक्षता सिद्धांत, 1905, हा आधुनिक भौतिकशास्त्राचा दुसरा पाया.
+#R12-52
+Einstein explained the photoelectric effect (1905). E.O. Lawrence invented the cyclotron, a machine that speeds up charged particles. De Broglie said that moving particles such as electrons also behave as waves (1924). So A-1, B-2, C-3.
+आइनस्टाइन यांनी प्रकाशविद्युत परिणाम स्पष्ट केला (1905). ई. ओ. लॉरेन्स यांनी प्रभारित कणांना वेग देणारे सायक्लोट्रॉन तयार केले. इलेक्ट्रॉनसारखे गतिमान कण तरंगासारखेही वागतात हे डी ब्रॉग्ली यांनी सांगितले (1924). म्हणून A-1, B-2, C-3.
+Einstein (आइनस्टाइन): Photoelectric effect | Nobel 1921 || Lawrence (लॉरेन्स): Cyclotron | Nobel 1939 || de Broglie (डी ब्रॉग्ली): Matter waves | Nobel 1929 || Hertz (हर्ट्झ): First observed the photoelectric effect | 1887
+Einstein is famous for relativity, but the Nobel Prize was for the photoelectric effect.
+आइनस्टाइन सापेक्षता सिद्धांतासाठी प्रसिद्ध आहेत, पण नोबेल प्रकाशविद्युत परिणामासाठी मिळाले.
+The cyclotron cannot speed up neutrons, as they have no charge. | न्यूट्रॉनवर प्रभार नसल्याने सायक्लोट्रॉन त्यांना वेग देऊ शकत नाही. || India's Variable Energy Cyclotron Centre is in Kolkata. | भारताचे Variable Energy Cyclotron Centre कोलकाता येथे आहे. || Solar cells change light into electricity. | सौर घट प्रकाशाचे विजेत रूपांतर करतात.
+#A12-29
+Isotopes have the same number of protons (same atomic number) but different numbers of neutrons, so their mass numbers differ. Example: Cl-35 and Cl-37.
+समस्थानिकांत प्रोटॉनची संख्या (अणुक्रमांक) सारखी, पण न्यूट्रॉनची वेगळी असते, म्हणून वस्तुमानांक वेगळे. उदाहरण: Cl-35 आणि Cl-37.
+Isotopes (समस्थानिक): Z same, A different || Isobars (समभार): A same, Z different | this is option 2 || Isotones (समन्यूट्रॉनिक): A − Z same
+Option 2 is the definition of isobars with the words turned round. Read which number is the same.
+पर्याय 2 ही शब्द उलटे करून दिलेली समभारांची व्याख्या आहे. कोणता अंक सारखा आहे हे वाचा.
+The word isotope was given by Frederick Soddy. | Isotope हा शब्द फ्रेडरिक सॉडी यांनी दिला. || Cobalt-60 treats cancer; iodine-131 is used for the thyroid. | कोबाल्ट-60 कर्करोगासाठी; आयोडीन-131 थायरॉइडसाठी. || Isotopes differ in physical properties such as density and boiling point. | समस्थानिकांचे घनता, उत्कलनांक असे भौतिक गुणधर्म वेगळे असतात.
+#I12-26
+Ordinary hydrogen (protium) has one proton, one electron and no neutron. It is the only stable atom without a neutron. This is its special property.
+साध्या हायड्रोजनमध्ये (प्रोटियम) एक प्रोटॉन, एक इलेक्ट्रॉन असतो आणि न्यूट्रॉन नसतो. न्यूट्रॉन नसलेला हा एकमेव स्थिर अणू. हेच त्याचे वैशिष्ट्य.
+Hydrogen (हायड्रोजन): 1 p, 0 n, 1 e || Helium (हीलियम): 2 p, 2 n, 2 e || Deuterium (ड्युटेरियम): 1 p, 1 n, 1 e
+Deuterium and tritium do have neutrons, so option 1 looks possible. But they are only about 0.02% of hydrogen; the element is described by protium.
+ड्युटेरियम आणि ट्रिटियममध्ये न्यूट्रॉन असतात, म्हणून पर्याय 1 शक्य वाटतो. पण ते हायड्रोजनच्या फक्त सुमारे 0.02%; वर्णन प्रोटियमवरून करतात.
+H⁺ is only a proton. | H⁺ म्हणजे केवळ एक प्रोटॉन. || Hydrogen is the most abundant element in the universe. | विश्वात सर्वाधिक आढळणारे मूलद्रव्य हायड्रोजन. || Henry Cavendish discovered hydrogen in 1766. | हायड्रोजनचा शोध हेन्री कॅव्हेंडिश यांनी 1766 मध्ये लावला.
+#I12-37
+An atom has as many electrons outside the nucleus as protons inside it. The charges are equal and opposite, so they cancel and the atom is neutral.
+अणूच्या केंद्रकात जितके प्रोटॉन असतात तितकेच इलेक्ट्रॉन बाहेर असतात. प्रभार समान आणि विरुद्ध असल्याने ते एकमेकांना रद्द करतात आणि अणू उदासीन राहतो.
+Atom (अणू): Protons = electrons | neutral || Cation (धन आयन): Lost electrons | Na⁺ || Anion (ऋण आयन): Gained electrons | Cl⁻ || Nucleus (केंद्रक): Positively charged
+The nucleus is positive, and some give that as the answer for the whole atom.
+केंद्रक धनप्रभारित असते, आणि काही जण संपूर्ण अणूसाठी तेच उत्तर देतात.
+Metals lose electrons; non-metals gain them. | धातू इलेक्ट्रॉन देतात; अधातू घेतात. || An atom is about 1 lakh times wider than its nucleus. | अणू त्याच्या केंद्रकापेक्षा सुमारे 1 लाख पट मोठा असतो. || Nearly all the mass of the atom is in the nucleus. | अणूचे जवळजवळ सर्व वस्तुमान केंद्रकात असते.
+#S12-28
+One mole of any substance has 6.022 × 10²³ particles. This is Avogadro's number. For example, 18 g of water is one mole and has 6.022 × 10²³ molecules.
+कोणत्याही पदार्थाच्या एका मोलमध्ये 6.022 × 10²³ कण असतात. हाच अ‍ॅव्होगॅड्रो अंक. उदाहरण: 18 g पाणी म्हणजे एक मोल आणि त्यात 6.022 × 10²³ रेणू.
+Number of particles (कणांची संख्या): 6.022 × 10²³ || Mass (वस्तुमान): Molar mass in grams | water 18 g || Volume of a gas (वायूचे आकारमान): 22.4 L at STP
+All four options have 6.022; only the power changes. Learn the power 23 by linking it with the figure.
+चारही पर्यायांत 6.022 आहे; फक्त घातांक बदलतो. 23 हा घातांक पक्का करा.
+Mole is the SI unit of amount of substance. | मोल हे पदार्थाच्या राशीचे SI एकक आहे. || Mole Day is celebrated on 23 October (10/23). | मोल दिन 23 ऑक्टोबरला (10/23) साजरा होतो. || Avogadro's law: equal volumes of gases at the same temperature and pressure have equal molecules. | अ‍ॅव्होगॅड्रोचा नियम: समान तापमान आणि दाबाला समान आकारमानाच्या वायूंत रेणू समान असतात.
