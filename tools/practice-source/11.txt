@@ -142,7 +142,7 @@ Option 3 describes acetic acid, which is made from ethanol.
 पर्याय 3 acetic acid चे वर्णन.
 Hand sanitiser has 60 to 80% alcohol. | सॅनिटायझरमध्ये 60 ते 80% alcohol. || India reached E20 petrol in 2025. | भारताने 2025 मध्ये E20 गाठले. || Ethanol is also a solvent for tincture iodine. | Tincture iodine मध्ये ethanol द्रावक.
 #P11-14|11|4
-The oil used to detect leakage of LPG, ethyl mercaptan, has its smell because of the element:
+Ethyl mercaptan is added to LPG so that a leak can be smelt. Its smell is due to the element:
 LPG गळती कळण्यासाठी मिसळलेल्या ethyl mercaptan चा वास कोणत्या मूलद्रव्यामुळे?
 chlorine|nitrogen|phosphorus|sulphur
 क्लोरीन|नायट्रोजन|फॉस्फरस|गंधक
