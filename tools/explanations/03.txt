@@ -1,0 +1,287 @@
+#R26-54
+A glass lens in a medium of higher refractive index bends light the opposite way. A convex lens then diverges light, so its focal length changes sign and becomes negative. For a concave lens the sign also reverses (negative to positive); the key takes "negative" as the answer.
+काचेपेक्षा जास्त अपवर्तनांकाच्या माध्यमात भिंग उलट वागते. बहिर्वक्र भिंग प्रकाश पसरवते, म्हणून नाभीय अंतराचे चिन्ह बदलून ऋण होते. अंतर्वक्र भिंगाचेही चिन्ह उलटते; आयोगाचे उत्तर "negative".
+Medium lower than lens (माध्यम कमी): Convex converges | normal || Medium equal to lens (समान): Focal length infinite | lens not seen || Medium higher than lens (माध्यम जास्त): Nature reversed
+"Infinite" is the answer when both indices are equal, not when the medium is more.
+"Infinite" हे दोन्ही अपवर्तनांक समान असताना; माध्यमाचा जास्त असताना नाही.
+An air bubble in water acts as a diverging lens. | पाण्यातील हवेचा बुडबुडा अपसारी भिंगासारखा. || Focal length of a mirror does not change in water. | आरशाचे नाभीय अंतर पाण्यात बदलत नाही. || In water a glass lens has a longer focal length. | पाण्यात काचेच्या भिंगाचे नाभीय अंतर वाढते.
+#MC25-73
+As wavelength increases, refractive index decreases (Cauchy's relation). So red, with the longest wavelength, bends least and violet bends most.
+तरंगलांबी वाढली की अपवर्तनांक घटतो (Cauchy). म्हणून लाल सर्वात कमी, जांभळा सर्वात जास्त वळतो.
+Violet (जांभळा): Shortest wavelength | highest index | most bending || Red (लाल): Longest wavelength | lowest index | least bending || Frequency (वारंवारिता): Same in every medium
+Increases is true for frequency: more frequency, more index. For wavelength it is opposite.
+वारंवारिता वाढल्यास अपवर्तनांक वाढतो; तरंगलांबीसाठी उलट.
+This splitting is dispersion. | यामुळे प्रकाशाचे अपस्करण होते. || In vacuum all colours have the same speed. | निर्वातात सर्व रंगांचा वेग समान. || Red is used for danger signals as it scatters least. | लाल रंग कमी विकिरण पावतो, म्हणून धोक्याचा इशारा.
+#B24-80
+The eye sees wavelengths from about 400 nm (violet) to 700 nm (red).
+डोळ्याला सुमारे 400 nm (जांभळा) ते 700 nm (लाल) तरंगलांबी दिसते.
+Radio (रेडिओ): Above 0.1 m || Microwave (सूक्ष्मतरंग): 0.1 m to 1 mm || Infrared (अवरक्त): 1 mm to 700 nm || Visible (दृश्य): 700 to 400 nm || Ultraviolet (अतिनील): 400 to 1 nm || X-ray, gamma (क्ष, गॅमा): Below 1 nm
+Each option is a real band: infrared, microwave, ultraviolet, visible.
+प्रत्येक पर्याय खरा पट्टा: अवरक्त, सूक्ष्मतरंग, अतिनील, दृश्य.
+Eye is most sensitive to yellow-green, about 555 nm. | डोळा पिवळ्या-हिरव्या (555 nm) रंगाला सर्वात संवेदनशील. || 400 nm = 4000 angstrom. | 400 nm = 4000 angstrom. || Snakes like pit vipers sense infrared. | Pit viper साप अवरक्त जाणतात.
+#R23-37
+360/36 = 10. When this number is even, images = 10 − 1 = 9.
+360/36 = 10. ही संख्या सम असल्यास प्रतिमा = 10 − 1 = 9.
+n even (n सम): n − 1 images || n odd, object in the middle (n विषम, मध्यावर): n − 1 || n odd, not in the middle (n विषम, मध्यावर नाही): n || Parallel mirrors, 0° (समांतर): Infinite
+10 is only 360/36. Do not forget to take away 1.
+10 हे फक्त 360/36. त्यातून 1 वजा करा.
+At 90° there are 3 images, at 60° 5. | 90° ला 3, 60° ला 5 प्रतिमा. || Kaleidoscope has mirrors at 60°. | Kaleidoscope मध्ये आरसे 60° वर. || Same type in Rajyaseva 2022. | राज्यसेवा 2022 मध्ये असाच प्रश्न.
+#MC23-72
+Refractive index changes with frequency, so colours separate: this is dispersion (a). Every material does this to some extent; only in vacuum do all colours travel alike (b).
+अपवर्तनांक वारंवारितेनुसार बदलतो, म्हणून रंग वेगळे होतात: अपस्करण (a). प्रत्येक पदार्थात थोडेफार होते; फक्त निर्वातात सर्व रंग समान वेगाने (b).
+Dispersive (अपस्करणी): Glass, water, air a little || Non-dispersive (अपस्करण नसलेले): Vacuum || Spectrum (वर्णपंक्ती): VIBGYOR || Discoverer (शोधक): Newton, 1666
+"All" and "only" in (b) make us doubt it. Here the statement is true.
+(b) मधील "all", "only" मुळे शंका येते; येथे ते बरोबर.
+A second inverted prism joins the colours again. | उलटा दुसरा प्रिझम रंग पुन्हा एकत्र करतो. || Rainbow is natural dispersion. | इंद्रधनुष्य हे नैसर्गिक अपस्करण. || Light from the Sun has seven colours. | सूर्यप्रकाशात सात रंग.
+#MC23-73
+In myopia the eyeball is too long or the lens too strong, so the image falls in front of the retina. A concave lens corrects it.
+Myopia मध्ये नेत्रगोल लांब किंवा भिंगाची शक्ती जास्त, म्हणून प्रतिमा दृष्टिपटलाच्या पुढे. अंतर्वक्र भिंगाने दुरुस्ती.
+Myopia (निकटदृष्टिता): Far not clear | concave lens || Hypermetropia (दूरदृष्टिता): Near not clear | image behind retina | convex lens || Presbyopia (वृद्धदृष्टिता): Old age | bifocal || Astigmatism (बिंदुविकार): Cylindrical lens
+Near-sighted means near is seen well, not that near is the problem.
+निकटदृष्टिता म्हणजे जवळचे नीट दिसते, जवळचे दिसत नाही असे नाही.
+Power of a myopic person's glasses is minus. | निकटदृष्टितेच्या चष्म्याचा नंबर ऋण. || Normal eye sees from 25 cm to infinity. | सामान्य डोळा 25 cm ते अनंत अंतर पाहतो. || LASIK reshapes the cornea. | LASIK मध्ये पारपटलाचा आकार बदलतात.
+#R22-41
+360/30 = 12, an even number. Images = 12 − 1 = 11.
+360/30 = 12, सम संख्या. प्रतिमा = 12 − 1 = 11.
+30° (30 अंश): 11 || 45° (45 अंश): 7 || 60° (60 अंश): 5 || 90° (90 अंश): 3 || 0° (समांतर): Infinite
+12 is given for those who stop at the division.
+भागाकारावर थांबणाऱ्यांसाठी 12 दिले आहे.
+Plane mirror image is virtual, erect and of the same size. | सपाट आरशातील प्रतिमा आभासी, सुलट, समान आकाराची. || To see the full body, a mirror of half the height is enough. | पूर्ण शरीर दिसण्यासाठी निम्म्या उंचीचा आरसा पुरेसा. || Barber shop's many images come from parallel mirrors. | सलूनमधील अनेक प्रतिमा समांतर आरशांमुळे.
+#B22-72
+Light first enters the eye through the cornea, a clear thin membrane. Most bending of light also happens there.
+प्रकाश प्रथम पारदर्शक पातळ पटल cornea (पारपटल) मधून डोळ्यात जातो. प्रकाशाचे सर्वाधिक अपवर्तनही तिथेच.
+Cornea (पारपटल): First layer | most refraction || Iris (बुबुळ): Colour | controls pupil || Pupil (बाहुली): Hole || Lens (भिंग): Fine focus || Retina (दृष्टिपटल): Screen | rods and cones
+Pupil is where light passes in, but it is a hole, not a membrane.
+बाहुलीतून प्रकाश जातो, पण ते छिद्र आहे, पटल नाही.
+Cornea is given in eye donation. | नेत्रदानात cornea दिला जातो. || Cornea has no blood vessels. | Cornea मध्ये रक्तवाहिन्या नसतात. || Eye donation is within about 6 hours of death. | मृत्यूनंतर सुमारे 6 तासांत नेत्रदान.
+#R21-56
+The light goes and comes back in 2.56 s, so one way takes 1.28 s. Distance = 3 × 10⁸ × 1.28 = 3.84 × 10⁸ m.
+प्रकाश जाऊन परत येण्यास 2.56 s; एका बाजूला 1.28 s. अंतर = 3 × 10⁸ × 1.28 = 3.84 × 10⁸ m.
+Speed of light (प्रकाशाचा वेग): 3 × 10⁸ m/s || Moon (चंद्र): 3.84 lakh km | 1.28 s || Sun (सूर्य): 15 crore km | about 500 s
+7.68 × 10⁸ is the distance both ways. Divide by 2.
+7.68 × 10⁸ हे दोन्ही बाजूंचे अंतर. 2 ने भागा.
+Option 3 is ten times too big: 38.4 × 10⁵ km. | पर्याय 3 दहा पट मोठा. || Apollo 11 left mirrors on the Moon for this. | यासाठी Apollo 11 ने चंद्रावर परावर्तक ठेवले. || Echo and radar sums use the same half. | प्रतिध्वनी, रडार उदाहरणांतही निम्मा काळ.
+#C21-72
+A convex mirror gives a small, erect image and a wide view of the road behind, so it is used as a rear view mirror.
+बहिर्वक्र (convex) आरसा लहान, सुलट प्रतिमा आणि मागील रस्त्याचे विस्तृत दृश्य देतो; म्हणून वाहनांचा मागील दृश्याचा आरसा.
+Convex (बहिर्वक्र): Rear view, street lamp reflector, shop security || Concave (अंतर्वक्र): Shaving, dentist, headlight, solar furnace || Plane (सपाट): Home mirror, periscope
+Concave mirror is used in the headlight of the same vehicle. Do not mix the two.
+त्याच वाहनाच्या headlight मध्ये अंतर्वक्र. दोन्ही मिसळू नका.
+Vehicles in the mirror are nearer than they look. | आरशात दिसतात त्यापेक्षा वाहने जवळ असतात. || Image in a convex mirror is always virtual. | बहिर्वक्र आरशाची प्रतिमा नेहमी आभासी. || f = R/2. | f = R/2.
+#R19-4
+In an optical fibre light strikes the inner wall at more than the critical angle and is totally reflected again and again. The principle is total internal reflection only.
+Optical fibre मध्ये प्रकाश आतील पृष्ठावर क्रांतिक कोनापेक्षा जास्त कोनात पडतो आणि वारंवार पूर्ण आंतरिक परावर्तन पावतो. तत्त्व फक्त हेच.
+Condition 1 (अट 1): Dense to rare medium || Condition 2 (अट 2): Angle more than critical angle || Core (गाभा): Higher index || Cladding (आवरण): Lower index || Others (इतर): Diamond, mirage, prism in binoculars
+Ordinary reflection is not the same as total internal reflection. So "a, b and c" is wrong.
+साधे परावर्तन आणि पूर्ण आंतरिक परावर्तन वेगळे. म्हणून "a, b and c" चूक.
+Narinder Singh Kapany is called the father of fibre optics. | Narinder Singh Kapany: fibre optics चे जनक. || Endoscope uses optical fibre. | Endoscope मध्ये optical fibre. || Critical angle of diamond is 24.4°. | हिऱ्याचा क्रांतिक कोन 24.4°.
+#B19-71
+In a raindrop sunlight is refracted on entering, dispersed into colours, reflected inside and refracted again on leaving. There is no external reflection.
+पावसाच्या थेंबात प्रकाशाचे अपवर्तन, अपस्करण, आंतरिक परावर्तन आणि बाहेर पडताना पुन्हा अपवर्तन. बाह्य परावर्तन नाही.
+Refraction (अपवर्तन): Twice || Dispersion (अपस्करण): Into colours || Internal reflection (आंतरिक परावर्तन): Once in primary | twice in secondary rainbow
+Option 1 misses the reflection inside, without which light would not come back to us.
+पर्याय 1 मध्ये आंतरिक परावर्तन नाही; त्याशिवाय प्रकाश आपल्याकडे परत येत नाही.
+Rainbow is seen opposite to the Sun. | इंद्रधनुष्य सूर्याच्या विरुद्ध दिशेला. || Primary rainbow has red outside. | प्राथमिक इंद्रधनुष्यात लाल बाहेर. || From an aeroplane it may look a full circle. | विमानातून पूर्ण वर्तुळ दिसू शकते.
+#B19-73
+Light has different speeds in different media. Because the speed changes at the surface, a slanting ray changes direction. So (b) explains (a).
+वेगवेगळ्या माध्यमांत प्रकाशाचा वेग वेगळा. सीमेवर वेग बदलल्याने तिरपा किरण दिशा बदलतो. म्हणून (b) हे (a) चे कारण.
+Rare to dense (विरल ते घन): Speed falls | bends towards normal || Dense to rare (घन ते विरल): Speed rises | bends away || Straight along normal (लंब आपाती): No bending || Snell's law (स्नेल): n = sin i / sin r
+At right angles to the surface the ray does not turn though its speed changes.
+लंब पडणाऱ्या किरणाचा वेग बदलतो, पण दिशा बदलत नाही.
+n = speed in vacuum / speed in medium. | n = निर्वातातील वेग / माध्यमातील वेग. || Frequency does not change in refraction. | अपवर्तनात वारंवारिता बदलत नाही. || Diamond has a very high index, 2.42. | हिऱ्याचा अपवर्तनांक 2.42.
+#R18-37
+In the biprism experiment λ = X d / D, where X is fringe width, d the distance between the two coherent sources and D the distance from slit to eyepiece. So all three are needed.
+Biprism प्रयोगात λ = X d / D; X = पट्टीची रुंदी, d = दोन सुसंगत स्रोतांतील अंतर, D = फट ते नेत्रिका अंतर. म्हणून तिन्ही लागतात.
+X (एक्स): Fringe width || d (डी): Distance between sources || D (मोठा डी): Slit to eyepiece || Coherent sources (सुसंगत स्रोत): Same frequency | fixed phase difference
+λ is a property of light and does not itself change. The question means "its value is worked out from".
+λ हा प्रकाशाचा गुण; तो बदलत नाही. प्रश्नाचा अर्थ "किंमत कशावरून काढतात".
+Fringe width X = λD/d. | पट्टीची रुंदी X = λD/d. || Young's double slit was done in 1801. | Young चा द्विफट प्रयोग 1801. || Colours of a soap bubble are due to interference. | साबणाच्या फुग्याचे रंग व्यतिकरणामुळे.
+#R18-38
+The near point is 50 cm and must be brought to 25 cm. 1/f = 1/25 − 1/50 = 1/50, so f = +50 cm: a convex lens.
+निकटबिंदू 50 cm वर, तो 25 cm हवा. 1/f = 1/25 − 1/50 = 1/50, f = +50 cm: बहिर्वक्र भिंग.
+Defect (दोष): Hypermetropia | near not clear || Lens (भिंग): Convex | plus power || Power (शक्ती): 1/0.5 = +2 D || Normal near point (सामान्य निकटबिंदू): 25 cm
+25 cm is the normal distance and not the focal length here.
+25 cm हे सामान्य अंतर; येथे नाभीय अंतर नाही.
+Concave lens would be for far objects. | दूरच्या वस्तूंसाठी अंतर्वक्र. || Power in dioptre = 1/f in metre. | शक्ती (D) = 1/f (metre). || Children can see nearer than 25 cm. | लहान मुलांचा निकटबिंदू 25 cm पेक्षा कमी.
+#R18-40
+Fringe width = λD/d = (500 × 10⁻⁹ × 1)/(1 × 10⁻³) = 5 × 10⁻⁴ m = 0.5 mm.
+पट्टीची रुंदी = λD/d = (500 × 10⁻⁹ × 1)/(1 × 10⁻³) = 5 × 10⁻⁴ m = 0.5 mm.
+λ (तरंगलांबी): 500 nm | green || D (पडद्याचे अंतर): 1 m || d (फटींतील अंतर): 1 mm || Closer slits (फटी जवळ): Wider fringes
+Powers of ten decide here. 5 × 10⁻⁴ m is 0.5 mm, not 5 mm or 0.05 mm.
+दहाचे घातांक निर्णायक. 5 × 10⁻⁴ m = 0.5 mm.
+Red light gives wider fringes than blue. | लाल प्रकाशाच्या पट्ट्या निळ्यापेक्षा रुंद. || In water fringes become narrower. | पाण्यात पट्ट्या अरुंद होतात. || With white light the centre fringe is white. | पांढऱ्या प्रकाशात मधली पट्टी पांढरी.
+#B18-71
+For a concave mirror a ray parallel to the axis goes through the focus after reflection (A). By reversing the path, a ray through the focus comes out parallel (B). Both are correct.
+अंतर्वक्र आरशात अक्षाला समांतर किरण परावर्तनानंतर नाभीतून जातो (A). उलट मार्गाने नाभीतून आलेला किरण समांतर होतो (B). दोन्ही बरोबर.
+Parallel ray (समांतर किरण): Through focus || Ray through focus (नाभीतून): Parallel || Ray through centre of curvature (वक्रता केंद्रातून): Returns by the same path || Ray at pole (ध्रुवावर): Equal angle
+The two statements are opposites, so one seems wrong. Light paths can be reversed.
+विधाने उलट असल्याने एक चूक वाटते. प्रकाशाचा मार्ग उलटवता येतो.
+Headlight uses (B): bulb at the focus. | Headlight (B) वर: दिवा नाभीवर. || Solar furnace uses (A). | सौर भट्टी (A) वर. || Object between pole and focus: enlarged virtual image. | वस्तू ध्रुव-नाभी दरम्यान: मोठी आभासी प्रतिमा.
+#B18-85
+Rods and cones are light-sensitive cells of the retina. Rods work in dim light and cones for colour in bright light.
+Rods आणि cones या दृष्टिपटलातील प्रकाशसंवेदी पेशी. Rods मंद प्रकाशात, cones तेजस्वी प्रकाशात रंगांसाठी.
+Rods (दंड पेशी): About 12 crore | dim light | rhodopsin || Cones (शंकू पेशी): About 60 lakh | colour | red, green, blue || Yellow spot (पीतबिंदू): Most cones | clearest || Blind spot (अंधबिंदू): No cells
+Cochlea is in the ear and also has sensory cells, but for sound.
+Cochlea कानात; तिथेही संवेदी पेशी, पण ध्वनीसाठी.
+Lack of vitamin A harms rods: night blindness. | जीवनसत्त्व A अभावी rods बाधित: रातांधळेपणा. || Colour blindness is due to defect in cones. | रंगांधता cones च्या दोषामुळे. || Owl has many rods. | घुबडात rods जास्त.
+#C18-47
+Splitting of white light into its colours by a prism is dispersion. Each colour is refracted by a different amount.
+प्रिझममधून पांढऱ्या प्रकाशाचे रंगांत विभाजन म्हणजे dispersion (अपस्करण). प्रत्येक रंग वेगळ्या प्रमाणात वळतो.
+Dispersion (अपस्करण): Prism, rainbow || Scattering (विकिरण): Blue sky, red sunset || Diffraction (विवर्तन): Bending at edges | colours on a CD || Interference (व्यतिकरण): Soap bubble, oil film
+Refraction does happen in the prism, but separation of colours has its own name.
+प्रिझममध्ये अपवर्तन होतेच, पण रंग वेगळे होण्याला dispersion म्हणतात.
+VIBGYOR: violet to red. | VIBGYOR: जांभळा ते लाल (तानापिहिनिपाजा). || Violet bends most, red least. | जांभळा सर्वात जास्त, लाल सर्वात कमी वळतो. || A plain glass slab shows no separate colours. | काचेच्या चौकोनी ठोकळ्यात रंग वेगळे दिसत नाहीत.
+#R17-53
+Lens maker's formula: 1/f = (n − 1)(1/R₁ + 1/R₂) = 0.5 × (2/50) = 1/50. So f = 50 cm.
+Lens maker's formula: 1/f = (n − 1)(1/R₁ + 1/R₂) = 0.5 × (2/50) = 1/50. म्हणून f = 50 cm.
+Double convex, n = 1.5 (द्विबहिर्वक्र): f = R || Plano-convex, n = 1.5 (समतल-बहिर्वक्र): f = 2R || Mirror (आरसा): f = R/2
+25 cm comes from the mirror formula R/2. It does not apply to lenses.
+25 cm हे आरशाच्या R/2 सूत्राने; भिंगाला लागू नाही.
+Thicker, more curved lens has a shorter focal length. | जास्त वक्र भिंगाचे नाभीय अंतर कमी. || Its power is +2 D. | त्याची शक्ती +2 D. || Cutting a lens across its middle plane doubles f. | भिंग मध्यातून उभे कापल्यास f दुप्पट.
+#B17-71
+The far point is 2 m. The lens must bring far objects to 2 m, so f = −2 m and power = −1/2 = −0.5 D.
+दूरबिंदू 2 m. दूरच्या वस्तूची प्रतिमा 2 m वर हवी, म्हणून f = −2 m, शक्ती = −0.5 D.
+Defect (दोष): Myopia || Lens (भिंग): Concave | minus || f (नाभीय अंतर): Equal to far point || Power (शक्ती): 1/f in metre
+−1.0 and +2.0 come from using 2 directly. Take 1/2.
+2 थेट घेतल्यास चूक. 1/2 घ्या.
+Far point of a normal eye is infinity. | सामान्य डोळ्याचा दूरबिंदू अनंत. || Too much near work and phone use increase myopia in children. | जास्त जवळचे काम, फोन यांमुळे मुलांत निकटदृष्टिता वाढते. || Concave lens always forms a small virtual image. | अंतर्वक्र भिंगाची प्रतिमा लहान आणि आभासी.
+#R16-55
+Light from the pebble bends away from the normal as it leaves water. Our eye sees it along a straight line, so the pebble looks raised, nearer to the surface.
+खड्यापासूनचा प्रकाश पाण्याबाहेर येताना स्तंभिकेपासून दूर वळतो. डोळा सरळ रेषेत पाहतो, म्हणून खडा वर, पृष्ठभागाजवळ दिसतो.
+Apparent depth (आभासी खोली): Real depth / n || Water (पाणी): n = 1.33 | looks 3/4 || Seen from inside water (पाण्यातून बाहेर पाहताना): Object in air looks higher
+"Deeper" would happen only if light bent the other way.
+प्रकाश उलट वळला असता तरच "खोल" दिसला असता.
+A pencil in water looks bent. | पाण्यातील पेन्सिल वाकलेली दिसते. || Pools are deeper than they look, so take care. | तलाव दिसतो त्यापेक्षा खोल असतो. || Sun is seen about 2 min before sunrise by refraction. | अपवर्तनामुळे सूर्य सुमारे 2 मिनिटे आधी दिसतो.
+#A16-72
+Raindrops act like tiny prisms and disperse sunlight into colours, so a rainbow forms.
+पावसाचे थेंब लहान प्रिझमसारखे सूर्यप्रकाशाचे अपस्करण करतात, म्हणून इंद्रधनुष्य.
+Rainbow (इंद्रधनुष्य): Dispersion || Blue sky (निळे आकाश): Scattering || Oil film (तेलाचा तवंग): Interference || CD colours (CD चे रंग): Diffraction
+Scattering also gives colours to the sky, but by dust and gas molecules, not raindrops.
+विकिरणानेही आकाशाला रंग, पण ते कणांमुळे; थेंबांमुळे नाही.
+Rainbow needs the Sun behind you and rain in front. | सूर्य मागे आणि पाऊस समोर हवा. || Angle of red is about 42°. | लाल रंगाचा कोन सुमारे 42°. || Secondary rainbow is fainter with colours reversed. | दुय्यम इंद्रधनुष्य फिकट, रंग उलटे.
+#I16-73
+If the cornea is not a perfect part of a sphere, vertical and horizontal lines are not focused together. This is astigmatism, corrected by a cylindrical lens.
+पारपटल गोलाकार नसल्यास उभ्या-आडव्या रेषा एकत्र स्पष्ट दिसत नाहीत: astigmatism. दंडगोलाकार (cylindrical) भिंगाने दुरुस्ती.
+Astigmatism (बिंदुविकार): Cylindrical || Myopia (निकटदृष्टिता): Concave || Hypermetropia (दूरदृष्टिता): Convex || Presbyopia (वृद्धदृष्टिता): Bifocal || Cataract (मोतीबिंदू): Lens cloudy | operation
+Hypometropia is another name for myopia. It looks like a third choice.
+Hypometropia हे myopia चेच दुसरे नाव.
+Bifocal lens was made by Benjamin Franklin. | Bifocal भिंग Benjamin Franklin यांचे. || Presbyopia comes after about 40 years of age. | Presbyopia सुमारे 40 वर्षांनंतर. || Glaucoma is due to high pressure in the eye. | काचबिंदू डोळ्यातील जास्त दाबामुळे.
+#R15-49
+LIDAR (Light Detection and Ranging) sends laser pulses and studies the light that returns. It measures dust, clouds and gases in the air.
+LIDAR (Light Detection and Ranging) लेसरचे स्पंद पाठवून परत आलेल्या प्रकाशाचा अभ्यास करते. हवेतील धूळ, ढग, वायू मोजते.
+LIDAR (लिडार): Laser light || RADAR (रडार): Radio waves | aircraft || SONAR (सोनार): Ultrasound | sea || LASER (लेसर): Light Amplification by Stimulated Emission of Radiation
+"Ledar" is a made-up word near the right spelling.
+"Ledar" हा बनावट शब्द.
+First laser was made by Maiman in 1960 (ruby). | पहिला लेसर Maiman, 1960 (ruby). || LIDAR is used in self-driving cars. | स्वयंचलित गाड्यांत LIDAR. || Laser light has one colour, one phase and one direction. | लेसर एकवर्णी, सुसंगत, एका दिशेचा.
+#R15-54
+In a telescope or microscope the field lens and the eye lens together make the eyepiece. As it has two lenses it is called a compound eyepiece.
+दुर्बीण किंवा सूक्ष्मदर्शकात field lens आणि eye lens मिळून नेत्रिका. दोन भिंगांमुळे compound eyepiece.
+Objective (वस्तुभिंग): Towards the object || Field lens (क्षेत्रभिंग): Gathers rays | wider view || Eye lens (नेत्रभिंग): Near the eye | magnifies || Types (प्रकार): Huygens, Ramsden
+The objective is a separate lens at the other end.
+Objective हे दुसऱ्या टोकाचे वेगळे भिंग.
+In a telescope the objective is large. | दुर्बिणीत वस्तुभिंग मोठे. || In a microscope the objective has a short focal length. | सूक्ष्मदर्शकात वस्तुभिंगाचे नाभीय अंतर कमी. || Telescope power = f of objective / f of eyepiece. | दुर्बिणीची विशालन शक्ती = f(वस्तुभिंग)/f(नेत्रिका).
+#S15-73
+Flint glass has lead oxide and a high refractive index, so it is used for lenses and prisms. Today plastic lenses are common too.
+Flint glass मध्ये lead oxide, अपवर्तनांक जास्त; म्हणून भिंगे आणि प्रिझमसाठी. आज प्लास्टिक भिंगेही प्रचलित.
+Flint glass (फ्लिंट काच): Lenses, prisms || Pyrex (पायरेक्स): Borosilicate | laboratory, cooking || Soda glass (साधी काच): Bottles, windows || Cobalt glass (कोबाल्ट काच): Blue || Crookes glass (क्रूक्स काच): Goggles | stops ultraviolet
+Pyrex is the famous glass, but its use is where heat is present.
+Pyrex प्रसिद्ध, पण उष्णता असते तिथे.
+Safety glass has a plastic layer between two sheets. | सुरक्षा काचेत दोन थरांत प्लास्टिक. || Glass is a supercooled liquid. | काच हा अतिशीत द्रव मानतात. || Hydrofluoric acid etches glass. | Hydrofluoric acid काच कोरते.
+#R14-52
+When a photon strikes a molecule and gives or takes a little energy (inelastic), the scattered light has a changed wavelength. This is the Raman effect.
+फोटॉन रेणूवर आदळून थोडी ऊर्जा देतो किंवा घेतो (अस्थितिस्थापक), तेव्हा विखुरलेल्या प्रकाशाची तरंगलांबी बदलते: Raman effect.
+Raman (रामन): Photon and molecule | inelastic || Rayleigh (रेले): Same wavelength | elastic | blue sky || Compton (कॉम्प्टन): X-ray photon and electron || Photoelectric (प्रकाशविद्युत): Electron thrown out
+"With e⁻" is the Compton effect. Look for the word molecule.
+"e⁻ सह" म्हणजे Compton परिणाम. "Molecule" हा शब्द शोधा.
+Found on 28 February 1928: National Science Day. | शोध 28 फेब्रुवारी 1928: राष्ट्रीय विज्ञान दिन. || Nobel Prize in 1930. | 1930 चे Nobel. || Raman spectroscopy finds what a substance is made of. | Raman spectroscopy ने पदार्थाची ओळख.
+#I14-71
+Ultraviolet is shorter than violet (A) and the index of a prism differs with colour (C). Infrared is longer than red, so B is false.
+अतिनील जांभळ्यापेक्षा कमी तरंगलांबीचे (A); प्रिझमचा अपवर्तनांक रंगानुसार वेगळा (C). अवरक्त लालपेक्षा जास्त तरंगलांबीचे, म्हणून B चूक.
+Ultra (अल्ट्रा): Beyond violet | higher frequency || Infra (इन्फ्रा): Below red | lower frequency || UV (अतिनील): Kills germs | vitamin D || IR (अवरक्त): Heat | remote control
+"Infra" means below, but it is below in frequency and not in wavelength.
+"Infra" म्हणजे खाली, पण वारंवारितेने; तरंगलांबीने नाही.
+Ozone stops ultraviolet rays. | ओझोन अतिनील किरण अडवतो. || Order of wavelength: gamma, X, UV, visible, IR, micro, radio. | तरंगलांबीचा चढता क्रम: gamma, X, UV, दृश्य, IR, micro, radio. || Greenhouse gases absorb infrared. | हरितगृह वायू अवरक्त शोषतात.
+#S14-71
+In a camera the aperture controls light and the lens is moved to focus. In the eye the iris does the first (a) and the ciliary muscle changes the lens shape for focus (b).
+कॅमेऱ्यात aperture प्रकाश नियंत्रित करतो, भिंग सरकवून focus करतात. डोळ्यात iris पहिले काम करतो (a), ciliary स्नायू भिंगाचा आकार बदलून focus करतो (b).
+Iris (बुबुळ): Aperture || Ciliary muscle (समायोजी स्नायू): Focusing || Retina (दृष्टिपटल): Film, sensor || Eyelid (पापणी): Shutter, lens cap || Lens (भिंग): Lens
+Eyelids are also called the shutter, so (a) is doubted. The key accepts it.
+पापण्यांना shutter म्हणतात म्हणून (a) वर शंका; उत्तरसूची ते मान्य करते.
+Camera changes lens distance; the eye changes focal length. | कॅमेरा भिंगाचे अंतर, डोळा नाभीय अंतर बदलतो. || This power of the eye is accommodation. | या क्षमतेला समायोजन म्हणतात. || Image on the retina is real and inverted. | दृष्टिपटलावरील प्रतिमा वास्तव आणि उलटी.
+#S14-72
+Red has the longest wavelength and is bent least. Violet has the shortest wavelength and is bent most. So both statements are false.
+लाल रंगाची तरंगलांबी सर्वात जास्त, विचलन सर्वात कमी. जांभळ्याची तरंगलांबी सर्वात कमी, विचलन सर्वात जास्त. दोन्ही विधाने चूक.
+Red (लाल): About 700 nm | least deviation || Violet (जांभळा): About 400 nm | most deviation || Yellow (पिवळा): Middle | mean deviation
+Both statements have the colours exchanged. If one is wrong, so is the other.
+दोन्ही विधानांत रंगांची अदलाबदल. एक चूक तर दुसरेही चूक.
+More frequency, more energy: violet photon has more energy. | वारंवारिता जास्त, ऊर्जा जास्त: जांभळा. || Fog lamps are yellow as it passes well and is seen well. | धुक्यातील दिवे पिवळे. || Same rule: Group C mains 2025. | गट क मुख्य 2025 मध्येही.
+#A13-76
+The iris is the coloured ring. It makes the pupil small in bright light and large in the dark, so it controls the light.
+Iris (बुबुळ) हा रंगीत पडदा. तेजस्वी प्रकाशात बाहुली लहान, अंधारात मोठी करतो; म्हणून प्रकाश नियंत्रित करतो.
+Iris (बुबुळ): Controls || Pupil (बाहुली): Opening || Retina (दृष्टिपटल): Image || Cornea (पारपटल): Entry || Optic nerve (दृक चेता): To the brain
+The pupil becomes small and large, but it is the iris that does it.
+बाहुली लहान-मोठी होते, पण ते काम iris करतो.
+Entering a dark hall, we see little at first as the pupil is small. | अंधाऱ्या सभागृहात सुरुवातीला कमी दिसते, कारण बाहुली लहान. || Iris pattern is used in Aadhaar. | आधारमध्ये iris ची ओळख. || Atropine drops widen the pupil. | Atropine थेंबांनी बाहुली मोठी होते.
+#I13-28
+The blue sky comes from scattering of light by air. High up there is no air, so there is no scattering and the sky looks dark. Both statements are correct.
+हवेतील विकिरणामुळे आकाश निळे. उंचावर हवा नाही, म्हणून विकिरण नाही आणि आकाश काळे दिसते. दोन्ही विधाने बरोबर.
+On Earth (पृथ्वीवर): Air scatters blue | blue sky || In space, on Moon (अंतराळात, चंद्रावर): No air | black sky || Sunset (सूर्यास्त): Long path | blue lost | red seen
+Option 1 is true and one may stop there. It is the reason for option 2, so both go together.
+पर्याय 1 बरोबर म्हणून थांबू नका; तो पर्याय 2 चे कारण.
+Stars can be seen by day from space. | अंतराळातून दिवसाही तारे दिसू शकतात. || Stars do not twinkle for an astronaut. | अंतराळवीराला तारे लुकलुकताना दिसत नाहीत. || Sea looks blue mainly as water absorbs red. | पाणी लाल रंग शोषते म्हणून समुद्र निळा.
+#I13-34
+On a hot day the air near the ground is hot and thin. Light from the sky or a tree bends upward layer by layer and is totally reflected, so we see an inverted image like water. This is a mirage.
+उन्हाळ्यात जमिनीलगतची हवा तप्त आणि विरळ. आकाश, झाडापासूनचा प्रकाश थराथराने वर वळतो आणि पूर्ण आंतरिक परावर्तन होते; पाण्यासारखी उलटी प्रतिमा दिसते: मृगजळ.
+Mirage (मृगजळ): Hot ground | dense air above || Looming (लूमिंग): Cold sea | image in the air || Condition (अट): Dense to rare | beyond critical angle
+Reflection from the ground is what it looks like, but the ground does not reflect.
+जमिनीवरून परावर्तन वाटते, पण जमीन परावर्तन करत नाही.
+Seen on tar roads at noon. | दुपारी डांबरी रस्त्यावर दिसते. || Diamond shines by the same principle. | हिरा याच तत्त्वाने चमकतो. || Hot air has a lower refractive index. | गरम हवेचा अपवर्तनांक कमी.
+#S13-84
+When light passes slantwise from one medium to another its speed changes and it bends. This is refraction.
+प्रकाश एका माध्यमातून दुसऱ्यात तिरपा जाताना वेग बदलून वळतो: refraction (अपवर्तन).
+Reflection (परावर्तन): Returns in the same medium || Refraction (अपवर्तन): Bends into another medium || Dispersion (अपस्करण): Colours separate || Deviation (विचलन): Angle of turning
+Deviation also means turning, but it is the name of the angle.
+Deviation म्हणजेही वळणे, पण ते कोनाचे नाव.
+Twinkling of stars is due to refraction. | ताऱ्यांचे लुकलुकणे अपवर्तनामुळे. || Lenses work by refraction. | भिंग अपवर्तनावर. || Oblique means slanting. | Oblique म्हणजे तिरपा.
+#R12-32
+Light comes in tiny packets of energy called photons. Einstein used this idea in 1905 to explain the photoelectric effect.
+प्रकाश ऊर्जेच्या लहान पुंजांत येतो; त्यांना photons. Einstein यांनी 1905 मध्ये प्रकाशविद्युत परिणाम याने स्पष्ट केला.
+Photon (फोटॉन): No mass at rest | no charge | E = hν || Electron (इलेक्ट्रॉन): Negative || Positron (पॉझिट्रॉन): Positive electron || Proton (प्रोटॉन): Positive | in nucleus
+Photon and proton look alike. Photo means light.
+Photon आणि proton सारखे. Photo म्हणजे प्रकाश.
+Light has both wave and particle nature. | प्रकाशाला तरंग आणि कण दोन्ही स्वरूप. || Newton gave the particle idea, Huygens the wave idea. | कण कल्पना Newton, तरंग कल्पना Huygens. || Quantum idea came from Planck in 1900. | पुंज कल्पना Planck, 1900.
+#A12-40
+Air molecules scatter short waves much more than long ones. Blue is scattered far more than red, so the sky looks blue from every side.
+हवेचे रेणू कमी तरंगलांबीचे विकिरण जास्त करतात. निळा लालपेक्षा खूप जास्त विखुरतो, म्हणून आकाश निळे.
+Rayleigh scattering (रेले विकिरण): ∝ 1/λ⁴ || Violet (जांभळा): Scattered more still | eye less sensitive, partly absorbed above || Clouds (ढग): Big drops scatter all colours | white || Danger signal (धोक्याचा इशारा): Red
+Interference and "more blue in white light" are not the reason.
+व्यतिकरण किंवा "पांढऱ्यात निळा जास्त" हे कारण नाही.
+Red of sunset is also due to scattering. | सूर्यास्ताचा लाल रंगही विकिरणामुळे. || Light beam in a dusty room: Tyndall effect. | धुळीच्या खोलीतील प्रकाशशलाका: Tyndall effect. || Lord Rayleigh explained the blue sky. | निळ्या आकाशाचे स्पष्टीकरण Lord Rayleigh यांचे.
+#A11-26
+1/F = 1/f₁ + 1/f₂ = 1/4 − 1/2 = −1/4. So F = −4 m.
+1/F = 1/f₁ + 1/f₂ = 1/4 − 1/2 = −1/4. म्हणून F = −4 m.
++4 m (+4 मीटर): Convex | +0.25 D || −2 m (−2 मीटर): Concave | −0.5 D || Together (एकत्र): −0.25 D | acts as concave
+Adding the lengths directly gives +2 m. Add the powers and not the lengths.
+थेट बेरीज केल्यास +2 m. शक्तींची बेरीज करा, लांबींची नाही.
+In contact P = P₁ + P₂. | संपर्कात P = P₁ + P₂. || Equal convex and concave together act as plain glass. | समान शक्तीची बहिर्वक्र-अंतर्वक्र एकत्र: साधी काच. || Unit of power is dioptre. | शक्तीचे एकक dioptre.
+#I11-23
+n = C/v, so v = C/n = C/1.5. In glass light travels at about 2 × 10⁸ m/s.
+n = C/v, म्हणून v = C/n = C/1.5. काचेत प्रकाशाचा वेग सुमारे 2 × 10⁸ m/s.
+Vacuum (निर्वात): 3 × 10⁸ m/s || Water (पाणी): 2.25 × 10⁸ | n = 1.33 || Glass (काच): 2 × 10⁸ | n = 1.5 || Diamond (हिरा): 1.24 × 10⁸ | n = 2.42
+1.5 C would be faster than light in vacuum, which is not possible.
+1.5 C म्हणजे निर्वातातील वेगापेक्षा जास्त; अशक्य.
+Refractive index has no unit. | अपवर्तनांकाला एकक नाही. || Sound is faster in solids, light is slower. | ध्वनी स्थायूत वेगवान, प्रकाश हळू. || Speed of light was first measured by Rømer, 1676. | प्रकाशाचा वेग प्रथम Rømer, 1676.
+#I11-30
+A longer eyeball makes the image fall in front of the retina, so far things are not clear: myopia.
+नेत्रगोल लांबल्याने प्रतिमा दृष्टिपटलाच्या पुढे; दूरचे अस्पष्ट: myopia (निकटदृष्टिता).
+Long eyeball (लांब नेत्रगोल): Myopia | concave || Short eyeball (आखूड नेत्रगोल): Hypermetropia | convex || Weak ciliary muscle (दुर्बल स्नायू): Presbyopia || Gene on X (X वरील जनुक): Colour blindness
+Hypermetropia is the opposite: the eyeball is short.
+Hypermetropia उलट: नेत्रगोल आखूड.
+Colour blindness is more in men. | रंगांधता पुरुषांत जास्त. || Ishihara plates test colour blindness. | Ishihara चाचणी रंगांधतेसाठी. || Myopia is rising in school children. | शाळकरी मुलांत निकटदृष्टिता वाढत आहे.
+#I11-34
+P = P₁ + P₂ − d P₁P₂. Each lens has 1/0.1 = 10 D and d = 0.1 m. So P = 10 + 10 − 0.1 × 100 = 10 D.
+P = P₁ + P₂ − d P₁P₂. प्रत्येक भिंग 10 D, d = 0.1 m. P = 10 + 10 − 10 = 10 D.
+In contact (संपर्कात): P₁ + P₂ = 20 D || Apart by d (d अंतरावर): Subtract d P₁P₂ || f in metre (f मीटरमध्ये): 10 cm = 0.1 m
+20 D (in contact) is not in the options. This hints that the gap must be used.
+20 D हा पर्याय नाही; यावरून अंतर वापरायचे असे समजते.
+Combined focal length is 10 cm. | एकत्रित नाभीय अंतर 10 cm. || Convex lens has plus power. | बहिर्वक्र भिंगाची शक्ती धन. || Magnifying glass is a convex lens. | भिंगकाच म्हणजे बहिर्वक्र भिंग.
