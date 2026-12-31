@@ -1,0 +1,220 @@
+#P13-1|13|3
+Which is the correct order of the number of heart chambers in fish, frog and crocodile?
+मासा, बेडूक आणि मगर यांच्या हृदयातील कप्प्यांचा योग्य क्रम कोणता?
+2, 3, 3|3, 3, 4|2, 3, 4|2, 4, 4
+=
+Fish: one auricle and one ventricle. Frog: two auricles and one ventricle. Crocodile: two auricles and two ventricles.
+मासा: एक अलिंद, एक निलय. बेडूक: दोन अलिंद, एक निलय. मगर: दोन अलिंद, दोन निलय.
+Fish (मासा): 2 | single circulation || Frog (बेडूक): 3 | mixed blood || Lizard (सरडा): 3, partly divided || Crocodile (मगर): 4 | no mixing in the heart
+The crocodile is a reptile, so 2, 3, 3 looks logical. It is the exception among reptiles.
+मगर सरीसृप असल्याने 2, 3, 3 तर्कसंगत वाटते. ती सरीसृपांतील अपवाद आहे.
+In fishes blood passes through the heart once in a round. | माशांत एका फेरीत रक्त हृदयातून एकदाच जाते. || The number of chambers rises with evolution. | उत्क्रांतीबरोबर कप्प्यांची संख्या वाढते. || The cockroach has 13 chambers in its heart. | झुरळाच्या हृदयाला 13 कप्पे असतात.
+#P13-2|13|1
+Consider the statements:<br>(a) The whale is not a fish.<br>(b) The shark has a skeleton of bone.<br>(c) The sea horse is a fish.<br>Which are correct?
+विधानांचा विचार करा:<br>(a) देवमासा हा मासा नाही.<br>(b) शार्कचा सांगाडा हाडांचा असतो.<br>(c) समुद्री घोडा हा मासा आहे.<br>कोणती बरोबर?
+(a) and (c)|(a) and (b)|(b) and (c)|(a), (b) and (c)
+(a) आणि (c)|(a) आणि (b)|(b) आणि (c)|(a), (b) आणि (c)
+The whale is a mammal: it has lungs and feeds its young with milk. The sea horse breathes with gills and has fins, so it is a fish. The shark's skeleton is of cartilage, so (b) is false.
+देवमासा सस्तन आहे: त्याला फुप्फुसे असतात आणि तो पिल्लांना दूध पाजतो. समुद्री घोड्याला कल्ले आणि पर असतात, म्हणून तो मासा. शार्कचा सांगाडा कूर्चेचा, म्हणून (b) चूक.
+True fishes (खरे मासे): Sea horse, eel, shark, pipe fish || Not fishes (मासे नाहीत): Whale, jellyfish, starfish, silverfish, cuttlefish, crayfish
+Names mislead in both directions. Test three things: backbone, gills and fins.
+नावे दोन्ही प्रकारे फसवतात. तीन गोष्टी तपासा: पाठीचा कणा, कल्ले आणि पर.
+In the sea horse the male carries the eggs in a pouch. | समुद्री घोड्यात नर अंडी पिशवीत वाहतो. || Cuttlefish is a mollusc. | कटलफिश हा मृदुकाय प्राणी. || Our ear and nose tip are also made of cartilage. | आपला कान आणि नाकाचा शेंडाही कूर्चेचा असतो.
+#P13-3|13|2
+The eggs of a frog are different from those of a lizard because the frog's eggs:
+बेडकाची अंडी सरड्याच्या अंड्यांपेक्षा वेगळी असतात, कारण बेडकाची अंडी:
+have a hard shell|have no shell and are laid in water|are laid on dry land|develop inside the body
+कठीण कवचाची असतात|कवच नसलेली असून पाण्यात घातली जातात|कोरड्या जमिनीवर घातली जातात|शरीरात वाढतात
+Frog eggs are covered only with jelly and dry up on land, so they are laid in water. Reptile eggs have a leathery shell and membranes that keep in water, so they can be laid on land.
+बेडकाची अंडी फक्त जेलीसारख्या आवरणात असतात आणि जमिनीवर सुकतात, म्हणून ती पाण्यात घालतात. सरीसृपांच्या अंड्यांना चामड्यासारखे कवच आणि पाणी धरणारी आवरणे असल्याने ती जमिनीवर घालता येतात.
+Fish, frog (मासा, बेडूक): No shell | in water | outside fertilisation || Lizard, snake (सरडा, साप): Leathery shell | on land | inside fertilisation || Birds (पक्षी): Hard chalky shell | warmed by parents
+The shelled egg let reptiles leave water fully. This is why reptiles, not amphibians, are the first true land vertebrates.
+कवचयुक्त अंड्यामुळे सरीसृप पाण्यापासून पूर्ण मुक्त झाले. म्हणून खरे भूचर पृष्ठवंशीय प्रथम सरीसृप, उभयचर नाहीत.
+A mass of frog's eggs is called spawn. | बेडकाच्या अंड्यांच्या पुंजक्याला spawn म्हणतात. || Animals whose embryo has an amnion are called amniotes. | ज्यांच्या भ्रूणाला उल्व (amnion) असते त्यांना amniotes म्हणतात. || In turtles and crocodiles the nest temperature decides the sex. | कासव आणि मगरीत घरट्याचे तापमान लिंग ठरवते.
+#P13-4|13|4
+Match the snake with its Marathi name:<br>(a) Common krait (b) Russell's viper (c) Saw-scaled viper (d) Rat snake<br>(i) Phurse (ii) Dhaman (iii) Manyar (iv) Ghonas
+साप आणि मराठी नाव यांच्या जोड्या लावा:<br>(a) Common krait (b) Russell's viper (c) Saw-scaled viper (d) Rat snake<br>(i) फुरसे (ii) धामण (iii) मण्यार (iv) घोणस
+a-iv, b-iii, c-i, d-ii|a-iii, b-i, c-iv, d-ii|a-ii, b-iv, c-i, d-iii|a-iii, b-iv, c-i, d-ii
+=
+Krait is manyar, Russell's viper ghonas, saw-scaled viper phurse and rat snake dhaman. The first three are poisonous; dhaman is not.
+Krait म्हणजे मण्यार, Russell's viper घोणस, saw-scaled viper फुरसे आणि rat snake धामण. पहिले तीन विषारी; धामण बिनविषारी.
+Manyar (मण्यार): <i>Bungarus caeruleus</i> | nerves || Ghonas (घोणस): <i>Daboia russelii</i> | blood || Phurse (फुरसे): <i>Echis carinatus</i> | blood | common in Konkan || Dhaman (धामण): <i>Ptyas mucosa</i> | eats rats
+Ghonas and phurse are both vipers with a triangular head. Phurse is much smaller and rubs its scales with a sawing sound.
+घोणस आणि फुरसे दोन्ही त्रिकोणी डोक्याचे व्हायपर. फुरसे खूप लहान आणि खवले घासून करवतीसारखा आवाज करते.
+Dhaman is called the farmer's friend. | धामणीला शेतकऱ्याचा मित्र म्हणतात. || Krait bites mostly at night, often without pain. | मण्यार बहुतेक रात्री चावतो, अनेकदा वेदना होत नाही. || After a snake bite, keep the limb still and go to hospital at once. | सर्पदंशानंतर अवयव स्थिर ठेवून त्वरित रुग्णालयात जा.
+#P13-5|13|1
+<i>Gambusia</i> fish is released in ponds because it:
+तळ्यात गप्पी, <i>Gambusia</i> मासे सोडतात, कारण ते:
+eats mosquito larvae|kills snakes|adds oxygen to water|removes salts
+डासांच्या अळ्या खातात|साप मारतात|पाण्यात ऑक्सिजन वाढवतात|क्षार काढतात
+<i>Gambusia</i> and guppy feed on mosquito larvae at the surface of water. This lowers the number of mosquitoes and so malaria and dengue. It is biological control.
+<i>Gambusia</i> आणि गप्पी पाण्याच्या पृष्ठभागावरील डासांच्या अळ्या खातात. त्यामुळे डास, आणि म्हणून हिवताप, डेंग्यू कमी होतात. हे जैविक नियंत्रण.
+<i>Gambusia</i>, guppy (गॅम्बुसिया, गप्पी): Mosquito larvae || Grass carp (ग्रास कार्प): Water weeds || Ladybird beetle (लेडीबर्ड): Aphids (mava) || <i>Trichogramma</i> (ट्रायकोग्रामा): Eggs of borers
+It eats the larvae in water, not the flying mosquitoes. An option saying "eats adult mosquitoes" would be wrong.
+ते पाण्यातील अळ्या खातात, उडणारे डास नाही. "प्रौढ डास खातात" असा पर्याय चूक ठरेल.
+A thin layer of oil on water also kills larvae by stopping air. | पाण्यावर तेलाचा पातळ थर दिल्यास हवा न मिळाल्याने अळ्या मरतात. || <i>Bacillus thuringiensis israelensis</i> is also used against larvae. | अळ्यांविरुद्ध <i>Bacillus thuringiensis israelensis</i> हा जीवाणूही वापरतात. || <i>Gambusia affinis</i> is called the mosquito fish. | <i>Gambusia affinis</i> ला mosquito fish म्हणतात.
+#P13-6|13|2
+The excretory product of bony fishes and tadpoles is mainly:
+अस्थिमत्स्य आणि बेडकाचे डिंभ मुख्यतः कोणता उत्सर्जक पदार्थ बाहेर टाकतात?
+uric acid|ammonia|urea|creatinine
+यूरिक आम्ल|अमोनिया|युरिया|क्रिएटिनिन
+Ammonia is very poisonous and needs much water to carry it away. Animals living in water can let it pass out easily through the gills. So they are ammonotelic.
+अमोनिया फार विषारी असून तो बाहेर टाकण्यासाठी खूप पाणी लागते. पाण्यातील प्राणी कल्ल्यांद्वारे तो सहज सोडतात. म्हणून ते ammonotelic.
+Ammonia (अमोनिया): Bony fish, tadpole | most poisonous || Urea (युरिया): Frog, shark, mammals || Uric acid (यूरिक आम्ल): Birds, lizards, snakes, insects | least water
+A tadpole and the grown frog are different: the tadpole gives ammonia, the frog urea.
+डिंभ आणि प्रौढ बेडूक वेगळे: डिंभ अमोनिया, बेडूक युरिया.
+The white part of bird and lizard droppings is uric acid. | पक्षी आणि पालीच्या विष्ठेतील पांढरा भाग म्हणजे यूरिक आम्ल. || Urea is made in the liver. | युरिया यकृतात तयार होतो. || Too much uric acid in humans causes gout. | माणसात यूरिक आम्ल वाढल्यास गाऊट होतो.
+#P13-7|13|4
+Which fish can breathe with both gills and lung-like organs and links fishes with amphibians?
+कल्ले आणि फुप्फुसासारख्या अवयवांनी श्वसन करणारा, मासे आणि उभयचर यांतील दुवा असलेला मासा कोणता?
+Rohu|Eel|Shark|Lungfish
+रोहू|ईल|शार्क|फुप्फुसमासा
+In lungfish the swim bladder works like a lung, so it can live when the pond dries. It has gills like a fish and lungs and a partly divided auricle like an amphibian.
+फुप्फुसमाशात वाताशय फुप्फुसासारखे काम करते, म्हणून तळे आटले तरी तो जगतो. त्याला माशासारखे कल्ले, आणि उभयचरांसारखी फुप्फुसे आणि अंशतः विभागलेले अलिंद असते.
+Lungfish (फुप्फुसमासा): Fishes and amphibians | <i>Protopterus</i> || <i>Archaeopteryx</i> (आर्किओप्टेरिक्स): Reptiles and birds || Platypus (प्लॅटिपस): Reptiles and mammals || <i>Euglena</i> (युग्लिना): Plants and animals
+The eel can crawl on wet land for a while, breathing through its skin. It has no lung.
+ईल काही वेळ ओल्या जमिनीवर त्वचेद्वारे श्वसन करत सरपटतो. त्याला फुप्फुस नसते.
+Lungfishes live in Africa, South America and Australia. | फुप्फुसमासे आफ्रिका, दक्षिण अमेरिका आणि ऑस्ट्रेलियात आढळतात. || In summer the African lungfish sleeps in a mud case. | उन्हाळ्यात आफ्रिकी फुप्फुसमासा चिखलाच्या कोषात निद्रा घेतो. || Lungfishes belong to Dipnoi, "double breathing". | फुप्फुसमासे Dipnoi ("दुहेरी श्वसन") गटात येतात.
+#P13-8|13|3
+The sea turtle that comes in large numbers to Gahirmatha in Odisha to lay eggs is:
+ओडिशातील गहिरमाथा येथे मोठ्या संख्येने अंडी घालण्यासाठी येणारे समुद्री कासव कोणते?
+Leatherback|Green turtle|Olive ridley|Hawksbill
+लेदरबॅक|हिरवे कासव|ऑलिव्ह रिडले|हॉक्सबिल
+Olive ridley turtles (<i>Lepidochelys olivacea</i>) come in lakhs together; this mass nesting is called arribada. In Maharashtra they nest in smaller numbers at Velas and other beaches of Konkan.
+ऑलिव्ह रिडले कासवे (<i>Lepidochelys olivacea</i>) लाखोंच्या संख्येने एकत्र येतात; याला arribada म्हणतात. महाराष्ट्रात वेळास आणि कोकणातील इतर किनाऱ्यांवर ती कमी संख्येने येतात.
+Olive ridley (ऑलिव्ह रिडले): Smallest and most common | mass nesting || Leatherback (लेदरबॅक): Largest | no hard shell || Green turtle (हिरवे कासव): Eats sea grass || Star tortoise (तारा कासव): Land | illegal trade
+The leatherback, the largest turtle, is found in the Andaman and Nicobar Islands. It does not nest at Gahirmatha in large numbers.
+सर्वात मोठे लेदरबॅक कासव अंदमान-निकोबारमध्ये आढळते. गहिरमाथा येथे ते मोठ्या संख्येने येत नाही.
+Operation Olivia of the Coast Guard protects these turtles. | तटरक्षक दलाची Operation Olivia मोहीम या कासवांचे संरक्षण करते. || World Turtle Day is 23 May. | जागतिक कासव दिन 23 मे. || Turtles have no teeth; they have a horny beak. | कासवांना दात नसतात; शृंगी चोच असते.
+#P13-9|13|1
+Assertion (A): Frogs can breathe even when they are asleep under mud in winter.<br>Reason (R): The moist skin of a frog can take in oxygen.
+विधान (A): हिवाळ्यात चिखलाखाली झोपलेला बेडूकही श्वसन करू शकतो.<br>कारण (R): बेडकाची ओलसर त्वचा ऑक्सिजन शोषू शकते.
+Both are true and (R) explains (A)|Both are true but (R) does not explain (A)|(A) is true, (R) is false|(A) is false, (R) is true
+दोन्ही बरोबर आणि (R) हे (A) चे स्पष्टीकरण|दोन्ही बरोबर पण (R) हे (A) चे स्पष्टीकरण नाही|(A) बरोबर, (R) चूक|(A) चूक, (R) बरोबर
+During hibernation the frog needs little oxygen and does not use its lungs. Oxygen dissolves in the thin layer of moisture on its skin and enters the blood vessels below. So the reason explains the assertion.
+शीतनिद्रेत बेडकाला कमी ऑक्सिजन लागतो आणि तो फुप्फुसे वापरत नाही. त्वचेवरील ओलाव्यात ऑक्सिजन विरघळून खालील रक्तवाहिन्यांत जातो. म्हणून कारण हे स्पष्टीकरण.
+Skin (त्वचा): In water and in hibernation || Lungs (फुप्फुसे): On land || Lining of the mouth (मुखपोकळीचे अस्तर): At rest on land || Gills (कल्ले): Only in the tadpole
+Mucus on the skin is not dirt; it keeps the skin wet. A frog with dry skin dies for want of oxygen.
+त्वचेवरील श्लेष्म घाण नाही; ते त्वचा ओली ठेवते. त्वचा सुकल्यास बेडूक ऑक्सिजनअभावी मरतो.
+The earthworm also breathes through its skin. | गांडूळही त्वचेद्वारे श्वसन करते. || Frogs drink no water; they take it in through the skin. | बेडूक पाणी पीत नाही; ते त्वचेद्वारे घेतो. || A fungus called chytrid has killed many frogs in the world. | chytrid नावाच्या बुरशीने जगात अनेक बेडूक मेले.
+#P13-10|13|2
+Which pair of animal and special feature is <b>wrong</b>?
+प्राणी आणि वैशिष्ट्याची कोणती जोडी <b>चूक</b> आहे?
+Chameleon: changes colour|Python: injects poison|Wall lizard: drops its tail|Tortoise: shell
+शॅमेलिऑन: रंग बदलतो|अजगर: विष सोडतो|पाल: शेपटी टाकते|कासव: कवच
+The python has no poison. It winds round its prey and squeezes until the prey's blood flow stops, and then swallows it whole.
+अजगराला विष नसते. तो भक्ष्याला वेढा घालून आवळतो, त्यामुळे त्याचा रक्तप्रवाह थांबतो, आणि मग ते पूर्ण गिळतो.
+Chameleon (शॅमेलिऑन): Colour, long tongue, eyes move separately || Wall lizard (पाल): Autotomy | tail grows again || Python (अजगर): Constrictor || Tortoise (कासव): Shell joined with ribs
+The python is large and feared, so it is thought to be poisonous. Size has no link with poison.
+अजगर मोठा आणि भीतीदायक असल्याने विषारी वाटतो. आकार आणि विष यांचा संबंध नाही.
+The wall lizard climbs with fine hairs under its toes. | पाल बोटांखालील सूक्ष्म केसांमुळे भिंतीवर चढते. || Chameleon changes colour mainly for signals and heat. | शॅमेलिऑन मुख्यतः संदेश आणि तापमानासाठी रंग बदलतो. || The Indian rock python is protected in Schedule I. | भारतीय अजगर अनुसूची I मध्ये संरक्षित.
+#P13-11|13|3
+"Blue Revolution" is related to:
+"नील क्रांती" कशाशी संबंधित आहे?
+milk|indigo dye|fish production|oilseeds
+दूध|नीळ|मत्स्योत्पादन|तेलबिया
+Blue Revolution means a large rise in the production of fish and other water animals. The Pradhan Mantri Matsya Sampada Yojana (2020) carries this work forward.
+नील क्रांती म्हणजे मासे आणि इतर जलचरांच्या उत्पादनात मोठी वाढ. प्रधानमंत्री मत्स्य संपदा योजना (2020) हे काम पुढे नेते.
+Blue (नील): Fish || White (श्वेत): Milk | Operation Flood || Green (हरित): Food grains || Yellow (पीत): Oilseeds || Silver (रजत): Eggs
+Indigo, a blue dye, is an attractive wrong option. In revolutions blue stands for water.
+नीळ हा निळा रंग असल्याने तो पर्याय फसवतो. क्रांत्यांत निळा म्हणजे पाणी.
+Hiralal Chaudhuri is known for induced breeding of fish in India (1957). | भारतात माशांच्या प्रेरित प्रजननासाठी (1957) हिरालाल चौधरी प्रसिद्ध. || Rohu, catla and mrigal are grown together (composite culture). | रोहू, कटला आणि मृगळ एकत्र वाढवतात (मिश्र मत्स्यपालन). || National Fish Farmers' Day is 10 July. | राष्ट्रीय मत्स्य शेतकरी दिन 10 जुलै.
+#P13-12|13|4
+Which of these is cartilage fish?
+पुढीलपैकी कास्थिमत्स्य कोणता?
+Rohu|Pomfret|Sea horse|Sting ray
+रोहू|पापलेट|समुद्री घोडा|स्टिंग रे
+The sting ray has a skeleton of cartilage, a flat body, gill slits on the lower side and a poison spine on the tail. The other three have a bony skeleton.
+स्टिंग रेचा सांगाडा कूर्चेचा, शरीर चपटे, कल्ल्यांच्या फटी खालच्या बाजूस आणि शेपटीवर विषारी काटा असतो. इतर तिघांचा सांगाडा हाडांचा.
+Cartilage (कास्थिमत्स्य): Shark, sting ray, electric ray, saw fish || Bony (अस्थिमत्स्य): Rohu, pomfret, sea horse, eel || Jawless (जबडा नसलेले): Lamprey, hagfish
+Pomfret is also flat like the ray. The ray is flat from top to bottom, the pomfret from side to side.
+पापलेटही चपटा असतो. रे वरून खाली चपटा, पापलेट बाजूने चपटा.
+Cartilage fishes keep urea in the blood to balance the sea salt. | समुद्राच्या क्षारांशी समतोल राखण्यासाठी कास्थिमत्स्य रक्तात युरिया ठेवतात. || Their upper jaw is not fused with the skull. | त्यांचा वरचा जबडा कवटीला जोडलेला नसतो. || Chondrichthyes also includes Chimaera, the rat fish. | Chondrichthyes मध्ये Chimaera (रॅट फिश) येतो.
+#P13-13|13|2
+The hormone that controls the change of a tadpole into a frog is:
+डिंभाचे बेडकात रूपांतर नियंत्रित करणारे संप्रेरक कोणते?
+insulin|thyroxine|adrenaline|testosterone
+इन्सुलिन|थायरॉक्सिन|ॲड्रेनॅलिन|टेस्टोस्टेरॉन
+Thyroxine from the thyroid gland, which has iodine, brings about metamorphosis: the tail goes, limbs grow and lungs develop. If iodine is lacking, the tadpole stays a tadpole.
+थायरॉइड ग्रंथीतील आयोडीनयुक्त थायरॉक्सिन रूपांतरण घडवते: शेपटी जाते, पाय येतात, फुप्फुसे तयार होतात. आयोडीन नसल्यास डिंभ डिंभच राहतो.
+Thyroxine (थायरॉक्सिन): Metamorphosis in frog | metabolism in humans || Ecdysone (एक्डायसोन): Moulting in insects || Insulin (इन्सुलिन): Lowers blood sugar || Adrenaline (ॲड्रेनॅलिन): Emergency hormone
+Insects also show metamorphosis, but their hormone is ecdysone. The question is of the frog.
+कीटकांतही रूपांतरण होते, पण त्यांचे संप्रेरक एक्डायसोन. प्रश्न बेडकाचा आहे.
+Lack of iodine causes goitre in humans. | आयोडीनच्या कमतरतेने माणसात गलगंड होतो. || A tadpole eats plants; a frog eats insects. | डिंभ वनस्पती खातो; बेडूक कीटक खातो. || The tail is absorbed with the help of lysosomes. | शेपटी लायसोझोमच्या मदतीने शोषली जाते.
+#P13-14|13|1
+Arrange from the earliest to the latest in evolution: reptiles, bony fishes, mammals, amphibians.
+उत्क्रांतीत आधी ते नंतर असा क्रम लावा: सरीसृप, अस्थिमत्स्य, सस्तन, उभयचर.
+Bony fishes, amphibians, reptiles, mammals|Amphibians, bony fishes, reptiles, mammals|Bony fishes, reptiles, amphibians, mammals|Reptiles, amphibians, bony fishes, mammals
+अस्थिमत्स्य, उभयचर, सरीसृप, सस्तन|उभयचर, अस्थिमत्स्य, सरीसृप, सस्तन|अस्थिमत्स्य, सरीसृप, उभयचर, सस्तन|सरीसृप, उभयचर, अस्थिमत्स्य, सस्तन
+Life in water came first. Fishes gave rise to amphibians, amphibians to reptiles, and reptiles to mammals (and separately to birds).
+आधी पाण्यातील जीवन. माशांपासून उभयचर, उभयचरांपासून सरीसृप, आणि सरीसृपांपासून सस्तन (आणि वेगळेपणे पक्षी).
+Palaeozoic (पुराजीव महाकल्प): Fishes, amphibians || Mesozoic (मध्यजीव महाकल्प): Age of reptiles || Cenozoic (नूतनजीव महाकल्प): Age of mammals and birds
+Mammals appeared before birds, though we often write birds first in the list of classes.
+वर्गांच्या यादीत पक्षी आधी लिहितात, तरी सस्तन प्राणी पक्ष्यांच्या आधी आले.
+The Devonian period is called the age of fishes. | डेव्होनियन कालखंडाला माशांचे युग म्हणतात. || The first mammals were small, like shrews. | पहिले सस्तन चिचुंद्रीसारखे लहान होते. || <i>Seymouria</i> is a fossil between amphibians and reptiles. | <i>Seymouria</i> हा उभयचर आणि सरीसृप यांतील जीवाश्म.
+#P13-15|13|3
+Snakes can swallow prey larger than their head because:
+साप स्वतःच्या डोक्यापेक्षा मोठे भक्ष्य गिळू शकतो, कारण:
+their teeth cut it into pieces|their poison melts it|the jaw bones are loosely joined|they have two stomachs
+दात त्याचे तुकडे करतात|विष ते वितळवते|जबड्याची हाडे सैल जोडलेली असतात|त्यांना दोन जठरे असतात
+The two halves of a snake's lower jaw are joined by an elastic band and the jaw hangs loosely on the skull. So the mouth can open very wide, and the ribs, not joined to a breastbone, spread out.
+सापाच्या खालच्या जबड्याचे दोन भाग लवचीक बंधाने जोडलेले असतात आणि जबडा कवटीला सैल जोडलेला असतो. म्हणून तोंड खूप मोठे उघडते, आणि छातीच्या हाडाला न जोडलेल्या बरगड्या पसरतात.
+Snake teeth (सापाचे दात): Bent backward | hold, do not chew || Fangs (विषदंत): Poisonous snakes | inject poison || Poison gland (विषग्रंथी): Changed salivary gland || Ribs (बरगड्या): Free ends | help to crawl
+Snake poison does start digestion, but non-poisonous pythons swallow large animals too. So poison is not the reason.
+विष पचनाला सुरुवात करते, पण बिनविषारी अजगरही मोठे प्राणी गिळतो. म्हणून विष हे कारण नाही.
+A snake may live for weeks on one meal. | साप एका भक्ष्यावर अनेक आठवडे राहू शकतो. || Snakes do not drink milk as food; they are flesh eaters. | साप दूध पीत नाहीत; ते मांसाहारी आहेत. || Snakes developed from lizards; the python has traces of hind legs. | साप सरड्यांपासून विकसित झाले; अजगरात मागच्या पायांचे अवशेष असतात.
+#P13-16|13|4
+Which group has <b>only</b> amphibians?
+कोणत्या गटात <b>फक्त</b> उभयचर आहेत?
+Frog, turtle, newt|Toad, salamander, crocodile|Frog, <i>Calotes</i>, caecilian|Toad, newt, <i>Ichthyophis</i>
+बेडूक, कासव, न्यूट|भेक, सॅलॅमँडर, मगर|बेडूक, <i>Calotes</i>, सिसिलियन|भेक, न्यूट, <i>Ichthyophis</i>
+Toad, newt and <i>Ichthyophis</i> belong to the three orders of Amphibia. The turtle, crocodile and <i>Calotes</i> are reptiles.
+भेक, न्यूट आणि <i>Ichthyophis</i> हे उभयचरांच्या तीन गणांतील. कासव, मगर आणि <i>Calotes</i> सरीसृप.
+Toad (भेक): Anura || Newt (न्यूट): Urodela || <i>Ichthyophis</i> (इक्थिओफिस): Gymnophiona || Turtle, crocodile (कासव, मगर): Reptiles, though they live in water
+Living both in water and on land does not make an animal an amphibian. Turtles and crocodiles have scales and shelled eggs.
+पाणी आणि जमीन दोन्हीवर राहणे म्हणजे उभयचर असे नाही. कासव आणि मगर यांना खवले आणि कवचयुक्त अंडी असतात.
+Amphibians have no claws. | उभयचरांना नखे नसतात. || Frogs have a third eyelid to see under water. | पाण्याखाली पाहण्यासाठी बेडकाला तिसरी पापणी असते. || New frogs are often discovered in the Western Ghats. | पश्चिम घाटात अनेकदा बेडकांच्या नवीन जाती सापडतात.
+#P13-17|13|2
+The lateral line in fishes is used to:
+माशांतील पार्श्वरेषेचा (lateral line) उपयोग कशासाठी?
+breathe|sense movements and pressure in water|digest food|store air
+श्वसन|पाण्यातील हालचाल आणि दाब ओळखणे|अन्नपचन|हवा साठवणे
+The lateral line runs along each side of the body and has tiny sense cells. It feels vibrations and pressure changes in water, so a fish can avoid objects and enemies even in the dark.
+पार्श्वरेषा शरीराच्या दोन्ही बाजूंना असते आणि तिच्यात सूक्ष्म संवेदी पेशी असतात. ती पाण्यातील कंपने आणि दाबातील बदल ओळखते, म्हणून अंधारातही मासा वस्तू आणि शत्रू टाळू शकतो.
+Lateral line (पार्श्वरेषा): Vibration, pressure || Gills (कल्ले): Breathing || Swim bladder (वाताशय): Floating || Barbels (बार्बेल): Taste, touch
+The swim bladder also deals with pressure, but it only controls floating. It is not a sense organ.
+वाताशयही दाबाशी संबंधित, पण ते फक्त तरंगणे नियंत्रित करते. ते संवेदी अंग नाही.
+Tadpoles also have a lateral line. | बेडकाच्या डिंभालाही पार्श्वरेषा असते. || Sharks also sense electricity by ampullae of Lorenzini. | शार्क ampullae of Lorenzini द्वारे वीजही ओळखतात. || Age of a fish is known from rings on its scales. | खवल्यांवरील वलयांवरून माशाचे वय कळते.
+#P13-18|13|3
+Which reptile is found only in the rivers of the Indian subcontinent and has a long thin snout?
+फक्त भारतीय उपखंडातील नद्यांत आढळणारा, लांब अरुंद मुस्कट असलेला सरीसृप कोणता?
+Alligator|Caiman|Gharial|Komodo dragon
+ॲलिगेटर|कैमन|घडियाल|कोमोडो ड्रॅगन
+The gharial has a long, thin snout with many sharp teeth, well suited for catching fish. The grown male has a pot-like knob (ghara) on the snout, which gives it the name.
+घडियालाचे मुस्कट लांब, अरुंद आणि अनेक तीक्ष्ण दात असलेले; मासे पकडण्यासाठी योग्य. प्रौढ नराच्या मुस्कटावर घड्यासारखा उंचवटा असतो, त्यावरून हे नाव.
+Gharial (घडियाल): Thin snout | fish eater | Chambal || Mugger (मगर): Broad snout | fresh water || Saltwater crocodile (खाऱ्या पाण्यातील मगर): Largest reptile | Bhitarkanika || Komodo dragon (कोमोडो ड्रॅगन): Largest lizard | Indonesia
+Alligator and caiman are also of the crocodile group, but they belong mainly to America. China has one alligator species.
+ॲलिगेटर आणि कैमन मगरींच्याच गटातील, पण मुख्यतः अमेरिकेतील. चीनमध्ये ॲलिगेटरची एक जाती आहे.
+The gharial is critically endangered. | घडियाल अतिशय संकटग्रस्त (critically endangered) आहे. || India's Crocodile Conservation Project began in 1975. | भारताचा मगर संवर्धन प्रकल्प 1975 मध्ये सुरू झाला. || Kukrail near Lucknow has a gharial breeding centre. | लखनौजवळील कुकरैल येथे घडियाल प्रजनन केंद्र आहे.
+#P13-19|13|1
+Oil from the liver of cod and shark is a good source of:
+कॉड आणि शार्कच्या यकृत तेलापासून काय भरपूर मिळते?
+vitamins A and D|vitamin C|vitamin B₁₂ only|iron
+जीवनसत्त्व A आणि D|जीवनसत्त्व C|फक्त जीवनसत्त्व B₁₂|लोह
+Vitamins A and D dissolve in fat and are stored in the liver. So oil from fish liver is rich in both. It was given to children to prevent rickets and night blindness.
+जीवनसत्त्व A आणि D मेदात विरघळतात आणि यकृतात साठतात. म्हणून माशाच्या यकृत तेलात दोन्ही भरपूर. मुडदूस आणि रातांधळेपणा टाळण्यासाठी ते मुलांना देत.
+Fat-soluble (मेदविद्राव्य): A, D, E, K | stored in the body || Water-soluble (जलविद्राव्य): B group, C | not stored much || Omega-3 (ओमेगा-3): In oily sea fish | good for the heart
+Fishes also have vitamin B₁₂, but in the flesh. Oil cannot hold much of a vitamin that dissolves in water.
+माशांत जीवनसत्त्व B₁₂ ही असते, पण मांसात. पाण्यात विरघळणारे जीवनसत्त्व तेलात फारसे नसते.
+Vitamin A: retinol; vitamin D: calciferol. | जीवनसत्त्व A: रेटिनॉल; D: कॅल्सिफेरॉल. || Too much of A or D is harmful as it collects in the body. | A किंवा D जास्त झाल्यास शरीरात साठून हानी होते. || Fish is also a source of iodine. | मासे हा आयोडीनचाही स्रोत.
+#P13-20|13|2
+Mercury poisoning by eating fish from polluted sea water caused which disease in Japan?
+प्रदूषित समुद्रातील मासे खाल्ल्याने पाऱ्याच्या विषबाधेमुळे जपानमध्ये कोणता रोग झाला?
+Itai-itai|Minamata|Blackfoot|Fluorosis
+इटाई-इटाई|मिनामाटा|ब्लॅकफूट|फ्लुओरोसिस
+A factory at Minamata let mercury into the bay. It changed into methyl mercury, collected in fishes and increased at each step of the food chain. People who ate the fish suffered damage to nerves (1956).
+मिनामाटा येथील कारखान्याने खाडीत पारा सोडला. त्याचे मिथिल मर्क्युरी होऊन तो माशांत साठला आणि अन्नसाखळीच्या प्रत्येक पायरीवर वाढत गेला. मासे खाणाऱ्या लोकांच्या चेतासंस्थेला इजा झाली (1956).
+Minamata (मिनामाटा): Mercury || Itai-itai (इटाई-इटाई): Cadmium | bones || Blackfoot (ब्लॅकफूट): Arsenic || Fluorosis (फ्लुओरोसिस): Fluoride | teeth, bones || Blue baby (ब्लू बेबी): Nitrate
+Minamata and itai-itai are both from Japan. M for Minamata and mercury is an easy key.
+मिनामाटा आणि इटाई-इटाई दोन्ही जपानमधील. लक्षात ठेवा: Minamata आणि Mercury दोन्ही M ने सुरू होतात.
+Increase of a poison along the food chain is called biomagnification. | अन्नसाखळीत विषाचे प्रमाण वाढत जाणे म्हणजे जैवविशालन (biomagnification). || The Minamata Convention, 2013, controls the use of mercury. | मिनामाटा करार, 2013, पाऱ्याचा वापर नियंत्रित करतो. || Large fishes such as shark and tuna have more mercury. | शार्क, टूना अशा मोठ्या माशांत पारा जास्त असतो.
