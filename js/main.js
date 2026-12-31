@@ -1,23 +1,18 @@
 /* ===== Theme Toggle ===== */
 (function () {
-  const saved = localStorage.getItem('sp-theme') || 'light';
+  let saved = 'light';
+  try { saved = localStorage.getItem('sp-theme') || saved; } catch (e) { /* storage blocked */ }
   document.documentElement.setAttribute('data-theme', saved);
 })();
 
 function initTheme() {
   const btn = document.getElementById('themeToggle');
   if (!btn) return;
-  const update = () => {
-    const dark = document.documentElement.getAttribute('data-theme') === 'dark';
-    btn.textContent = dark ? '☀️' : '🌙';
-  };
-  update();
   btn.addEventListener('click', () => {
     const current = document.documentElement.getAttribute('data-theme');
     const next = current === 'dark' ? 'light' : 'dark';
     document.documentElement.setAttribute('data-theme', next);
-    localStorage.setItem('sp-theme', next);
-    update();
+    try { localStorage.setItem('sp-theme', next); } catch (e) { /* storage blocked */ }
   });
 }
 
@@ -160,10 +155,10 @@ function renderQuestion() {
 
   const optList = document.getElementById('optionsList');
   optList.innerHTML = q.opts.map((opt, i) => `
-    <div class="option" data-index="${i}" onclick="selectOption(${i})">
-      <div class="option-label">${String.fromCharCode(65+i)}</div>
+    <button type="button" class="option" data-index="${i}" onclick="selectOption(${i})">
+      <b class="option-label">${String.fromCharCode(65+i)}</b>
       <span>${opt}</span>
-    </div>
+    </button>
   `).join('');
 
   const exp = document.getElementById('explanation');
@@ -191,10 +186,10 @@ function selectOption(index) {
     if (i === index) opt.classList.add('selected');
   });
 
-  if (index === q.ans) quizState.score++;
+  if (index === q.ans) { quizState.score++; sparks(options[index]); }
 
   const exp = document.getElementById('explanation');
-  if (exp) { exp.textContent = '💡 ' + q.exp; exp.classList.add('show'); }
+  if (exp) { exp.textContent = q.exp; exp.classList.add('show'); }
 
   const isLast = quizState.current === quizState.questions.length - 1;
   const nextBtn = document.getElementById('nextBtn');
@@ -222,10 +217,10 @@ function submitQuiz() {
   document.getElementById('finalPct').textContent = `${pct}%`;
 
   let msg = '';
-  if (pct >= 80) msg = '🏆 Excellent! You\'re well prepared!';
-  else if (pct >= 60) msg = '👍 Good effort! Keep practicing!';
-  else if (pct >= 40) msg = '📚 Keep studying — you\'ll improve!';
-  else msg = '💪 Don\'t give up! Revision is key!';
+  if (pct >= 80) msg = 'Excellent! You\'re well prepared!';
+  else if (pct >= 60) msg = 'Good effort! Keep practicing!';
+  else if (pct >= 40) msg = 'Keep studying — you\'ll improve!';
+  else msg = 'Don\'t give up! Revision is key!';
   document.getElementById('scoreMsg').textContent = msg;
 }
 
@@ -287,7 +282,7 @@ function initPYQ() {
         const showing = ans.classList.contains('show');
         ans.classList.toggle('show');
         btn.closest('.pyq-item').classList.toggle('revealed', !showing);
-        btn.textContent = showing ? '👁 Show Answer' : '🙈 Hide Answer';
+        btn.textContent = showing ? 'Show answer' : 'Hide answer';
       }
     });
   });
@@ -321,25 +316,33 @@ function initTabs() {
   });
 }
 
-/* ===== Animate on scroll ===== */
-function initAnimations() {
-  if (!('IntersectionObserver' in window)) return;
-  const cards = document.querySelectorAll('.card, .topic-card, .module-card, .pyq-item');
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        entry.target.style.opacity = '1';
-        entry.target.style.transform = 'translateY(0)';
-        observer.unobserve(entry.target);
-      }
-    });
-  }, { threshold: 0.1 });
-  cards.forEach((card, i) => {
-    card.style.opacity = '0';
-    card.style.transform = 'translateY(20px)';
-    card.style.transition = `opacity 0.4s ease ${i * 0.05}s, transform 0.4s ease ${i * 0.05}s, box-shadow 0.25s ease`;
-    observer.observe(card);
-  });
+/* ===== Living page header: the particle drawing named in data-shape (js/matter.js) ===== */
+function initHeader() {
+  const h = document.querySelector('.page-header[data-shape]');
+  if (!h || !window.Matter) return;
+  const cv = document.createElement('canvas'); cv.setAttribute('aria-hidden', 'true'); h.prepend(cv);
+  const word = h.dataset.shape[0] === '=', small = () => innerWidth <= 760;
+  const at = () => { const a = cv.clientWidth / cv.clientHeight; return small() ? [0, -.02, Math.min(.74, a * .8)] : [.52, 0, Math.min(word ? .95 : .8, a * .36)]; };
+  const go = () => {
+    const p = at(), m = Matter(cv, { shape: 'dust', x: p[0], y: p[1], s: p[2], n: small() ? 7000 : 13000 });
+    if (!m) { cv.remove(); return; }
+    m.to(h.dataset.shape); addEventListener('resize', () => m.place(...at()));
+  };
+  const f = word && document.fonts ? Promise.race([document.fonts.load('800 60px "Anek Devanagari"', h.dataset.shape), new Promise(r => setTimeout(r, 1500))]) : Promise.resolve();
+  f.then(go, go);
+}
+
+/* ===== A small burst of particles around a right answer ===== */
+function sparks(el) {
+  if (!el.animate || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const r = el.getBoundingClientRect(), box = document.createElement('div');
+  box.className = 'sparks'; box.setAttribute('aria-hidden', 'true'); document.body.append(box);
+  for (let i = 0; i < 46; i++) {
+    const d = document.createElement('i'), a = Math.random() * 6.283, v = 50 + Math.random() * 130, x = r.left + Math.random() * r.width, y = r.top + r.height / 2, z = 4 + Math.random() * 7;
+    d.style.cssText = `left:${x}px;top:${y}px;width:${z}px;height:${z}px;background:${['#ffd21f', '#1238c9', '#0d8f4f', '#00a0ad'][i % 4]}`; box.append(d);
+    d.animate([{ transform: 'none', opacity: 1 }, { transform: `translate(${Math.cos(a) * v}px,${Math.sin(a) * v}px) scale(.2)`, opacity: 0 }], { duration: 650 + Math.random() * 500, easing: 'cubic-bezier(.1,.7,.3,1)', fill: 'forwards' });
+  }
+  setTimeout(() => box.remove(), 1250);
 }
 
 /* ===== Init All ===== */
@@ -351,5 +354,5 @@ document.addEventListener('DOMContentLoaded', () => {
   initPYQ();
   initSearch();
   initTabs();
-  initAnimations();
+  initHeader();
 });

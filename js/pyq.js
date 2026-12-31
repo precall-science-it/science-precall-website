@@ -16,6 +16,31 @@
   setLang(store.get('sp-pyq-lang2') || 'both');
   document.querySelectorAll('.lang-switch button').forEach(b => b.addEventListener('click', () => { setLang(b.dataset.lang); store.set('sp-pyq-lang2', b.dataset.lang); }));
 
+  // Progress of each question page, kept in this browser only: { 'pyq/02-sound': { 'R26-52': 1 (right) or 0 } }
+  let prog = {}; try { prog = JSON.parse(store.get('sp-progress')) || {}; } catch (e) { /* start fresh */ }
+  const here = (location.pathname.match(/(pyq|practice)\/[\w-]+(?=\.html)/) || [''])[0];
+  document.querySelectorAll('.t-card a[href], a.t-card').forEach(a => {
+    const k = a.getAttribute('href').replace('.html', ''), n = +(a.textContent.match(/(\d+)\)?\s*$/) || [])[1], got = Object.keys(prog[k] || {}).length;
+    if (!got || !n) return;
+    a.style.setProperty('--p', Math.min(100, got / n * 100) + '%'); a.classList.add('has-p'); a.title = `${got} of ${n} answered`;
+  });
+
+  // Topic tiles come alive: one shared particle canvas moves to the tile under the pointer, or the one in the middle of a phone screen
+  const tiles = [...document.querySelectorAll('.t-topic[data-shape]')];
+  if (tiles.length && window.Matter && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    let m = null, cv = null, at = null;
+    const wake = t => {
+      if (at === t) return;
+      if (at) at.classList.remove('live');
+      at = t; if (!t) return;
+      if (!cv) { cv = document.createElement('canvas'); cv.setAttribute('aria-hidden', 'true'); }
+      t.querySelector('.t-pic').append(cv); t.classList.add('live');
+      if (!m) m = Matter(cv, { shape: t.dataset.shape, s: .8, n: 6500, dot: 1.7 }); else m.to(t.dataset.shape);
+    };
+    if (matchMedia('(hover: hover)').matches) tiles.forEach(t => { t.addEventListener('pointerenter', () => wake(t)); t.addEventListener('focusin', () => wake(t)); });
+    else { const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) wake(e.target); }), { rootMargin: '-40% 0px -45% 0px' }); tiles.forEach(t => io.observe(t)); }
+  }
+
   let done = 0, right = 0;
   const reveal = q => { const o = q.querySelector(`.opt[data-i="${q.dataset.a}"]`); if (o) o.classList.add('ok'); };
   document.addEventListener('click', e => {
@@ -28,8 +53,9 @@
     if (!good) opt.classList.add('no');
     reveal(q);
     const d = q.querySelector('details');
-    if (d && d.querySelector('.expl')) d.open = true;
-    done++; if (good) right++;
+    if (d && (d.querySelector('.expl') || q.closest('#live'))) d.open = true;
+    done++; if (good) { right++; if (window.sparks) sparks(opt); }
+    if (here && q.id) { (prog[here] = prog[here] || {})[q.id] = good ? 1 : 0; store.set('sp-progress', JSON.stringify(prog)); }
     const s = $('#score');
     if (s) s.textContent = `${right} right out of ${done} answered`;
   });
@@ -108,5 +134,7 @@
   }
   input.addEventListener('focus', () => load().catch(() => {}), { once: true });
   input.addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(show, 200); });
+  const asked = new URLSearchParams(location.search).get('q');
+  if (asked) input.value = asked;
   if (input.value) show();
 })();

@@ -7,7 +7,7 @@
   <meta name="description" content="Structured study modules for MPSC General Science — concise notes, key facts, and exam tips." />
   <link rel="stylesheet" href="css/style.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@600;700;800&family=Mukta:wght@400;600;700&display=swap" rel="stylesheet" />
   <style>
     .module-detail { display: none; }
     .module-detail.open { display: block; }
@@ -22,8 +22,8 @@
       background: var(--bg-card); transition: background var(--transition);
       gap: 1rem;
     }
-    .module-panel-header:hover { background: rgba(79,70,229,0.04); }
-    .module-panel-header.active { background: rgba(79,70,229,0.06); }
+    .module-panel-header:hover { background: rgba(18,56,201,0.04); }
+    .module-panel-header.active { background: rgba(18,56,201,0.06); }
     .module-panel-title { font-size: 1rem; font-weight: 600; color: var(--text); display: flex; align-items: center; gap: 0.75rem; }
     .panel-arrow { color: var(--text-muted); transition: transform var(--transition); font-size: 0.85rem; }
     .module-panel-header.active .panel-arrow { transform: rotate(180deg); }
@@ -38,7 +38,7 @@
     .key-point-icon { font-size: 0.9rem; flex-shrink: 0; margin-top: 0.05rem; }
     .fact-table { width: 100%; border-collapse: collapse; margin-top: 0.75rem; font-size: 0.88rem; }
     .fact-table th, .fact-table td { padding: 0.6rem 0.85rem; text-align: left; border-bottom: 1px solid var(--border); }
-    .fact-table th { background: rgba(79,70,229,0.06); font-weight: 700; color: var(--text); }
+    .fact-table th { background: rgba(18,56,201,0.06); font-weight: 700; color: var(--text); }
     .fact-table tr:last-child td { border-bottom: none; }
     .memory-tip { background: rgba(245,158,11,0.08); border-left: 4px solid var(--accent); border-radius: 0 var(--radius-sm) var(--radius-sm) 0; padding: 0.75rem 1rem; margin-top: 0.75rem; font-size: 0.88rem; }
     .memory-tip strong { color: #d97706; }
@@ -66,7 +66,7 @@
         <a href="about-mentor.html">About Mentor</a>
       </div>
       <div class="nav-actions">
-        <button class="theme-toggle" id="themeToggle" title="Toggle theme">🌙</button>
+        <button class="theme-toggle" id="themeToggle" title="Dark or light" aria-label="Dark or light"></button>
         <button class="hamburger" id="hamburger" aria-label="Menu">
           <span></span><span></span><span></span>
         </button>
@@ -74,23 +74,23 @@
     </div>
   </nav>
   <div class="mobile-menu" id="mobileMenu">
-    <a href="index.html">🏠 Home</a>
-    <a href="topics.html">📚 Topics</a>
-    <a href="pyq.html">🗂️ PYQs</a>
-    <a href="pyq-bank.html">📝 Question Bank</a>
-    <a href="practice-mcq.html">🎯 Practice MCQ</a>
-    <a href="study-modules.html">📖 Study Modules</a>
-    <a href="about-mentor.html">👨‍🏫 About Mentor</a>
+    <a href="index.html">Home</a>
+    <a href="topics.html">Topics</a>
+    <a href="pyq.html">PYQs</a>
+    <a href="pyq-bank.html">Question Bank</a>
+    <a href="practice-mcq.html">Practice MCQ</a>
+    <a href="study-modules.html">Study Modules</a>
+    <a href="about-mentor.html">About Mentor</a>
   </div>
 
   <!-- Page Header -->
-  <div class="page-header">
+  <div class="page-header" data-shape="carbon">
     <div class="container">
       <div class="page-header-content">
         <div class="breadcrumb">
           <a href="index.html">Home</a><span>›</span><span>Study Modules</span>
         </div>
-        <h1>📖 Study Modules</h1>
+        <h1>Study Modules</h1>
         <p>Concise, exam-focused notes for every MPSC General Science topic. Click any section to expand.</p>
       </div>
     </div>
@@ -102,7 +102,7 @@
       <!-- Module Cards Grid -->
       <div class="grid grid-3 mb-3">
         <div class="module-card">
-          <div class="module-cover bg-amber">💡</div>
+          <div class="module-cover" style="background: var(--physics);"><img src="img/topics/03.webp" alt="" width="180" height="180" /></div>
           <div class="module-body">
             <h3>Light</h3>
             <p>Reflection, refraction, lenses, optical instruments and more.</p>
@@ -117,7 +117,7 @@
           </div>
         </div>
         <div class="module-card">
-          <div class="module-cover bg-cyan">🔊</div>
+          <div class="module-cover" style="background: var(--physics);"><img src="img/topics/02.webp" alt="" width="180" height="180" /></div>
           <div class="module-body">
             <h3>Sound</h3>
             <p>Wave nature, frequency, pitch, resonance and applications.</p>
@@ -132,7 +132,7 @@
           </div>
         </div>
         <div class="module-card">
-          <div class="module-cover bg-red">🔥</div>
+          <div class="module-cover" style="background: var(--physics);"><img src="img/topics/04.webp" alt="" width="180" height="180" /></div>
           <div class="module-body">
             <h3>Heat</h3>
             <p>Modes of transfer, thermodynamics, temperature scales.</p>
@@ -147,7 +147,7 @@
           </div>
         </div>
         <div class="module-card">
-          <div class="module-cover bg-blue">⚡</div>
+          <div class="module-cover" style="background: var(--physics);"><img src="img/topics/05.webp" alt="" width="180" height="180" /></div>
           <div class="module-body">
             <h3>Electricity</h3>
             <p>Current, resistance, circuits, power and magnetism.</p>
@@ -162,7 +162,7 @@
           </div>
         </div>
         <div class="module-card">
-          <div class="module-cover bg-green">🌿</div>
+          <div class="module-cover" style="background: var(--botany);"><img src="img/topics/17.webp" alt="" width="180" height="180" /></div>
           <div class="module-body">
             <h3>Plant Classification</h3>
             <p>Algae to Angiosperms — hierarchy and key features.</p>
@@ -177,7 +177,7 @@
           </div>
         </div>
         <div class="module-card">
-          <div class="module-cover bg-teal">🥗</div>
+          <div class="module-cover" style="background: var(--health);"><img src="img/topics/21.webp" alt="" width="180" height="180" /></div>
           <div class="module-body">
             <h3>Nutrition</h3>
             <p>Vitamins, minerals, macronutrients and deficiency diseases.</p>
@@ -483,11 +483,12 @@
       </div>
       <div class="footer-bottom">
         <span>© 2026 Science PreCall. Crafted by Akash Jadhav.</span>
-        <span>Built for MPSC Aspirants 🎯</span>
+        <span>Built for MPSC aspirants</span>
       </div>
     </div>
   </footer>
 
+  <script src="js/matter.js"></script>
   <script src="js/main.js"></script>
   <script>
     function togglePanel(header) {

@@ -47,9 +47,13 @@ TOPICS = [
  (23,'health','Vaccines and public health','लसी आणि सार्वजनिक आरोग्य'),
  (24,'health','Environment and ecology','पर्यावरण आणि परिसंस्था'),
 ]
-SUBJECTS = [('physics','Physics','भौतिकशास्त्र','⚛️'),('chemistry','Chemistry','रसायनशास्त्र','🧪'),
-            ('zoology','Zoology','प्राणीशास्त्र','🐾'),('botany','Botany','वनस्पतीशास्त्र','🌿'),
-            ('health','Health and environment','आरोग्य आणि पर्यावरण','🩺')]
+SUBJECTS = [('physics','Physics','भौतिकशास्त्र'),('chemistry','Chemistry','रसायनशास्त्र'),
+            ('zoology','Zoology','प्राणीशास्त्र'),('botany','Botany','वनस्पतीशास्त्र'),
+            ('health','Health and environment','आरोग्य आणि पर्यावरण')]
+# the particle drawing of each topic, see js/matter.js (img/topics/NN.webp is a still of the same drawing)
+SHAPES = 'motion sound light heat electricity radiation atom table metals acids carbon butterfly fish bird heart cell fern flower soil wheat vitamins virus vaccine earth'.split()
+# real questions shown on the home page
+LIVE = ['C25-69', 'C21-72', 'R24-58', 'C22-84', 'C24-79']
 # code -> (exam name, filter group)
 CODES = {'R':('Rajyaseva (State Service) Prelims','raj'),'MB':('Group B Mains','mains'),'MC':('Group C Mains','mains'),
          'C':('Group C Prelims','c'),'B':('Group B Prelims','b'),'S':('STI Prelims','b'),'I':('PSI Prelims','b'),'A':('ASO Prelims','b')}
@@ -62,6 +66,8 @@ def exam(code):
     if p == 'A' and int(y) <= 14: name = 'Assistant Prelims'
     if code == 'B23': name = 'Group B & C Combined Prelims'
     return f'{name} 20{y}', g, 2000 + int(y)
+
+def pic(t): return f'<span class="t-pic"><img src="img/topics/{t[0]:02d}.webp" alt="" width="180" height="180" loading="lazy" /></span>'
 
 def slug(t): return f"{t[0]:02d}-" + re.sub(r'[^a-z]+', '-', t[2].lower()).strip('-')
 
@@ -146,11 +152,11 @@ def both(en, mr, tag='span'):
     return en if en == mr else f'<{tag} class="en">{en}</{tag}><{tag} class="mr" lang="mr">{mr}</{tag}>'
 
 def page(title, desc, body, up, active):
-    nav = [('index.html','🏠','Home'),('topics.html','📚','Topics'),('pyq.html','🗂️','PYQs'),('pyq-bank.html','📝','Question Bank'),
-           ('practice-mcq.html','🎯','Practice MCQ'),('study-modules.html','📖','Study Modules'),('about-mentor.html','👨‍🏫','About Mentor')]
+    nav = [('index.html','Home'),('topics.html','Topics'),('pyq.html','PYQs'),('pyq-bank.html','Question Bank'),
+           ('practice-mcq.html','Practice MCQ'),('study-modules.html','Study Modules'),('about-mentor.html','About Mentor')]
     act = lambda h: ' class="active"' if active and h == 'pyq.html' else ''
-    links = '\n'.join(f'        <a href="{up}{h}"{act(h)}>{n}</a>' for h, _, n in nav)
-    mob = '\n'.join(f'    <a href="{up}{h}"{act(h)}>{e} {n}</a>' for h, e, n in nav)
+    links = '\n'.join(f'        <a href="{up}{h}"{act(h)}>{n}</a>' for h, n in nav)
+    mob = '\n'.join(f'    <a href="{up}{h}"{act(h)}>{n}</a>' for h, n in nav)
     return f'''<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -160,7 +166,7 @@ def page(title, desc, body, up, active):
   <meta name="description" content="{html.escape(desc)}" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=Mukta:wght@400;600;700&amp;display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@600;700;800&amp;family=Mukta:wght@400;600;700&amp;display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="{up}css/style.css" />
   <link rel="stylesheet" href="{up}css/pyq.css" />
 </head>
@@ -179,7 +185,7 @@ def page(title, desc, body, up, active):
 {links}
       </div>
       <div class="nav-actions">
-        <button class="theme-toggle" id="themeToggle" title="Toggle theme">🌙</button>
+        <button class="theme-toggle" id="themeToggle" title="Dark or light" aria-label="Dark or light"></button>
         <button class="hamburger" id="hamburger" aria-label="Menu">
           <span></span><span></span><span></span>
         </button>
@@ -232,6 +238,7 @@ def page(title, desc, body, up, active):
       </div>
     </div>
   </footer>
+  <script src="{up}js/matter.js"></script>
   <script src="{up}js/main.js"></script>
   <script src="{up}js/pyq.js"></script>
 </body>
@@ -282,7 +289,7 @@ def main():
         nb = ''
         if t[0] > 1: nb += f'<a class="btn btn-outline-primary" href="{slug(T[t[0]-1])}.html">← {T[t[0]-1][2]}</a>'
         if t[0] < 24: nb += f'<a class="btn btn-primary" href="{slug(T[t[0]+1])}.html">{T[t[0]+1][2]} →</a>'
-        body = f'''  <div class="page-header">
+        body = f'''  <div class="page-header g-{t[1]}" data-shape="{SHAPES[t[0]-1]}">
     <div class="container"><div class="page-header-content">
       <div class="breadcrumb"><a href="../index.html">Home</a><span>›</span><a href="../pyq.html">PYQs</a><span>›</span><span>{s[1]}</span></div>
       <h1>{t[2]}</h1>
@@ -311,7 +318,7 @@ def main():
         Q = pby[t[0]]
         if not Q: continue
         s = S[t[1]]
-        body = f'''  <div class="page-header">
+        body = f'''  <div class="page-header g-{t[1]}" data-shape="{SHAPES[t[0]-1]}">
     <div class="container"><div class="page-header-content">
       <div class="breadcrumb"><a href="../index.html">Home</a><span>›</span><a href="../practice-mcq.html">Practice MCQ</a><span>›</span><span>{s[1]}</span></div>
       <h1>{t[2]}: practice MCQs</h1>
@@ -341,7 +348,7 @@ def main():
         near = [T.get(t[0] + d) for d in (-1, 1)]
         nav = ''.join(f'<a class="btn {c}" href="{slug(n)}.html">{l}{n[2]}{r}</a>' for n, c, l, r in
                       ((near[0], 'btn-outline-primary', '← ', ''), (near[1], 'btn-primary', '', ' →')) if n and n[0] in notes)
-        body = f'''  <div class="page-header">
+        body = f'''  <div class="page-header g-{t[1]}" data-shape="{SHAPES[t[0]-1]}">
     <div class="container"><div class="page-header-content">
       <div class="breadcrumb"><a href="../index.html">Home</a><span>›</span><a href="../topics.html">Topics</a><span>›</span><span>{s[1]}</span></div>
       <h1>{t[2]}: notes</h1>
@@ -362,26 +369,26 @@ def main():
             f'{t[2]} notes: MPSC Science | Science PreCall', f'{t[2]} ({t[3]}): MPSC science notes with tables and figures, from Science PreCall Volume 1.', body, '../', False))
 
     tc = ''
-    for sid, en, mr, ic in SUBJECTS:
+    for sid, en, mr in SUBJECTS:
         ts = [t for t in TOPICS if t[1] == sid]
         tc += f'''      <div class="subj subj-{sid}" data-s="{sid}">
-        <div class="subj-h"><span class="subj-i">{ic}</span><h2>{en} <small lang="mr">{mr}</small></h2><span class="subj-n">{len(ts)} topics</span></div>
+        <div class="subj-h"><h2>{en} <small lang="mr">{mr}</small></h2><span class="subj-n">{len(ts)} topics</span></div>
         <div class="t-grid">
-''' + ''.join(f'''          <div class="t-card t-topic"><div class="t-top"><span class="t-no">{t[0]}</span><h3 class="t-name"><strong>{t[2]}</strong><span lang="mr">{t[3]}</span></h3></div>
+''' + ''.join(f'''          <div class="t-card t-topic" data-shape="{SHAPES[t[0]-1]}">{pic(t)}<div class="t-top"><span class="t-no">{t[0]}</span><h3 class="t-name"><strong>{t[2]}</strong><span lang="mr">{t[3]}</span></h3></div>
             <div class="t-links">{f'<a class="btn btn-sm btn-primary" href="notes/{slug(t)}.html">Notes</a>' if t[0] in notes else ''}<a class="btn btn-sm btn-outline-primary" href="pyq/{slug(t)}.html">PYQs ({len(by[t[0]])})</a><a class="btn btn-sm btn-outline-primary" href="practice/{slug(t)}.html">Practice ({len(pby[t[0]])})</a></div></div>
 ''' for t in ts) + '        </div>\n      </div>\n'
     flt = '<button type="button" class="filter-btn active" data-s="all">All</button>' + ''.join(
-        f'<button type="button" class="filter-btn" data-s="{i}">{n}</button>' for i, n, _, _ in SUBJECTS)
-    body = f'''  <div class="page-header">
+        f'<button type="button" class="filter-btn" data-s="{i}">{n}</button>' for i, n, _ in SUBJECTS)
+    body = f'''  <div class="page-header" data-shape="dna">
     <div class="container"><div class="page-header-content">
       <div class="breadcrumb"><a href="index.html">Home</a><span>›</span><span>Topics</span></div>
-      <h1>📚 Science Topics</h1>
+      <h1>Science topics</h1>
       <p>MPSC General Science in 24 topics: notes, previous year questions and practice MCQs for each.</p>
     </div></div>
   </div>
   <section class="section pyq-page">
     <div class="container" id="topicList">
-      <div class="pyq-bar"><label class="search-box pyq-search"><span class="search-icon">🔍</span><input id="tSearch" type="search" placeholder="Search topics, for example: heat, रक्त" autocomplete="off" aria-label="Search topics" /></label></div>
+      <div class="pyq-bar"><label class="search-box pyq-search"><span class="search-icon" aria-hidden="true"></span><input id="tSearch" type="search" placeholder="Search topics, for example: heat, रक्त" autocomplete="off" aria-label="Search topics" /></label></div>
       <div class="pyq-filters" id="tFilters">{flt}</div>
 {tc}      <p id="tNone" hidden>No topic matches your search.</p>
 {CTA}
@@ -390,19 +397,19 @@ def main():
     open('topics.html', 'w', encoding='utf8').write(page('24 MPSC Science topics | Science PreCall',
         'All 24 MPSC General Science topics with notes, previous year questions and practice MCQs, in Marathi and English.', body, '', False))
 
-    pl = ''.join(f'''          <a class="t-card" href="practice/{slug(t)}.html"><span class="t-no">{t[0]}</span><span class="t-name"><strong>{t[2]}</strong><span lang="mr">{t[3]}</span></span><span class="t-n">{len(pby[t[0]])}</span></a>
+    pl = ''.join(f'''          <a class="t-card subj-{t[1]}" href="practice/{slug(t)}.html">{pic(t)}<span class="t-name"><strong>{t[2]}</strong><span lang="mr">{t[3]}</span></span><span class="t-n">{len(pby[t[0]])}</span></a>
 ''' for t in TOPICS if pby[t[0]])
     h = open('practice-mcq.html', encoding='utf8').read()
     h = re.sub(r'(<!--practice-->).*?(<!--/practice-->)', lambda m: f'{m[1]}\n{pl}        {m[2]}', h, flags=re.S)
     open('practice-mcq.html', 'w', encoding='utf8').write(h)
 
     cards = ''
-    for sid, en, mr, ic in SUBJECTS:
+    for sid, en, mr in SUBJECTS:
         ts = [t for t in TOPICS if t[1] == sid]
         cards += f'''      <div class="subj subj-{sid}">
-        <div class="subj-h"><span class="subj-i">{ic}</span><h2>{en} <small lang="mr">{mr}</small></h2><span class="subj-n">{sum(len(by[t[0]]) for t in ts)} questions</span></div>
+        <div class="subj-h"><h2>{en} <small lang="mr">{mr}</small></h2><span class="subj-n">{sum(len(by[t[0]]) for t in ts)} questions</span></div>
         <div class="t-grid">
-''' + ''.join(f'''          <a class="t-card" href="pyq/{slug(t)}.html"><span class="t-no">{t[0]}</span><span class="t-name"><strong>{t[2]}</strong><span lang="mr">{t[3]}</span></span><span class="t-n">{len(by[t[0]])}</span></a>
+''' + ''.join(f'''          <a class="t-card" href="pyq/{slug(t)}.html">{pic(t)}<span class="t-name"><strong>{t[2]}</strong><span lang="mr">{t[3]}</span></span><span class="t-n">{len(by[t[0]])}</span></a>
 ''' for t in ts) + '        </div>\n      </div>\n'
     rows = ''
     for g, en, mr in GROUPS[1:]:
@@ -412,7 +419,7 @@ def main():
         if ex:
             rows += f'<tr><th scope="row">{en}<small lang="mr">{mr}</small></th><td>' + ''.join(
                 f'<span class="ex">{html.escape(n)} <b>{c}</b></span>' for n, (y, c) in sorted(ex.items(), key=lambda e: (-e[1][0], e[0]))) + '</td></tr>\n'
-    body = f'''  <div class="page-header">
+    body = f'''  <div class="page-header" data-shape="={len(qs)}">
     <div class="container"><div class="page-header-content">
       <div class="breadcrumb"><a href="index.html">Home</a><span>›</span><span>PYQs</span></div>
       <h1>Topic-wise Science PYQs</h1>
@@ -422,7 +429,7 @@ def main():
   <section class="section pyq-page">
     <div class="container">
       <div class="pyq-bar">
-        <label class="search-box pyq-search"><span class="search-icon">🔍</span><input id="search" type="search" placeholder="Search all questions, for example: malaria, ध्वनी" autocomplete="off" aria-label="Search all questions" /></label>
+        <label class="search-box pyq-search"><span class="search-icon" aria-hidden="true"></span><input id="search" type="search" placeholder="Search all questions, for example: malaria, ध्वनी" autocomplete="off" aria-label="Search all questions" /></label>
         {LANG}
       </div>
       <div id="results" hidden></div>
@@ -444,6 +451,23 @@ def main():
     # keep the question count on the home page in step
     h = open('index.html', encoding='utf8').read()
     h = re.sub(r'(<!--pyq-->)\d+', rf'\g<1>{len(qs)}', h)
+    h = re.sub(r'(<!--prac-->)\d+', rf'\g<1>{len(ps)}', h)
+    ch = ''
+    for n, (sid, en, mr) in enumerate(SUBJECTS):
+        ts = [t for t in TOPICS if t[1] == sid]
+        ch += f'''  <section class="stage g-{sid}" id="{sid}" data-shapes="{' '.join(SHAPES[t[0]-1] for t in ts)}" data-side="{'right' if n % 2 else 'left'}">
+    <div class="in">
+      <h2>{en} <span lang="mr">{mr}</span></h2>
+      <p>{sum(len(by[t[0]]) for t in ts)} questions asked by MPSC, in {len(ts)} topics</p>
+      <ul>
+''' + ''.join(f'''        <li><a href="{'notes' if t[0] in notes else 'pyq'}/{slug(t)}.html"><strong>{t[2]}</strong> <span lang="mr">{t[3]}</span><b>{len(by[t[0]])}</b></a></li>
+''' for t in ts) + '      </ul>\n    </div>\n  </section>\n'
+    h = re.sub(r'(<!--chapters-->).*?(<!--/chapters-->)', lambda m: f'{m[1]}\n{ch}  {m[2]}', h, flags=re.S)
+    Q = {q['id']: q for q in qs}; lv = ''
+    for n, i in enumerate(LIVE, 1):
+        q = Q[i]; full = f'pyq/{slug(T[q["t"]])}.html#{i}'
+        lv += card({**q, 'e': None}, n).replace('src="img/', 'src="pyq/img/').replace('</p></details>', f'</p><p>{both(q["e"][0][0], q["e"][1][0])}</p><p><a href="{full}">Full explanation / सविस्तर स्पष्टीकरण</a></p></details>')
+    h = re.sub(r'(<!--live-->).*?(<!--/live-->)', lambda m: f'{m[1]}\n{lv}{m[2]}', h, flags=re.S)
     open('index.html', 'w', encoding='utf8').write(h)
     print(len(qs), 'questions;', {t: len(q) for t, q in by.items()})
 
