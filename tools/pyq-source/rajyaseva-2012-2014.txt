@@ -1,0 +1,405 @@
+#R14-30|24|4
+Which of the following factors determine diurnal and seasonal variation in intensity and amount of solar radiation?<br>(a) Inclination of the axis of the earth.<br>(b) Length of the day.<br>(c) Extent of clouds<br>(d) Angle of inclination of the Sun's rays
+खालीलपैकी कोणते घटक दैनिक व ऋतुपरत्वे सौरउर्जेची तीव्रता व प्रमाण ठरवितात.<br>(a) पृथ्वीच्या आसाचा कललेला पणा<br>(b) दिवस व रात्र प्रमाण<br>(c) ढगांचे प्रमाण<br>(d) सूर्य किरणांनी पृथ्वीच्या पृष्ठभागाशी केलेला कोन
+(a) and (b)|(b) and (c)|(c) and (d)|All the above
+(a) व (b)|(b) व (c)|(c) व (d)|वरील सर्व
+#R14-31|24|3
+Accumulation of mercury into human body leads to _____ disease.
+मानवी शरीरामध्ये पाऱ्याच्या संचयनामुळे _____ हा आजार होतो.
+Itai-itai|Methaemoglobinanemia|Minamata|Polio
+ईटाई-ईटाई|मिथॅनोग्लोबिनिमिया|मिनामाटा|पोलिओ
+#R14-32|24|2
+The continuous increase in concentration of a toxicant at successive trophic levels in food chain is:
+अन्नसाखळीमध्ये प्रत्येक उर्जास्तरावर विषारी पदार्थांच्या प्रमाणात सलग होणाऱ्या वाढीस _____ म्हणतात.
+Biodegradation|Biomagnification|Bioaccumulation|Bioremediation
+जैवनिम्नीकरण|जैवआवर्धन|जैवसंचयन|जैवउपचारीकरण
+#R14-33|24|4
+The main gas responsible for ozone depletion is:
+कोणत्या वायुमुळे मुख्यत्वे ओझोन थराचा ऱ्हास होतो?
+Carbon dioxide|Nitrogen dioxide|Methane|Chloro fluro carbon
+कार्बन डाय ऑक्साईड|नायट्रोजन डाय ऑक्साईड|मिथेन|क्लोरो फल्यूरो कार्बन
+#R14-34|24|2
+Heterotrophic organisms, chiefly bacteria and fungi that breakdown the complex compounds of dead protoplasm and release simple usable substances for other organisms are:
+परपोषी जीवांमधील, मुख्यतः सुक्ष्मजीव व बुरशी मृत पेशीद्रव्यातील क्लिष्ट संयुगे तोडून त्याचे सोप्या घटकात रूपांतर करतात जे इतर जीवांना उपयुक्त ठरतात त्या परपोषीजीवांना _____ म्हणतात.
+Autotrophs|Decomposers|Consumers|Omnivorous
+स्वयंपोषी|विघटक|भक्षक|मीश्रहारी
+#R14-35|24|1
+The First National Park established in India was _____.
+भारतातील सर्वात पहिले राष्ट्रीय उद्यान _____ हे होय.
+Jim Corbett|Sanjay Gandhi|Gir|Kanha
+जिम कॉर्बेट|संजय गांधी|गीर|कान्हा
+#R14-36|24|3
+Which of the following is considered as a land mark year in the history of legislative action in India for environment concerns during which National Committee for Environment Planning and Co-ordination (NCEPC) was set up?
+खालीलपैकी कोणते वर्ष हे भारतातील पर्यावरणासंबंधी वैधानिक कारवाईसाठी एक महत्त्वाची खूण म्हणून मानले जाते; जेव्हा राष्ट्रीय पर्यावरण नियोजन आणि समन्वय समितीची स्थापना झाली?
+1973|1971|1972|1974
+=
+#R14-37|16|2
+Kidneys are helping to maintain pH balance by which of the following?
+वृक्क सामु नियंत्रित कशाच्या मदतीने करतात?
+Adding hydrogen ions to filtrate|Removal of hydrogen ions from blood|Dissolving calcium and sodium ions in blood|Removing carbonate ions from blood
+गळण मध्ये H⁺ ions मिळवून|रक्तामधून H⁺ ions काढून|Ca⁺ आणि Na⁺ ions रक्तामध्ये विरघळवून|C⁺ ions रक्तामधून काढून
+#R14-43|6|2
+The velocity of radio waves is _____
+रेडिओ तरंगाचा वेग हा _____ असतो.
+Greater than velocity of light|As that of velocity of light|Less than velocity of light|Exactly double the velocity of light
+प्रकाशाच्या वेगापेक्षा जास्त|प्रकाशाच्या वेगा एवढाच|प्रकाशाच्या वेगापेक्षा कमी|प्रकाशाच्या वेगाच्या दोन पट
+#R14-47|18|2
+In plants, which enzyme is found in largest quantity?
+वनस्पतींमध्ये कोणते विकर जास्त प्रमाणात आढळते?
+β galactosidase|RuBP carboxylase|Enterokinase|Heterokinase
+बीटा गॅलॅक्टोसाइडेज|आर.यु.बी.पी. कारबॉक्सीलेज|एंटेरोकायनेज|हिटेरोकायनेज
+#R14-48|16|4
+The end product of aerobic respiration is:
+ऑक्सिश्वसनाच्या शेवटी काय तयार होते?
+CO₂ + CO|CO₂ + NO|CO₂ + O₂|CO₂ + H₂O
+=
+#R14-51|6|1
+What are the advantages of Microwave oven having microwave frequency of 2.45 GHz?<br>(a) There are no flames<br>(b) Destruction of nutrients is less<br>(c) There is a physical change in foods<br>(d) Sterilization effected
+अति लघु रेडीओतरंग भट्टीचे (2.45 GHz फ्रिक्वेन्सी) फायदे काय आहेत?<br>(a) त्याचेमध्ये ज्वाला नाहीत<br>(b) पदार्थातील पौष्टीकता कमी प्रमाणात नष्ट होते<br>(c) अन्नपदार्थामध्ये भौतिक बदल घडतो<br>(d) निर्जंतूकरण होते
+(a), (b) and (d)|(a), (b) and (c)|(b), (c) and (d)|(c) and (d)
+(a), (b) आणि (d)|(a), (b) आणि (c)|(b), (c) आणि (d)|(c) आणि (d)
+#R14-52|3|3
+Raman effect is due to:
+'रमन परिणाम' कशास म्हणतात?
+Inelastic collision of photon with e⁻|Elastic collision of photon with e⁻|Inelastic collision of photon with molecule|Elastic collision of photon with molecule
+फोटॉनच्या इलेक्ट्रॉनशी होणाऱ्या अप्रत्यास्थ संघातास.|फोटॉनच्या इलेक्ट्रॉनशी होणाऱ्या प्रत्यास्थ संघातास.|फोटॉनच्या रेणुशी होणाऱ्या अप्रत्यास्थ संघातास.|फोटॉनच्या रेणुशी होणाऱ्या प्रत्यास्थ संघातास.
+#R14-53|1|2
+If a heavy load is pulled along a smooth horizontal surface, then the force acting on the load may be:<br>(a) The applied force in the horizontal direction.<br>(b) The force of gravity acting on the load vertically downwards.<br>(c) The force of friction acting in the horizontal direction opposite the motion.<br>(d) Reaction force due to the horizontal surface.<br>Which of the above statements are <b>true</b>?
+जर एखादी जड वस्तु क्षितिज समांतर दिशेने गुळगुळीत पृष्ठभागावरून ओढली, तर त्या वस्तुवर क्रिया करणारे बल खालीलप्रमाणे असेल.<br>(a) क्षितिज समांतर दिशेने प्रयुक्त केलेले बल<br>(b) लंबरूपी अधोगामी दिशेने क्रिया करणारे गुरुत्वीय बल<br>(c) स्थानांतराच्या विरुध्द दिशेने कार्य करणारे घर्षण बल<br>(d) उर्ध्वगामी दिशेने कार्य करणारे प्रतिक्रिया बल<br>वरीलपैकी कोणती विधाने <b>सत्य</b> आहेत?
+(a) and (b)|(a), (b), (c) and (d)|(b), (c) and (d)|(a), (b) and (c)
+(a) आणि (b)|(a), (b), (c) आणि (d)|(b), (c) आणि (d)|(a), (b) आणि (c)
+#R14-54|11|2
+The allotropes of carbon are:<br>(a) Carbon halides (b) Diamond (c) Fullerenes (d) Graphite (e) Chaoite
+खालीलपैकी कार्बनचे ॲलोट्रॉप कुठले ते सांगा?<br>(a) कार्बन हलाईड्स (b) डायमंड (c) फुलरीन्स (d) ग्राफाईट (e) कॅऑइट
+All above|(b), (c), (d)|(a), (b), (c)|(a), (b), (d)
+सर्व पर्याय योग्य|(b), (c), (d)|(a), (b), (c)|(a), (b), (d)
+#R14-55|7|2
+Oxygen occurs in nature in _____ isotopic forms.
+ऑक्सीजन निसर्गात किती आयसोटोपस् मध्ये आढळतो?
+2|3|4|1
+=
+#R14-56|2|1
+Choose correct statements from the following:<br>(a) Sound waves travel faster in solids than in gases.<br>(b) Sound waves travel fastest through vacuum<br>(c) Sound waves are longitudinal waves<br>(d) Sound waves travel slower in gases than in liquids.
+खालीलपैकी योग्य वाक्यांची निवड करा.<br>(a) ध्वनिलहरी वायू पदार्थापेक्षा स्थायू पदार्थातून वेगाने जातात.<br>(b) ध्वनिलहरी निर्वात पोकळीतून सर्वात जलद गतीने जातात.<br>(c) ध्वनिलहरी अनुलंब लहरी आहेत.<br>(d) ध्वनिलहरी द्रव पदार्थापेक्षा वायू पदार्थातून कमी वेगाने जातात.
+(a), (c) and (d) only|(a) and (b) only|(c) and (d) only|(b) and (d) only
+(a), (c) आणि (d) फक्त|(a) आणि (b) फक्त|(c) आणि (d) फक्त|(b) आणि (d) फक्त
+#R14-57|17|3
+Which Botanist introduced the 'Binomial' nomenclature to the plants?
+वनस्पतींना द्विनामपद्धती कोणत्या वनस्पती शास्त्रज्ञाने सुरू केली?
+Bessey|Bentham and Hooker|Carolus Linnaeus|Theophrastus
+बेसे|बेंथम आणि हुकर|कार्लस् लिनायस|थिओफ्रास्टस्
+#R14-58|15|2
+Which animal tissue synthesizes, stores and metabolizes fat?
+कोणती प्राणी पेशी मेदाचे संश्लेषण, संग्रहन आणि चयापचय करते?
+Epithelial tissue|Adipose tissue|Connective tissue|Muscle tissue
+अभिस्तर उती|मेद उती|योजी उती|स्नायू उती
+#R14-59|22|4
+Viruses are:
+विषाणु (व्हायरस) _____ असतात.
+Unicellular Organisms|Cellular without cell wall|Multicellular Organisms|Non-cellular Organisms
+एकपेशीय जीव|पेशीभितिरहित पेशी|बहूपेशीय जीव|अपेशीय जीव
+#R14-60|15|2
+Spot the odd one out?
+खालीलपैकी विसंगत पर्याय कोणता?
+Humerus|Femur|Radius|Scapula
+प्रगंडीका|उर्विका|बहीप्रकोष्ठ|अंसफलक
+#R14-61|18|3
+Which of the following are essential whorls of the flowers?
+फुलांमधील आवश्यक मंडळ कोणते?
+Sepal and Tepal|Sepal and Petal|Androecium and Gynoecium|Calyx and Stamens
+निदल आणि परिदल|निदल आणि दल|पुमंग आणि जायांग|निदल पुंज आणि पुंकेसर
+#R14-62|15|1
+Urea is transported by:
+यूरिआ चे वहन कोण करते?
+Plasma + Blood|Blood + O₂|RBC + CO₂|WBC + Saliva
+जीवद्रव्य + रक्त|रक्त + ऑक्सीजन|तांबड्या रक्त पेशी + कार्बन डाय ऑक्साईड|पांढऱ्या रक्त पेशी + लाळ
+#R14-63|21|1
+Which of the following statements are true? The guidelines for "the use of chemical additives in food processing" by Food Protection Committee in publication 398 include:<br>(a) Use of antioxidants to maintain nutritional value.<br>(b) Use of anti microbial agents and inert gases for food stability.<br>(c) Use of colouring and flavouring agents to enhance the attractiveness.<br>(d) Use of buffers in food processing.
+खालील विधानांची सत्यता पडताळा.<br>'अन्न संरक्षण समिती' प्रकाशन 398 द्वारा रासायनिक पदार्थांच्या अन्नप्रक्रियेतील वापरा संबंधी खालील मार्गदर्शक तत्वे दिलेली आहेत. त्यांची सत्यता पडताळा.<br>(a) अन्नाचे सत्व टिकविण्यासाठी ॲन्टीऑक्सीडंट चा वापर.<br>(b) अन्न टिकवून ठेवण्यासाठी ॲन्टीमायक्रोबीअल व इनर्ट गॅसचा वापर.<br>(c) रंग व चव देणाऱ्या पदार्थांचा वापर करुन अन्नाचे सुशोभिकरण करणे.<br>(d) अन्न प्रक्रियेत बफर्स चा वापर करणे.
+All are true|(a), (b), (c) are true|(a) and (d) are true|All are false
+सर्व विधाने सत्य आहेत|(a), (b), (c) सत्य|(a) आणि (d) सत्य|सर्व विधाने असत्य आहेत
+#R14-64|11|2
+Which of the following statements is <b>true</b>?<br>(a) Indigo-blue is a natural dye.<br>(b) Alizarin is a synthetic dye.
+खालीलपैकी कुठले विधान <b>सत्य</b> आहे?<br>(a) इंडिगो-ब्ल्यु हा नैसर्गिक रंग आहे.<br>(b) ॲलिझरीन हा कृत्रीम रंग आहे.
+Both true|(a) true, (b) false|(a) false, (b) true|Both false
+दोन्ही सत्य|(a) सत्य, (b) असत्य|(a) असत्य, (b) सत्य|दोन्ही असत्य
+#R14-65|21|3
+Upon hydrolysis, sucrose yields equimolar mixture of:
+सुकरोज चे पाण्याबरोबर संयोग होऊन पृथःक्करण झाल्यास समप्रमाणात कुठले मिश्रण तयार होते?
+Glucose and ribose|Fructose and ribose|Glucose and fructose|Lactose and maltose
+ग्लुकोज आणि रीबोज|फ्रक्टोज आणि रीबोज|ग्लुकोज आणि फ्रक्टीज|लॅक्टोज आणि माल्टोज
+#R14-66|11|1
+The composition of cement is:
+सिमेंटची निर्मिती ही खालीलपैकी कुठल्या घटकांपासून झालेली आहे?
+CaO – SiO₂ – Al₂O₃|CaO – Al₂O₃ – MgO|SiO₂ – Al₂O₃ – AlCl₅|CaO – SiO₂ – AlCl₃
+=
+#R14-67|10|1
+What is <b>not</b> a mixture?
+कोणते मिश्रण <b>नाही</b>?
+Water|Air|Soil|Chalk
+पाणी|हवा|माती|खडू
+#R14-68|19|2
+The fundamental requirements for nitrogen fixation are:<br>(a) Nitrogenase<br>(b) Ferredoxin<br>(c) ATP<br>(d) Aerobic conditions
+नायट्रोजन स्थिरीकरण मध्ये मूलभूत गरजेचे घटक नमूद करा.<br>(a) नायट्रोजनेज<br>(b) फेरडॉक्झीन<br>(c) एटीपी<br>(d) एअरोबीक कंडीशन
+All the above|(a), (b), (c)|(a), (b), (d)|(a), (c), (d)
+सर्व पर्याय योग्य|(a), (b), (c)|(a), (b), (d)|(a), (c), (d)
+#R14-69|16|1
+In DNA, thymine always pairs with _____.
+डीएनए मध्ये थायमीन हा नेहमी कुठल्या अमायनो ॲसिड शी जोडी बनवितो?
+Adenine|Cytosine|Guanine|Thymine
+ॲडेनायीन|सायटोसीन|ग्वानीन|थायमीन
+#R14-70|16|1
+In protein synthesis, which RNA plays an important role?
+प्रथिनांच्या निर्मितीत कुठल्या RNA चे महत्वाचे कार्य आहे?
+m RNA|t RNA|i RNA|r RNA
+=
+#R13-51|1|1
+Consider the following statements:<br>If capillarity phenomenon did not exist:<br>(a) The blotting paper would fail to function<br>(b) It would be difficult to use kerosene lamp<br>(c) The trees that we see around would not have grown on earth<br>(d) The water cannot flow through pipes in cities<br>Which of the given statements are <b>correct</b>?
+खालील वाक्ये विचारात घ्या.<br>केशीकत्व घटना नसेल तर<br>(a) टीप कागद त्याचे कार्य करणार नाही.<br>(b) रॉकेलचा दिवा वापरणे अवघड होईल.<br>(c) सभोवताली दिसणारी झाडे पृथ्वीवर वाढणार नाहीत.<br>(d) शहरात नळाद्वारे पाणी वाहण्याची शक्यता नाही.<br>वरीलपैकी कोणती वाक्ये <b>बरोबर</b> आहेत?
+(a), (b) and (c) only|(b), (c) and (d) only|(a), (c) and (d) only|(a), (b) and (d) only
+फक्त (a), (b) व (c)|फक्त (b), (c) व (d)|फक्त (a), (c) व (d)|फक्त (a), (b) व (d)
+#R13-52|6|1
+Consider the following statements:<br>(a) Penetrating power of a particle is inversely proportional to its mass.<br>(b) Penetrating power of α (alpha) particle is less than that of β (Beta) particle.<br>Which one of the following gives a correct picture about the above statements?
+खालील वाक्ये लक्षात घ्या.<br>(a) कणाची वेधनशक्ती (सामर्थ्य) ही त्याच्या वस्तुमानाच्या व्यस्त प्रमाणात असते.<br>(b) अल्फा कणाची वेधनशक्ती (सामर्थ्य) ही बीटा कणाच्या वेधन शक्ती (सामर्थ्य) पेक्षा कमी आहे.<br>खालीलपैकी कोणते विधान वरील वाक्यांची परिस्थिती योग्य रीत्या <b>दाखवते</b>?
+Both the statements are true and statement one is an explanation of the statement two.|Both the statements are true and statement two is an explanation of statement one.|Statement one is true and two is false.|Statement two is true and one is false.
+दोन्ही वाक्ये बरोबर आहेत आणि पहिले वाक्य दुसऱ्या वाक्याचे स्पष्टीकरण आहे.|दोन्ही वाक्ये बरोबर आहेत आणि दुसरे वाक्य पहिल्या वाक्याचे स्पष्टीकरण आहे.|पहिले वाक्य बरोबर व दुसरे वाक्य चूक आहे.|दुसरे वाक्य बरोबर व पहिले वाक्य चूक आहे.
+#R13-53|9|1
+Consider the following metals:<br>(a) Platinum (b) Gold (c) Copper (d) Lead<br>Their correct arrangement in the increasing order of density is:
+खालील धातू विचारात घ्या.<br>(a) प्लॅटिनम (b) सोने (c) तांबे (d) शिसे<br>वढत्या घनतेनुसार त्याची क्रमवारी लिहा:
+(c), (d), (b), (a)|(d), (c), (b), (a)|(a), (b), (c), (d)|(c), (d), (a), (b)
+=
+#R13-54|20|4
+Dichlorodiphenyl Trichloro Ethane (DDT) is the first chlorinated organic insecticide for the discovery of its effectiveness as an insecticide Paul Muller was awarded Nobel Prize in Medicine and physiology in 1948.<br>(a) DDT is effective against mosquitos that spread malaria.<br>(b) DDT is effective against lice that carry typhus.<br>(c) DDT has high toxicity towards fish.<br>(d) DDT is not metabolised easily by animals.<br>Which of the above statements are <b>correct</b>?
+डायक्लोरोडायफेनिल ट्रायक्लोरो इथेन (डीडीटी) सर्वप्रथम क्लोरिनेटेड ऑरगॅनिक कीटकनाशक असून परिणामकारक कीड नष्ट करणाऱ्या त्याच्या गुणांकरता पॉल मुलर यांना मेडीसीन व फिजिऑलॉजीचे 1948 चे नोबेल पारितोषक प्रदान करण्यात आले.<br>(a) डीडीटी मलेरिया पसरविणाऱ्या मच्छरांविरुद्ध परिणाम कारक आहे.<br>(b) डीडीटी टायफस वाहतूक करणाऱ्या उवांविरूद्ध (lice) परिणामकारक आहे.<br>(c) डीडीटी पाण्यातील माशांकरिता अत्यंत विषारी आहे.<br>(d) प्राणीजन डीडीटीचे सहज चयापचय प्रक्रिया (पृथक्करण) करु शकत नाहीत.<br>वरील कोणती विधाने <b>खरी</b> आहेत?
+(a) and (c)|(a) and (d)|(a), (c) and (d)|(a), (b), (c) and (d)
+(a) व (c)|(a) व (d)|(a), (c) व (d)|(a), (b), (c) व (d)
+#R13-55|2|4
+Which of the following statements is <b>not true</b>?
+खालीलपैकी कोणते विधान <b>सत्य नाही</b>?
+CO₂ LASER can be used for cutting stainless steel.|Magnetic Resonance Imaging (MRI) is used for obtaining detailed images of the brain and it does not use radiation.|RADAR system is used to detect enemy's missiles.|SONAR technique is used to do gold plating on silver ornaments.
+कार्बन डाय ऑक्साईड लेसरचा (CO₂ LASER) उपयोग स्टेनलेस स्टीलचे तुकडे करण्यासाठी करु शकतो.|मॅग्नेटिक रेझोनन्स इमेजिंग (MRI) तंत्रज्ञानाचा उपयोग मेंदूच्या तंतोतंत प्रतिमा काढण्यासाठी केला जातो आणि त्यामध्ये उत्सर्जन क्रिया वापरली जात नाही.|शत्रूची क्षेपणास्त्रे शोधण्याकरीता रडार यंत्रणा उपयोगात आणली जाते.|सोनार (SONAR) तंत्रज्ञानाचा उपयोग चांदीच्या दागिन्यांवर सोन्याचा मुलामा दैण्यासाठी केला जातो.
+#R13-56|1|4
+Following are general statements about water drops.<br>(a) Surface tension is responsible for the spherical shape of the water drops.<br>(b) Even in the absence of gravitation, water drops have spherical shape.<br>(c) Formation of water drops occurs, if mass of the water is stretched.<br>Which of the above statement/statements is/are <b>correct</b>?
+पाण्याच्या थेंबांविषयी पुढे सर्वसाधारण विधाने आहेत:<br>(a) पाण्याच्या थेंबाचा आकार गोलाकार असण्यास पृष्ठताण कारणीभूत आहे.<br>(b) गुरुत्वाकर्षण नसतानाही पाण्याच्या थेंबाचा आकार गोल असतो.<br>(c) जर पाण्याचे वस्तुमान ताणले गेले तर थेंब तयार होतात.<br>वरीलपैकी कोणते/कोणती विधान/विधाने <b>बरोबर</b> आहे/आहेत?
+(a) only|(a) and (b) only|(c) only|(a), (b) and (c)
+(a) फक्त|(a) आणि (b) फक्त|(c) फक्त|(a), (b) आणि (c)
+#R13-57|18|1
+Botanically fibre plants gives bast fibres. These are actually which of the following parts of the plants?
+वनस्पतीशास्त्रानुसार फायबर वनस्पतीपासून 'बास्ट फायबर्स' मिळतात. प्रत्यक्षात ते वनस्पतीच्या खालीलपैकी कोणत्या भागात असतात?
+Phloem|Xylem|Roots|Leaves
+रसवाहिन्या|जलवाहिन्या|मुळे|पाने
+#R13-59|15|2
+Consider the following statements.<br>(a) Cholesterol packaged in High density lipoprotein is called bad cholesterol.<br>(b) High density lipoprotein builds up cholesterol and cause blockage of arteries. It can also lead to plaque formation and start atherosclerosis.<br>Now state whether:
+खालील विधानांचा विचार करा:<br>(a) उच्च घनता असलेल्या लायपोप्रोटीनला वाईट कोलेस्टरॉल म्हणतात.<br>(b) उच्च घनता लायपोप्रोटीनमुळे अतिरिक्त कोलेस्टरॉल रोहिणीच्या आत साचते आणि रोहिणी बंद होऊ शकते, प्लाक तयार होऊन रोहिणी काठिण्य सुरु होऊ शकते.<br>आता सांगा की:
+Both the statements are correct and second is the correct explanation of the first.|Neither of the statements is correct.|Both the statements are correct but the second is not the correct explanation of the first.|The first statement is correct not the second.
+दोन्ही विधाने बरोबर व दुसरे विधान पहिल्या विधानाचे योग्य स्पष्टीकरण आहे.|दोन्ही विधाने चुकीची आहेत.|दोन्ही विधाने बरोबर परंतु दुसरे विधान पहिल्या विधानाचे योग्य स्पष्टीकरण नाही.|पहिले विधान बरोबर परंतु दुसरे चूक.
+#R13-60|15|4
+Which of the following hormones is odd?
+खालील संप्रेरकांपैकी कोणते विसंगत आहे?
+Glucocorticoid|Progesteron|Testosteron|Insulin
+ग्लुकोकॉर्टीकॉईड|प्रोजेस्टेरॉन|टेस्टोस्टेरॉन|इनसुलीन
+#R13-61|16|1
+Which of the following may be called as co-factor of an enzyme?
+खालीलपैकी कशास एंझाईम्सचा को-फॅक्टर असे म्हणता येईल?
+Iron|Vitamin-D|Proteins|Carbohydrate
+लोह|जीवनसत्व-ड|प्रथिने|कर्बोदके
+#R13-62|16|4
+Generally through kidney which of the following is not filtered?
+सामान्यतः किडनीमधून खालीलपैकी कशाचे गाळण होत नाही?
+Ammonia|Uric acid|Water|Sugar
+अमोनिया|यूरीक ॲसीड|पाणी|साखर
+#R13-63|11|3
+Coal can be made more efficient and cleaner fuel by converting it into _____.
+कोळश्याचे त्याच्या _____ अवस्थेमध्ये रूपांतरण करुन त्याचा अतिशय कार्यक्षम व स्वच्छ इंधन म्हणून वापर करता येतो.
+Liquid form|Liq-solid mixture|Gaseous form|Liq-gas mixture
+द्रव|द्रव-घन मिश्रण|वायू|द्रव-वायू मिश्रण
+#R13-64|11|1
+_____ is a natural drug.
+_____ औषधी द्रव्य नैसर्गिक उत्पादन आहे.
+Morphine|Ampicillin|Chloroquinine|Phencyclidine
+मॉर्फीन|ॲम्पीसिलीन|क्लोरोक्वीनाइन|फिनसायक्लीडीन
+#R13-65|8|2
+Atoms are held together in a molecule by _____.
+रेणूमध्ये अणू _____ बलाद्वारे एकत्रित ठेवले जातात.
+Intermolecular forces|Intramolecular forces|Dipole-Dipole forces|Van der Wall's forces
+रेण्वांतरीक|अंत रेणु|द्विअग्र|वान डर वॉल्झ
+#R13-66|11|3
+Potato Chips manufacturers usually flush bags of chips with some gas to prevent the chips from getting oxidised. Which of the following gases is used for the purpose:
+बटाटा चीपस् उत्पादक, चीपस् बॅगेत भरताना त्यासोबत एक वायू भरतात, जेणेकरून चीपस् ऑक्सिडाइझ होत नाहीत. खालीलपैकी कोणता वायू यासाठी वापरला जातो?
+Hydrogen|Sulphur dioxide|Nitrogen|Carbon dioxide
+हायड्रोजन|सल्फर डायऑक्साइड|नायट्रोजन|कार्बन डायऑक्साइड
+#R13-67|10|1
+A stain of curry on a white cloth becomes reddish brown when soap is scrubbed on it. It turns yellow again when the cloth is washed with plenty of water. It had turned reddish brown because:
+पांढऱ्या कपड्यावर पडलेला वरणाचा डाग साबण लावल्यावर लालसर तपकिरी (रेडिश ब्राउन) होतो. तो अधिक पाण्याने धुतल्यावर पुन्हा पिवळा होतो. तो आधी लालसर तपकिरी (रेडिश ब्राउन) होतो कारण –
+Soap is basic in nature|Soap is acidic in nature|Soap is neutral|None of the above
+साबण निसर्गतः बेसिक आहे.|साबण निसर्गतः ॲसिडीक आहे.|साबण न्युट्रल आहे.|वरील एकही पर्याय योग्य नाही.
+#R13-68|4|4
+If balloon is filled with dry air which contains mixture of 79% N₂ and 21% O₂ at 25°C then which component of the air will effuse out first?<br>(a) O₂, because it has higher mass than N₂<br>(b) N₂, because it has lower mass than O₂<br>(c) O₂ and N₂ both will effuse out at the same time<br>(d) Whole air will effuse out and balloon will regain its original shape
+जर फुग्यामध्ये कोरडी हवा भरली तर त्यामध्ये असलेल्या 79% नायट्रोजन आणि 21% ऑक्सीजन पैकी कोणत्या घटकांची 25° सेल्सीअसला सर्व प्रथम बाहेर गळती होईल?<br>(a) ऑक्सीजन, कारण त्याचे वस्तुमान नायट्रोजन पेक्षा जास्त आहे.<br>(b) नायट्रोजन, कारण त्याचे वस्तुमान ऑक्सीजन पेक्षा कमी आहे.<br>(c) ऑक्सीजन आणि नायट्रोजन दोघांची एकाच वेळेला गळती होईल.<br>(d) सर्व भरलेली हवा गळती होऊन फुगा मूळ स्वरूप प्राप्त करेल.
+(a) and (b)|(c) and (d)|(a) only|(b) only
+(a) आणि (b)|(c) आणि (d)|(a) फक्त|(b) फक्त
+#R13-69|9|2
+Indicate which of the following is a pure substance?<br>(a) Iron (b) Gasoline (c) Cow's milk (d) Sea Water
+खालीलपैकी शुद्ध पदार्थ कोणता?<br>(a) लोह (b) पेट्रोल (c) गाईचे दूध (d) समुद्राचे पाणी
+(b), (c) and (d)|(a) only|(b) only|(c) only
+(b), (c) आणि (d)|(a) फक्त|(b) फक्त|(c) फक्त
+#R13-70|6|3
+Which one of the following statements is <b>incorrect</b>?<br>(a) Every living organism takes C-14 through carbon.<br>(b) Every living being has the same proportion of carbon 14.<br>(c) After death every living organ throws same percentage of carbon.<br>(d) After 5568 yrs of death half of C-14 will disappear - which is called as half life of carbon-14.<br>(e) The method is used to get chronological evidence of archaeological remain.<br>(f) This method was invented by F.W. Liby.<br>(g) He got Nobel prize in physics for this work.
+खालील कोणते विधान <b>चुकीचे</b> आहे?<br>(a) प्रत्येक जीवित प्राणी कार्बन मधून 'C-14' घेतो.<br>(b) प्रत्येक जीवात एकाच प्रमाणात 'C-14' असतो.<br>(c) मृत्यूनंतर जीव एकाच प्रमाणात कार्बन फेकतो.<br>(d) अर्धा C-14 मृत्यू नंतर 5568 वर्षांनी नाहीसा होतो ज्यास 'हाफ लाइफ ऑफ C-14' (सी-14 चे अर्धे आयुष्य) संबोधितात.<br>(e) ही पद्धत पुरातत्त्वशास्त्रात कालक्रमवारी ठरविण्यास वापरतात.<br>(f) ही पद्धत एफ.डब्ल्यू. लिबी यांनी शोधून काढली.<br>(g) त्यांना याकरता पदार्थ विज्ञानातील नोबेल पारितोषिक मिळाले.
+(e)|(f)|(g)|None
+(e)|(f)|(g)|कोणतेही नाही
+#R13-84|10|2
+Fill in the blank appropriately.<br>A trap laid for apprehending a Govt. employee taking bribe used phenophthelein powder coated currency notes. A solution of sodium carbonate sprinkled on the notes must turn _____ for lending proof for the crime.
+रिकामी जागा योग्य शब्दाने भरा.<br>एका शासकीय नोकरास लाच घेताना पकडण्यास्तव तयार केलेल्या सापळ्यात फेनॉफथेलीन पावडर लावलेल्या नोटा वापरल्या गेल्या. गुन्ह्यासाठी पुरावा म्हणून त्यावर शिंपडलेले सोडियम कार्बोनेट _____ रंगाचे व्हावयास हवे.
+blue|purple|red|black
+निळे|जांभळे|लाल|काळे
+#R12-31|1|2
+In which century (A.D.) did Issac Newton put forth his three laws of motion?
+इसवी सनाच्या कुठल्या शतकात आयझॅक न्यूटनने त्याचे गतीविषयक तीन नियम मांडलेत?
+16<sup>th</sup> century|17<sup>th</sup> century|18<sup>th</sup> century|19<sup>th</sup> century
+16 वे शतक|17 वे शतक|18 वे शतक|19 वे शतक
+#R12-32|3|3
+Light exists as tiny particles which are called
+प्रकाशाचे अस्तित्त्व ज्या सूक्ष्म कणांमुळे तयार होते त्या कणांना काय म्हणतात?
+electrons|positrons|photons|protons
+इलेक्ट्रॉन|पॉझीट्रॉन|फोटॉन|प्रोटॉन
+#R12-33|6|4
+Which nuclear fuel was used in the two atom bombs dropped in Japan at Hiroshima and Nagasaki in 1945?
+1945 मध्ये जपानमधील हिरोशिमा आणि नागासाकी ह्यावर टाकलेल्या अणुबाँबमध्ये कोणते अणु इंधन (nuclear fuel) वापरले होते?
+only uranium|only plutonium|only radium|uranium and plutonium
+फक्त युरेनियम|फक्त प्लूटोनियम|फक्त रेडियम|युरेनियम आणि प्लूटोनियम
+#R12-34|24|1
+The depletion of the ozone layer surrounding our earth increases our exposure to
+आपल्या पृथ्वीच्या सभोवती असलेल्या ओझोन (ozone) आवरणाचा अवक्षय (depletion) झाल्याने, खालीलपैकी कोणत्या विकिरणाची प्रकाशन वृद्धि (exposure) वाढते?
+UV radiation|IR radiation|Visible radiation|Microwave radiation
+अल्ट्रा व्हायोलेट रेडीएशन|इन्फारेड रेडीएशन|दृश्य विकिरण|मायक्रोवेव्ह रेडीएशन
+#R12-35|6|2
+Which radioactive substance was discovered by the French Scientist Marie Curie?
+फ्रेन्च शास्त्रज्ञ मेरी क्युरी (Curie) ह्यांनी खालीलपैकी कोणत्या किरणोत्सर्गी पदार्थाचा शोध लावला?
+Uranium|Radium|Thorium|Plutonium
+युरेनियम|रेडियम|थोरीयम|प्लूटोनियम
+#R12-36|6|3
+The method of CT scan used in modern medical imaging uses
+आधुनिक वैद्यकीय प्रतिमा तंत्रातील (Medical Imaging) सीटी स्कॅन (CT Scan) पद्धतीत खालीलपैकी कोणते विकिरण वापरले जाते?
+Alpha rays|Sound waves|X-rays|Microwaves
+अल्फा विकिरण|ध्वनि तरंग|X (क्ष) विकिरण|माईक्रोवेव विकिरण
+#R12-37|1|1
+For a satellite going around the earth, which of the following statements is not correct?<br>1) It is a freely falling body<br>2) It has no acceleration<br>3) It is moving with a constant speed<br>4) Work done by the force acting on it is zero
+पृथ्वीभोवती फिरणाऱ्या उपग्रहाच्या बाबतीत पुढीलपैकी कोणते विधान सत्य नाही?<br>1) तो मुक्तपतन होणारा पदार्थ आहे<br>2) त्याला त्वरण नसते<br>3) तो स्थिर गतीने फिरतो<br>4) त्यावर कार्य करणाऱ्या बलाने झालेले कार्य शून्य असते
+only 1|1 and 3|2 and 3|2 and 4
+फक्त 1|1 व 3|2 व 3|2 व 4
+#R12-38|1|2
+Which Indian scientific organisation developed the ICBM missile, Agni – V, recently launched by India?
+नुकतेच प्रक्षेपित झालेल्या अग्नी-V ह्या क्षेपणास्त्रचा विकास भारतातील कोणत्या विज्ञान संस्थेने केला?
+ISRO|DRDO|CSIR|BARC
+इस्रो|डीआरडीओ|सीएसआयआर|बीएआरसी
+#R12-39|7|4
+Whose theory brought in a transition from classical physics to modern physics?
+कोणत्या शास्त्रज्ञाच्या सिद्धांताने रूढ (classical) भौतिकीतून आधुनिक भौतिकीत संक्रमण (transition) झाले?
+Issac Newton|C. V. Raman|H. J. Bhabha|Max Planck
+आयझॅक न्यूटन|सी. व्ही. रामन|एच. जे. भाभा|मॅक्स प्लँक (Planck)
+#R12-40|1|1
+Which scientist proposed the theory that the sun is at the centre of our solar system?
+खालीलपैकी कोणत्या शास्त्रज्ञाने हा सिद्धांत मांडला की सूर्य हा आपल्या सूर्यमालिकेच्या केन्द्रस्थानी आहे?
+Copernicus|Newton|Galileo|Rutherford
+कोपरनिकस|न्यूटन|गॅलिलिओ|रुदरफोर्ड
+#R12-41|6|2
+In India the first nuclear power plant was built in 1963. The total number of nuclear power plants built in India during 1963 – 2011 are about
+भारतातील पहिले अणुऊर्जा संयंत्र 1963 मध्ये उभारले गेले. 1963 ते 2011 ह्या काळात भारतात उभारण्यात आलेल्या एकूण अणुऊर्जा संयंत्रांची (nuclear power plants) संख्या सुमारे किती आहे?
+Ten|Twenty|Thirty|Forty
+दहा|वीस|तीस|चाळीस
+#R12-42|6|3
+What percentage of World's electricity is produced by nuclear power plants? (give approximate percentage)
+जगात निर्माण होणाऱ्या विद्युत ऊर्जेपैकी किती टक्के विद्युत ऊर्जा अणु ऊर्जा संयंत्रातून (nuclear power plants) निर्माण होते? (सुमारे टक्केवारी द्या)
+about 50%|about 25%|about 13%|about 3%
+सुमारे 50%|सुमारे 25%|सुमारे 13%|सुमारे 3%
+#R12-43|1|4
+To which India-born physicist a Nobel Prize was awarded for his research related to the structure and evolution of stars?
+भारतात जन्मलेल्या कोणत्या भौतिक शास्त्रज्ञाला त्याच्या "ताऱ्यांची रचना आणि विकास क्रम" ह्या विषयावरील संशोधना करता नोबेल पारितोषिक देण्यात आले?
+C. V. Raman|Amartya Sen|Meghnad Saha|S. Chandrashekar
+सी. व्ही. रामन|अमर्त्य सेन|मेघनाद सहा|एस. चंद्रशेखर
+#R12-44|5|2
+What is the name of the technical person who brought revolution in India's telecommunication system after 1984?
+ज्या तंत्रज्ञानातील तज्ञ व्यक्तीने 1984 नंतर भारतातील टेलिफोनच्या दळणवळणात क्रांति घडवून आणली त्यांचे नांव काय?
+Vikram Sarabhai|Sam Pitroda|Raja Ramanna|Madhavan Nair
+विक्रम साराभाई|सॅम पित्रोदा|राजा रामण्णा|माधवन नायर
+#R12-45|1|1
+What is the Indian Institute of Remote Sensing part of?
+इंडियन इन्स्टिट्यूट ऑफ रीमोट सेन्सींग (Indian Institute of Remote Sensing) ही संस्था कोणत्या व्यापक संस्थेचा भाग आहे?
+ISRO|GSI|DAE|CSIR
+=
+#R12-46|1|3
+What has the geostationary satellite INSAT put in orbit by ISRO India improved?
+भारताच्या इस्रो (ISRO) संस्थेने प्रक्षेपित केलेल्या इनसॅट (INSAT) ह्या भूस्थिर उपग्रहामुळे खालीलपैकी कोणती सुधारणा झाली आहे?
+Geological survey|Highway systems|Wireless Communication systems|River systems
+भूगर्भ पाहणी|हायवे यंत्रणा|बिनतारी दळणवळण यंत्रणा|नद्यांची यंत्रणा
+#R12-47|6|2
+India's future plans for nuclear energy are based on a particular nuclear fuel which is found in plenty in the monazite sands of India's seashore. What is the name of this nuclear fuel?
+भारताच्या अणुऊर्जेच्या भविष्यातील योजने करता लागणारे एक अणुइंधन (nuclear fuel) भारताच्या समुद्र किनाराच्या मोनाझाईट वाळूत सापडते. ह्या अणुइंधनाचे नांव काय आहे?
+Uranium|Thorium|Plutonium|Radium
+युरेनियम|थोरीयम|प्लूटोनियम|रेडियम
+#R12-48|4|2
+'Energy can neither be created nor be destroyed. It may be converted from one form to another'. What law of thermodynamics is this?
+ऊर्जा निर्माण करता येत नाही अथवा नष्ट ही करता येत नाही परंतु एका प्रकारच्या ऊर्जेचे रूपांतर दुसऱ्या प्रकारच्या ऊर्जेत होते हा थर्मोडायनॅमिक्सचा कोणता नियम आहे?
+Third law|First law|Zeroth law|Second law
+तिसरा नियम|पहिला नियम|शून्यवा नियम|दुसरा नियम
+#R12-49|4|1
+At what temperatures on centigrade scale is represented by the same temperature on Fahrenheit scale?
+सेंटीग्रेड व फॅरनहीट स्केल तापमान कोणत्या तापमानासाठी सारखेच असते?
+–40|–100|–32|+273
+=
+#R12-50|4|4
+If heat is supplied to a metal what happens to its temperatures?
+जर धातूला उष्णता दिली तर त्याचे तापमानात काय होते?
+always increases|always decreases|may remain constant|increases or remains constant
+सतत वाढते|सतत कमी होते|स्थिर राहू शकते|वाढते किंवा स्थिर राहते
+#R12-51|6|1
+Which of the following carbon isotopes is used to determine the age of plant or animal?
+वनस्पती किंवा प्राणी यांचे आंरभीचे वय शोधण्यासाठी खालीलपैकी कोणता कार्बन आयसोटोप वापरतात?
+C – 14|C – 12|C – 13|None of these
+C – 14|C – 12|C – 13|यापैकी एकही नाही
+#R12-52|7|4
+Match the following:<br>A) Albert Einstein B) E. O. Lawrence C) de Broglie<br>1) Photoelectric effect 2) Cyclotron 3) Wave nature of electrons
+योग्य जोड्या लावा:<br>A) अल्बर्ट आईनस्टाईन B) इ. ओ. लॉवरिन्स C) डी. ब्रॉगली<br>1) फोटोइलेक्ट्रीक इफेक्ट 2) सायक्लोट्रॉन 3) वेव्ह नेचर ऑफ इलेक्ट्रॉन
+A-1, B-3, C-2|A-2, B-1, C-3|A-3, B-1, C-2|A-1, B-2, C-3
+=
+#R12-53|2|1
+When a wave continues to propagate in still air, which of the following quantities decreases?
+स्थिर हवेत तरंगाचे प्रसरण होत असताना पुढीलपैकी कोणती राशी कमी होते?
+Amplitude|Period|Frequency|Speed
+आयाम|दोलनकाल|वारंवारता|चाल
+#R12-54|24|2
+What is Grass-Grasshopper-Frog-Snake-Eagle, foodchain called?
+गवत-नाकतोडा-बेडूक-साप-गरुड या अन्नसाखळीस काय म्हणतात?
+Marshy Ecosystem|Grassland Ecosystem|Agro Ecosystem|Forest Ecosystem
+दलदलीची परिसंस्था|गवताळ परिसंस्था|कृषी परिसंस्था|अरण्य परिसंस्था
+#R12-55|9|2
+The purest form of iron is
+लोखंडाचा सर्वात शुद्ध प्रकार _____ हा आहे.
+Cast iron|Wrought iron|Steel|Stainless Steel
+कास्ट आयर्न|रॉट आयर्न|स्टील|स्टेनलेस स्टील
+#R12-56|9|4
+Which of the following metals occur in free and native state?
+खालीलपैकी कोणते धातू नैसर्गिकरित्या स्वतंत्र व मूळ स्थितीमध्ये आढळतात?
+Mg, Ca|Ni, Zn|Fe, Al|Pt, Au
+=
+#R12-57|24|4
+Minamata disease found in Japan was due to
+जपानमध्ये आढळलेला मिनामाता रोग _____ मुळे झाला.
+As poisoning|Cd poisoning|Pb poisoning|Hg poisoning
+अर्सेनिक (As) विषबाधा|कॅडमियम (Cd) विषबाधा|लिड (Pb) विषबाधा|पारा (Hg) विषबाधा
+#R12-58|1|3
+Which of the following statements is/are correct?<br>1) Gravitational force is a force of attraction only.<br>2) Nuclear force can be attractive or repulsive.<br>3) Electrostatic force can be attractive or repulsive.<br>4) Gravitational force is a force of repulsion only
+पुढीलपैकी कोणते/कोणती विधान/ने सत्य आहे/त?<br>1) गुरुत्त्वबल हे फक्त आकर्षण बल आहे.<br>2) केंद्रकीय बल हे आकर्षण बल व प्रतिकर्षण बल असू शकते.<br>3) स्थिरविद्युत बल हे आकर्षण व प्रतिकर्षण बल असू शकते.<br>4) गुरुत्त्व बल हे फक्त प्रतिकर्षण बल असते.
+Only 4|2 and 3|1 and 3|2 and 4
+फक्त 4|2 व 3|1 व 3|2 व 4
+#R12-59|1|4
+What is the atmospheric pressure at sea level?
+समुद्र सपाटीला हवेचा भार किती असतो?
+76 cm|29.9 inch|1013.2 millibar|all the above
+76 से.मी.|29.9 इंच|1013.2 मिलीबार|वरीलपैकी सर्व
+#R12-60|1|3
+Which of the following scientists was not awarded Noble prize in Physics?
+खालीलपैकी कोणत्या शास्त्रज्ञास भौतिकशास्त्राचे नोबेल पारितोषिक मिळाले नाही?
+Niel Bohr|Einstein|Jagdishchandra Bose|C. V. Raman
+निल बोर|आईनस्टाईन|जगदीशचंद्र बोस|सी. व्ही. रामन्

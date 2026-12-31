@@ -86,3 +86,5 @@
   .cover table, .cover tbody, .cover tr { display: block; }
   .t-grid { grid-template-columns: 1fr; }
 }
+.q .fig { display: block; width: 100%; max-width: 420px; height: auto; margin: 12px 0 4px; border: 1px solid var(--border); border-radius: 10px; }
+.lang-both .en .fig { display: none; }

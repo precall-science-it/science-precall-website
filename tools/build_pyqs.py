@@ -7,7 +7,7 @@ Input:  tools/pyq-source/*.txt, five lines per question:
           Marathi question
           English options, separated by |
           Marathi options, separated by |   (or a single = when same as English)
-        <br> <b> <i> <sup> <sub> are allowed in the text.
+        <br> <b> <i> <sup> <sub> are allowed in the text. [fig:name] shows pyq/img/name.svg.
 Output: pyq.html, pyq/NN-*.html, data/pyqs.json (used by the search box). Do not edit these by hand.
 """
 import glob, html, json, os, re, sys
@@ -61,6 +61,7 @@ def slug(t): return f"{t[0]:02d}-" + re.sub(r'[^a-z]+', '-', t[2].lower()).strip
 def safe(s):
     """Escape everything except the few formatting tags the source may use."""
     s = html.escape(s.strip(), quote=False).replace('&amp;lt;', '&lt;')
+    s = re.sub(r'\[fig:([\w-]+)\]', r'<img class="fig" src="pyq/img/\1.svg" alt="Figure for this question" width="420" height="300" loading="lazy" />', s)
     return re.sub(r'&lt;(/?(?:br|b|i|sup|sub))&gt;', r'<\1>', s)
 
 def load():
@@ -195,7 +196,7 @@ def card(q, i):
     a = q['a'] - 1
     return f'''        <article class="q" id="{q['id']}" data-g="{q['g']}" data-a="{q['a']}">
           <div class="q-meta"><span class="q-no">{i}</span><span class="badge badge-blue">{html.escape(q['x'])}</span><span class="q-src">Q. {q['n']}</span></div>
-          <div class="q-text">{both(*q['q'], tag='div')}</div>
+          <div class="q-text">{both(*q['q'], tag='div').replace('src="pyq/img/', 'src="img/')}</div>
           <div class="opts">{opts}</div>
           <details><summary>उत्तर पहा / Show answer</summary><p class="ans"><strong>({q['a']})</strong> {both(q['o'][0][a], q['o'][1][a])}{note}</p></details>
         </article>

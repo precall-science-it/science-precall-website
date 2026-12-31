@@ -1,0 +1,190 @@
+#R26-52|5|1
+The net electric charge that passes through the surface per unit time is called _____.
+प्रति युनिट वेळेत पृष्ठभागातून जाणाऱ्या (वाहणाऱ्या) निव्वळ विद्युतभाराला _____ म्हणतात.
+electric current|potential difference|voltage difference|charge motion
+विद्युत प्रवाह|संभाव्य फरक|व्होल्टेज फरक|प्रभार गती
+#R26-53|1|3
+Match the quantities in Column I with their dimensions in Column II.<br>Column I: (a) Permeability (μ₀) (b) Coefficient of Viscosity (η) (c) Planck's Constant (h)<br>Column II: (i) ML²T⁻¹ (ii) MLT⁻²I⁻² (iii) ML⁻¹T⁻¹<br>(Where M is mass, L is length, T is time and I is the current.)
+भौतिक प्रमाण आणि त्यांचे परिमाण यांच्या योग्य जोड्या लावा.<br>स्तंभ I: (a) पारगम्यता (Permeability) (μ₀) (b) चिकटपणाचा गुणांक (Coefficient of Viscosity) (η) (c) प्लँकचा स्थिरांक (Planck's Constant) (h)<br>स्तंभ II: (i) ML²T⁻¹ (ii) MLT⁻²I⁻² (iii) ML⁻¹T⁻¹<br>(जिथे M म्हणजे वस्तुमान, L म्हणजे लांबी, T म्हणजे वेळ आणि I म्हणजे विद्युतप्रवाह).
+a-iii, b-i, c-ii|a-ii, b-i, c-iii|a-ii, b-iii, c-i|a-i, b-ii, c-iii
+=
+#R26-54|3|4
+If the refractive index of the medium is more than the refractive index of double concave or double convex lens, then the focal length of the lens becomes _____.
+जर माध्यमाचा अपवर्तनांक दुहेरी अंतर्वक्र किंवा दुहेरी बहिर्वक्र भिंगाच्या अपवर्तनांकापेक्षा जास्त असेल तर भिंगाची नाभिय लांबी _____ होते.
+infinite|zero|positive|negative
+अनंत|शून्य|धन (+)|ऋण (–)
+#R26-55|4|4
+According to Second Law of the thermodynamics how much will be the efficiency of heat engine?
+थर्मोडायनॅमिक्सच्या नियम दोन नुसार हीट इंजीनची कार्यक्षमता किती असते?
+Zero|Infinity|One|Less than one
+शून्य|अनंत|एक|एक पेक्षा कमी
+#R26-56|6|1
+How does the nuclear force behave, when the spin of nucleons are parallel?
+जेव्हा न्युक्लिऑनचे भ्रमण समांतर असते, तेव्हा अणुकेंद्रीय बलाचे वर्तन कसे असते?
+The force is stronger|The force is weaker|The force remains constant|The force become repulsive
+बल अधिक मजबूत करते.|बल कमकुवत करते.|बल स्थिर राहते.|बल प्रत्याकर्षण बनते.
+#R26-57|16|1
+Predict which of the following organisms will have the highest percentage of unsaturated phospholipids in their membranes?
+खालीलपैकी कोणत्या जीवांच्या पडद्यामध्ये असंतृप्त फॉस्फोलिपिड्सचे प्रमाण सर्वाधिक असेल याचा अंदाज लावा?
+Antarctic fish|Desert snake|Human being|Polar bear
+अंटार्क्टिक मासे|वाळवंटातील साप|मानव|ध्रुवीय अस्वल
+#R26-58|16|2
+Select the organelle that contains its own DNA and 70S ribosomes but is found in eukaryotic cells.
+असे अंगक निवडा ज्यामध्ये स्वतःचे DNA आणि 70S रायबोझोम असतात परंतु ते युकॅरियोटिक पेशींमध्ये आढळते.
+Lysosome|Mitochondria|Golgi Apparatus|Endoplasmic Reticulum
+लायसोसोम|तंतुकणिका (Mitochondria)|गॉल्जी काय|अंतर्द्रव्यजालिका (Endoplasmic Reticulum)
+#R26-59|18|1
+Apomixis is a type of reproduction that results in the development of a/an:
+'अपोमिक्सिस' हे एक प्रकारचे पुनरुत्पादन आहे ज्यामुळे _____ चा विकास होतो.
+New organism without fusion of gametes|New organism from fusion products of gametes|Embryo from endosperm|Embryo from nucellus
+गॅमेट्सच्या संलयन शिवाय नवीन जीव|गॅमेट्सच्या संलयन उत्पादनापासून नवीन जीव|एन्डोस्पर्म पासून गर्भ|न्यूसेलस पासून भ्रूण
+#R26-60|16|4
+Identify the correct statements about jumping genes.<br>(a) These are genes that can change their positions.<br>(b) These are also called transposons.<br>(c) These were firstly discovered by Barbara McClintock in 1965.
+जंपिंग जीन्स बद्दल योग्य विधाने ओळखा:<br>(a) हे जीन्स आहेत जे त्यांची जागा बदलु शकतात.<br>(b) यांना ट्रान्सपोसन्स असेही म्हणतात.<br>(c) बार्बरा मॅकक्लिंटॉक यांनी 1965 मध्ये हे प्रथम शोधले होते.
+(a) and (b)|(b) and (c)|(a) and (c)|All of the above
+(a) आणि (b)|(b) आणि (c)|(a) आणि (c)|वरीलपैकी सर्व
+#R26-61|14|2
+Evolution of marsupials and placental mammals is an example of _____.
+मार्शुपिअल्स व प्लासेंटल मॅमल्स हे उत्क्रांतीचे कोणते उदाहरण दर्शवितात?
+Divergent evolution|Convergent evolution|Parallel evolution|Independent evolution
+भिन्न उत्क्रांती|अभिसरण उत्क्रांती|समांतर उत्क्रांती|स्वतंत्र उत्क्रांती
+#R26-62|15|3
+A polypeptide hormone Calcitonin (CT) is produced by parafollicular cells of _____ gland.
+पॉलिपेप्टाइड हार्मोन कॅल्सीटोनीन (CT) _____ ग्रंथीच्या पॅराफोलिक्युलर पेशींद्वारे तयार केला जातो.
+Salivary|Sweat|Thyroid|Pancreas
+लाळ|घाम|थायरॉईड|स्वादुपिंड
+#R26-63|22|3
+During which stage of HIV infection do the symptoms of AIDS usually appear?
+HIV संसर्गाच्या कोणत्या टप्प्यात AIDS ची लक्षणे साधारणपणे दिसू लागतात?
+When the infecting retrovirus enters host cells|When viral DNA is produced by reverse transcriptase enzyme|When HIV replicates rapidly in helper T-lymphocytes and damages a large number of these cells|Within 15 days of sexual contact with an infected person
+संसर्ग करणारा रेट्रोव्हायरस यजमानाच्या पेशींमध्ये प्रवेश करतो तेंव्हा|रिव्हर्स ट्रान्सक्रिप्टेस एन्झाइमद्वारे व्हायरल DNA तयार होतो तेंव्हा|HIV हेल्पर T-लिम्फोसाइट्समध्ये वेगाने वाढतो व या पेशींचे मोठ्या संख्येने नुकसान करतो तेंव्हा|संक्रमित व्यक्तिसोबत लैंगिक संपर्क झाल्यानंतर 15 दिवसाच्या आत
+#R26-64|18|3
+Which of the following is not a natural plant growth hormone?
+खालीलपैकी कोणते नैसर्गिक वनस्पती संप्रेरक नाही?
+Auxins|Ethylene|Methylene|Abscissic acid
+ऑक्सिन|इथायलीन|मिथायलीन|ॲबसिसिक आम्ल
+#R26-65|11|3
+A colloidal dispersion of one liquid in another immiscible with it is called _____.
+एकमेकांत न मिसळणाऱ्या दोन द्रवापैकी एका द्रवाचे दुसऱ्या द्रवामध्ये केलेल्या कोलॉइडल प्रसारणास _____ म्हणतात.
+Solution|Foam|Emulsion|Gel
+द्रावण|फेस|इमल्शन|जेल
+#R26-66|10|2
+Identify the mineral acid/acids from following acids:<br>(a) Oxalic acid (b) Sulphuric acid (c) Nitric acid (d) Hydrochloric acid
+दिलेल्या पर्यायापैकी खनिज आम्ल/आम्ले ओळखा:<br>(a) ऑक्झॅलिक आम्ल (b) सल्फ्यूरिक आम्ल (c) नायट्रिक आम्ल (d) हायड्रोक्लोरिक आम्ल
+Only (a)|(b), (c) and (d)|Only (d)|Only (b) and (c)
+फक्त (a)|(b), (c) आणि (d)|फक्त (d)|फक्त (b) आणि (c)
+#R26-67|23|2
+Chloroamphenicol is a _____.<br>(a) Narrow spectrum antibiotic<br>(b) Broad spectrum antibiotic<br>(c) Limited spectrum antibiotic<br>(d) Antiseptic drug
+क्लोरोॲम्फीनीकॉल हे _____ आहे.<br>(a) संकीर्ण श्रेणीचे (Narrow spectrum) प्रतिजीवक<br>(b) विस्तृत श्रेणीचे (Broad spectrum) प्रतिजीवक<br>(c) मर्यादित श्रेणीचे (Limited spectrum) प्रतिजीवक<br>(d) जंतुनाशक औषध
+Only (a) and (d) are correct|Only (b) is correct|Only (b) and (c) are correct|Only (d) is correct
+फक्त (a) व (d) बरोबर आहेत|फक्त (b) बरोबर आहे|फक्त (b) व (c) बरोबर आहेत|फक्त (d) बरोबर आहे
+#R26-68|8|3
+Which of the following elements has the highest electronegativity?
+खालीलपैकी कोणत्या मूलद्रव्याची विद्युतऋणता (electronegativity) सर्वात जास्त आहे?
+Oxygen|Nitrogen|Fluorine|Chlorine
+ऑक्सिजन|नायट्रोजन|फ्ल्युओरीन|क्लोरीन
+#R26-69|8|3
+The oxidation states of all elements in any allotropic form is _____.
+कोणत्याही ॲलोट्रापिक स्वरूपातील सर्व मूलद्रव्यांची ऑक्सिडेशन स्थिती _____ असते.
++2|+1|Zero|–1
++2 (अधिक दोन)|+1 (अधिक एक)|0 (शून्य)|–1 (वजा एक)
+#R25-51|4|4
+The ratio of lengths to radii of two rods of same material is 1 : 2 and 2 : 3. If temperature difference between two ends of the rod is same, then what will be the ratio of heat flow?
+एकाच पदार्थाच्या दोन रॉडच्या लांबी त्रिज्येचे गुणोत्तर 1 : 2 आणि 2 : 3 आहे. जर रॉडच्या दोन्ही टोकांमधील तापमानातील फरक समान असेल तर उष्णता प्रवाहाचे गुणोत्तर किती असेल?
+3 : 2|4 : 3|1 : 3|8 : 9
+=
+#R25-52|5|4
+In the network of resistances shown below, current through the battery will be _____.<br>[fig:r25-52]
+खालील दिलेल्या रोधकांच्या नेटवर्क (नेटवर्क ऑफ रेजिस्टन्सेस) मध्ये बॅटरीमधून _____ विद्युतधारा वाहील.<br>[fig:r25-52]
+1.5 A|3.5 A|4.0 A|1.0 A
+=
+#R25-53|1|2
+Which physical quantity conserved during collision?
+खालीलपैकी कोणती भौतिक राशी टकरीच्या दरम्यान अक्षय राहते?
+Mass|Momentum|Time|Length
+वस्तुमान|संवेग|वेळ|लांबी
+#R25-54|1|1
+Which of the following confirms that the universe is not static but expanding?
+खालीलपैकी कोणत्या निरीक्षणा द्वारे विश्व स्थिर नसून ते विस्तारीत आहे याबद्दल पुष्टी मिळते?
+Red shift in the light coming from distant galaxies|Blue shift in the light coming from distant galaxies|Bending of light while passing near to the Black hole|Constancy of velocity of light
+दूरवरच्या आकाशगंगामधून येणाऱ्या प्रकाशात आढळणारे लाल रंगाकडील विस्थापन|दूरवरच्या आकाशगंगामधून येणाऱ्या प्रकाशात आढळणारे निळ्या रंगाकडील विस्थापन|कृष्ण विवराच्या जवळून जाताना होणारे प्रकाशाचे वक्रीभवन|प्रकाशाच्या वेगाची स्थिरता
+#R25-55|6|2
+Neutrino particle is emitted in the process of _____.
+_____ या प्रक्रियेत न्युट्रीनो कण उत्सर्जित होतो.
+α-decay|β-decay|γ-decay|X-ray
+अल्फा क्षय|बीटा क्षय|गॅमा क्षय|एक्स रे
+#R25-56|1|1
+What is the effect of increase in temperature on viscosity of gases?
+तापमान वाढीचा परिणाम वायूच्या मितप्रवाहीपणा/स्निग्धता (viscosity) वर कसा होतो?
+Viscosity increases|Viscosity decreases|Viscosity remains constant|Viscosity becomes negative
+मितप्रवाहीपणा/स्निग्धता (viscosity) वाढतो|मितप्रवाहीपणा/स्निग्धता (viscosity) कमी होतो|मितप्रवाहीपणा/स्निग्धता (viscosity) स्थिर राहतो|मितप्रवाहीपणा/स्निग्धता ऋण होतो
+#R25-57|18|2
+Stomata will open if there is accumulation of the following element in the guard cells _____.
+जर संरक्षक पेशीमध्ये _____ घटक जमा झाले तर रंध्र उघडेल.
+Magnesium|Potassium|Iron|Zinc
+मॅग्नेशियम|पोटॅशियम|लोखंड|जस्त
+#R25-58|20|1
+Citrus canker is caused by which type of pathogen?
+सायट्रस (लिंबू) कॅन्कर हा रोग कोणत्या प्रकारच्या रोगजनकामुळे (Pathogen) होतो?
+Bacteria|Fungi|Virus|Nematode
+जीवाणू|बुरशी|विषाणू|निमॅटोड
+#R25-59|17|3
+Which of the following statements are correct regarding Spirogyra algae?<br>a. It is commonly called as Pond scum.<br>b. It grows in Marine water.<br>c. Its cell consist spiral shaped chloroplast.<br>d. It belong in family Zygnemataceae.
+स्पायरोगायरा या शैवालासंबंधी खालीलपैकी कोणती विधाने अचूक आहेत?<br>अ. सामान्यतः त्याला तलावातील घाण असे म्हणतात.<br>ब. ते सागरी पाण्यात वाढते.<br>क. त्याच्या पेशीमध्ये सर्पिलाकार हरितलवके असतात.<br>ड. ते झिग्नेमाटेसी कुटुंबातील आहे.
+a, b and c|b, c and d|a, c and d|a, b and d
+अ, ब आणि क|ब, क आणि ड|अ, क आणि ड|अ, ब आणि ड
+#R25-60|18|3
+The categories of sclereids are _____.<br>a. Macrosclereids<br>b. Osteosclereids<br>c. Tracheids<br>d. Asterosclereids<br>Which of the statements given above is/are correct?
+स्क्लेराईड्सच्या श्रेणी _____ आहेत.<br>अ. मॅक्रोस्क्लेराईड्स<br>ब. ओस्टिओस्क्लेराईड्स<br>क. ट्रॅकिड्स<br>ड. ॲस्टेरोस्क्लेराईड्स<br>वरीलपैकी कोणते विधान/विधाने बरोबर आहेत?
+Only a|Only a and b|a, b and d|a, b and c
+फक्त अ|फक्त अ आणि ब|अ, ब आणि ड|अ, ब आणि क
+#R25-61|15|1
+Which of the following sets of hormones regulate menstrual cycle?
+खालीलपैकी हार्मोन्‌सचा कोणता संच मासिक पाळीचे नियमन करतात?
+FSH, LH, estrogen and progesterone|Estrogen, testosterone, LH and Corticosterone|Cortisol, estrogen, progesterone and FSH|Dihydrotestosterone, estrogen, progesterone and FSH
+एफ.एस.एच., एल.एच., इस्ट्रोजेन व प्रोजेस्टेरॉन|इस्ट्रोजेन, टेस्टोस्टेरॉन, एल.एच. व कॉर्टीकोस्टेरॉन|कॉर्टीसोल, इस्ट्रोजेन, प्रोजेस्टेरॉन व एफ.एस.एच.|डायहायड्रोटेस्टोस्टेरॉन, इस्ट्रोजेन, प्रोजेस्टेरॉन व एफ.एस.एच.
+#R25-62|17|1
+Flowers, leaves and seeds of which plant are used to prepare a narcotics 'Marijuana'?
+कोणत्या झाडाच्या फूले, पाने व बिया वापरून 'मारीजुआना' हे अंमली पदार्थ तयार करतात?
+<i>Cannabis Sativa</i>|<i>Nicotiana tabacum</i>|<i>Opium Poppy</i>|<i>Mentha Spicata</i>
+कॅनाबीस सॅटीव्हा|निकोटियाना टबॅकम|ओपीयम पॉपी|मेंथा स्पिकाटा
+#R25-63|16|3
+The main objective/s of "Human Genome Project 1990" was/were _____.<br>a. To identify 20,000 to 25,000 genes in human.<br>b. To determine the sequence of 5 billion base pairs in DNA.<br>c. To incorporate new genomic knowledge into research and medicine.<br>d. To develop cloning of animals.
+"मानवी जीनोम प्रकल्प 1990" चे मुख्य उद्दिष्ट/ष्टे हे होते _____.<br>अ. मानवातील 20,000 ते 25,000 जनुके ओळखणे.<br>ब. डी.एन.ए. मधील 5 बिलीयन बेस पेअर्सचा क्रम निश्चीत करणे.<br>क. नव्याने प्राप्त जीनोमीक ज्ञानाचा संशोधन व औषधी शास्त्रात समावेश करणे.<br>ड. प्राण्यांचे क्लोनिंग विकसित करणे.
+Only b and d|Only a and c|Only a|Only b
+फक्त ब आणि ड|फक्त अ आणि क|फक्त अ|फक्त ब
+#R25-64|16|4
+In prokaryotic genetic code, which is the initial code for N-formyl methionine?
+प्रोकॅरीओटमधील आनुवंशिक कोडमधील एन-फॉर्मील मिथीओनिन साठी प्रारंभिक कोड कोणता?
+TTG|CUG|GGC|AUG
+=
+#R25-65|11|3
+Which of the following options does not involve use of carbon in any form for energy production?<br>A. Wood<br>B. Biogas<br>C. Geothermal source<br>D. Coal
+ऊर्जा उत्पादनासाठी खालीलपैकी कोणता/ते पर्याय कोणत्याही स्वरूपात कार्बनचा वापर करीत नाहीत?<br>अ. लाकूड<br>ब. बायोगॅस<br>क. भूऔष्णिक स्रोत<br>ड. कोळसा
+Both A and B|Both B and C|Only C|Only D
+अ आणि ब दोन्ही|ब आणि क दोन्ही|फक्त क|फक्त ड
+#R25-66|8|4
+Which chemical bond is formed between Mg and Cl atoms during formation of compound MgCl₂?<br>a. Covalent bond<br>b. Ionic bond<br>c. Coordinate covalent bond<br>d. Metallic bond
+मॅग्नेशिअम क्लोराईड ह्या संयुगाची निर्मिती होतांना मॅग्नेशिअम व क्लोरिनच्या अणुंमध्ये कोणता रासायनिक बंध तयार होतो?<br>अ. सहसंयोजक<br>ब. आयनिक बंध<br>क. समन्वय सहसंयोजक बंध<br>ड. धातू बंध
+Only d|Only a|Only a and c|Only b
+फक्त ड|फक्त अ|फक्त अ आणि क|फक्त ब
+#R25-67|11|3
+Which of the following is used as a substitute for wool in the production of commercial fibers?
+व्यावसायिक तंतुंच्या उत्पादनात लोकरीला पर्याय म्हणून खालीलपैकी कोणाचा वापर केला जातो?
+Dacron|Teflon|Polyacrylonitrile|Caprolactam
+डॅक्रॉन|टेफ्लॉन|पॉलीॲक्रिलोनायट्राईल|कॅप्रोलॅक्टम
+#R25-68|11|4
+Which of the following medicine can be classified as both Analgesics and Antipyretics?<br>A. Veronal<br>B. Benadryl<br>C. Penicillin<br>D. Paracetamol
+खालीलपैकी कोणत्या औषधाचे वर्गीकरण वेदनाशामक आणि ज्वरशामक असे केले जाऊ शकते?<br>अ. वेरोनल<br>ब. बेनेड्रील<br>क. पेनिसिलिन<br>ड. पॅरासिटामॉल
+Only A|Both A and D|Both B and C|Only D
+फक्त अ|अ आणि ड दोन्ही|ब आणि क दोन्ही|फक्त ड
+#R25-69|21|4
+Match the correct pairs:<br>A. Monosaccharide B. Disaccharide C. Trisaccharide D. Polysaccharide<br>i. Raffinose ii. Starch iii. Glucose iv. Sucrose
+योग्य जोड्या लावा:<br>अ. मोनोसॅकराइड ब. डायसॅकराइड क. ट्रायसॅकराइड ड. पॉलीसॅकराइड<br>i. रॅफिनोज ii. स्टार्च iii. ग्लुकोज iv. सुक्रोज
+A-iii, B-ii, C-i, D-iv|A-ii, B-i, C-iii, D-iv|A-iv, B-iii, C-ii, D-i|A-iii, B-iv, C-i, D-ii
+अ-iii, ब-ii, क-i, ड-iv|अ-ii, ब-i, क-iii, ड-iv|अ-iv, ब-iii, क-ii, ड-i|अ-iii, ब-iv, क-i, ड-ii
+#R25-70|7|4
+The isotopes of hydrogen and their respective mass ratio are _____.
+हायड्रोजनचे समस्थानिके आणि त्यांचे अनुक्रमे वस्तुमान गुणोत्तर _____ आहे.
+Deuterium, Protium, Tritium; 1 : 2 : 3|Tritium, Deuterium, Protium; 2 : 3 : 1|Tritium, Protium, Deuterium; 2 : 3 : 1|Protium, Deuterium, Tritium; 1 : 2 : 3
+ड्युटेरियम, प्रोटियम, ट्रिटियम; 1 : 2 : 3|ट्रिटियम, ड्युटेरियम, प्रोटियम; 2 : 3 : 1|ट्रिटियम, प्रोटियम, ड्युटेरियम; 2 : 3 : 1|प्रोटियम, ड्युटेरियम, ट्रिटियम; 1 : 2 : 3

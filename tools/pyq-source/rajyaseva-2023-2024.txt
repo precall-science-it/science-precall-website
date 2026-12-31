@@ -1,0 +1,195 @@
+#R24-51|1|3
+A particle thrown up has zero velocity but how much will be the acceleration?
+वर फेकलेल्या कणाची गती शून्य असते परंतु त्याचे त्वरण किती असते?
+Zero|Infinity|Equal to acceleration due to gravity|One
+शून्य|अनंत|गुरुत्वाकर्षणा एवढे त्वरण|एक
+#R24-52|1|4
+Which one of the following is not an application of Bernoulli equation?
+खालीलपैकी कोठे बर्नोली समीकरणाचा उपयोग नाही?
+Aspirator pump|Ventury pump|Speed of Efflux|None of the above
+एस्पिरेटर पंप|व्हॅन्च्युरी पंप|प्रवाहाची गती|वरीलपैकी कोणतेही नाही
+#R24-53|4|2
+At room temperature (300 K), what is the significant contribution wavelength for the thermal radiation emitted by a body?
+खोलीतील तापमानावर (300 के) वस्तुद्वारे उत्सर्जित होणाऱ्या औष्णीय प्रारणासाठी महत्वपूर्ण योगदान तरंगलांबी किती असते?
+500 nm|9550 nm|1500 nm|3000 nm
+500 नॅनो मीटर|9550 नॅनो मीटर|1500 नॅनो मीटर|3000 नॅनो मीटर
+#R24-54|7|4
+Which of the following sentence is wrong?<br>(I) Atomic nucleus is made up of protons and neutrons.<br>(II) Proton has a positive charge.<br>(III) Electron has a negative charge.<br>(IV) Neutron has a positive charge.
+खालीलपैकी कोणते वाक्य चुकीचे आहे?<br>(I) अणुकेंद्रक हे प्रोटॉन व न्युट्रॉनने बनलेले असते.<br>(II) प्रोटॉनवर धनभार असतो.<br>(III) इलेक्ट्रॉनवर ऋणभार असतो.<br>(IV) न्युट्रॉनवर धनभार असतो.
+(III) and (II)|(II) and (I)|Only (I)|Only (IV)
+(III) व (II)|(II) व (I)|फक्त (I)|फक्त (IV)
+#R24-55|2|1
+Say whether following sentences are true or false:<br>(I) For propagation of sound medium is necessary.<br>(II) Unit of frequency of sound is Hertz.<br>(III) Loudness of sound is expressed in decibel unit.
+खालील विधाने सत्य की असत्य ते लिहा.<br>(I) आवाजाच्या प्रसारासाठी माध्यमाची गरज असते.<br>(II) आवाजाच्या वारंवारतेचे हर्टझ हे एकक आहे.<br>(III) आवाजाची तीव्रता मोजण्यासाठी डेसिबल हे एकक आहे.
+(I), (II), (III) are true|Only (I), (II) is true|Only (II) is true|(I), (II), (III) are false
+(I), (II), (III) बरोबर आहेत.|फक्त (I), (II) बरोबर आहेत.|फक्त (II) बरोबर आहे.|(I), (II), (III) चुकीचे आहेत.
+#R24-56|6|3
+Which of the following wavelengths are used to study the crystal structure of material?
+खालीलपैकी कोणती तरंगलांबी पदार्थाच्या स्फटिक आंतररचना अभ्यासण्यासाठी वापरतात?
+Ultraviolet wavelength|Gamma Rays wavelength|X-Rays wavelength|Infrared wavelength
+अतिनील तरंगलांबी|गॅमा तरंगलांबी|क्ष-किरण तरंगलांबी|अवरक्त तरंगलांबी
+#R24-57|20|2
+Leaf Blight of wheat is caused by infection of which of the following fungus?
+लीफ ब्लाईट ऑफ व्हीट हा रोग खालीलपैकी कोणत्या बुरशीच्या संसर्गामुळे प्रसारित होतो?
+<i>Uromyces tritici</i>|<i>Alternaria triticina</i>|<i>Ustilago nuda</i>|<i>Helminthosporium sativum</i>
+युरोमायसीस ट्रीटीकाय|आल्टरनॅरीया ट्रीटीसीना|अस्टीलॅगो नुडा|हेलमीन्थोस्पोरीयम सटाईव्हम
+#R24-58|17|1
+Which division of Plantae is called amphibians of plant kingdom?
+कोणत्या विभागातील वनस्पतींना वनस्पतीसृष्टीचे उभयचर असे म्हटले जाते?
+Bryophyta|Pteridophyta|Gymnosperm|Angiosperm
+ब्रायोफायटा|टेरिडोफायटा|अनावृत्तबीजी|आवृत्तबीजी
+#R24-59|16|3
+With respect to structure of DNA, following four statements are made. Choose the two relevant statements.<br>(a) DNA is made of two long chains of nucleotides coiled in a helix around a central axis.<br>(b) DNA is made of two long chains of nucleoside coiled around a central axis.<br>(c) The two chains are complimentary to each other so that Adenine is always paired with Thymine and cytosine with Guanine.<br>(d) The two chains are not complimentary to each other where Adenine is paired with uracil and cytosine with Guanine.
+"डीएनए" संरचनेच्या अनुषंगाने खालील चार विधानांपैकी दोन विधाने संयुक्तीक आहेत, संयुक्तीक विधानांची निवड करा.<br>(a) "डीएनए" ची संरचना दोन लांब "न्युक्लीओटाईड" च्या साखळ्यांनी बनली असून त्या एका सामान्य अक्षाभोवती गुंडाळलेल्या आहेत.<br>(b) "डीएनए" ची संरचना दोन लांब "न्युक्लीओसाईड" च्या लांब साखळीने बनलेली असून त्या एका सामान्य अक्षाभोवती गुंडाळलेल्या आहेत.<br>(c) या दोन साखळ्या एकमेकांशी अशा रीतीने पूरक आहेत की ॲडेनीन नेहमी थॉयमीन सोबत व सायटोसीन ग्वानीन सोबत जोडलेली आहेत.<br>(d) या दोन साखळ्या एकमेकांशी पूरक नसून यामध्ये ॲडेनीन सोबत युरॅसील व सायटोसीन सोबत ग्वानीन जोडलेले आहेत.
+Only (a) and (b) is relevant.|Only (b) and (d) is relevant.|Only (a) and (c) is relevant.|Only (c) and (d) is relevant.
+फक्त (a) व (b) संयुक्तीक आहे.|फक्त (b) व (d) संयुक्तीक आहे.|फक्त (a) व (c) संयुक्तीक आहे.|फक्त (c) व (d) संयुक्तीक आहे.
+#R24-60|16|4
+Which of the following statements are correct about the cell theory of Schleiden and Schwann?<br>(a) All living things are composed of one or more cells.<br>(b) New cells are formed from the pre-existing cells.<br>(c) There are basic similarities in chemical composition and metabolic functions of cells.<br>(d) The activity of an organism is collective activities and interactions of its cellular structures.
+श्लेडेन व श्वान यांच्या पेशी सिद्धांताबाबत खालीलपैकी कोणती विधाने अचूक आहेत?<br>(a) सर्व सजीव एक किंवा अनेक पेशींनी बनलेले आहेत.<br>(b) नवीन पेशी पूर्व अस्तित्वात असलेल्या पेशी पासून तयार होतात.<br>(c) पेशीच्या रासायनिक रचना आणि चयापचय कार्यामध्ये मूलभूत समानता आहेत.<br>(d) एखाद्या जीवाची क्रिया ही सामूहिक क्रियाकलाप आणि त्याच्या पेशीय संरचनाचा परस्पर संवाद असतो.
+(a) and (b)|(a), (b) and (c)|(a), (c) and (d)|All of the above
+(a) आणि (b)|(a), (b) आणि (c)|(a), (c) आणि (d)|वरीलपैकी सर्व
+#R24-61|13|4
+Which of the following animals belong to same class?
+खालीलपैकी कोणते प्राणी एका वर्गातील आहेत?
+Torpedo, Pristis, Hippocampus, Ichthyophis|Ichthyophis, Hippocampus, Calotes, Anabas|Calotes, Pristis, Ichthyophis, Hippocampus|Torpedo, Pristis, Hippocampus, Anabas
+टोर्पेडो, प्रिस्टिस, हिप्पोकॅम्पस, इचथियोफिस|इचथियोफिस, हिप्पोकॅम्पस, कॅलोट्स, ॲनाबास|कॅलोट्स, प्रिस्टिस, इचथियोफिस, हिप्पोकॅम्पस|टोर्पेडो, प्रिस्टिस, हिप्पोकॅम्पस, ॲनाबास
+#R24-62|17|1
+Which plants extract/latex is used to prepare a narcotics called Heroin?
+'हेरॉईन' नावाचे अंमली पदार्थ तयार करण्यासाठी कोणत्या वनस्पतीचा अर्क/लेटेक्स वापरला जातो?
+Poppy plant|Coca plant|Hemp plant|Bajra
+खसखसीचे झाड|कोकाचे झाड|हेम्पचे झाड|बाजरा
+#R24-63|15|1
+Match the following to express general resemblance between bones and girdle fore limbs and hind limbs.<br>List 1: (a) Shoulder joint (b) Humerus (c) Elbow (d) Radio-ulna<br>List 2: (i) Tibio-fibula (ii) Knee (iii) Femur (iv) Hip joint
+हात आणि पाय यांच्यातील हाड व सांधे यांच्यातील साधारण साम्य व्यक्त करण्यासाठी खालील जोड्या जुळवा:<br>यादी 1: (a) खांदा सांधा (b) ह्युमरस (c) कोपर (d) रेडिओ-अलना<br>यादी 2: (i) टिबिओ-फिबुला (ii) गुडघा (iii) फिमर (iv) हिप सांधा
+a-iv, b-iii, c-ii, d-i|a-iii, b-ii, c-iv, d-i|a-ii, b-iv, c-i, d-iii|a-i, b-ii, c-iv, d-iii
+=
+#R24-64|15|2
+Which of the following statements is true?<br>(a) The adult human skeleton consists of 208 bones.<br>(b) Vertebrae and facial bones are irregular type of bones.
+खालीलपैकी कोणते विधान सत्य आहे?<br>(a) मानवी शरीरामध्ये एकूण 208 हाडे असतात.<br>(b) मणके आणि चेहऱ्यांची हाडे हे अनियमीत हाडांची उदाहरणे आहेत.
+(a) and (b)|Only (b)|(a) only|Neither of the two
+(a) आणि (b)|फक्त (b)|फक्त (a)|दोघांपैकी एकही नाही
+#R24-65|11|3
+Consider the following statements:<br>Rate of a chemical reaction is _____.<br>(a) proportional to the concentration of reactants.<br>(b) decreases on increasing the concentration of reactants.<br>(c) increases on increasing the temperature.<br>(d) decreases on increasing the temperature.<br>Which of the statement given above is/are correct?
+खालील विधाने विचारात घ्या.<br>रासायनिक अभिक्रियेचा दर हा _____<br>(a) अभिक्रियाकारकांच्या संहतीच्या प्रमाणात बदलतो.<br>(b) अभिक्रियाकारकांची संहती वाढविली की, कमी होतो.<br>(c) तापमान वाढविले की, वाढतो.<br>(d) तापमान वाढविले की, कमी होतो.<br>वरीलपैकी कोणते विधान/विधाने बरोबर आहेत?
+Only (b)|Only (d)|Only (a) and (c)|Only (b) and (d)
+फक्त (b)|फक्त (d)|फक्त (a) आणि (c)|फक्त (b) आणि (d)
+#R24-66|19|3
+Which chemical compound is used to neutralize the acidity of soil increased due to excessive use of Chemical Fertilizers?<br>(a) Potash (b) Lime water (c) Milk of magnesia (d) Ammonium hydroxide
+रासायनिक खतांच्या अतिवापरामुळे शेतजमिनीतील वाढलेल्या आम्लाचे उदासिनिकरण करण्यासाठी कोणते रसायन वापरतात?<br>(a) पोटॅश (b) चुन्याची निवळी (c) मिल्क ऑफ मॅग्नेशिआ (d) अमोनिअम हायड्रॉक्साइड
+Only (c)|Only (a) and (d)|Only (b)|All the above
+फक्त (c)|फक्त (a) आणि (d)|फक्त (b)|वरील सर्व
+#R24-67|9|2
+Which of the following pair/pairs of metal/metals can be extracted from their ores by using cyanide complex solutions?<br>(A) Cu and Au (B) Co and Ag (C) Au and Ag (D) Na and Hg
+खालीलपैकी कोणती/त्या धातुंची/च्या जोडी/जोड्या त्यांच्या खनिजांपासून वेगळे काढण्यासाठी साईनाईड जटिल आयनचे द्रावण वापरतात?<br>(A) Cu आणि Au (B) Co आणि Ag (C) Au आणि Ag (D) Na आणि Hg
+Both (A) and (B)|Only (C)|Only (D)|Both (C) and (D)
+दोन्ही (A) आणि (B)|फक्त (C)|फक्त (D)|दोन्ही (C) आणि (D)
+#R24-68|11|1
+Identify the type of following chemical reaction.<br>2KClO₃(s) →(Δ) 2KCl(s) + 3O₂↑<br>(a) Exothermic reaction (b) Displacement reaction (c) Decomposition reaction (d) Photochemical reaction
+खालील रासायनिक अभिक्रिया कोणत्या प्रकारात मोडते ते ओळखा?<br>2KClO₃(s) →(Δ) 2KCl(s) + 3O₂↑<br>(a) ऊष्मादायी अभिक्रिया (b) विस्थापन अभिक्रिया (c) अपघटन अभिक्रिया (d) प्रकाश रासायनिक अभिक्रिया
+Only (c)|Only (b)|Only (a) and (d)|Only (a)
+फक्त (c)|फक्त (b)|फक्त (a) आणि (d)|फक्त (a)
+#R24-69|7|2
+From the following which isotope is called as heavy hydrogen?<br>(a) Protium (b) Deuterium (c) Tritium (d) None of the above
+खालीलपैकी कोणत्या समस्थानिकाला जड हायड्रोजन असे म्हणतात?<br>(a) प्रोटीयम (b) ड्युटेरिअम (c) ट्रिटीअम (d) वरीलपैकी काहीही नाही
+Only (c)|Only (b)|Only (d)|Only (a) and (c)
+फक्त (c)|फक्त (b)|फक्त (d)|फक्त (a) आणि (c)
+#R24-70|11|2
+_____ is used to estimate the presence of unsaturation in oils and fats.
+_____ हे तेल आणि चरबीमधले असंतृप्तता मोजण्यासाठी वापरतात.
+Saponification value|Iodine value|Acid value|Viscosity value
+साबणीकरण मूल्य|आयोडीन मूल्य|आम्ल मूल्य|विष्यंदिता मूल्य
+#R23-36|5|3
+_____ are materials whose resistivities become zero below a critical temperature.
+_____ ह्या पदार्थाचा प्रतिरोधकता निर्णायक (critical) तापमानाच्या खाली शून्य होते.
+Conductors|Insulators|Super conductors|None of these
+वाहक|रोधक|अतिवाहक|यापैकी नाही
+#R23-37|3|2
+If an object is placed symmetrically between two plane mirrors inclined at an angle of 36°, then how many images will be formed?
+जर एखादी वस्तू 36° अंशात तिरप्या असणाऱ्या दोन समतल आरशांमध्ये समरूप ठेवली, तर किती प्रतिमा तयार होतील?
+8|9|10|11
+=
+#R23-39|6|1
+When α-particle emits from a radioactive element then
+जेंव्हा α-कण किरणोत्सारी घटकातून बाहेर पडतात तेंव्हा
+atomic number decreases by 2 and mass number decreases by 4|atomic number decreases by 1 and mass number decreases by 2|atomic number increases by 1|atomic number and mass number remains same
+अणुअंक 2 ने कमी होतो आणि अणुवस्तुमाणांक 4 ने कमी होतो|अणुअंक 1 ने कमी होतो आणि अणुवस्तुमाणांक 2 ने कमी होतो|अणुअंक 1 ने वाढतो|अणुअंक आणि अणुवस्तुमाणांक बदलत नाही
+#R23-40|4|4
+The fever of a child is 104°F. What is this temperature in degree Celsius?
+मुलाचा ताप 104°F आहे. हे तापमान किती डिग्री सेल्सियस आहे?
+35°C|37°C|39°C|40°C
+35° सेल्सियस|37° सेल्सियस|39° सेल्सियस|40° सेल्सियस
+#R23-41|1|1
+Which of the following statement is correct?
+खालीलपैकी कोणते विधान बरोबर आहे?
+The speed of Planet is faster when they are nearer to the sun and slower when they are farther away from the sun.|The speed of Planet is faster when they are farther from the sun and slower when they are nearer to the sun.|The speed of Planet is same when they are nearer to the sun or farther away from the sun.|The speed of Planet is faster when they are nearer to the sun or farther away from the sun.
+ग्रहांचा वेग सूर्यापासून जास्तीत जास्त अंतर असताना सर्वात कमी आणि सूर्यापासून कमीत कमी अंतर असताना सर्वात जास्त असतो.|ग्रहांचा वेग सूर्यापासून जास्तीत जास्त अंतर असताना सर्वात जास्त आणि सूर्यापासून कमीत कमी अंतर असताना सर्वात कमी असतो.|ग्रहांचा वेग सूर्यापासून जास्तीत जास्त व कमीत कमी अंतर असताना सारखाच असतो.|ग्रहांचा वेग सूर्यापासून जास्तीत जास्त व कमीत कमी अंतर असताना सर्वात जास्त असतो.
+#R23-42|21|2
+Match the following – Vitamins and respective deficiency diseases:<br>a. Vit. A b. Vit. D c. Vit. C d. Vit. B₁₂<br>i. Rickets ii. Scurvy iii. Anaemia iv. Night blindness
+खालील जोड्या जुळवा – जीवनसत्वे व त्यांच्या अभावी होणारे रोग:<br>अ. अ जीवनसत्व ब. ड जीवनसत्व क. क जीवनसत्व ड. बी₁₂ जीवनसत्व<br>i. मुडदूस ii. स्कर्व्ही iii. रक्तक्षय iv. रातआंधळेपणा
+a-iii, b-ii, c-iv, d-i|a-iv, b-i, c-ii, d-iii|a-i, b-iv, c-iii, d-ii|a-ii, b-iii, c-iv, d-i
+अ-iii, ब-ii, क-iv, ड-i|अ-iv, ब-i, क-ii, ड-iii|अ-i, ब-iv, क-iii, ड-ii|अ-ii, ब-iii, क-iv, ड-i
+#R23-43|20|1
+<i>Anguina tritici</i> is the parasitic nematode found on _____ plant.
+ॲंग्विना ट्रीटीसी हा _____ वनस्पती वर आढळणारा परजीवी नेमाटोड आहे.
+Wheat|Rice|Jowar|Bajra
+गहू|तांदूळ|ज्वारी|बाजरी
+#R23-44|12|3
+Conchology is the study of what?
+शंखशास्त्राचा अभ्यास म्हणजे कशाचा अभ्यास?
+Coelenterates|Mollusca|Shells of Mollusca|Mantle of Mollusca
+सीलेंटरेट|मोलुस्का|मोलुस्कांचे कवच|मोलुस्कांचे आवरण
+#R23-45|12|2
+Phylum Mollusca contains soft bodied animals characterized of:<br>a. They are second largest phylum in animal kingdom<br>b. They are generally bilaterally symmetrical<br>c. They are only Terrestrial animals<br>d. They are having muscular foot<br>Which of the statements given above is/are correct?
+मोलुस्का वर्गीय प्राणी मृदूकाय असतात आणि ते खालील वैशिष्ट्ये धारण करतात:<br>अ. ते प्राणीसृष्टीमधील दुसरा सर्वात मोठा वर्ग आहे<br>ब. सर्वसाधारणपणे ते द्विपक्षीय सममितीय असतात<br>क. ते फक्त जमीनीवरच राहातात<br>ड. त्याना मांसल पाय असतात<br>वरीलपैकी कोणते विधान/विधाने बरोबर आहेत?
+only a|a, b and d|a, b and c|only a and b
+फक्त अ|अ, ब आणि ड|अ, ब आणि क|फक्त अ आणि ब
+#R23-61|10|3
+Which of the following mathematical relationships should be used to calculate the pH of a 0.10M aqueous HCl solution?
+0.10M जलिय HCl द्रावणाचा pH काढण्यासाठी खालीलपैकी कोणता गणितीय संबंध वापरावा?
+pH = log₁₀(1.0×10⁻¹)|pH = log₁₀(1.0×10¹)|pH = –log₁₀(1.0×10⁻¹)|pH = –log₁₀(0.10×10¹)
+=
+#R23-62|10|3
+How is 1.0N H₂SO₄ solution prepared from 10 dm³ of 1.5M H₂SO₄ solution?
+1.5M H₂SO₄ च्या 10 dm³ द्रावणापासून 1.0N H₂SO₄ चे द्रावण कसे बनवाल?
+By adding 5 dm³ of water to it|By adding 294 g of H₂SO₄ to it|By adding 20 dm³ of water to it|By adding 174 g of H₂SO₄ to it
+दिलेल्या द्रावणात 5 dm³ पाणी घालून|दिलेल्या द्रावणात 294 ग्रॅम H₂SO₄ घालून|दिलेल्या द्रावणात 20 dm³ पाणी घालून|दिलेल्या द्रावणात 174 ग्रॅम H₂SO₄ घालून
+#R23-63|8|4
+Which of the following is correct for the shapes of NH₃ and BF₃?
+NH₃ आणि BF₃ च्या आकारांबद्दल खालीलपैकी कोणता पर्याय अचूक आहे?
+NH₃ – Pyramidal and BF₃ – Pyramidal|NH₃ – Planar and BF₃ – Planar|NH₃ – Planar and BF₃ – Pyramidal|NH₃ – Pyramidal and BF₃ – Planar
+NH₃ – पिरॅमिडल आणि BF₃ – पिरॅमिडल|NH₃ – प्लेनर आणि BF₃ – प्लेनर|NH₃ – प्लेनर आणि BF₃ – पिरॅमिडल|NH₃ – पिरॅमिडल आणि BF₃ – प्लेनर
+#R23-64|11|3
+Which of the following hydrocarbon has 80% carbon?<br>(H = 1, C = 12)
+खालीलपैकी कोणत्या हायड्रोकार्बनमध्ये 80% कार्बन असतो?<br>(H = 1, C = 12)
+Benzene|Methane|Ethane|Cyclohexane
+बेंझीन|मीथेन|इथेन|सायक्लोहेक्झेन
+#R23-65|7|1
+180 g of acetic acid (CH₃COOH) is mixed with 180 g of water (H₂O). The mole fraction of acetic acid in the resultant solution is<br>[H = 1, C = 12, O = 16]
+180 ग्रॅम ॲसेटिक आम्ल (CH₃COOH) आणि 180 ग्रॅम पाणी (H₂O) एकमेकांत मिसळले. तयार झालेल्या द्रावणात ॲसेटिक आम्लाचा मोल फ्रॅक्शन _____ इतका असेल.<br>[H = 1, C = 12, O = 16]
+0.23|1.0|0.5|None of the above
+0.23|1.0|0.5|वरीलपैकी कोणताही नाही
+#R23-66|4|1
+If one mole of an ideal gas occupies 22.4 Lit at Standard Temperature and Pressure, then the value of the universal gas constant R is
+जर 1.0 मोल आदर्श वायुचे आकारमान मानक तापमान आणि दाबाला 22.4 Lit असेल तर सर्वकष वायु स्थिरांक, R _____ असतो.
+0.0821 atm Lit mol⁻¹ K⁻¹|8.314 × 10⁷ Joules K⁻¹ mol⁻¹|82.1 atm Lit mol⁻¹ K⁻¹|8.314 erg K⁻¹ mol⁻¹
+=
+#R23-67|17|3
+Find the wrong pair.
+चुकीची जोडी शोधा.
+Labiatae – Lamiaceae|Palmae – Arecaceae|Compositae – Clusiaceae|Umbelliferae – Apiaceae
+लॅबियटी – लॅमिएसी|पामी – अरेकेसी|कम्पोसिटी – क्ल्युसिएसी|अमबेलीफेरी – ॲपिएसी
+#R23-68|18|3
+What is the principal function of the light-dependent reactions of photosynthesis?
+प्रकाश-संश्लेषणामधे प्रकाशावर आधारीत प्रक्रियेचे महत्वाचे कार्य कोणते आहे?
+To transfer the NADH₂ and ATP|To utilize the NADPH and ATP|To generate the NADPH and ATP|All of the above
+NADH₂ व ATP चे रूपांतर करणे|NADPH व ATP चा उपयोग करणे|NADPH व ATP ची निर्मिती करणे|वरील सर्व
+#R23-69|16|1
+_____ are precursors of enzymes.<br>a. Zymogens<br>b. Ribosomes<br>c. RNA<br>d. Protein<br>Which of the option given above is/are correct?
+एन्झायमचे अग्रलेखा _____ हे आहेत.<br>अ. झायमोजेनस्<br>ब. रायबोझोमस्<br>क. आरएनए<br>ड. प्रथिने<br>वरीलपैकी कोणते पर्याय/पर्याये बरोबर आहे/त?
+only a|only b and c|only a and c|only d
+फक्त अ|फक्त ब आणि क|फक्त अ आणि क|फक्त ड
+#R23-70|16|3
+Which of the following statement/s is/are correct?<br>a. Enzymes are organic catalyst that accelerate biochemical reaction.<br>b. Enzymes are made up from proteins.<br>c. Enzyme activity is not depends upon temperature.<br>d. Amylase is an enzyme that act on starch.
+खालीलपैकी कोणती विधाने बरोबर आहेत?<br>अ. विकरे हे सेंद्रिय उत्प्रेरक आहेत, जे जैवरासायनिक अभिक्रियांना गती देतात.<br>ब. विकरे प्रथिनापासून बनलेली असतात.<br>क. विकरांची क्रियशिलता तापमानावर अवलंबून नसते.<br>ड. अमायलेज हे विकर स्टार्चवर कार्य करते.
+a and b|a, c and d|a, b and d|all the above
+अ आणि ब|अ, क आणि ड|अ, ब आणि ड|वरील सर्व

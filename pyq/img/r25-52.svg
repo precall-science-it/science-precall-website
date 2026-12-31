@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 300" font-family="Arial, sans-serif" font-size="17" text-anchor="middle">
+<rect width="420" height="300" rx="10" fill="#fff"/>
+<g fill="none" stroke="#1e293b" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+<path d="M50 130 210 40 370 130 210 200ZM210 40V200M50 130V262H200M220 262H370V130"/>
+<path d="M200 244V280" /><path d="M220 253V271" stroke-width="5"/>
+</g>
+<g fill="#1e293b"><circle cx="50" cy="130" r="4"/><circle cx="210" cy="40" r="4"/><circle cx="210" cy="200" r="4"/><circle cx="370" cy="130" r="4"/></g>
+<g id="r" fill="#fff" stroke="#1e293b" stroke-width="2.2">
+<rect x="-26" y="-8" width="52" height="16" transform="translate(130 85) rotate(-29.4)"/>
+<rect x="-26" y="-8" width="52" height="16" transform="translate(290 85) rotate(29.4)"/>
+<rect x="-26" y="-8" width="52" height="16" transform="translate(130 165) rotate(23.6)"/>
+<rect x="-26" y="-8" width="52" height="16" transform="translate(290 165) rotate(-23.6)"/>
+<rect x="-26" y="-8" width="52" height="16" transform="translate(210 120) rotate(90)"/>
+</g>
+<g fill="#1e293b"><text x="112" y="68">1 Ω</text><text x="308" y="68">2 Ω</text><text x="112" y="194">2 Ω</text><text x="308" y="194">4 Ω</text><text x="240" y="126">3 Ω</text><text x="246" y="252">2 V</text>
+<g font-weight="700"><text x="32" y="126">A</text><text x="210" y="28">C</text><text x="210" y="222">B</text><text x="389" y="126">D</text></g></g>
+</svg>

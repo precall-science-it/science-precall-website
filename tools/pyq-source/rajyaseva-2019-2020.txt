@@ -1,0 +1,205 @@
+#R20-51|1|2
+Consider the following statements:<br>(a) The speed of telecommunication satellite relative to earth is zero.<br>(b) Hence it appears to be stationary to a person on the earth.
+पुढील विधानांचा विचार करा:<br>(a) दूरसंचार उपग्रहाची गती पृथ्वीच्या गतीशी सापेक्षपणे शून्य असते.<br>(b) म्हणून तो उपग्रह पृथ्वीवरील माणसास स्थिर आहे असे वाटते.
+Both statements are false|(a) is true and is a reason of (b)|(a) is true and is not a reason of (b)|(a) is correct, (b) is not
+दोन्ही विधाने चूक आहेत.|(a) विधान बरोबर आणि ते (b) ची कारणमिमांसा आहे.|(a) विधान बरोबर आणि ते (b) ची कारणमिमांसा नाही.|(a) बरोबर परंतु (b) चूक आहे.
+#R20-52|2|2
+When a compression of sound waves is incident on rigid wall, it is reflected as:
+जेव्हा एखाद्या ध्वनी तरंगाचे संपीडन दृढ भिंतीवर आदळेल तेव्हा त्याचे प्रतिबिंबित रूप हे:
+Compression with a phase change of π (by 180°)|Compression with no phase change|Rarefaction with a phase change of π/2 (by 90°)|Rarefaction with no phase change
+180 अंशानी (π) अवस्था संकुचीत होईल.|अवस्था बदल होणार नाही.|90 अंशानी (π/2) अवस्था विरलन होईल.|विरलन होईल पण अवस्था बदलणार नाही.
+#R20-53|6|1
+Consider the following statements:<br>(a) The ratio of ¹⁴C to ¹²C changes continuously for dead bodies or plants.<br>(b) Radioactive isotope Carbon-14 is used in a Carbon dating technique.
+खालील विधानांचा विचार करा:<br>(a) मृत प्राणी अथवा वनस्पती यांचेमध्ये कार्बन-14 ते कार्बन-12 यांचे गुणोत्तर बदलत असते.<br>(b) किरणोत्सारी कार्बन-14 समस्थानिकाचा वापर कार्बनी वयमापनामध्ये करतात.
+Statement (a) is true and is a reason of (b)|Both (a) and (b) are not true|(a) is true but (b) is false|(a) and (b) are not related to each other
+विधान (a) सत्य आहे आणि (b) विधानाची कारणमिमांसा आहे.|(a) आणि (b) दोन्ही विधाने चूक आहेत.|(a) विधान सत्य आहे परंतु (b) चूक आहे.|(a) आणि (b) एकमेकांशी संबंधित नाहीत.
+#R20-54|7|1
+Which of the following properties of atom could be explained correctly by Thompson Model of atom?
+थॉम्पसनच्या अणू प्रतिकृतीवरून खालीलपैकी कोणते गुणधर्म स्पष्टपणे समजतात?
+Overall neutrality of atom|Spectra of hydrogen atom|Position of electrons, protons and neutrons in atom|Stability of atom
+एकूण अणूची तटस्थता|हायड्रोजन अणूच्या पट्टपंक्ती|इलेक्ट्रॉन, प्रोटॉन आणि न्यूट्रॉन चे अणूमधील स्थान|अणूची स्थिरता
+#R20-55|6|3
+Tritium has a half-life of 12.5 years, undergoing beta decay. What fraction of original Tritium will remain undecayed after 25 years?
+ट्रिटियमचे अर्धायुष्य 12.5 वर्षे असून त्याचा बीटा किरणांनी क्षय होतोय. 25 वर्षांनंतर मूळ ट्रिटियमचा किती अंश अक्षय शिल्लक राहील?
+0 (zero)|0.5|0.25|0.125
+0 (शून्य)|0.5|0.25|0.125
+#R20-56|5|4
+A washing machine rated 300 Watt is operated for one hour/day. If the cost of one unit is ₹ 3.00, what will be the cost of the energy to operate a washing machine for the month of March?
+300 वॅटचे एक धुलाई मशीन प्रतिदिन 1 तास चालवले जाते. जर एका युनिटचा दर ₹ 3.00 असेल, तर मार्च महिन्यामध्ये त्या मशीनसाठी वापरलेल्या विजेचा खर्च किती?
+₹ 279.00|₹ 31.00|₹ 27.00|₹ 27.90
+=
+#R20-57|24|3
+Match the following with correct options.<br>(a) Inexhaustible resources (b) Stratosphere (c) Non-renewable resources (d) Chlorofluorocarbons<br>(i) Anthropogenic activities (ii) Fossil fuels like coal and petrol (iii) Solar Energy (iv) Rich layer of Ozone
+योग्य पर्याय ओळखुन जोड्या लावा.<br>(a) संपुष्टात न येणारी संसाधने (b) स्ट्रॅटोस्फीयर (c) अपुनरावर्ती/पुनर्नुतनीकरणास अयोग्य संसाधने किंवा अनुतनावर्ती संसाधने (d) क्लोरोफ्लुरोकार्बनस्<br>(i) मानवनिर्मीत कृत्ये (ii) जीवाश्म इंधन जसे कोळसा, पेट्रोल (iii) सौर ऊर्जा (iv) ओझोनचा दाट थर
+a-iv, b-iii, c-ii, d-i|a-iv, b-ii, c-iii, d-i|a-iii, b-iv, c-ii, d-i|a-ii, b-iii, c-iv, d-i
+=
+#R20-58|18|3
+"Currently there is increased demand for fresh and good quality flowers for human consumption worldwide".<br>The above statement is based on the following potential values of flowers. Which one is not appropriate with the context of above statement?
+"सध्या जागतिक पातळीवर ताज्या आणि चांगल्या प्रतीच्या फुलांची मानवी आहारांत वाढत्या प्रमाणांत मागणी आहे."<br>वरील विधान निम्न निर्देशील संभाव्य उपयुक्ततेवर आधारित असून त्यापैकी एक "वरील विधानाच्या" संदर्भाने संयुक्तीक नाही. संयुक्तीक नसलेले कारण ओळखा.
+Flowers are endowed with natural antioxidants and scavenging activity of reactive oxygen radicals.|Flowers are rich source of Anthocyanins.|Flowers are attractive and help in pollination mechanism.|Flowers are important source of vitamins and minerals.
+फुलांमध्ये नैसर्गिकरीत्या ॲन्टीऑक्सीडंट व अपमार्जन (ज्यामध्ये क्रियाशील ऑक्सीजन अपमार्जन करण्याची क्षमता) कार्यक्षमता असते.|फुलांमध्ये "अन्थोसायनीन" प्रचुर प्रमाणांत असते.|फुलं आकर्षक असून परागण प्रक्रियेत सहाय्य करतात.|फुलं महत्वाची जीवनसत्वे व खनीजांचा (मिनरल्स) स्रोत आहे.
+#R20-59|24|3
+In relation to Environment match the following.<br>(a) Biosphere (b) Lithosphere (c) Hydrosphere (d) Atmosphere<br>(i) Oceans, Seas, River, Lakes etc. (ii) Plants, Animals, Microbes etc. (iii) Thick gaseous cover surrounding the Earth (iv) Solid Component of Earth
+पर्यावरणाशी संबंधित निम्नलिखित योग्य जोड्या लावा.<br>(a) बायोस्फीअर (b) लीथोस्फीअर (c) हायड्रोस्फीअर (d) ॲटमॉस्फीयर<br>(i) महासागर, समुद्र, नद्या, तळे ई. (ii) वनस्पती, प्राणी, सुक्ष्मजीव ई. (iii) पृथ्वीच्या सभोवतालचे, वायु आवरण (iv) पृथ्वीचा घन (खडकांचा) घटक
+a-iii, b-ii, c-i, d-iv|a-iv, b-iii, c-ii, d-i|a-ii, b-iv, c-i, d-iii|a-iii, b-ii, c-iv, d-i
+=
+#R20-60|18|4
+_____ is an Artificial method of Asexual Reproduction, used to produce plants, combining desired stem with favourable Root Characteristic.
+खालीलपैकी _____ कृत्रीम प्रक्रियेमध्ये अलैंगिक जननांद्वारे योग्य खोड आणि आवश्यक मुळांद्वारे प्रजनन केल्या जाते.
+Budding|Layering|Cutting|Grafting
+बडींग|लेअरींग|कटींग|ग्राफ्टींग
+#R20-61|17|3
+Match the following (use correct codes):<br>(a) Aristotle (b) Theophrastus (c) Hippocrates (d) Gregor Johann Mendel<br>(i) Father of Medicine (ii) Father of Genetics (iii) Father of Botany (iv) Father of Biology
+खालील जोड्या जुळवा (योग्य पर्याय निवडा):<br>(a) ॲरिस्टॉटल (b) थिओफ्रास्टस (c) हिप्पोक्रेट्स (d) ग्रेगर जोहान मेंडेल<br>(i) औषधशास्त्राचा जनक (ii) अनुवंशिकशास्त्राचा जनक (iii) वनस्पतीशास्त्राचा जनक (iv) जीवशास्त्राचा जनक
+a-ii, b-i, c-iv, d-iii|a-iii, b-ii, c-iv, d-i|a-iv, b-iii, c-i, d-ii|a-i, b-ii, c-iv, d-iii
+=
+#R20-62|15|3
+Which of the following statement/s is/are true for sarcomere?<br>(a) A sarcomere is any segment of the fibre.<br>(b) It is a unit of histological structure and physiological action.
+खालीलपैकी कोणती विधान/विधाने "सारकोमेअर" बद्दल सत्य आहे/आहेत?<br>(a) सारकोमेअर हे कोणत्याही तंतुचे खंड आहेत.<br>(b) ते उतकीय संरचना आणि क्रियात्मक कार्याचे भाग आहेत.
+Only (a)|Only (b)|Both (a) and (b)|None of the above
+(a) फक्त|(b) फक्त|(a) आणि (b) दोन्ही|वरीलपैकी कोणतेही नाही
+#R20-63|22|1
+Which of the following Protozoan disease is transmitted by bite of tse tse fly?
+खालीलपैकी कोणता प्रोटोझुअन रोग/आजार "टिसी टिसी" माशी चावल्यामुळे होतो?
+Sleeping sickness|Delhi boli|Kala azar|Chaga's disease
+स्लीपींग सिकनेस्|दिल्ली बोली|काला आझार|चागास् रोग
+#R20-64|16|3
+The cell was first time described by _____.
+कोशिकांचे सर्वप्रथम वर्णन कोणी केले?
+Lamarck|Schwann|Robert Hooke|Rudolf Virchow
+लॅमार्क|स्श्वान|रॉबर्ट हुक|रूडॉल्फ विरचौ
+#R20-65|11|4
+Which of the following are Oxidation-reduction reactions?<br>(a) 2Mg + O₂ → 2MgO<br>(b) MnO₂ + 4HCl → MnCl₂ + 2H₂O + Cl₂<br>(c) 2Na + Cl₂ → 2NaCl<br>(d) 2NaBr + H₂O₂ → 2NaOH + Br₂
+खालीलपैकी कोणत्या रासायनिक अभिक्रिया ऑक्सिडिकरण-क्षपण या प्रकारात मोडतात?<br>(a) 2Mg + O₂ → 2MgO<br>(b) MnO₂ + 4HCl → MnCl₂ + 2H₂O + Cl₂<br>(c) 2Na + Cl₂ → 2NaCl<br>(d) 2NaBr + H₂O₂ → 2NaOH + Br₂
+Only (a), (d)|Only (b), (c)|Only (a), (b)|All of the above
+फक्त (a), (d)|फक्त (b), (c)|फक्त (a), (b)|वरील सर्व
+#R20-66|15|3
+In vertebrates, inside the cells and tissues, there is a _____ concentration of K⁺ ions and _____ concentration of Na⁺ ions.
+समपृष्ठरज्जू प्राण्यामध्ये, पेशीत आणि ऊतीत K⁺ आयनाची संहती _____ आणि Na⁺ आयनाची संहती _____ असते.
+Low, High|Low, Low|High, Low|High, High
+कमी, अधिक|कमी, कमी|अधिक, कमी|अधिक, अधिक
+#R20-67|5|2
+The EMF of a chemical cell is positive, when the free energy change of the reaction is _____.
+रासायनिक घटाचे विद्युतगामक बल धन असते, जेव्हा अभिक्रियेचा मुक्त ऊर्जा बदल हा _____ असतो.
+> 0|< 0|= 0|No relationship between the free energy change and EMF
+> 0|< 0|= 0|मुक्त ऊर्जा बदल आणि विद्युतगामक बलाचा संबंध नाही
+#R20-68|8|1
+In modern periodic table, which of the following statements about atomic radius are true?<br>(a) Increases from top to bottom<br>(b) Decreases from top to bottom<br>(c) Increases from left to right<br>(d) Decreases from left to right
+आधुनिक आवर्तसारणीतील अणुची त्रिज्या हा आवर्ती गुणधर्म विचारात घेता खालीलपैकी कोणती विधाने बरोबर आहेत?<br>(a) वरुन खाली जाताना वाढते.<br>(b) वरुन खाली जाताना कमी होते.<br>(c) डावीकडून उजवीकडे जाताना वाढते.<br>(d) डावीकडून उजवीकडे जाताना कमी होते.
+(a), (d)|(a), (c)|(b), (d)|(b), (c)
+=
+#R20-69|11|3
+Which of the following is/are terpenoid/s?
+खालीलपैकी कोणास टरपिनॉइड समजले जातात?
+Only menthol|Only Vitamin A|Both menthol as well as Vitamin A|Neither menthol nor Vitamin A
+फक्त मेंथॉल|फक्त अ जीवनसत्व|दोन्ही, मेंथॉल आणि अ जीवनसत्व|दोन्हीही नाही
+#R20-70|8|1
+The number of unpaired electrons in tetrahedral [Ni(CO)₄] complex is _____.
+टेट्राहेड्रल [Ni(CO)₄] व्यामिश्रां/जटिल (complex) मध्ये विजोड इलेक्ट्रॉनची संख्या _____ आहे.
+0|1|2|3
+=
+#R20-87|12|3
+The largest invertebrate, a spineless creature, in the world is _____.
+जगातील सर्वात मोठा अपृष्ठवंशीय कणाहिन प्राणी _____ आहे.
+Octopus|Cuttle Fish|Colossal squid|Giant squid
+आक्टोपस|कटल फिश|कोलेस्सल स्क्वीड|जायंट स्क्वीड
+#R19-1|1|4
+An astronaut in the satellite feels weightlessness because _____<br>a. the force exerted by the satellite floor on the astronaut is equal to zero.<br>b. the astronaut and the satellite floor are attracted towards each other.<br>c. he is not attracted by any gravitational force.<br>d. None of the above
+उपग्रहामध्ये, अंतराळवीर हा वजनरहित अवस्था अनुभवतो कारण _____<br>अ. उपग्रहाच्या आतील पृष्ठभागाकडून अंतराळवीरावर प्रयुक्त होणारे बल हे शून्य असते.<br>ब. अंतराळवीर व उपग्रहाचा पृष्ठभाग एकमेकाकडे आकर्षिले जातात.<br>क. अंतराळवीर हा कोणत्याही गुरूत्वीय बलाने आकर्षिला जात नाही.<br>ड. वरीलपैकी कोणतेही नाही
+a, b and c|Only a and b|Only a and c|Only d
+अ, ब आणि क|फक्त अ आणि ब|फक्त अ आणि क|फक्त ड
+#R19-2|5|3
+In electronic communication system, digital signals<br>a. do not provide a continuous set of values.<br>b. represent values as discrete steps.<br>c. utilize binary system.<br>d. utilize decimal as well as binary systems.<br>Which of the above statements are true?
+इलेक्ट्रॉनिक दळणवळण पद्धतीमध्ये (डिजिटल) अंकात्मक संदेश<br>अ. सलग संदेश संच पुरवत नाहीत.<br>ब. स्वतंत्र (विलग) पायऱ्यांमध्ये सादर केले जातात.<br>क. बायनरी (द्विमान) संख्यापद्धतीचा उपयोग करतात.<br>ड. दशमान आणि द्विमान (बायनरी) या दोन्ही संख्यापद्धतींचा उपयोग करतात.<br>वरीलपैकी कोणती विधाने सत्य आहेत?
+Only a and b|Only b and c|a, b and c|All of the above
+फक्त अ आणि ब|फक्त ब आणि क|अ, ब आणि क|वरील सर्व
+#R19-3|7|3
+Energy of the electron revolving around the nucleus in second orbit is –3.4 eV. What is its energy in third orbit?
+अणुकेंद्रका भोवती दुसऱ्या भ्रमणकक्षेत भ्रमण करणाऱ्या इलेक्ट्रॉनची उर्जा –3.4 eV आहे. त्याची तिसऱ्या भ्रमण कक्षेतील उर्जा किती?
+–1.51 J|–3.4 eV|–1.51 eV|–13.6 eV
+=
+#R19-4|3|2
+Optical fibre is based on which of the following principles?<br>a. Principle of reflection of light<br>b. Principle of refraction of light<br>c. Principle of total internal reflection<br>d. Principle of dispersion of light
+प्रकाशकीय तंतू हा खालीलपैकी कोणत्या तत्वावर आधारित आहे?<br>अ. प्रकाशाच्या परावर्तनाचे तत्वावर<br>ब. प्रकाशाच्या अपवर्तनाचे तत्वावर<br>क. प्रकाशाच्या पूर्ण आंतरिक परावर्तनाचे तत्वावर<br>ड. प्रकाशाच्या अपस्करण तत्वावर
+a, b and c|Only c|b and d|Only d
+अ, ब आणि क|फक्त क|ब आणि ड|फक्त ड
+#R19-5|6|1
+Consider the following statements:<br>a. Beta particles are negatively charged and are more penetrating than Alpha particles, which are positively charged.<br>b. Gamma particles are neutral and are more penetrating than Beta-particles.<br>c. In general neutral particles can be said to be having very high penetrating power.
+पुढील विधानांचा विचार करा:<br>अ. ऋण भारित बीटा कण हे धन भारित अल्फा कणापेक्षा जास्त अंतर्भेद करतात.<br>ब. उदासीन (धन अथवा ऋण नसलेले) गामा कण हे बीटा कणापेक्षा जास्त अंतर्भेद करतात.<br>क. सर्वसाधारणपणे उदासीन कणांची (धन अथवा ऋण भारित नसलेले) अंतर्भेद शक्ती अत्युच्च असते.
+a and b are universally true.|a and b are false but c is true.|c is resultant statement of a and b.|c is not resultant statement of a and b.
+अ आणि ब विधाने त्रिकालाबाधित सत्य आहेत.|अ आणि ब विधाने चूक आहेत परंतु क विधान बरोबर आहे.|क विधान हे अ आणि ब ची फलनिष्पती आहे.|क विधान हे अ आणि ब ची फलनिष्पती नाही.
+#R19-6|1|3
+During inelastic collision between two bodies, which of the following quantities always remains conserved?
+दोन वस्तूंच्या अप्रत्यास्थ धडकेच्या दरम्यान खालीलपैकी कोणत्या बांबीचे संवर्धन होईल?
+Total kinetic energy|Total mechanical energy|Total linear momentum|Speed of each body
+संपूर्ण गतिज उर्जा|संपूर्ण यांत्रिक उर्जा|संपूर्ण एकरेषीय उर्जा|प्रत्येक वस्तुची गती
+#R19-7|16|4
+Name the transgenic crop in which three genes for synthesis of vitamin A are introduced through the technique of genetic engineering.
+कोणत्या जनुकीय रूपांतरीत पीकामध्ये जनुकीय अभियांत्रिकी तंत्राने अ जीवनसत्त्व निर्माण करणारी तीन जनुके घातली आहेत?
+Kalyan Sona wheat|Sweet sorghum|Hybrid bajra|Golden rice
+कल्याण सोना गहू|मधुर ज्वारी|संकरीत बाजरी|सुवर्ण तांदुळ
+#R19-8|16|3
+How many linkage groups are present in the female and male grasshopper insect?
+नाकतोड या किटकाच्या नर आणि मादी मध्ये किती सहलग्नता गट असतात?
+04 and 04|10 and 10|12 and 12|23 and 24
+04 आणि 04|10 आणि 10|12 आणि 12|23 आणि 24
+#R19-9|18|1
+Name the plant having H.S.K. or C₄ pathway of photosynthesis.
+कोणत्या वनस्पतीमध्ये एच.एस.के. अथवा C₄ या प्रकारचे प्रकाशसंश्लेषण होते?
+Sugarcane|Groundnut|Sunflower|Potato
+ऊस|भुईमूग|सूर्यफुल|बटाटा
+#R19-10|18|2
+Chemosynthetic bacteria obtain energy by oxidizing _____ chemical compounds.
+रसायनांपासून स्वतःचे अन्न तयार करणारे जीवाणू (स्वयंजीवी) कोणत्या रसायनांचे विघटन करून उर्जा मिळवतात?
+Organic|Inorganic|Synthetic|Processed
+सेंद्रिय द्रव्ये|असेंन्द्रिय द्रव्ये|कृत्रिम द्रव्ये|प्रक्रिया केलेली द्रव्ये
+#R19-11|16|3
+In the nephron of man, what is the correct sequence of urine formation?
+मानवाच्या शरीरातील नॅफ्रोन्स मध्ये युरीन बनविण्याचा योग्य घटनाक्रम कोणता?
+Selective reabsorption, tubular secretion and ultrafiltration|Ultrafiltration, tubular secretion and selective reabsorption|Ultrafiltration, selective reabsorption and tubular secretion|Tubular secretion, selective reabsorption and ultrafiltration
+सिलेक्टीव रिॲबसॉर्बशन, टयुबुलर सिक्रिशन आणि अल्ट्राफिल्ट्रेशन|अल्ट्राफिल्ट्रेशन, टयुबुलर सिक्रिशन आणि सिलेक्टीव रिॲबसॉर्बशन|अल्ट्राफिल्ट्रेशन, सिलेक्टीव रिॲबसॉर्बशन आणि टयुबुलर सिक्रिशन|टयुबुलर सिक्रिशन, सिलेक्टीव रिॲबसॉर्बशन आणि अल्ट्राफिल्ट्रेशन
+#R19-12|15|1
+Which of the following situations will be fatal to second foetus?
+खालीलपैकी कोणती परिस्थिती दुसऱ्या गर्भासाठी धोकादायक असेल?
+Rh⁺ male marries Rh⁻ woman|Rh⁻ male marries Rh⁺ woman|Rh⁺ male marries Rh⁺ woman|Rh⁻ male marries Rh⁻ woman
+Rh⁺ पुरुष व Rh⁻ स्त्री चे विवाह|Rh⁻ पुरुष व Rh⁺ स्त्री चे विवाह|Rh⁺ पुरुष व Rh⁺ स्त्री चे विवाह|Rh⁻ पुरुष व Rh⁻ स्त्री चे विवाह
+#R19-13|15|2
+Match the following:<br><b>Respiratory Pigment</b><br>a. Haemoglobin b. Chlorocruorin c. Hemerythrin d. Haemocyanin<br><b>Animal/Animal group</b><br>I. Annelida II. Vertebrates III. Lingula IV. Molluscs
+खालील जोड्या जुळवा:<br><b>श्वसन रंगद्रव्य</b><br>अ. हिमोग्लोबिन ब. क्लोरोक्रूओरिन क. हिमरीथ्रीन ड. हिमोसायनिन<br><b>पशु/पशुसमुह</b><br>I. अन्नेलिड्स II. पृष्ठवंशीय III. लिंगुला IV. मोल्लुस्क्स
+a-II, b-III, c-I, d-IV|a-II, b-I, c-III, d-IV|a-III, b-II, c-IV, d-I|a-IV, b-III, c-I, d-II
+अ-II, ब-III, क-I, ड-IV|अ-II, ब-I, क-III, ड-IV|अ-III, ब-II, क-IV, ड-I|अ-IV, ब-III, क-I, ड-II
+#R19-14|15|3
+Consider the following statements about sliding filament theory of muscle contraction:<br>a. This theory explains the modern concept of muscle contraction.<br>b. This theory was put forward by Huxley and Niedergerke.<br>Which of the above statements is/are true?
+अनित्य तंतू आणि स्नायु संकुचन सिद्धांता बाबत खालील विधाने लक्षात घ्या:<br>अ. हा सिद्धांत आधुनिक स्नायु संकुचन संकल्पना स्पष्ट करतो.<br>ब. हा सिद्धांत हक्सले आणि निडरजरके या शास्त्रांज्ञानी मांडला.<br>वरीलपैकी कोणते विधान/विधाने सत्य आहेत?
+Only a|Only b|Both a and b|None of the above
+फक्त अ|फक्त ब|अ आणि ब दोन्ही|कोणते ही नाही
+#R19-15|9|3
+During calcination process
+कल्सिनेशन प्रक्रियेतून _____ बाहेर पडतो.
+Only CO₂ is given out|Only H₂O from hydrates is given out|(1) or (2), depending on type of ore|H₂S is given out
+फक्त कार्बनडायऑक्साईड बाहेर पडतो|फक्त हैड्रेटमधून पाणी बाहेर पडते|(1) किंवा (2) हे धातुकां वर अवलंबुन असते|हायड्रोजन सल्फईड बाहेर पडतो
+#R19-16|11|4
+By green chemistry, we mean
+हरित रसायन शास्त्र म्हणजे
+Producing chemicals of our daily use from greenhouse gases|Performing chemical processes which use green plants|Performing only those reactions which are of biological origin|The use of non-toxic reagents and solvents to produce environmentally-friendly products
+हरितगृह वायुमुळे दररोजच्या वापरातील रसायने तयार करणे|रासायनिक अभिक्रिया हिरव्या वनस्पतीपासून तयार करणे|जैविक घटकांपासून अभिक्रिया बनविणे/तयार करणे|बिनाविषारी द्रव्ये आणि द्राव्ये वापरुन पर्यावरणपूरक उत्पादने तयार करणे
+#R19-17|10|1
+Which of the following is <b>not</b> a Lewis acid?
+खालीलपैकी कोणते लुईस आम्ल <b>नाही</b>?
+Barium chloride (BaCl₂)|Boron trichloride (BCl₃)|Beryllium chloride (BeCl₂)|Boron trifluoride (BF₃)
+बेरिअम क्लोराईड (BaCl₂)|बोरोन ट्राय क्लोराईड (BCl₃)|बेरिलीअम क्लोराईड (BeCl₂)|बोरोन ट्राय फ्लोराईड (BF₃)
+#R19-18|11|2
+The following are some of the properties of the colloidal sols:<br>a. Tyndall effect<br>b. Brownian motion<br>c. Maxwell distribution<br>d. van der Waals forces
+खालीलपैकी काही ही कोलायडल सोल्सच्या वैशिष्टे आहेत?<br>अ. टिंडाल परिणाम<br>ब. ब्राउनिअन गती<br>क. मॅक्सवेल वितरण<br>ड. व्हेंडरवॉल्स बल
+a, b and c|a and b|a and c|b and d
+अ, ब आणि क|अ आणि ब|अ आणि क|ब आणि ड
+#R19-19|8|1
+Which of the following statements are correct?<br>a. HF and H₂O are polar molecules.<br>b. CH₄ and CO₂ are non-polar molecules.<br>c. CO₂ and SO₂ are non-polar molecules.
+खालील दिलेल्या विधानांपैकी कोणती विधाने बरोबर आहेत?<br>अ. HF आणि H₂O ही ध्रुविय संयुगे आहेत.<br>ब. CH₄ आणि CO₂ ही ध्रुविय संयुगे नाहीत.<br>क. CO₂ आणि SO₂ ही ध्रुविय संयुगे नाहीत.
+a and b|b and c|a and c|a, b and c
+अ आणि ब|ब आणि क|अ आणि क|अ, ब आणि क
+#R19-20|11|4
+Which of the following reactants can be used to prepare ammonia?<br>a. NH₄Cl + Ca(OH)₂<br>b. N₂ + H₂<br>c. CaCN₂ + H₂O
+खालीलपैकी कोणती अभिक्रियाकारके अमोनिया तयार करण्यासाठी वापरतात?<br>अ. NH₄Cl + Ca(OH)₂<br>ब. N₂ + H₂<br>क. CaCN₂ + H₂O
+a and b|b and c|a and c|a, b and c
+अ आणि ब|ब आणि क|अ आणि क|अ, ब आणि क

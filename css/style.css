@@ -461,9 +461,12 @@ footer ul li a:hover { color: #fff; }
   .footer-grid > div:first-child { grid-column: 1 / -1; }
 }
 
-@media (max-width: 700px) {
+@media (max-width: 1080px) {
   .nav-links { display: none; }
   .hamburger { display: flex; }
+}
+
+@media (max-width: 700px) {
   .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; }
   .footer-grid { grid-template-columns: 1fr; }
   .hero { padding: 3.5rem 0 3rem; }

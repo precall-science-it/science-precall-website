@@ -1,0 +1,225 @@
+#R18-16|24|3
+Match the following Pollutants and their Mediums as per the UNEP documents:<br><b>Pollutant</b><br>a. Nitrogen oxides b. Petroleum hydrocarbons c. Fluorides d. Mycotoxins<br><b>Medium</b><br>I. Sea II. Food III. Air IV. Fresh water
+UNEP च्या नियमाप्रमाणे खालील प्रदूषक आणि त्यांच्या माध्यमांच्या जोड्या जुळवा:<br><b>प्रदुषक</b><br>अ. नायट्रोजन ऑक्साईड ब. पेट्रोलियम हायड्रोकार्बन क. फ्लोराइड ड. मायकोटॉक्सिन्स<br><b>माध्यम</b><br>I. समुद्र II. अन्न III. हवा IV. स्वच्छ पाणी
+a-I, b-II, c-III, d-IV|a-IV, b-III, c-II, d-I|a-III, b-I, c-IV, d-II|a-III, b-I, c-II, d-IV
+अ-I, ब-II, क-III, ड-IV|अ-IV, ब-III, क-II, ड-I|अ-III, ब-I, क-IV, ड-II|अ-III, ब-I, क-II, ड-IV
+#R18-17|24|4
+Which of the following days is designated as World Ozone Day by the U.N. General Assembly?
+संयुक्त राष्ट्राच्या महासभेने खालीलपैकी कोणता दिवस जागतिक ओझोन दिवस म्हणून निवड केला आहे?
+1<sup>st</sup> June|5<sup>th</sup> June|1<sup>st</sup> September|16<sup>th</sup> September
+1 जून|5 जून|1 सप्टेंबर|16 सप्टेंबर
+#R18-18|24|4
+Which of the following greenhouse gases is entirely produced by human activities?
+खालीलपैकी कोणता हरितगृह वायू संपूर्ण मानव निर्मित आहे?
+Methane|Carbon dioxide|Nitrous oxide|Chlorofluorocarbons
+मिथेन|कार्बन डायऑक्साईड|नायट्रस ऑक्साईड|क्लोरोफ्लूरोकार्बन
+#R18-19|24|3
+The transitional area between two living organisms is known as
+दोन लगतच्या जीव समुदायामधील संक्रमणात्मक प्रदेश _____ म्हणून ओळखला जातो.
+Ecozone|Ecophos|Ecotone|Ecotype
+इको-झोन|इको-पॉज|इको-टोन|इको-टाईप
+#R18-20|24|4
+The impact of humans on global climate has been induced by which of the following?<br>a. Deforestation since 8000 years<br>b. Use of fire and overgrazing<br>c. Wet paddy cultivation since 5000 years<br>d. Industrial revolution
+खालीलपैकी कोणत्या मानवी परिणामामुळे जागतिक हवामानात बदल होतो?<br>अ. 8000 वर्षापासून होणारी जंगलतोड<br>ब. आग आणि अतिचरण ह्यांचा वापर<br>क. 5000 वर्षापासून होणारी खाचरातली भातशेती<br>ड. औद्योगिक क्रांति
+Only d|Only c and d|Only b, c and d|All of the above
+फक्त ड|फक्त क आणि ड|फक्त ब, क आणि ड|वरीलपैकी सर्व
+#R18-36|1|2
+Which of the following describes the Geostationary Orbit (GEO) correctly?
+खालीलपैकी काय जिओस्टेशनरी ऑरबिट (GEO) चे अचूकपणे वर्णन करते?
+Altitude of 20,000 km above the sea level and the orbital period is 12 hours.|Altitude of 36,000 km above the sea level and the orbital period is 24 hours.|Altitude of 400 km above the sea level and the orbital period is 90 minutes.|None of the above
+समुद्रसपाटीपासूनची उंची 20,000 कि.मी. व एक कक्षा परिभ्रमणास 12 तास लागतात.|समुद्रसपाटीपासूनची उंची 36,000 कि.मी. व एक कक्षा परिभ्रमणास 24 तास लागतात.|समुद्रसपाटीपासूनची उंची 400 कि.मी. व एक कक्षा परिभ्रमणास 90 मिनिटे लागतात.|यापैकी कुठलेहि नाही
+#R18-37|3|4
+In Fresnel's Biprism, the value of wavelength (λ) depends upon
+फ्रेसनल्स बायाप्रिझम मध्ये (λ) तरंगलांबीची किंमत कशावर अवलंबून असते?
+The distance between two coherent sources|The fringe-width|The distance between slit and eyepiece of telescope|All of the above
+दोन संलग्न उगमस्थानातील अंतर|फ्रिंजची रूंदी|स्लिट व दूरदर्शकाची नेत्रकाच यांतील अंतर|वरील सर्व
+#R18-38|3|2
+What focal length should the spectacles have for a person for whom the least distance of distinct vision is 50 cm?
+ज्या व्यक्तीचे सुस्पष्ट दृष्टीचे लघुत्तम अंतर 50 cm आहे, अशा व्यक्तीच्या चष्माच्या भिंगांचे नाभीय अंतर किती असेल?
+50 cm, concave|50 cm, convex|25 cm, concave|25 cm, convex
+50 cm, अंतर्वक्र|50 cm, बहिर्वक्र|25 cm, अंतर्वक्र|25 cm, बहिर्वक्र
+#R18-39|5|4
+A resistor of 10 Ω connected across a cell of emf 12 V, draws the current of 1.1 A. Find the internal resistance of the cell.
+10 ओहमचा रोध 12 V च्या विद्युतघटास जोडल्यास रोधातून 1.1 A विद्युतधारा वाहते. विद्युतघटाचा अंतर्गत रोध काढा.
+10 Ω|0.1 Ω|10.9 Ω|0.91 Ω
+=
+#R18-40|3|2
+Two parallel slits 1 millimetre apart are placed 1 metre away from the screen. What is the fringe separation due to interference effect, when a beam of wavelength 500 nanometres is incident on them?
+एकमेकांपासून 1 मिलिमीटर अंतरावर असलेली दोन समांतर रेखाच्छीद्र पडद्यापासून 1 मीटर अंतरावर ठेवलेल्या आहेत. त्यांच्यावर 500 नॅनोमीटर तरंगलांबीची शलाका सोडल्यानंतर पडद्यावर व्यतिकरण परिणामामुळे तयार झालेल्या पंक्तींमधील अंतर किती?
+5.0 mm|0.5 mm|5.0 cm|0.05 mm
+=
+#R18-41|4|1
+A steam engine delivers 5.4 × 10⁸ J of work per minute by taking 3.6 × 10⁹ J of heat from its source. What is the efficiency of the engine?
+एका वाफेच्या इंजिनला 3.6 × 10⁹ J/min दराने उष्णता पुरवली जाते. त्यापासून इंजिन 5.4 × 10⁸ J/min दराने कार्य करते. अशा इंजिनची कार्यक्षमता किती टक्के असेल?
+15%|12.5%|85%|87.5%
+=
+#R18-42|20|1
+In some trees, copper deficiency may cause blisters and deep slits in the bark from which exudes gum. This disease is known as
+काही झाडांमधे तांब्याच्या कमतरतेमूळे सालीवर फोड व खोलवर तुकडे पडून त्यातून डिंक बाहेर येतो. अशा रोगाला _____ म्हणतात.
+Exanthema|White bud|Dieback|Necrosis
+एक्झांथिमा|पांढरा डोळा|डायबॅक|पेशीमृत होणे
+#R18-43|16|3
+The maximum yield of ATP from the complete oxidation of sucrose via aerobic respiration is
+सुक्रोजचे एरोबिक ऑक्सिडेशन होऊन अधिकतम किती ATP तयार होतात?
+37|44|60|50
+=
+#R18-44|17|1
+The binomial system of classification was given by
+दोन नावे (बायनोमिअल) देण्याची वर्गीकरण पद्धती कोणी सुचविली?
+Carolus Linnaeus|Bentham and Hooker|Theophrastus|Hutchinson
+कॅरोलस लिनायस|बेंथम आणि हुकर|थिओफ्रास्टस|हचिनसन
+#R18-45|18|1
+According to Sir J.C. Bose, an Indian scientist, ascent of sap takes place due to the _____ of living cells of the innermost cortical layer.
+सर जे.सी. बोस, भारतीय वैज्ञानिक, यांच्यानुसार कॉर्टिकल थरांच्या आतील जीवंत पेशीमूळे असेंट ऑफ सॅप _____ ह्या क्रियेमूळे घडते?
+pulsatory activity|transpiration pull theory|cohesion theory|root pressure theory
+पलसेटरी क्रिया|ट्रांसपिरेशन पूल सिद्धांत|कोहीजन सिद्धांत|मूळ दाब सिद्धांत
+#R18-46|16|2
+Which of the following theories are related to evolution of life?<br>a. The theory of natural selection<br>b. Mutation theory of evolution<br>c. Theory of inheritance of acquired characteristics<br>d. Theory of segregation
+खालीलपैकी कोणती थेरीज किंवा सिद्धांत जीवन उत्क्रांतीशी संबंधित आहेत?<br>अ. नैसर्गीक निवडीचा सिद्धांत<br>ब. उत्परिवर्तन उत्क्रांतीचा सिद्धांत<br>क. वारसा वर्ण गुणधर्म सिद्धांत<br>ड. वियोग सिद्धांत
+a, b and d|a, b and c|a, c and d|All of the above
+अ, ब आणि ड|अ, ब आणि क|अ, क आणि ड|वरील सर्व
+#R18-47|15|3
+Which of the following are hormones of the pituitary gland?<br>a. TSH<br>b. STH<br>c. HCG<br>d. ADH
+खालीलपैकी कोणती 'संप्रेरके' पिटूटरी ग्रंथीची आहेत?<br>अ. टि.एस.एच.<br>ब. एस.टि.एच.<br>क. एच.सी.जी.<br>ड. ए.डी.एच.
+a and b|b and c|a, b and d|a, b and c
+अ आणि ब|ब आणि क|अ, ब आणि ड|अ, ब आणि क
+#R18-48|15|4
+The skeletal system performs which of the following functions?<br>a. Protection<br>b. Hematopoiesis<br>c. Movement facilitation<br>d. Mineral storage
+अस्थिसंस्था ही खालीलपैकी कोणते कार्य करते?<br>अ. संरक्षण<br>ब. रक्तोत्पादन/रुधिरजनन<br>क. हालचाल सुलभता<br>ड. क्षाराचे संवर्धन/साठा
+a, b and c|b, c and d|a, c and d|All of the above
+अ, ब आणि क|ब, क आणि ड|अ, क आणि ड|वरील सर्व
+#R18-49|16|3
+Gregor Mendel is often referred to as the Father of Genetics, since he first enunciated the principles of heredity. His experimental material was
+ग्रिगोर मेंडल यांना जनुकशास्त्राचे जनक असे संबोधले जाते, कारण त्यांनी प्रथम अनुवंशिकतेचा सिद्धांत मांडला. त्यांचे प्रयोगशाळेतील संशोधन सामग्री कोणती होती?
+Fruit fly|Bread mould|Pea plant|Rhesus monkey
+फ्रुट फ्लाय (फळ माशी)|ब्रेड मोल्ड (बुरशी)|वटाण्याचे झाड|रेसुस माकड
+#R18-50|8|3
+The element M in the Dobereiner triad Ca, M and Ba is
+'M' हे मुलद्रव्य डोबेरिनर त्रिकके मध्ये Ca, M आणि Ba हे _____ आहे.
+Be|Mg|Sr|I
+=
+#R18-51|11|1
+Wood grain alcohol is nothing but
+काष्ठजन्य अल्कोहोल म्हणजेच
+Methanol|Ethanol|Benzyl alcohol|Isopropyl alcohol
+मिथेनॉल|इथेनॉल|बेझिंल अल्कोहोल|आयसोप्रोप्रिल अल्कोहोल
+#R18-52|10|2
+Water is often treated with chlorine to
+पाण्यात क्लोरीन नेहमी मिसळतात कारण
+Increase oxygen content|Kill germs|Remove sedimentation|Remove insoluble impurities
+ऑक्सिजन चे प्रमाण वाढते|जंतूना मारणे|गाळ काढण्यासाठी|न विरघळणारी अशुद्धता घालवण्यासाठी
+#R18-53|9|2
+Corrosion takes place as a result of
+_____ ह्यामुळे गंजण्याची क्रिया होते.
+Only physical reactions|Only chemical reactions|Both (1) and (2)|None of the above
+फक्त भौतिक अभिक्रिया|फक्त रासायनिक अभिक्रिया|दोन्ही (1) व (2)|कोणतीहि नाही
+#R18-54|11|3
+Natural gas mainly consists of
+नैसर्गिक वायुमध्ये _____ चे प्रमाण मुख्यत्वे करून असते.
+Butane|Propane|Methane|Ethane
+ब्युटेन|प्रोपेन|मिथेन|ईथेन
+#R18-55|21|2
+Fats and oils belong to the naturally occurring group of compounds called
+नैसर्गिक स्त्रोतातील कोणत्या घटकापासून चरबी आणि तेल मिळते?
+Carbohydrates|Lipids|Proteins|Terpenes
+कार्बोदके|लिपिड|प्रथिन|टर्पिन
+#R17-51|5|1
+In the magnetic meridian of a certain place, the horizontal component of the Earth's magnetic field is 0.26 units and the angle of dip is 60°. What is the magnetic field of the Earth at this location?
+पृथ्वीवरील एका विशिष्ट ठिकाणी चुंबकीय शिखराचा आडवा घटक 0.26 एकक असून तेथील उतार कोन 60° आहे. या ठिकाणी पृथ्वीचे चुंबकीय क्षेत्र किती एकक असेल?
+0.52 units|0.13 units|15.6 units|60.26 units
+0.52 एकक|0.13 एकक|15.6 एकक|60.26 एकक
+#R17-52|1|1
+An elevator carrying a maximum load of 1800 kg (elevator + passengers) is moving up with a constant speed of 2 ms⁻¹. The frictional force opposing the motion is 4000 N. Determine the minimum power delivered by the motor to the elevator. (Take g = 10 m/s²)
+उद्वाहकाची ओझे वाहून नेण्याची कमाल मर्यादा 1800 किलोग्राम (उद्वाहक + प्रवासी) आहे. हे उद्वाहक ऊर्ध्व दिशेने 2 ms⁻¹ या एकसमान चालीने गतिमान आहे. गतिला विरोध करणारे घर्षण बल 4000 N आहे. तर मोटर यंत्राकडून उद्वाहकाला किमान किती ताकद पुरवली गेली ते निश्चित करा. (g = 10 m/s²)
+59 hp|38 hp|44 hp|155 hp
+=
+#R17-53|3|3
+What is the focal length of a double convex lens for which the radius of curvature of each surface is 50 cm and the refractive index of glass is 1.50?
+ज्याच्या प्रत्येक पृष्ठभागाची वक्रता त्रिज्या 50 सेमी आहे, अशा डबल बहिर्वक्र भिंगाचे नाभीय अंतर किती असेल, जर काचेचा वक्रीभवन दर्शक 1.50 असेल?
+100 cm|25 cm|50 cm|75 cm
+100 सेमी|25 सेमी|50 सेमी|75 सेमी
+#R17-54|1|2
+A new unit of length is chosen such that the speed of light in vacuum is unity. What is the distance between the Sun and the Earth in terms of the new unit, if light takes 8 minutes and 20 seconds to cover this distance?
+लांबीचे नवीन एकक असे निवडले की ज्यानुसार निर्वात पोकळीत प्रकाशाची गती 1 एकक येते. जर सुर्यप्रकाश, सुर्यापासून पृथ्वीपर्यंतचे अंतर 8 मिनीट व 20 सेकंदात कापत असेल, तर लांबीच्या नवीन एककानुसार सुर्य व पृथ्वीमधील अंतर किती?
+820 units|500 units|1500 units|2460 units
+820 एकक|500 एकक|1500 एकक|2460 एकक
+#R17-55|2|4
+A sound wave having certain frequency travels with a speed of 336 m/s and wavelength 3 cm. What will its frequency be? Will it be audible?
+विशिष्ट वारंवारता असणारा एका ध्वनी तरंगाचा वेग 336 मी./से. असून तरंग लांबी 3 सेमी आहे. तर वारंवारता काढा. ती श्रवणीय असेल का?
+100800 Hz, No|100800 Hz, Yes|11200 Hz, No|11200 Hz, Yes
+100800 Hz, नाही|100800 Hz, होय|11200 Hz, नाही|11200 Hz, होय
+#R17-56|5|4
+If two resistors are connected in series, the total resistance is 45 Ω and if the same resistors are connected in parallel, the total resistance becomes 10 Ω. Find the value of the individual resistors.
+जर दोन रोध एकसर जोडणीने जोडले, तर त्यांचा परिणामी रोध 45 Ω होतो आणि जर तेच रोध समांतर जोडणीने जोडले, तर त्यांचा परिणामी रोध 10 Ω होतो. तर त्या रोधांच्या किंमती काढा.
+20 Ω, 25 Ω|20 Ω, 20 Ω|30 Ω, 30 Ω|15 Ω, 30 Ω
+=
+#R17-57|21|1
+Sources of vitamin B-12 are
+विटामिन बी-12 चे खालीलपैकी स्रोत कोणते आहेत?
+Meat, Fish, Liver and Bacteria in small Intestines|Mushrooms, Grains and Nuts|Bread, Rice, Broccoli and Soyabean|All of the above
+मांस, मासे, यकृत व लहान आतड्या मधील जिवाणु|मशरूम, धान्य व काजु|भाकरी, भात, ब्रोकोली व सोयाबीन|वरीलपैकी सर्व
+#R17-58|16|2
+The one gene – one enzyme hypothesis suggesting that one gene controls the synthesis of one enzyme was proposed by
+एक जनुक – एक पाचकरस परिकल्पना असे सुचित करते की, एक जनुक एका पाचकरस संश्लेषण क्रियेला नियंत्रित करते असे प्रस्तावित करणारे कोण?
+Arthur Kornberg|Beadle and Tatum|Har Gobind Khorana|Jacob and Monod
+अर्थर कोर्नबर्ग|बिडल आणि टॉटम|हरगोबिंद खुराना|जॅकोब आणि मोनॉड
+#R17-59|17|2
+Which description is correct for Lichens?
+लायकेनच्या संदर्भात खालीलपैकी कोणते विवरण बरोबर आहे?
+Algae makes available the moisture and minerals to Fungus, which absorbs food by photosynthesis.|The Fungus make available the moisture and minerals to Algae, which prepare food by photosynthesis.|They are facultative mutualistic.|Lichens have well developed stele for absorption of moisture.
+शैवाल आर्द्रता व खनिज घटकांचे शोषण करून कवकास उपलब्ध करून देतात आणि प्रकाश सश्लेषण करून अन्नाचे शोषण करतात.|कवक आर्द्रता व खनिजांचे शोषण करून शैवालास उपलब्ध करून देतात व शैवाल प्रकाश संश्लेषण करून अन्न तयार करतात.|त्यांच्या मधे फॅकल्टेटीव्ह म्युच्युॲलीझम असते.|लायकेन मध्ये चांगल्या प्रकारे विकसित असणाऱ्या स्टील उती आर्द्रता शोषून घेतात.
+#R17-60|18|4
+Which of the following plant hormones controls fruits ripening?<br>a. Zeatin<br>b. Auxins<br>c. Gibberellic acid<br>d. Ethylene
+खालीलपैकी कोणते वनस्पती संप्रेरक फळे पिकविण्याच्या क्रियेला नियंत्रित करतात?<br>अ. झियाटिन<br>ब. ऑक्झीन्स्<br>क. जिबरलिक आम्ल<br>ड. ईथिलीन
+a, b and d|Only a and b|Only b and c|Only d
+अ, ब आणि ड|फक्त अ आणि ब|फक्त ब आणि क|फक्त ड
+#R17-61|12|3
+Which is the correct group from the taxonomic point of view?
+वर्गीकरण तत्त्वानुसार कोणते वर्गीकरण योग्य आहे?
+Sea-fan, Sea-star, Sea-pen|Jelly-fish, Silver fish, Star fish|Pholas, Pila, Cuttlefish|Earthworm, Acornworm, Clam-worm
+सी-फैन, सी-स्टार, सी-पेन|जेली-फिश, सिल्वर फिश, स्टार फिश|फोलास, पायला, कटलफिश|अर्थवर्म, अकॉर्नवर्म, कलॅम-वर्म
+#R17-62|16|2
+Which of the following is/are <b>not</b> a nitrogenous excretory waste?<br>a. Ammonia<br>b. Creatine<br>c. Urea<br>d. Creatinine
+खालीलपैकी कोणता/कोणते नायट्रोजन युक्त टाकाऊ पदार्थ <b>नाही/नाहीत</b>?<br>अ. अमोनिया<br>ब. क्रिएटीन<br>क. यूरिया<br>ड. क्रिएटीनाइन
+Ammonia and Creatinine|Only Creatine|Urea and Ammonia|Creatinine and Urea
+अमोनिया आणि क्रिएटीनाइन|फक्त क्रिएटीन|युरिया आणि अमोनिया|क्रिएटीनाइन आणि युरिया
+#R17-63|15|2
+The testes normally descend into the scrotum by about
+वृषण/वृष्ण हे साधारणतः कधी अँडकोशामध्ये उतरतात?
+6 months|the time of birth|the age of 3 months|the time of puberty
+सहामहिने|जन्माच्या वेळेस|तीन महिन्यात जन्मानंतर|किशोर अवस्थेत
+#R17-64|16|2
+Which of the following are branches of applied biology?<br>a. Microbiology<br>b. Agriculture<br>c. Pharmacy<br>d. Medical Science
+खालीलपैकी कोणत्या उपयोजित जीवशास्त्राच्या शाखा आहेत?<br>अ. सुक्ष्मजीवशास्त्र<br>ब. कृषिविज्ञान<br>क. औषध निर्माण शास्त्र<br>ड. वैद्यकीय शास्त्र
+Only a, b and c|Only b, c and d|Only a, c and d|Only a, b and d
+फक्त अ, ब आणि क|फक्त ब, क आणि ड|फक्त अ, क आणि ड|फक्त अ, ब आणि ड
+#R17-65|5|1
+Faraday's Laws of electrolysis are concerned with
+फॅरेडेचा विद्युत् अपघटन नियम कशाशी संबंधित आहे?
+Equivalent weight|Atomic weight|Molecular weight|Atomic number
+सममूल्यभार|अणुभार|रेणुभार|अणुअंक
+#R17-66|7|3
+If nuclides have different atomic numbers and different atomic masses but the same number of neutrons, then they are known as
+ज्या केंद्रकभागांचे अणुक्रमांक आणि अणु वस्तुमान विविध असतात, पण न्युट्रॉनची संख्या समान असेल, तर त्यांना _____ म्हणतात.
+Isotopes|Isobars|Isotones|None of the above
+समस्थानिक|समभारिक|आयसोटोनस्|वरीलपैकी एकही नाही
+#R17-67|4|4
+A unit of Van der Waals constant (a) is
+स्थिरांकाचे (a) चे एकक _____ व्हॅन डर वाल्स.
+kPa|kPa dm³|kPa dm³ mol⁻¹|kPa dm⁶ mol⁻²
+=
+#R17-68|1|3
+The prefix for the multiple 10¹⁸ is
+उपसर्ग गुणांक 10¹⁸ चा किती?
+tera|peta|exa|atto
+टेरा|पेटा|एक्सा|अट्टो
+#R17-69|10|4
+The pH at which the charge on protein colloid is reversed is called
+ज्या सामुल्य (pH) ला प्रथिन कलिलांवर असलेला भार विरुद्ध होतो त्याला _____ असे म्हणतात.
+Coagulation Point|Flocculation Point|Neutral pH Point|Isoelectric Point
+गोठण बिंदू|उर्णन बिंदू|उदासीन सामु (pH) बिंदू|समविद्युत् बिंदू
+#R17-70|11|1
+N₂ + 3H₂ ⇌ 2NH₃ + Heat<br>The Le Chatelier's principle suggests that _____ are required to drive the reaction to the right and thus form NH₃.
+N₂ + 3H₂ ⇌ 2NH₃ + Heat<br>लि च्याटलीअर चे तत्व असे सुचित करते की _____ असेल तर वरील रासायनिक अभिक्रियेत जास्तीत जास्त अमोनिया वायु तयार होईल.
+high pressure and low temperature|low pressure and low temperature|high pressure and high temperature|low pressure and high temperature
+उच्च दाब व कमी तापमान|कमी दाब व कमी तापमान|उच्च दाब व उच्च तापमान|कमी दाब व उच्च तापमान
