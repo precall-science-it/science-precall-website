@@ -1,0 +1,210 @@
+#R26-59
+In apomixis a new plant forms from a seed or other part without fusion of male and female gametes. So the new plant is an exact copy (clone) of the mother plant.
+Apomixis मध्ये नर आणि मादी युग्मकांचे मीलन न होता बी किंवा इतर भागातून नवीन वनस्पती तयार होते. म्हणून नवीन वनस्पती मातृ वनस्पतीची हुबेहूब प्रत (clone) असते.
+Apomixis (असंगजनन): Seed without fertilisation | grasses, Asteraceae || Parthenocarpy (अनिषेकफलन): Fruit without fertilisation | seedless banana, grapes || Polyembryony (बहुभ्रूणता): Many embryos in one seed | citrus, mango || Amphimixis (युग्मकसंगजनन): Normal fusion of gametes
+Option (4), an embryo from the nucellus, is one kind of apomixis, seen in citrus. The question asks for the meaning of the whole term, so (1) is the better answer.
+पर्याय (4), nucellus पासून भ्रूण, हा apomixis चा एक प्रकार (लिंबूवर्गीय). प्रश्न संपूर्ण संज्ञेचा अर्थ विचारतो, म्हणून (1) योग्य.
+Apomictic hybrid seed can be saved and sown again by the farmer. | Apomixis असलेले संकरित बियाणे शेतकरी पुन्हा पेरू शकतो. || Winkler used the term in 1908. | Winkler यांनी 1908 मध्ये ही संज्ञा वापरली. || Double fertilisation is a mark of angiosperms. | दुहेरी फलन हे आवृत्तबीजींचे वैशिष्ट्य.
+#R26-64
+There is no plant hormone called methylene. Auxins, ethylene and abscisic acid are natural hormones, along with gibberellins and cytokinins.
+Methylene नावाचे वनस्पती संप्रेरक नाही. Auxins, ethylene आणि abscisic acid ही नैसर्गिक संप्रेरके; त्यांच्यासोबत gibberellins आणि cytokinins.
+Auxin (ऑक्सिन): Growth of tip | roots || Gibberellin (जिबरेलिन): Stem length | seed germination || Cytokinin (सायटोकायनिन): Cell division | delays ageing || Abscisic acid (ॲब्सिसिक आम्ल): Dormancy | closes stomata || Ethylene (इथिलीन): Ripens fruit | gas
+Methylene and ethylene sound alike. Methylene is only a chemical group, –CH₂–.
+Methylene आणि ethylene सारखे वाटतात. Methylene हा फक्त –CH₂– हा रासायनिक गट.
+Synthetic auxins: 2,4-D, NAA, IBA. | कृत्रिम ऑक्सिन: 2,4-D, NAA, IBA. || Ethylene is the only gas among plant hormones. | वनस्पती संप्रेरकांत ethylene हाच एक वायू. || The hormone found first was auxin (F. W. Went). | सर्वप्रथम सापडलेले संप्रेरक ऑक्सिन (F. W. Went).
+#R25-57
+When potassium ions (K⁺) collect in the guard cells, water enters by osmosis. The cells swell and bend outward, and the stoma opens. When K⁺ leaves, the cells become loose and the stoma closes.
+रक्षक पेशींत (guard cells) पोटॅशियम आयन (K⁺) जमा झाल्यावर परासरणाने पाणी आत येते. पेशी फुगून बाहेर वाकतात आणि पर्णरंध्र उघडते. K⁺ बाहेर गेल्यावर पेशी सैल होऊन रंध्र बंद होते.
+Potassium (पोटॅशियम): Opening of stomata || Magnesium (मॅग्नेशियम): Centre of chlorophyll || Iron (लोह): Needed to make chlorophyll || Zinc (जस्त): Needed to make auxin || Abscisic acid (ॲब्सिसिक आम्ल): Closes stomata
+Magnesium is the best known metal of the leaf, but its place is in chlorophyll.
+पानातील सर्वात परिचित धातू मॅग्नेशियम, पण त्याची जागा हरितद्रव्यात.
+In most plants stomata open by day; in cactus (CAM) by night. | बहुतेक वनस्पतींत रंध्रे दिवसा उघडतात; निवडुंगात (CAM) रात्री. || Guard cells of dicots are bean shaped, of grasses dumb-bell shaped. | द्विदल वनस्पतींच्या रक्षक पेशी घेवड्यासारख्या, गवतांच्या डंबेलसारख्या. || Guard cells have chloroplasts; other epidermal cells do not. | रक्षक पेशींत हरितलवके असतात; इतर बाह्यत्वचेच्या पेशींत नसतात.
+#R25-60
+Sclereids are short, hard, dead cells with thick walls of lignin. Types: brachy-, macro-, osteo- and astrosclereids. Tracheids are cells of xylem that carry water, not sclereids. So a, b and d.
+Sclereids म्हणजे लिग्निनच्या जाड भित्तिकेच्या आखूड, कठीण, मृत पेशी. प्रकार: brachy-, macro-, osteo- आणि astrosclereids. Tracheids या पाणी वाहणाऱ्या जलवाहिनीच्या (xylem) पेशी, sclereids नाहीत. म्हणून a, b आणि d.
+Brachysclereids (स्टोन सेल्स): Round | guava, pear || Macrosclereids (मॅक्रो): Rod shaped | seed coat of pulses || Osteosclereids (ऑस्टिओ): Bone shaped | seed coat of pea || Astrosclereids (ॲस्ट्रो): Star shaped | tea leaf, lotus || Tracheids (ट्रॅकिड्स): Xylem
+Tracheids and sclereids end the same way and both have lignin. Tracheids are for carrying water.
+Tracheids आणि sclereids यांचा शेवट सारखा आणि दोन्हींत लिग्निन. Tracheids पाणी वाहण्यासाठी.
+The grit in a guava or pear is due to stone cells. | पेरूतील कणकणीतपणा stone cells मुळे. || Sclerenchyma has two kinds: fibres and sclereids. | दृढ ऊतीचे दोन प्रकार: तंतू आणि sclereids. || Xylem has tracheids, vessels, fibres and parenchyma. | जलवाहिनीत tracheids, vessels, fibres आणि parenchyma असतात.
+#MB25-80
+The mango is <i>Mangifera indica</i> of the family Anacardiaceae. A scientific name has two parts: the genus (<i>Mangifera</i>) and the species (<i>indica</i>).
+आंबा म्हणजे Anacardiaceae कुळातील <i>Mangifera indica</i>. शास्त्रीय नावाचे दोन भाग: प्रजाती (genus, <i>Mangifera</i>) आणि जाती (species, <i>indica</i>).
+<i>Mangifera indica</i> (आंबा): Mango || <i>Ocimum sanctum</i> (तुळस): Holy basil || <i>Musa paradisiaca</i> (केळी): Banana || <i>Rosa</i> (गुलाब): Rose || <i>Azadirachta indica</i> (कडुनिंब): Neem
+"Musa sanctum" is a made-up name: <i>Musa</i> is banana and <i>sanctum</i> is of tulsi.
+"Musa sanctum" हे बनावट नाव: <i>Musa</i> म्हणजे केळी आणि <i>sanctum</i> तुळशीचे.
+Binomial naming was given by Carl Linnaeus. | द्विनाम पद्धत कार्ल लिनियस यांनी दिली. || Mango is the national fruit and the State tree of Maharashtra. | आंबा हे राष्ट्रीय फळ आणि महाराष्ट्राचा राज्यवृक्ष. || Mango fruit is a drupe; the part eaten is the mesocarp. | आंबा हे drupe फळ; खाण्याचा भाग mesocarp.
+#MC25-80
+Autotrophic plants make their own food. Green plants use carbon dioxide, water and sunlight to make glucose. Auto = self, trophe = food.
+स्वयंपोषी (autotrophic) वनस्पती स्वतःचे अन्न स्वतः तयार करतात. हिरव्या वनस्पती कार्बन डायऑक्साइड, पाणी आणि सूर्यप्रकाश वापरून ग्लुकोज बनवतात. Auto = स्वतः, trophe = अन्न.
+Autotrophic (स्वयंपोषी): Makes own food | green plants || Heterotrophic (परपोषी): Depends on others | animals, fungi || Parasitic (परजीवी): Food from a living host | <i>Cuscuta</i> || Saprophytic (मृतोपजीवी): Food from dead matter | mushroom
+<i>Cuscuta</i> (amarvel) is a plant but not autotrophic. So "all plants make their own food" is wrong.
+<i>Cuscuta</i> (अमरवेल) वनस्पती असून स्वयंपोषी नाही. म्हणून "सर्व वनस्पती स्वतःचे अन्न बनवतात" हे चूक.
+<i>Rafflesia</i>, a root parasite, has the largest flower. | <i>Rafflesia</i> या मूळ परजीवीचे फूल सर्वात मोठे. || Some bacteria are autotrophic by chemical energy. | काही जीवाणू रासायनिक ऊर्जेने स्वयंपोषी असतात. || Lichen: an alga makes the food, a fungus gives shelter. | दगडफूल (lichen): शैवाल अन्न बनवते, बुरशी आधार देते.
+#C25-77
+<i>Mirabilis jalapa</i> (gulbakshi) belongs to Nyctaginaceae. Its flowers open near four in the evening, so the name four o'clock plant.
+<i>Mirabilis jalapa</i> (गुलबक्षी) Nyctaginaceae कुळातील. तिची फुले संध्याकाळी चारच्या सुमारास उमलतात, म्हणून four o'clock plant.
+Nyctaginaceae (निक्टाजिनेसी): Gulbakshi, bougainvillea || Solanaceae (सोलानेसी): Potato, tomato, brinjal, chilli, tobacco || Acanthaceae (अकॅन्थेसी): Adulsa || Amaranthaceae (अमारेंथेसी): Math (amaranth)
+"Nycta" means night. The flower of evening helps you remember the family.
+"Nycta" म्हणजे रात्र. संध्याकाळी उमलणारे फूल यावरून कुळ लक्षात ठेवा.
+Mendel's exception, incomplete dominance, was shown in this plant: red × white gives pink. | मेंडेलचा अपवाद अपूर्ण प्रभाविता याच वनस्पतीत: लाल × पांढरा = गुलाबी. || Correns worked on <i>Mirabilis</i>. | कोरेन्स यांनी <i>Mirabilis</i> वर काम केले. || Coloured parts of bougainvillea are bracts, not petals. | बोगनवेलीचे रंगीत भाग म्हणजे सहपत्रे (bracts), पाकळ्या नाहीत.
+#MB24-81
+When water is short, the root and leaf make abscisic acid (ABA). It makes K⁺ and water leave the guard cells, so the stomata close and water is saved. So ABA is called the stress hormone.
+पाणी कमी पडल्यावर मूळ आणि पान abscisic acid (ABA) तयार करतात. त्यामुळे रक्षक पेशींतून K⁺ आणि पाणी बाहेर जाते, रंध्रे बंद होतात आणि पाणी वाचते. म्हणून ABA ला stress hormone म्हणतात.
+Abscisic acid (ॲब्सिसिक आम्ल): Closes stomata | sleep of seeds || Cytokinin (सायटोकायनिन): Helps to open stomata || Gibberellin (जिबरेलिन): Works against ABA | breaks dormancy || Auxin (ऑक्सिन): Growth
+Option (3) also has abscisic acid, with auxin added. Auxin does not close stomata, so "only" is right.
+पर्याय (3) मध्येही abscisic acid आहे, सोबत ऑक्सिन. ऑक्सिन रंध्रे बंद करत नाही, म्हणून "फक्त" बरोबर.
+ABA was named from abscission, the fall of leaves. | ABA हे नाव abscission म्हणजे पानगळीवरून. || Loss of water as vapour from leaves is transpiration. | पानांतून बाष्परूपाने पाणी जाणे म्हणजे बाष्पोत्सर्जन. || Phenyl mercuric acetate is used to lessen transpiration. | बाष्पोत्सर्जन कमी करण्यासाठी phenyl mercuric acetate वापरतात.
+#MC24-82
+Cytokinin is a natural plant hormone that makes cells divide. Zeatin of maize and coconut milk are known sources.
+Cytokinin हे पेशी विभाजन घडवणारे नैसर्गिक वनस्पती संप्रेरक. मक्यातील zeatin आणि नारळाचे पाणी हे प्रसिद्ध स्रोत.
+Cytokinin (सायटोकायनिन): Plant hormone | cell division || Acetylene (ॲसिटिलीन): Gas from calcium carbide | ripens fruit artificially || Formalin (फॉर्मालिन): Preserves specimens || Streptomycin (स्ट्रेप्टोमायसिन): Antibiotic | TB
+Acetylene also ripens fruit like ethylene, but the plant does not make it. So it is not a hormone.
+Acetylene ही ethylene सारखे फळ पिकवते, पण वनस्पती ते तयार करत नाही. म्हणून ते संप्रेरक नाही.
+Use of calcium carbide to ripen fruit is banned in India. | फळे पिकवण्यासाठी calcium carbide वापरण्यास भारतात बंदी. || Cytokinin and auxin together grow plants in tissue culture. | ऊतीसंवर्धनात cytokinin आणि auxin एकत्र वापरतात. || Delay of ageing of leaves by cytokinin is the Richmond-Lang effect. | Cytokinin मुळे पानांचे वार्धक्य लांबणे म्हणजे Richmond-Lang परिणाम.
+#B24-67
+Ethylene (C₂H₄) is a gas made in ripening fruit. It turns starch into sugar, softens the fruit and changes its colour. One ripe fruit makes others ripen too.
+Ethylene (C₂H₄) हा पिकणाऱ्या फळात तयार होणारा वायू. तो स्टार्चचे साखरेत रूपांतर करतो, फळ मऊ करतो आणि रंग बदलतो. एक पिकलेले फळ इतरांनाही पिकवते.
+Ethylene (इथिलीन): Ripening | fall of leaves || Auxin (ऑक्सिन): Apical dominance | roots on cuttings || Gibberellin (जिबरेलिन): Bigger grapes | taller plants || Cytokinin (सायटोकायनिन): Cell division | keeps leaves green
+Gibberellin makes grapes bigger, so it is linked with fruits. Size is by gibberellin; ripening is by ethylene.
+जिबरेलिन द्राक्षे मोठी करते म्हणून फळांशी जोडतात. आकार जिबरेलिनने; पिकणे ethylene ने.
+Ethephon (ethrel) gives ethylene and is sprayed on fruit. | Ethephon (ethrel) मधून ethylene मिळते; ते फळांवर फवारतात. || Banana, mango, tomato and apple ripen after picking (climacteric). | केळी, आंबा, टोमॅटो, सफरचंद तोडल्यानंतरही पिकतात (climacteric). || Grapes and citrus do not ripen after picking. | द्राक्षे आणि लिंबूवर्गीय फळे तोडल्यानंतर पिकत नाहीत.
+#R23-68
+The light reaction takes place in the grana. Light splits water, oxygen is given out, and the energy is stored as ATP and NADPH. The dark reaction then uses both to make sugar.
+प्रकाश अभिक्रिया ग्रॅनामध्ये होते. प्रकाशाने पाण्याचे विघटन होते, ऑक्सिजन बाहेर पडतो आणि ऊर्जा ATP आणि NADPH रूपात साठते. नंतर अंधार अभिक्रिया दोन्ही वापरून शर्करा बनवते.
+Light reaction (प्रकाश अभिक्रिया): Grana | makes ATP, NADPH, O₂ || Dark reaction (अंधार अभिक्रिया): Stroma | uses ATP, NADPH, CO₂ | makes sugar || Photolysis (प्रकाश-विघटन): Splitting of water
+Option (2) says "utilize": that is the dark reaction. One verb makes the difference.
+पर्याय (2) मध्ये "utilize" आहे: ती अंधार अभिक्रिया. एका क्रियापदाने फरक पडतो.
+The oxygen of photosynthesis comes from water, not from carbon dioxide. | प्रकाशसंश्लेषणातील ऑक्सिजन पाण्यातून येतो, CO₂ मधून नाही. || The dark reaction is the Calvin cycle. | अंधार अभिक्रिया म्हणजे Calvin चक्र. || Making ATP with light is photophosphorylation. | प्रकाशाने ATP तयार करणे म्हणजे photophosphorylation.
+#C22-81
+"A" means without and "carp" means fruit. So a plant that does not bear fruit is acarpous. The other three terms have different meanings.
+"A" म्हणजे नसलेले आणि "carp" म्हणजे फळ. म्हणून फळ न देणारी वनस्पती acarpous. इतर तीन संज्ञांचे अर्थ वेगळे.
+Acarpous (ॲकार्पस): No fruit || Apocarpous (ॲपोकार्पस): Free carpels | custard apple || Syncarpous (सिनकार्पस): Joined carpels | tomato || Parthenocarpic (अनिषेकफलित): Fruit without fertilisation | no seeds
+Parthenocarpic plants do give fruit; only seeds are missing. Apocarpous looks almost like acarpous.
+Parthenocarpic वनस्पती फळ देतात; फक्त बिया नसतात. Apocarpous हा शब्द acarpous सारखा दिसतो.
+Outer, middle and inner layers of a fruit: epicarp, mesocarp, endocarp. | फळाचे बाह्य, मध्य, अंतःस्तर: epicarp, mesocarp, endocarp. || The coconut part we eat is the endosperm. | नारळाचा खाण्याचा भाग म्हणजे endosperm. || The apple is a false fruit; the thalamus is eaten. | सफरचंद हे खोटे फळ; पुष्पासन (thalamus) खातात.
+#B21-65
+George Bentham and J. D. Hooker gave the natural system in <i>Genera Plantarum</i> (1862 to 1883). They used many characters together, not one.
+जॉर्ज बेंथम आणि J. D. हूकर यांनी <i>Genera Plantarum</i> (1862 ते 1883) मध्ये नैसर्गिक वर्गीकरण दिले. त्यांनी एकाऐवजी अनेक लक्षणे एकत्र वापरली.
+Theophrastus (थिओफ्रास्टस): Father of botany | herbs, shrubs, trees || Linnaeus (लिनियस): Artificial system | stamens || Bentham and Hooker (बेंथम आणि हूकर): Natural system || Engler and Prantl (एंग्लर आणि प्रांटल): Phylogenetic | by evolution
+Linnaeus is the father of taxonomy, so he is chosen. His system was artificial, as it used mostly the number of stamens.
+लिनियस वर्गीकरणशास्त्राचे जनक म्हणून निवडले जातात. त्यांची पद्धत कृत्रिम, कारण ती मुख्यतः पुंकेसरांच्या संख्येवर होती.
+Artificial: one or few characters; natural: many; phylogenetic: evolution. | कृत्रिम: एक-दोन लक्षणे; नैसर्गिक: अनेक; phylogenetic: उत्क्रांती. || Books of Linnaeus: <i>Species Plantarum</i>, <i>Systema Naturae</i>. | लिनियसची पुस्तके: <i>Species Plantarum</i>, <i>Systema Naturae</i>. || Indian herbaria follow Bentham and Hooker. | भारतातील हर्बेरियम बेंथम आणि हूकर पद्धत वापरतात.
+#R20-58
+The statement speaks of flowers eaten by people. Antioxidants, anthocyanins, vitamins and minerals are reasons to eat them. Attracting insects for pollination is useful to the plant, not to the eater.
+विधान माणसांनी खाण्याच्या फुलांविषयी आहे. अँटिऑक्सिडंट, अँथोसायनिन, जीवनसत्त्वे आणि खनिजे ही खाण्याची कारणे. परागणासाठी कीटक आकर्षित करणे हे वनस्पतीच्या उपयोगाचे, खाणाऱ्याच्या नाही.
+Anthocyanin (अँथोसायनिन): Red, purple, blue | antioxidant || Carotenoid (कॅरोटिनॉइड): Yellow, orange || Edible flowers (खाद्य फुले): Cauliflower, banana flower, drumstick flower, moha || Clove (लवंग): Dried flower bud
+Option (3) is a true fact in itself. The question asks for what does not fit the statement, not for what is false.
+पर्याय (3) स्वतः सत्य आहे. प्रश्न विधानाशी न जुळणारे विचारतो, असत्य नाही.
+Saffron is the stigma of <i>Crocus sativus</i>. | केशर म्हणजे <i>Crocus sativus</i> ची कुक्षी (stigma). || Reactive oxygen radicals damage cells and speed up ageing. | Reactive oxygen radicals पेशींना इजा करून वार्धक्य वाढवतात. || Gulkand is made from rose petals. | गुलकंद गुलाबाच्या पाकळ्यांपासून बनतो.
+#R20-60
+In grafting a shoot (scion) of the wanted variety is joined on the rooted stem (stock) of another hardy plant. The result has the good fruit of one and the strong roots of the other.
+कलम (grafting) करताना हव्या त्या जातीची फांदी (scion) दुसऱ्या मजबूत रोपाच्या मुळासह खोडावर (stock) जोडतात. एकाचे चांगले फळ आणि दुसऱ्याची मजबूत मुळे मिळतात.
+Grafting (कलम): Scion + stock | mango || Budding (डोळा भरणे): Only one bud as scion | rose, ber || Layering (दाब कलम / गुटी): Roots on a branch still joined | jasmine, pomegranate || Cutting (छाट कलम): Piece of stem planted | sugarcane, rose
+Budding is a close option as it also uses a rootstock, but only a bud is taken. The question says "stem".
+Budding ही जवळचा पर्याय; त्यातही stock असतो, पण फक्त डोळा घेतात. प्रश्नात "खोड" आहे.
+Grafting needs cambium, so it does not work in monocots. | कलमासाठी cambium लागतो, म्हणून एकदल वनस्पतींत जमत नाही. || Grafted trees bear fruit sooner than seed trees. | कलमी झाडे बियांच्या झाडांपेक्षा लवकर फळ देतात. || Tissue culture is grown from a small piece in a laboratory. | ऊतीसंवर्धन प्रयोगशाळेत लहान तुकड्यापासून करतात.
+#R19-9
+H.S.K. is the Hatch-Slack-Kortschak or C₄ pathway. Sugarcane, maize, jowar and bajra have it. The first stable product has four carbons (oxaloacetic acid), and these plants do well in heat and strong light.
+H.S.K. म्हणजे Hatch-Slack-Kortschak किंवा C₄ मार्ग. ऊस, मका, ज्वारी आणि बाजरी यांत तो असतो. पहिला स्थिर पदार्थ चार कार्बनचा (oxaloacetic acid) आणि या वनस्पती उष्णता व तीव्र प्रकाशात चांगल्या वाढतात.
+C₃ (सी3): Rice, wheat, groundnut, potato, sunflower | first product PGA || C₄ (सी4): Sugarcane, maize, jowar, bajra | Kranz anatomy || CAM (कॅम): Cactus, pineapple, agave | stomata open at night
+Groundnut and sunflower also grow in hot places, but they are C₃ plants.
+भुईमूग आणि सूर्यफूलही उष्ण भागात वाढतात, पण ते C₃ वनस्पती.
+Kortschak first saw it in sugarcane in Hawaii. | कॉर्टशाक यांनी हवाईत प्रथम उसात हे पाहिले. || C₄ plants have almost no photorespiration. | C₄ वनस्पतींत photorespiration जवळजवळ नसते. || First carbon acceptor: RuBP in C₃, PEP in C₄. | CO₂ चा पहिला स्वीकारक: C₃ मध्ये RuBP, C₄ मध्ये PEP.
+#R19-10
+Chemosynthetic bacteria oxidise inorganic matter such as ammonia, nitrite, hydrogen sulphide and iron. They use the energy set free to make food, without light.
+रसायनसंश्लेषी जीवाणू अमोनिया, नायट्राइट, हायड्रोजन सल्फाइड, लोह अशा असेंद्रिय पदार्थांचे ऑक्सिडीकरण करतात. मिळालेल्या ऊर्जेने ते प्रकाशाशिवाय अन्न बनवतात.
+<i>Nitrosomonas</i> (नायट्रोसोमोनास): Ammonia to nitrite || <i>Nitrobacter</i> (नायट्रोबॅक्टर): Nitrite to nitrate || <i>Thiobacillus</i>, <i>Beggiatoa</i> (गंधक जीवाणू): Sulphur || <i>Ferrobacillus</i> (लोह जीवाणू): Ferrous to ferric
+Organisms that get energy from organic compounds are the heterotrophs, such as us. So "organic" is wrong.
+सेंद्रिय पदार्थांतून ऊर्जा मिळवणारे सजीव परपोषी, उदा. आपण. म्हणून "organic" चूक.
+Deep-sea vents have life that depends on chemosynthesis. | खोल समुद्रातील उष्ण झऱ्यांजवळील जीवन रसायनसंश्लेषणावर अवलंबून. || Winogradsky discovered chemosynthesis. | विनोग्राडस्की यांनी रसायनसंश्लेषण शोधले. || These bacteria are important in the nitrogen cycle. | हे जीवाणू नायट्रोजन चक्रात महत्त्वाचे.
+#C19-82
+Bentham and Hooker proposed the natural system in <i>Genera Plantarum</i>. They put seed plants in Dicotyledonae, Gymnospermae and Monocotyledonae, and described 202 families.
+बेंथम आणि हूकर यांनी <i>Genera Plantarum</i> मध्ये नैसर्गिक पद्धत मांडली. त्यांनी बीजधारी वनस्पतींचे Dicotyledonae, Gymnospermae आणि Monocotyledonae असे गट केले आणि 202 कुळांचे वर्णन केले.
+Bentham and Hooker (बेंथम आणि हूकर): Natural || Engler and Prantl (एंग्लर आणि प्रांटल): Phylogenetic || Bessey (बेसी): Phylogenetic | "Bessey's cactus" || Takhtajan (तख्ताजान): Phylogenetic | Russia
+All three wrong options are phylogenetic systems. This pattern gives the answer even if you forget the names.
+तिन्ही चुकीचे पर्याय phylogenetic पद्धतीचे. नावे विसरली तरी या खुणेने उत्तर मिळते.
+Asked again in Group B 2021. | Group B 2021 मध्ये पुन्हा विचारला. || J. D. Hooker wrote <i>The Flora of British India</i>. | J. D. हूकर यांनी <i>The Flora of British India</i> लिहिले. || Modern system: APG, based on DNA. | आधुनिक पद्धत: DNA वर आधारित APG.
+#R18-45
+Sir J. C. Bose (1923) said that the living cells of the innermost cortex beat like a heart: they swell and shrink and push water upward. This is the pulsation theory. Today the transpiration pull and cohesion theory is accepted.
+सर J. C. बोस (1923) यांच्या मते मूळ-खोडाच्या आतील cortex मधील जिवंत पेशी हृदयासारख्या स्पंदन पावतात: फुगतात, आकुंचतात आणि पाणी वर ढकलतात. हा pulsation सिद्धान्त. आज transpiration pull आणि cohesion सिद्धान्त मान्य.
+Pulsation theory (स्पंदन सिद्धान्त): J. C. Bose || Cohesion-transpiration pull (संसक्ती-बाष्पोत्सर्जन ओढ): Dixon and Joly, 1894 | accepted today || Root pressure (मूळदाब): Push from below | small plants, guttation
+The accepted theory is a strong trap. The question asks what Bose said, not what is accepted.
+मान्य सिद्धान्त हा मोठा सापळा. प्रश्न बोस यांचे मत विचारतो, मान्य मत नाही.
+Bose made the crescograph, which measures plant growth. | वनस्पतींची वाढ मोजणारे crescograph बोस यांनी बनवले. || Ascent of sap takes place through xylem. | रसारोहण (ascent of sap) जलवाहिनीतून होते. || Bose also did early work on radio waves. | बोस यांनी रेडिओ लहरींवरही आरंभीचे काम केले.
+#B18-80
+Cytotaxonomy uses all features of chromosomes: number, shape, size, and changes such as deletion and translocation (aberrations). So all four are important.
+Cytotaxonomy मध्ये गुणसूत्रांची सर्व लक्षणे वापरतात: संख्या, आकार-रचना, आकारमान आणि deletion, translocation सारखे बदल (aberrations). म्हणून चारही महत्त्वाची.
+Cytotaxonomy (पेशी वर्गीकरण): Chromosomes || Chemotaxonomy (रसायन वर्गीकरण): Chemicals in the plant || Numerical taxonomy (संख्यात्मक वर्गीकरण): Computer, many characters || Karyotype (कॅरिओटाइप): Picture of all chromosomes
+"Aberration" means a fault, so students leave it out. Such changes help in tracing how species came up.
+"Aberration" म्हणजे दोष, म्हणून विद्यार्थी ते वगळतात. जाती कशा निर्माण झाल्या हे अशा बदलांवरून कळते.
+Diploid numbers: onion 16, pea 14, rice 24, human 46. | द्विगुणित संख्या: कांदा 16, वाटाणा 14, भात 24, माणूस 46. || <i>Ophioglossum</i>, a fern, has the most, about 1260. | <i>Ophioglossum</i> या नेच्यात सर्वाधिक, सुमारे 1260. || Common wheat is a hexaploid with 42 chromosomes. | सामान्य गहू hexaploid, 42 गुणसूत्रे.
+#R17-60
+Only ethylene controls the ripening of fruit. Zeatin is a cytokinin; auxins and gibberellic acid control growth.
+फळ पिकणे फक्त ethylene नियंत्रित करते. Zeatin हे cytokinin; auxins आणि gibberellic acid वाढ नियंत्रित करतात.
+Zeatin (झिॲटिन): Cytokinin | from maize || Auxin (ऑक्सिन): Makes fruit set | delays fall || Gibberellic acid (जिबरेलिक आम्ल): Makes fruit bigger || Ethylene (इथिलीन): Ripens
+Auxins help a fruit to form without seeds, so (1) with a, b and d looks right. Forming and ripening are different.
+Auxins मुळे बीविरहित फळ धरते, म्हणून a, b, d असलेला पर्याय (1) बरोबर वाटतो. फळ धरणे आणि पिकणे वेगळे.
+Asked again in Group B 2024. | Group B 2024 मध्ये पुन्हा विचारला. || Gibberellin was found from the "foolish seedling" disease of rice. | जिबरेलिन भाताच्या "bakanae" (foolish seedling) रोगावरून सापडले. || Fruits are kept in cold stores with more CO₂ to slow ethylene. | ethylene मंद करण्यासाठी फळे थंड आणि जास्त CO₂ मध्ये ठेवतात.
+#R14-47
+RuBP carboxylase (RuBisCO) is the most abundant enzyme in plants and on Earth. It fixes carbon dioxide in the Calvin cycle. It works slowly, so leaves keep a very large amount.
+RuBP carboxylase (RuBisCO) हे वनस्पतींत आणि पृथ्वीवर सर्वाधिक असलेले विकर. ते Calvin चक्रात CO₂ स्थिर करते. ते हळू काम करते, म्हणून पानांत ते मोठ्या प्रमाणात असते.
+RuBisCO (रुबिस्को): Leaves | fixes CO₂ || Enterokinase (एंटरोकायनेज): Intestine of animals | starts trypsin || Beta-galactosidase (बीटा गॅलॅक्टोसिडेज): Breaks lactose || PEP carboxylase (पेप): C₄ plants | first step
+Enterokinase and heterokinase sound scientific, but they are not of plants. The word RuBP points to photosynthesis.
+Enterokinase आणि heterokinase शास्त्रीय वाटतात, पण वनस्पतींचे नाहीत. RuBP हा शब्द प्रकाशसंश्लेषणाकडे नेतो.
+RuBisCO can also take oxygen; this leads to photorespiration. | RuBisCO ऑक्सिजनही घेऊ शकते; त्यातून photorespiration होते. || Most abundant protein in animals: collagen. | प्राण्यांतील सर्वाधिक प्रथिन: collagen. || Most abundant organic compound on Earth: cellulose. | पृथ्वीवरील सर्वाधिक सेंद्रिय संयुग: cellulose.
+#R14-61
+Androecium (male part) and gynoecium (female part) take part directly in reproduction. So they are the essential whorls. Calyx and corolla only protect and attract.
+पुमंग (androecium) आणि जायांग (gynoecium) प्रजननात थेट भाग घेतात. म्हणून ती आवश्यक मंडले. निदलपुंज आणि दलपुंज फक्त संरक्षण आणि आकर्षण करतात.
+Calyx (निदलपुंज): Sepals | protect the bud || Corolla (दलपुंज): Petals | attract insects || Androecium (पुमंग): Stamens = anther + filament || Gynoecium (जायांग): Carpel = stigma + style + ovary
+Option (4) has stamens, which are essential, but pairs them with calyx. Both parts of a pair must be right.
+पर्याय (4) मध्ये आवश्यक पुंकेसर आहेत, पण सोबत calyx. जोडीतील दोन्ही भाग बरोबर हवेत.
+When sepals and petals look alike they are tepals (onion, lily). | निदले आणि प्रदले सारखी असल्यास tepals (कांदा, लिली). || Ovary becomes the fruit, ovule the seed. | अंडाशयाचे फळ, बीजांडाचे बी होते. || A flower with both essential whorls is bisexual (hibiscus). | दोन्ही आवश्यक मंडले असलेले फूल द्विलिंगी (जास्वंद).
+#S14-80
+In evolution, flowers with many equal planes of symmetry (actinomorphic) came first. Zygomorphic flowers, which can be cut into two equal halves in one plane only, came later for special insects. So they are advanced.
+उत्क्रांतीत अनेक समान भागांत विभागता येणारी (actinomorphic) फुले आधी आली. फक्त एकाच प्रतलात दोन समान भाग होणारी zygomorphic फुले विशिष्ट कीटकांसाठी नंतर आली. म्हणून ती प्रगत.
+Primitive (आदिम): Solitary | bisexual | actinomorphic | free petals || Advanced (प्रगत): Inflorescence | unisexual | zygomorphic | joined petals || Actinomorphic (त्रिज्य सममित): Mustard, datura || Zygomorphic (द्विपार्श्व सममित): Pea, bean, gulmohar, tulsi
+Bisexual seems advanced as it has both parts. In fact unisexual flowers are taken as advanced.
+द्विलिंगी फुलात दोन्ही भाग असल्याने ते प्रगत वाटते. प्रत्यक्षात एकलिंगी फूल प्रगत मानतात.
+A flower which cannot be cut equally in any plane is asymmetrical: canna. | कोणत्याही प्रतलात समान भाग न होणारे फूल असममित: कर्दळ (canna). || Orchids and sunflower family are highly advanced. | ऑर्किड आणि सूर्यफूल कुळ अतिशय प्रगत. || Magnolia is a primitive angiosperm. | Magnolia हे आदिम आवृत्तबीजी.
+#R13-57
+Bast fibres, such as jute, flax and hemp, are taken from the phloem of the stem. "Bast" is the old name of phloem.
+ताग, अळशी (flax) आणि अंबाडी/हेम्प यांसारखे bast तंतू खोडाच्या रसवाहिनीतून (phloem) मिळतात. "Bast" हे phloem चे जुने नाव.
+Bast fibres (बास्ट तंतू): Phloem of stem | jute, flax, hemp || Leaf fibres (पानांचे तंतू): Sisal (ghaypat) || Surface fibres (पृष्ठ तंतू): Cotton | seed coat || Fruit fibres (फळाचे तंतू): Coir | mesocarp of coconut
+Xylem fibres are the wood fibres. As xylem is the harder tissue it is marked, but textile fibres are of phloem.
+Xylem तंतू म्हणजे लाकडातील तंतू. Xylem कठीण म्हणून निवडतात, पण कापडाचे तंतू phloem चे.
+Rotting stems in water to loosen the fibre is retting. | तंतू सैल करण्यासाठी खोड पाण्यात कुजवणे म्हणजे retting. || Linen cloth is made from flax. | लिनन कापड flax पासून. || Jute is called the golden fibre. | तागाला सोनेरी तंतू म्हणतात.
+#A13-83
+<i>Drosera</i> (sundew) is an insectivorous plant. Hairs on its leaves have shiny, sticky drops that catch insects. It grows in soil poor in nitrogen, and gets nitrogen from the insects.
+<i>Drosera</i> (दवबिंदू) ही कीटकभक्षी वनस्पती. तिच्या पानांवरील केसांच्या टोकांवर चमकदार चिकट थेंब असतात, त्यांत कीटक अडकतात. ती नायट्रोजन कमी असलेल्या मातीत वाढते आणि कीटकांपासून नायट्रोजन मिळवते.
+<i>Drosera</i> (ड्रॉसेरा): Sundew | sticky hairs || <i>Nepenthes</i> (घटपर्णी): Pitcher plant | leaf becomes a pot || <i>Dionaea</i> (व्हीनस फ्लायट्रॅप): Leaf closes || <i>Utricularia</i> (युट्रिक्युलेरिया): Bladder | in water
+Insectivorous plants are green and make their own food too, so "autotrophic" is a trap. The special class asked is insectivorous.
+कीटकभक्षी वनस्पती हिरव्या असून स्वतःचे अन्नही बनवतात, म्हणून "स्वयंपोषी" हा सापळा. विचारलेला विशेष गट कीटकभक्षी.
+In India <i>Nepenthes khasiana</i> is found in Meghalaya. | भारतात <i>Nepenthes khasiana</i> मेघालयात आढळते. || <i>Drosera</i> and <i>Utricularia</i> are seen on the Kas plateau, Satara. | <i>Drosera</i> आणि <i>Utricularia</i> साताऱ्यातील कास पठारावर दिसतात. || Darwin wrote a book on insectivorous plants (1875). | डार्विन यांनी कीटकभक्षी वनस्पतींवर पुस्तक लिहिले (1875).
+#I13-32
+Photosynthesis takes place wherever there is chlorophyll. Leaves do most of it, green stems do some, and green parts of flowers such as sepals do a little. So all are right.
+जिथे हरितद्रव्य असते तिथे प्रकाशसंश्लेषण होते. पानांत सर्वाधिक, हिरव्या खोडात काही, आणि फुलांच्या हिरव्या भागांत (उदा. निदले) थोडे. म्हणून सर्व बरोबर.
+Leaf (पान): Main place || Green stem (हिरवे खोड): Cactus | leaves become spines || Aerial roots (हवाई मुळे): <i>Tinospora</i> (gulvel), <i>Trapa</i> || Green fruit, sepals (हिरवी फळे, निदले): A little
+"Leaves" is the first option and is true, so many stop there. Read up to "all of the above".
+"पाने" हा पहिला पर्याय खरा असल्याने अनेक जण तिथेच थांबतात. "वरील सर्व" पर्यंत वाचा.
+Formula: 6CO₂ + 6H₂O give C₆H₁₂O₆ + 6O₂. | सूत्र: 6CO₂ + 6H₂O पासून C₆H₁₂O₆ + 6O₂. || Red and blue light are used most, green least. | लाल आणि निळा प्रकाश सर्वाधिक, हिरवा सर्वात कमी वापरला जातो. || The flat green stem of cactus is a phylloclade. | निवडुंगाचे चपटे हिरवे खोड म्हणजे phylloclade.
+#S12-29
+Biennials need two years. In the first year they store food in the root; in the second they flower, give seed and die. Radish, carrot and beetroot are such plants.
+द्विवार्षिक वनस्पतींना दोन वर्षे लागतात. पहिल्या वर्षी मुळात अन्न साठते; दुसऱ्या वर्षी फुले, बी येऊन त्या मरतात. मुळा, गाजर, बीट अशा वनस्पती.
+Annual (वार्षिक): One season | wheat, rice, gram || Biennial (द्विवार्षिक): Two years | radish, carrot, beet, cabbage || Perennial (बहुवार्षिक): Many years | mango, neem || Herb (रोपटे): Small soft stem | speaks of size, not of age
+Farmers pull out these roots in a few months, so "annual" is marked. The full life of the plant is two years.
+शेतकरी काही महिन्यांतच मुळे काढतात म्हणून "वार्षिक" निवडतात. वनस्पतीचे पूर्ण आयुष्य दोन वर्षांचे.
+Shapes: radish fusiform, carrot conical, beetroot and turnip napiform. | आकार: मुळा fusiform, गाजर conical, बीट आणि सलगम napiform. || Potato and ginger are stems, not roots. | बटाटा आणि आले ही खोडे, मुळे नाहीत. || Sweet potato is a root. | रताळे हे मूळ आहे.
+#S12-31
+The hard covering of seeds and nuts is made of sclerenchyma. Its cells are dead, with walls thick with lignin. This gives strength and hardness.
+बी आणि कठीण कवचाच्या फळांचे आवरण दृढ ऊतीचे (sclerenchyma) असते. तिच्या पेशी मृत असून भित्तिका लिग्निनमुळे जाड असतात. त्यामुळे कठीणपणा येतो.
+Parenchyma (मूल ऊती): Living | thin walls | stores food || Collenchyma (स्थूलकोन ऊती): Living | bends easily | leaf stalk || Sclerenchyma (दृढ ऊती): Dead | lignin | coconut husk, seed coat || Chlorenchyma (हरित ऊती): Has chlorophyll | leaf
+Collenchyma also gives support, but it is living and flexible. For hard parts choose sclerenchyma.
+स्थूलकोन ऊतीही आधार देते, पण ती जिवंत आणि लवचीक. कठीण भागांसाठी दृढ ऊती निवडा.
+Aerenchyma has air spaces and helps water plants to float. | वायू ऊतीत (aerenchyma) हवेच्या पोकळ्या असतात; जलवनस्पती तरंगतात. || Scleros is Greek for hard. | ग्रीक scleros म्हणजे कठीण. || Growth in length is by apical meristem. | उंची वाढणे हे अग्रस्थ विभाजी ऊतीमुळे.
+#I11-33
+Green plants catch light energy with chlorophyll and store it as chemical energy in glucose. All food chains depend on this stored energy.
+हिरव्या वनस्पती हरितद्रव्याने प्रकाश ऊर्जा घेऊन ती ग्लुकोजमध्ये रासायनिक ऊर्जा म्हणून साठवतात. सर्व अन्नसाखळ्या या ऊर्जेवर अवलंबून.
+Photosynthesis (प्रकाशसंश्लेषण): Light to chemical || Respiration (श्वसन): Chemical to ATP and heat || Solar cell (सौर घट): Light to electric || Battery (विद्युत घट): Chemical to electric || Muscle (स्नायू): Chemical to mechanical
+The solar cell changes sunlight into electric energy. As both use the sun, the option "electric" misleads.
+सौर घट सूर्यप्रकाशाचे विद्युत ऊर्जेत रूपांतर करतो. दोन्ही सूर्य वापरतात, म्हणून "विद्युत" हा पर्याय फसवतो.
+Plants use only about 1% of the light falling on them. | वनस्पती त्यांच्यावरील प्रकाशापैकी सुमारे 1% च वापरतात. || Priestley showed that plants give out good air (oxygen). | वनस्पती ऑक्सिजन देतात हे प्रीस्टले यांनी दाखवले. || Coal and petrol hold old solar energy. | कोळसा आणि पेट्रोल यांत प्राचीन सौर ऊर्जा असते.

@@ -1,0 +1,220 @@
+#P18-1|18|2
+Match the plant part we eat:<br>(a) Potato (b) Sweet potato (c) Onion (d) Cauliflower<br>(i) Root (ii) Flower (iii) Stem (iv) Fleshy leaves
+आपण खातो तो भाग जुळवा:<br>(a) बटाटा (b) रताळे (c) कांदा (d) फुलकोबी<br>(i) मूळ (ii) फूल (iii) खोड (iv) मांसल पाने
+a-i, b-iii, c-iv, d-ii|a-iii, b-i, c-iv, d-ii|a-iii, b-iv, c-i, d-ii|a-iii, b-i, c-ii, d-iv
+=
+The potato is an underground stem (tuber) with eyes, which are buds. The sweet potato is a root. In the onion the fleshy scales are leaves. Cauliflower is a young flower head.
+बटाटा हे डोळे (कळ्या) असलेले भूमिगत खोड (tuber). रताळे हे मूळ. कांद्यातील मांसल खवले म्हणजे पाने. फुलकोबी हा कोवळा फुलोरा.
+Stem (खोड): Potato, ginger, turmeric, colocasia, sugarcane || Root (मूळ): Carrot, radish, beet, sweet potato || Leaf (पान): Onion, garlic, cabbage, spinach || Flower (फूल): Cauliflower, broccoli, clove (bud)
+Potato and sweet potato share a name but not a type. The eye of the potato proves that it is a stem.
+बटाटा आणि रताळे (sweet potato) यांचे इंग्रजी नाव सारखे, प्रकार वेगळा. बटाट्याचा डोळा तो खोड असल्याचा पुरावा.
+Ginger is a rhizome, onion a bulb, arvi a corm, potato a tuber. | आले rhizome, कांदा bulb, अळू corm, बटाटा tuber. || A stem has nodes and internodes; a root does not. | खोडाला पेरे आणि कांडी असतात; मुळाला नसतात. || Turmeric contains curcumin. | हळदीत curcumin असते.
+#P18-2|18|1
+Consider the statements about respiration and photosynthesis:<br>(a) Respiration takes place day and night.<br>(b) Photosynthesis needs light.<br>(c) Plants respire only at night.<br>Which are correct?
+श्वसन आणि प्रकाशसंश्लेषणाविषयी विधाने:<br>(a) श्वसन दिवसा आणि रात्री होते.<br>(b) प्रकाशसंश्लेषणाला प्रकाश लागतो.<br>(c) वनस्पती फक्त रात्री श्वसन करतात.<br>कोणती बरोबर?
+(a) and (b)|(b) and (c)|(a) and (c)|(a), (b) and (c)
+(a) आणि (b)|(b) आणि (c)|(a) आणि (c)|(a), (b) आणि (c)
+Every living cell respires all the time. By day photosynthesis is faster, so the plant gives out oxygen on the whole. At night only respiration goes on and carbon dioxide is given out.
+प्रत्येक जिवंत पेशी सतत श्वसन करते. दिवसा प्रकाशसंश्लेषणाचा वेग जास्त असल्याने वनस्पती एकंदर ऑक्सिजन सोडते. रात्री फक्त श्वसन होते आणि CO₂ बाहेर पडतो.
+Photosynthesis (प्रकाशसंश्लेषण): Chloroplast | CO₂ in, O₂ out | light || Respiration (श्वसन): Mitochondria | O₂ in, CO₂ out | always || Compensation point (संतुलन बिंदू): Both rates equal
+Statement (c) comes from the common talk that plants give out CO₂ at night. They respire in the day too.
+विधान (c) "वनस्पती रात्री CO₂ सोडतात" या बोलण्यातून येते. त्या दिवसाही श्वसन करतात.
+Cactus and agave take in CO₂ at night (CAM). | निवडुंग आणि घायपात रात्री CO₂ घेतात (CAM). || One glucose gives 36 to 38 ATP in aerobic respiration. | ऑक्सिश्वसनात एका ग्लुकोजपासून 36 ते 38 ATP. || Yeast respires without oxygen and makes alcohol. | यीस्ट ऑक्सिजनशिवाय श्वसन करून अल्कोहोल बनवते.
+#P18-3|18|4
+Bending of a shoot towards light is due to unequal distribution of:
+प्रकाशाकडे प्ररोह वाकणे हे कशाच्या असमान वितरणामुळे होते?
+ethylene|abscisic acid|cytokinin|auxin
+इथिलीन|ॲब्सिसिक आम्ल|सायटोकायनिन|ऑक्सिन
+Auxin moves to the shaded side of the shoot. The cells there become longer than those on the lighted side, so the shoot bends towards light. This is phototropism.
+ऑक्सिन प्ररोहाच्या सावलीतील बाजूकडे जाते. तेथील पेशी प्रकाशातील पेशींपेक्षा लांब होतात, म्हणून प्ररोह प्रकाशाकडे वाकतो. यास phototropism म्हणतात.
+Phototropism (प्रकाशानुवर्तन): Light | shoot || Geotropism (गुरुत्वानुवर्तन): Gravity | root goes down || Hydrotropism (जलानुवर्तन): Water | root || Thigmotropism (स्पर्शानुवर्तन): Touch | tendrils || Chemotropism (रसायनानुवर्तन): Chemical | pollen tube
+It seems that light increases auxin on its own side. In truth the auxin is more on the dark side.
+प्रकाशाच्या बाजूस ऑक्सिन जास्त असे वाटते. प्रत्यक्षात अंधाऱ्या बाजूस जास्त असते.
+Darwin worked on canary grass; Went isolated auxin from oat. | डार्विन यांनी canary grass वर काम केले; वेंट यांनी ओटमधून ऑक्सिन मिळवले. || The folding of <i>Mimosa</i> is not growth but loss of turgor. | लाजाळूची हालचाल वाढ नाही, turgor कमी होणे आहे. || Cutting the top makes a hedge bushy, as auxin is removed. | शेंडा कापल्यास ऑक्सिन जाऊन कुंपण दाट होते.
+#P18-4|18|3
+Banana fruit normally has no seeds because it is formed by:
+केळ्यात सहसा बिया नसतात कारण ते कशाने तयार होते?
+apomixis|double fertilisation|parthenocarpy|polyembryony
+असंगजनन|दुहेरी फलन|अनिषेकफलन (parthenocarpy)|बहुभ्रूणता
+In parthenocarpy the ovary becomes a fruit without fertilisation, so no seeds form. In the banana it is natural. It can be brought about in others by auxin or gibberellin.
+अनिषेकफलनात फलन न होता अंडाशयाचे फळ होते, म्हणून बिया तयार होत नाहीत. केळ्यात हे नैसर्गिक आहे. इतर फळांत ऑक्सिन किंवा जिबरेलिनने घडवता येते.
+Parthenocarpy (अनिषेकफलन): Fruit without fertilisation | no seed || Apomixis (असंगजनन): Seed without fertilisation || Parthenogenesis (अनिषेकजनन): Animal from an unfertilised egg | drone bee
+The three terms begin alike. "Carpy" is fruit, "genesis" is birth.
+तिन्ही संज्ञा सारख्या वाटतात. "Carpy" म्हणजे फळ, "genesis" म्हणजे जन्म.
+Banana is triploid (3 sets of chromosomes). | केळी triploid (गुणसूत्रांचे 3 संच) आहे. || The banana plant's trunk is a false stem made of leaf bases. | केळीचे खोड हे पर्णतलांचे खोटे खोड. || Banana is grown from suckers or tissue culture. | केळी मुनवे (suckers) किंवा ऊतीसंवर्धनाने लावतात.
+#P18-5|18|2
+Food made in the leaf is carried to other parts by the:
+पानात तयार झालेले अन्न इतर भागांकडे कोण वाहून नेते?
+xylem|phloem|cortex|epidermis
+जलवाहिनी (xylem)|रसवाहिनी (phloem)|cortex|बाह्यत्वचा
+Phloem carries food, mainly sucrose, both up and down. This is translocation. Xylem carries water and minerals only upward from the root.
+रसवाहिनी अन्न, मुख्यतः सुक्रोज, वर आणि खाली दोन्हीकडे नेते. यास translocation म्हणतात. जलवाहिनी मुळांकडून पाणी आणि खनिजे फक्त वर नेते.
+Xylem (जलवाहिनी): Water | upward | mostly dead cells || Phloem (रसवाहिनी): Food | both ways | living sieve tubes || Cambium (एधा): Makes new xylem and phloem || Cork (साल): Protection
+Learn with letters: Ph for phloem and food (F sound), so xylem is for water.
+लक्षात ठेवा: phloem मधील "फ" म्हणजे food; xylem पाण्यासाठी.
+Removing a ring of bark (girdling) stops food reaching the root. | सालीचे वलय काढल्यास (girdling) मुळांना अन्न मिळत नाही. || Sugar travels as sucrose. | शर्करा सुक्रोज रूपात जाते. || Aphids suck the juice of phloem. | मावा (aphids) रसवाहिनीतील रस शोषतो.
+#P18-6|18|1
+Match the plant and its family:<br>(a) Mustard (b) Gram (c) Cotton (d) Wheat<br>(i) Malvaceae (ii) Poaceae (iii) Brassicaceae (iv) Fabaceae
+वनस्पती आणि कुळाच्या जोड्या लावा:<br>(a) मोहरी (b) हरभरा (c) कापूस (d) गहू<br>(i) Malvaceae (ii) Poaceae (iii) Brassicaceae (iv) Fabaceae
+a-iii, b-iv, c-i, d-ii|a-iv, b-iii, c-i, d-ii|a-iii, b-i, c-iv, d-ii|a-iii, b-iv, c-ii, d-i
+=
+Mustard belongs to Brassicaceae (Cruciferae), gram to Fabaceae (Leguminosae), cotton to Malvaceae and wheat to Poaceae (Gramineae).
+मोहरी Brassicaceae (Cruciferae), हरभरा Fabaceae (Leguminosae), कापूस Malvaceae आणि गहू Poaceae (Gramineae) कुळातील.
+Brassicaceae (मोहरी कुळ): Mustard, cabbage, radish || Fabaceae (शेंगवर्गीय): Gram, pea, groundnut || Malvaceae (जास्वंद कुळ): Cotton, okra, hibiscus || Poaceae (गवत कुळ): Wheat, rice, sugarcane, bamboo || Cucurbitaceae (काकडी कुळ): Cucumber, pumpkin
+Old and new names of the same family are both used in papers. Cruciferae and Brassicaceae are one.
+प्रश्नपत्रिकांत एकाच कुळाची जुनी आणि नवी नावे येतात. Cruciferae आणि Brassicaceae एकच.
+Bamboo is the tallest grass. | बांबू हे सर्वात उंच गवत. || Mango and cashew: Anacardiaceae. | आंबा आणि काजू: Anacardiaceae. || Names of families end with -aceae. | कुळांची नावे -aceae ने संपतात.
+#P18-7|18|3
+Which element is at the centre of the chlorophyll molecule?
+हरितद्रव्याच्या रेणूच्या केंद्रस्थानी कोणते मूलद्रव्य असते?
+Iron|Copper|Magnesium|Cobalt
+लोह|तांबे|मॅग्नेशियम|कोबाल्ट
+Chlorophyll has a ring structure with magnesium in the middle. When magnesium is short, old leaves turn yellow between the veins.
+हरितद्रव्याची वलयाकार रचना असून मध्यभागी मॅग्नेशियम असते. मॅग्नेशियम कमी पडल्यास जुनी पाने शिरांमध्ये पिवळी पडतात.
+Chlorophyll (हरितद्रव्य): Magnesium || Haemoglobin (हिमोग्लोबिन): Iron || Vitamin B₁₂ (जीवनसत्त्व B₁₂): Cobalt || Haemocyanin (हिमोसायनिन): Copper || Insulin (इन्सुलिन): Zinc
+Iron is needed for making chlorophyll, but it is not a part of the molecule.
+हरितद्रव्य तयार होण्यास लोह लागते, पण ते रेणूचा भाग नाही.
+Yellowing of leaves is chlorosis. | पाने पिवळी पडणे म्हणजे chlorosis. || Chlorophyll a: C₅₅H₇₂O₅N₄Mg. | Chlorophyll a: C₅₅H₇₂O₅N₄Mg. || Chlorophyll reflects green light, so leaves look green. | हरितद्रव्य हिरवा प्रकाश परावर्तित करते, म्हणून पाने हिरवी दिसतात.
+#P18-8|18|4
+Assertion (A): A cut shoot of a plant stays fresh longer if its stem is cut again under water.<br>Reason (R): Air bubbles in the xylem break the column of water.
+विधान (A): फांदीचे खोड पाण्याखाली पुन्हा कापल्यास ती जास्त काळ ताजी राहते.<br>कारण (R): जलवाहिनीतील हवेचे बुडबुडे पाण्याचा स्तंभ तोडतात.
+(A) is true, (R) is false|Both are false|Both are true but (R) does not explain (A)|Both are true and (R) explains (A)
+(A) बरोबर, (R) चूक|दोन्ही चूक|दोन्ही बरोबर पण (R) हे (A) चे स्पष्टीकरण नाही|दोन्ही बरोबर आणि (R) हे (A) चे स्पष्टीकरण
+Water rises as an unbroken thread because its molecules hold each other (cohesion). If air enters at the cut, the thread breaks and the shoot wilts. Cutting under water keeps air out.
+पाण्याचे रेणू एकमेकांना धरून ठेवतात (cohesion), म्हणून पाणी अखंड धाग्यासारखे चढते. कापलेल्या जागी हवा शिरल्यास धागा तुटून फांदी कोमेजते. पाण्याखाली कापल्यास हवा शिरत नाही.
+Cohesion (संसक्ती): Water with water || Adhesion (आसंजन): Water with wall of xylem || Transpiration pull (बाष्पोत्सर्जन ओढ): Pull from leaves || Root pressure (मूळदाब): Push from root
+Many think that food of the vase water keeps it fresh. Flow of water is the main need.
+पात्रातील पाण्यातले अन्न फांदी ताजी ठेवते असे वाटते. मुख्य गरज पाण्याच्या प्रवाहाची.
+Water drops at leaf edges in early morning are guttation. | सकाळी पानांच्या कडांवरील पाण्याचे थेंब म्हणजे guttation. || Guttation takes place through hydathodes. | Guttation हे hydathodes मधून होते. || Sugar in vase water feeds the flower. | पात्रात साखर घातल्यास फुलाला अन्न मिळते.
+#P18-9|18|1
+Which pair is <b>wrong</b>?
+कोणती जोडी <b>चूक</b> आहे?
+Clove: fruit|Saffron: stigma|Cinnamon: bark|Coriander powder: fruit
+लवंग: फळ|केशर: कुक्षी|दालचिनी: साल|धने पूड: फळ
+Clove is the dried flower bud of <i>Syzygium aromaticum</i>. The other pairs are correct.
+लवंग ही <i>Syzygium aromaticum</i> ची वाळलेली फुलाची कळी. इतर जोड्या बरोबर.
+Clove (लवंग): Flower bud || Saffron (केशर): Stigma || Cinnamon (दालचिनी): Bark || Turmeric, ginger (हळद, आले): Rhizome || Asafoetida (हिंग): Resin of root || Black pepper (मिरी): Dried berry
+Coriander "seed" is in truth a small dry fruit. This makes (4) look wrong though it is right.
+धन्याचे "बी" हे खरे तर लहान कोरडे फळ. म्हणून (4) चूक वाटतो, पण तो बरोबर आहे.
+Pampore in Kashmir is known for saffron. | काश्मीरमधील पांपोर केशरासाठी प्रसिद्ध. || Eugenol of clove oil lessens tooth pain. | लवंग तेलातील eugenol दातदुखी कमी करते. || Black pepper is called the king of spices. | मिरीला मसाल्यांचा राजा म्हणतात.
+#P18-10|18|2
+Mangrove plants have roots that come up out of the mud to:
+कांदळवनातील (mangrove) वनस्पतींची काही मुळे चिखलातून वर येतात, ती कशासाठी?
+store food|breathe|absorb light|catch insects
+अन्न साठवण्यासाठी|श्वसनासाठी|प्रकाश शोषण्यासाठी|कीटक पकडण्यासाठी
+Salty mud has very little oxygen. So <i>Avicennia</i> and others send up roots with tiny openings called pneumatophores, which take air from above.
+खाऱ्या चिखलात ऑक्सिजन फार कमी असतो. म्हणून <i>Avicennia</i> सारख्या वनस्पती सूक्ष्म छिद्रे असलेली श्वसनमुळे (pneumatophores) वर पाठवतात; ती हवा घेतात.
+Pneumatophores (श्वसनमुळे): Mangrove || Prop roots (पारंब्या): Banyan | support || Stilt roots (आधार मुळे): Maize, sugarcane, <i>Rhizophora</i> || Climbing roots (आरोही मुळे): Money plant, betel || Clinging and hanging roots (हवाई मुळे): Orchid | take moisture
+Most roots grow down because of gravity. These grow up, that is, against gravity.
+बहुतेक मुळे गुरुत्वामुळे खाली वाढतात. ही मुळे गुरुत्वाविरुद्ध वर वाढतात.
+Seeds of mangroves sprout while still on the tree (vivipary). | कांदळवनातील बिया झाडावरच रुजतात (vivipary). || <i>Sonneratia alba</i> is the State mangrove tree of Maharashtra. | <i>Sonneratia alba</i> (पांढरी चिप्पी) हा महाराष्ट्राचा राज्य कांदळवन वृक्ष. || World Mangrove Day is 26 July. | जागतिक कांदळवन दिन 26 जुलै.
+#P18-11|18|3
+Pollination by wind is usual in plants whose flowers are:
+वाऱ्याद्वारे परागण होणाऱ्या वनस्पतींची फुले सहसा कशी असतात?
+large and colourful|sweet smelling|small, dull and with much light pollen|full of nectar
+मोठी आणि रंगीत|सुगंधी|लहान, फिकट आणि भरपूर हलके परागकण असलेली|मकरंदयुक्त
+Wind does not need colour, smell or nectar. Such flowers make plenty of light, dry pollen, and the stigma is feathery to catch it. Maize, jowar, wheat and grasses are examples.
+वाऱ्याला रंग, वास किंवा मकरंद लागत नाही. अशी फुले भरपूर हलके, कोरडे परागकण तयार करतात आणि कुक्षी पिसासारखी असते. उदा. मका, ज्वारी, गहू, गवत.
+Wind (वारा, anemophily): Maize, wheat, grasses || Insects (कीटक, entomophily): Sunflower, mustard | colour, nectar || Water (पाणी, hydrophily): <i>Vallisneria</i> || Birds (पक्षी, ornithophily): Palas, red silk cotton || Bats (वटवाघूळ, chiropterophily): Kadamba, baobab
+We think of bright flowers when we hear pollination. Those are for insects and birds.
+परागण म्हटले की रंगीत फुले आठवतात. ती कीटक आणि पक्ष्यांसाठी.
+Tassel of maize is male, the silk is the female part. | मक्याचा तुरा नर, कणसावरील केस मादी भाग. || Pollen in the air causes hay fever. | हवेतील परागकणांमुळे hay fever होतो. || Vanilla is pollinated by hand in India. | भारतात व्हॅनिलाचे परागण हाताने करतात.
+#P18-12|18|1
+The number of oxygen molecules set free when 1 molecule of glucose is made in photosynthesis is:
+प्रकाशसंश्लेषणात ग्लुकोजचा 1 रेणू तयार होताना ऑक्सिजनचे किती रेणू बाहेर पडतात?
+6|1|2|12
+=
+6CO₂ + 12H₂O give C₆H₁₂O₆ + 6O₂ + 6H₂O. Six molecules of carbon dioxide are used and six of oxygen are given out for one glucose.
+6CO₂ + 12H₂O पासून C₆H₁₂O₆ + 6O₂ + 6H₂O. एका ग्लुकोजसाठी सहा CO₂ लागतात आणि सहा O₂ बाहेर पडतात.
+CO₂ used (वापरलेले): 6 || Water used (वापरलेले पाणी): 12, or 6 net || O₂ given out (बाहेर पडलेला): 6 || ATP needed in Calvin cycle (लागणारे ATP): 18
+12 is the number of water molecules and also of oxygen atoms. The question asks for molecules of oxygen.
+12 ही पाण्याच्या रेणूंची आणि ऑक्सिजन अणूंचीही संख्या. प्रश्न ऑक्सिजनच्या रेणूंचा आहे.
+That the oxygen comes from water was shown with heavy oxygen ¹⁸O. | ऑक्सिजन पाण्यातून येतो हे ¹⁸O ने दाखवले. || Extra glucose is stored as starch. | जास्त ग्लुकोज स्टार्च रूपात साठते. || Starch turns blue-black with iodine. | आयोडीनने स्टार्च निळा-काळा होतो.
+#P18-13|18|4
+Which of these is a true fruit?
+पुढीलपैकी खरे फळ (true fruit) कोणते?
+Apple|Cashew apple|Strawberry|Mango
+सफरचंद|काजूचे बोंड|स्ट्रॉबेरी|आंबा
+A true fruit develops only from the ovary, as in mango. In the apple and strawberry the thalamus becomes fleshy, and in the cashew apple the stalk swells. These are false fruits.
+खरे फळ फक्त अंडाशयापासून होते, उदा. आंबा. सफरचंद आणि स्ट्रॉबेरीत पुष्पासन मांसल होते, काजूच्या बोंडात देठ फुगतो. ही खोटी फळे.
+True fruit (खरे फळ): Ovary | mango, tomato, grape, coconut || False fruit (खोटे फळ): Other parts | apple, pear, strawberry, cashew apple || Composite fruit (संयुक्त फळ): Whole inflorescence | jackfruit, pineapple || Aggregate fruit (समूह फळ): Many carpels | custard apple
+The cashew nut is the true fruit; the coloured part above it is not.
+काजूगर हे खरे फळ; वरचा रंगीत भाग नाही.
+Tomato, brinjal and chilli are fruits for a botanist. | वनस्पतिशास्त्रात टोमॅटो, वांगे, मिरची ही फळे. || The part of litchi eaten is the aril. | लिचीचा खाण्याचा भाग aril. || Fruit without a seed: parthenocarpic. | बी नसलेले फळ: अनिषेकफलित.
+#P18-14|18|2
+2,4-D is a synthetic auxin used mainly to:
+2,4-D हे कृत्रिम ऑक्सिन मुख्यतः कशासाठी वापरतात?
+ripen mangoes|kill broad-leaved weeds in cereal crops|preserve seeds|kill rats
+आंबे पिकवण्यासाठी|धान्य पिकांतील रुंद पानांची तणे मारण्यासाठी|बियाणे टिकवण्यासाठी|उंदीर मारण्यासाठी
+2,4-D (2,4-dichlorophenoxyacetic acid) makes dicot weeds grow out of control and die. Grasses such as wheat, maize and sugarcane are not harmed at the usual dose.
+2,4-D (2,4-dichlorophenoxyacetic acid) मुळे द्विदल तणे अनियंत्रित वाढून मरतात. गहू, मका, ऊस अशा एकदल पिकांना नेहमीच्या मात्रेत इजा होत नाही.
+2,4-D (2,4-डी): Weed killer || NAA, IBA (एनएए, आयबीए): Roots on cuttings || Ethephon (इथेफॉन): Ripening || GA₃ (जीए3): Size of grapes || Maleic hydrazide (मॅलिक हायड्रॅझाइड): Stops sprouting of onion
+A hormone that helps growth is used here as a killer. A high amount harms where a small one helps.
+वाढीस मदत करणारे संप्रेरक येथे मारण्यासाठी वापरले जाते. कमी प्रमाणात उपयोगी, जास्त प्रमाणात घातक.
+Agent Orange of the Vietnam war had 2,4-D and 2,4,5-T. | व्हिएतनाम युद्धातील Agent Orange मध्ये 2,4-D आणि 2,4,5-T होते. || Natural auxin is IAA. | नैसर्गिक ऑक्सिन IAA. || IAA is made from the amino acid tryptophan. | IAA हे tryptophan या अमिनो आम्लापासून बनते.
+#P18-15|18|3
+Annual rings in a tree trunk are formed by the activity of:
+झाडाच्या खोडातील वार्षिक वलये कशामुळे तयार होतात?
+apical meristem|epidermis|cambium|pith
+अग्रस्थ विभाजी ऊती|बाह्यत्वचा|एधा (cambium)|भेंड (pith)
+Cambium makes new xylem each year. In a good season the cells are wide (spring wood) and in a dry or cold season narrow (autumn wood). One light and one dark band together make a year.
+एधा दरवर्षी नवीन जलवाहिनी तयार करते. अनुकूल ऋतूत पेशी मोठ्या (spring wood), प्रतिकूल ऋतूत लहान (autumn wood). एक फिकट आणि एक गडद पट्टा म्हणजे एक वर्ष.
+Apical meristem (अग्रस्थ): Length || Lateral meristem, cambium (पार्श्व, एधा): Thickness | rings || Intercalary meristem (आंतरीय): Base of nodes | grasses grow after cutting || Heartwood (अंतःकाष्ठ): Dark, dead || Sapwood (रसकाष्ठ): Light, carries water
+Rings are counted near the ground. Trees of hot, wet places without clear seasons do not show clear rings.
+वलये जमिनीजवळ मोजतात. स्पष्ट ऋतू नसलेल्या उष्ण-दमट भागातील झाडांत वलये स्पष्ट दिसत नाहीत.
+Finding age from tree rings is dendrochronology. | वलयांवरून वय काढणे म्हणजे dendrochronology. || Palms and bamboo have no cambium, so no rings. | ताड आणि बांबूत एधा नसते, म्हणून वलये नसतात. || Cork is taken from <i>Quercus suber</i>. | बूच <i>Quercus suber</i> पासून मिळते.
+#P18-16|18|1
+In a monocot plant such as maize we find:
+मक्यासारख्या एकदल वनस्पतीत काय आढळते?
+parallel veins and fibrous roots|net veins and tap root|net veins and fibrous roots|parallel veins and tap root
+समांतर शिरा आणि तंतुमय मुळे|जाळीदार शिरा आणि सोटमूळ|जाळीदार शिरा आणि तंतुमय मुळे|समांतर शिरा आणि सोटमूळ
+Monocots have one cotyledon, leaves with parallel veins, fibrous roots and flower parts in threes. Dicots have the opposite set.
+एकदल वनस्पतींत एक बीजपत्र, समांतर शिरांची पाने, तंतुमय मुळे आणि फुलांचे भाग तीनच्या पटीत असतात. द्विदल वनस्पतींत उलट लक्षणे.
+Monocot (एकदल): Maize, wheat, onion, banana, coconut | scattered bundles || Dicot (द्विदल): Gram, mango, sunflower | bundles in a ring | cambium
+Features are mixed in the wrong options. Net veins go with tap root; parallel veins with fibrous roots.
+चुकीच्या पर्यायांत लक्षणे मिसळली आहेत. जाळीदार शिरा आणि सोटमूळ; समांतर शिरा आणि तंतुमय मुळे.
+<i>Smilax</i> is a monocot with net veins, an exception. | <i>Smilax</i> हे जाळीदार शिरा असलेले एकदल, अपवाद. || Endosperm is large in cereals. | धान्यांत भ्रूणपोष (endosperm) मोठा असतो. || Dal splits into two halves as pulses are dicots. | कडधान्ये द्विदल असल्याने डाळीचे दोन भाग होतात.
+#P18-17|18|4
+Arrange the parts of a flower from outside to inside:
+फुलाचे भाग बाहेरून आत या क्रमाने लावा:
+Corolla, calyx, androecium, gynoecium|Calyx, androecium, corolla, gynoecium|Calyx, corolla, gynoecium, androecium|Calyx, corolla, androecium, gynoecium
+दलपुंज, निदलपुंज, पुमंग, जायांग|निदलपुंज, पुमंग, दलपुंज, जायांग|निदलपुंज, दलपुंज, जायांग, पुमंग|निदलपुंज, दलपुंज, पुमंग, जायांग
+The outermost whorl is the calyx (green sepals), then the corolla (petals), then the androecium (stamens), and in the centre the gynoecium (carpels).
+सर्वात बाहेर निदलपुंज (हिरवी निदले), नंतर दलपुंज (पाकळ्या), नंतर पुमंग (पुंकेसर) आणि मध्यभागी जायांग (स्त्रीकेसर).
+Calyx (निदलपुंज): Protects || Corolla (दलपुंज): Attracts || Androecium (पुमंग): Pollen || Gynoecium (जायांग): Ovules
+The female part is in the centre, protected by all others. The last two are often exchanged.
+मादी भाग मध्यभागी, सर्वांनी सुरक्षित. शेवटचे दोन भाग अनेकदा उलट लिहिले जातात.
+Transfer of pollen to the stigma is pollination. | परागकण कुक्षीवर जाणे म्हणजे परागण. || Papaya has male and female flowers on separate plants. | पपईत नर आणि मादी फुले वेगळ्या झाडांवर. || The base on which the parts sit is the thalamus. | फुलाचे भाग ज्यावर असतात ते पुष्पासन (thalamus).
+#P18-18|18|2
+For planting sugarcane, the part mostly used is the:
+उसाच्या लागवडीसाठी मुख्यतः कोणता भाग वापरतात?
+seed|stem cutting (sett)|root|leaf
+बी|खोडाचे कांडे (बेणे)|मूळ|पान
+Pieces of stem with buds at the nodes, called setts (bene), are planted. New plants are the same as the mother, so the quality stays the same.
+डोळे असलेली खोडाची कांडी (बेणे) लावतात. नवीन रोपे मातृ वनस्पतीसारखीच असतात, म्हणून गुणवत्ता टिकते.
+Stem cutting (खोडाचे कांडे): Sugarcane, rose, grape || Tuber (कंद): Potato || Rhizome (भूमिगत खोड): Turmeric, ginger || Leaf buds (पर्णकळ्या): <i>Bryophyllum</i> (panfuti) || Sucker (मुनवा): Banana
+Sugarcane does make seed, and it is used at the breeding station in Coimbatore. Farmers use setts.
+उसाला बी येते आणि कोइम्बतूरच्या संशोधन केंद्रात ते वापरतात. शेतकरी बेणे वापरतात.
+Buds are treated with hot water to stop disease. | रोग टाळण्यासाठी बेण्यावर उष्णजल प्रक्रिया करतात. || Vasantdada Sugar Institute is at Manjari, Pune. | वसंतदादा शुगर इन्स्टिट्यूट मांजरी, पुणे येथे. || A crop from the left stubble is a ratoon (khodva). | कापणीनंतरच्या बुडख्यांपासूनचे पीक म्हणजे खोडवा (ratoon).
+#P18-19|18|1
+The instrument used to measure the rate of transpiration is the:
+बाष्पोत्सर्जनाचा वेग मोजण्याचे उपकरण कोणते?
+potometer|crescograph|hygrometer|manometer
+पोटोमीटर|क्रेस्कोग्राफ|हायग्रोमीटर|मॅनोमीटर
+Ganong's potometer has a cut shoot, a thin tube and an air bubble. As the leaf loses water, the bubble moves, and its speed shows the rate of taking in water.
+Ganong च्या पोटोमीटरमध्ये कापलेली फांदी, बारीक नळी आणि हवेचा बुडबुडा असतो. पानातून पाणी गेले की बुडबुडा सरकतो; त्याच्या वेगावरून पाणी शोषण्याचा वेग कळतो.
+Potometer (पोटोमीटर): Transpiration || Crescograph (क्रेस्कोग्राफ): Growth of plant || Auxanometer (ऑक्झॅनोमीटर): Growth in length || Porometer (पोरोमीटर): Opening of stomata || Hygrometer (हायग्रोमीटर): Moisture of air
+Hygrometer measures water vapour in air, not from a plant.
+हायग्रोमीटर हवेतील बाष्प मोजतो, वनस्पतीचे नाही.
+Wind, heat and dry air increase transpiration. | वारा, उष्णता, कोरडी हवा बाष्पोत्सर्जन वाढवतात. || Cobalt chloride paper turns from blue to pink with moisture. | Cobalt chloride कागद ओलाव्याने निळ्याचा गुलाबी होतो. || Transpiration cools the plant. | बाष्पोत्सर्जनाने वनस्पती थंड राहते.
+#P18-20|18|3
+Some plants flower only when the days are short. Which one is a short-day plant?
+काही वनस्पतींना दिवस लहान असतानाच फुले येतात. यांपैकी short-day वनस्पती कोणती?
+Wheat|Spinach|Chrysanthemum|Radish
+गहू|पालक|शेवंती|मुळा
+Chrysanthemum flowers in winter, when days are short and nights long. Wheat, spinach and radish need long days. The effect of day length on flowering is photoperiodism.
+शेवंतीला हिवाळ्यात, दिवस लहान आणि रात्र मोठी असताना फुले येतात. गहू, पालक आणि मुळा यांना मोठा दिवस लागतो. दिवसाच्या लांबीचा फुलण्यावरील परिणाम म्हणजे photoperiodism.
+Short-day (लघुदिन): Chrysanthemum, soybean, tobacco, rice || Long-day (दीर्घदिन): Wheat, spinach, radish, barley || Day-neutral (दिननिरपेक्ष): Tomato, maize, cucumber, sunflower
+Wheat is a winter (rabi) crop, so it is taken as a short-day plant. It flowers when days begin to lengthen.
+गहू हे रब्बी पीक म्हणून short-day समजतात. दिवस मोठा होऊ लागल्यावर त्याला फुले येतात.
+The pigment that senses day length is phytochrome. | दिवसाची लांबी ओळखणारे रंगद्रव्य phytochrome. || Garner and Allard described photoperiodism (1920). | Garner आणि Allard यांनी photoperiodism सांगितले (1920). || Flowering after a cold spell is vernalisation. | थंडीनंतर फुले येणे म्हणजे vernalisation.
