@@ -1,0 +1,220 @@
+#P5-1|5|2
+Match the discovery with the scientist:<br>(a) Electromagnetic induction (b) Magnetic effect of current (c) First battery (d) Law of force between charges<br>(i) Volta (ii) Coulomb (iii) Faraday (iv) Oersted
+शोध आणि शास्त्रज्ञ जुळवा:<br>(a) विद्युतचुंबकीय प्रवर्तन (b) धारेचा चुंबकीय परिणाम (c) पहिली बॅटरी (d) प्रभारांतील बलाचा नियम<br>(i) Volta (ii) Coulomb (iii) Faraday (iv) Oersted
+a-iv, b-iii, c-i, d-ii|a-iii, b-iv, c-i, d-ii|a-iii, b-iv, c-ii, d-i|a-iii, b-i, c-iv, d-ii
+=
+Faraday showed that a moving magnet makes current, Oersted that current makes magnetism, Volta made the pile and Coulomb gave the law of charges.
+Faraday: हलत्या चुंबकाने धारा; Oersted: धारेने चुंबकत्व; Volta: पहिली बॅटरी; Coulomb: प्रभारांचा नियम.
+Oersted (ओर्स्टेड): 1820 || Faraday (फॅरेडे): 1831 || Volta (व्होल्टा): 1800 || Coulomb (कूलॉम): F = kq₁q₂/r² | 1785 || Ohm (ओहम): V = IR
+Faraday and Oersted are the usual exchange.
+Faraday आणि Oersted यांची नेहमी अदलाबदल.
+Generator is based on Faraday's discovery. | जनित्र Faraday च्या शोधावर. || Galvani worked with frog's legs. | Galvani यांनी बेडकाच्या पायांवर प्रयोग केले. || Tesla is linked with alternating current. | Tesla यांचे नाव AC शी जोडलेले.
+#P5-2|5|4
+A wire of resistance 10 Ω is stretched to double its length. Its new resistance is:
+10 Ω रोधाची तार ताणून दुप्पट लांब केली. नवा रोध:
+5 Ω|10 Ω|20 Ω|40 Ω
+=
+On stretching, length becomes 2 times and area half. R = ρL/A becomes 2 × 2 = 4 times: 40 Ω.
+ताणल्यावर लांबी 2 पट, क्षेत्रफळ निम्मे. R = ρL/A चौपट: 40 Ω.
+Stretched n times (n पट ताणल्यास): n²R || Folded in half (दुमडून निम्मी): R/4 || Cut in half (अर्धी कापल्यास): R/2 || Resistivity (रोधकता): No change
+20 forgets that the wire also becomes thinner.
+20 मध्ये तार बारीक होते हे विसरले जाते.
+Volume of the wire stays the same. | तारेचे आकारमान तेच राहते. || Two halves in parallel give R/4. | दोन तुकडे समांतर: R/4. || Thicker wires are used for heavy current. | जास्त धारेसाठी जाड तार.
+#P5-3|5|1
+Assertion (A): Electricity is sent over long distances at very high voltage.<br>Reason (R): At high voltage the current is small, so less energy is lost as heat in the wires.
+विधान (A): वीज दूरवर अतिशय उच्च विभवांतराने पाठवतात.<br>कारण (R): उच्च विभवांतरात धारा कमी असते, म्हणून तारांत उष्णतेने कमी ऊर्जा वाया जाते.
+Both are true and (R) explains (A)|Both are true but (R) does not explain (A)|(A) is true, (R) is false|(A) is false, (R) is true
+दोन्ही बरोबर आणि (R) हे (A) चे स्पष्टीकरण|दोन्ही बरोबर पण (R) हे (A) चे स्पष्टीकरण नाही|(A) बरोबर, (R) चूक|(A) चूक, (R) बरोबर
+P = VI, so for the same power a higher V needs a smaller I. Heat lost is I²R and becomes much less.
+P = VI; समान शक्तीसाठी V जास्त तर I कमी. उष्णता I²R खूप कमी होते.
+Step-up transformer (चढता): Raises voltage | at power station || Step-down (उतरता): Lowers voltage | near homes || Works on (तत्त्व): Mutual induction | AC only
+Ohm's law makes us think high voltage gives high current. That is for a fixed resistor, not for fixed power.
+Ohm च्या नियमाने V जास्त तर I जास्त वाटते; येथे शक्ती स्थिर आहे.
+Transformer does not work on DC. | Transformer DC वर चालत नाही. || Lines carry up to 765 kV in India. | भारतात 765 kV पर्यंत वहन. || Poles have porcelain insulators. | खांबांवर चिनीमातीचे विसंवाहक.
+#P5-4|5|3
+Which device changes mechanical energy into electrical energy?
+यांत्रिक ऊर्जेचे विद्युत ऊर्जेत रूपांतर कोण करते?
+Electric motor|Transformer|Dynamo|Loudspeaker
+विद्युत मोटर|Transformer|Dynamo|ध्वनिक्षेपक
+In a dynamo (generator) a coil is turned in a magnetic field and current is induced.
+Dynamo (जनित्र) मध्ये चुंबकीय क्षेत्रात कुंडली फिरवतात आणि धारा प्रवर्तित होते.
+Motor (मोटर): Electric to mechanical || Dynamo (डायनामो): Mechanical to electric || Loudspeaker (ध्वनिक्षेपक): Electric to sound || Microphone (मायक्रोफोन): Sound to electric || Battery (बॅटरी): Chemical to electric
+Motor and dynamo are built alike but work opposite ways.
+मोटर आणि dynamo यांची रचना सारखी, कार्य उलट.
+Left hand rule: motor. Right hand rule: generator. | डावा हात: मोटर. उजवा हात: जनित्र. || Bicycle dynamo lights the lamp. | सायकलचा dynamo दिवा लावतो. || AC in India is 50 Hz. | भारतात AC 50 Hz.
+#P5-5|5|2
+A 1000 W heater is used 2 hours a day and a 40 W tube 5 hours a day. Units used in 30 days are:
+1000 W हीटर रोज 2 तास आणि 40 W ट्यूब रोज 5 तास. 30 दिवसांत युनिट किती?
+60|66|72|6.6
+=
+Heater: 2 kWh, tube: 0.2 kWh a day. 2.2 × 30 = 66 units.
+हीटर: 2 kWh, ट्यूब: 0.2 kWh रोज. 2.2 × 30 = 66 युनिट.
+Heater (हीटर): 60 units || Tube (ट्यूब): 6 units || At ₹ 5 (₹ 5 दराने): ₹ 330 || 1 unit (1 युनिट): 1 kWh
+60 is for the heater alone.
+60 हे फक्त हीटरचे.
+Same type: Group C 2025, Rajyaseva 2020. | याच प्रकारचे: गट क 2025, राज्यसेवा 2020. || Star rated devices save units. | तारांकित उपकरणे वीज वाचवतात. || BEE works under the Ministry of Power. | BEE ऊर्जा मंत्रालयाखाली.
+#P5-6|5|4
+Which statement is <b>wrong</b>?
+कोणते विधान <b>चूक</b>?
+Ammeter is joined in series|Voltmeter is joined in parallel|Fuse is joined in series|House devices are joined in series
+Ammeter एकसर जोडतात|Voltmeter समांतर जोडतात|Fuse एकसर जोडतात|घरातील उपकरणे एकसर जोडतात
+House devices are in parallel, so that each gets 220 V and can be switched alone.
+घरातील उपकरणे समांतर; प्रत्येकाला 220 V आणि स्वतंत्र स्विच.
+Ammeter (अमीटर): Low resistance | series || Voltmeter (व्होल्टमीटर): High resistance | parallel || Galvanometer (गॅल्व्हॅनोमीटर): Small current || Fuse, switch (फ्यूज, स्विच): Live wire | series
+Fuse is put in series though the devices are parallel. This is the point tested.
+उपकरणे समांतर, पण फ्यूज एकसर.
+Ideal ammeter has zero resistance. | आदर्श ammeter चा रोध शून्य. || Ideal voltmeter has infinite resistance. | आदर्श voltmeter चा रोध अनंत. || Shunt turns a galvanometer into an ammeter. | Shunt ने galvanometer चा ammeter होतो.
+#P5-7|5|3
+Resistances of 6 Ω, 3 Ω and 2 Ω are joined in parallel. The total is:
+6 Ω, 3 Ω आणि 2 Ω समांतर जोडले. एकूण रोध:
+11 Ω|3.67 Ω|1 Ω|0.5 Ω
+=
+1/R = 1/6 + 1/3 + 1/2 = (1 + 2 + 3)/6 = 1. So R = 1 Ω.
+1/R = 1/6 + 1/3 + 1/2 = 1. म्हणून R = 1 Ω.
+Series (एकसर): 11 Ω || Parallel (समांतर): 1 Ω || Rule (नियम): Parallel is less than the smallest | here less than 2
+11 is the series value. 3.67 is only the average.
+11 हे एकसरचे. 3.67 फक्त सरासरी.
+Two equal in parallel give half. | दोन समान समांतर: निम्मा. || Smallest resistor carries most current. | सर्वात कमी रोधातून जास्त धारा. || Turn the fraction upside down at the end. | शेवटी अपूर्णांक उलटा करायला विसरू नका.
+#P5-8|5|1
+Which of these is attracted strongly by a magnet?
+चुंबकाकडे प्रबळपणे काय आकर्षित होते?
+Nickel|Copper|Aluminium|Silver
+=
+Nickel, iron and cobalt are ferromagnetic. Aluminium is attracted very weakly, and copper and silver are weakly pushed away.
+Nickel, iron, cobalt लोहचुंबकीय. Aluminium अतिशय क्षीण आकर्षित; तांबे, चांदी किंचित प्रतिकर्षित.
+Ferromagnetic (लोहचुंबकीय): Fe, Co, Ni, gadolinium || Paramagnetic (समचुंबकीय): Al, Pt, O₂ || Diamagnetic (प्रतिचुंबकीय): Cu, Ag, Au, Bi, water
+Aluminium is a common metal, but a magnet does not lift it.
+Aluminium सामान्य धातू, पण चुंबक त्याला उचलत नाही.
+Above the Curie point iron loses its magnetism (770 °C). | Curie तापमानावर (770 °C) लोखंड चुंबकत्व गमावते. || Heating and hammering destroy a magnet. | तापवणे, ठोकणे यांनी चुंबकत्व जाते. || Sure test of a magnet is repulsion. | चुंबकाची खरी कसोटी प्रतिकर्षण.
+#P5-9|5|2
+Consider the statements:<br>(a) Resistance of a semiconductor falls when it is heated.<br>(b) Resistance of a metal falls when it is heated.<br>(c) Resistance of a superconductor is zero below its critical temperature.<br>Which are correct?
+विधाने:<br>(a) तापवल्यावर अर्धवाहकाचा रोध घटतो.<br>(b) तापवल्यावर धातूचा रोध घटतो.<br>(c) अतिवाहकाचा रोध क्रांतिक तापमानाखाली शून्य.<br>कोणती बरोबर?
+(a) and (b)|(a) and (c)|(b) and (c)|(a), (b) and (c)
+(a) आणि (b)|(a) आणि (c)|(b) आणि (c)|(a), (b) आणि (c)
+Heat frees electrons in a semiconductor, so its resistance falls. In a metal, atoms vibrate more and resistance rises, so (b) is false.
+अर्धवाहकात उष्णतेने electrons मुक्त, रोध घटतो. धातूत अणूंचे कंपन वाढून रोध वाढतो; (b) चूक.
+Metal (धातू): Rises || Semiconductor (अर्धवाहक): Falls || Alloy (संमिश्र): Nearly same || At 0 K (0 K ला): Pure semiconductor acts as an insulator
+(a) and (b) cannot both be true, so options 1 and 4 go at once.
+(a), (b) दोन्ही एकत्र खरे असू शकत नाहीत; पर्याय 1, 4 बाद.
+Asked in Group B mains 2025. | गट ब मुख्य 2025 मध्ये विचारले. || Transistor was made in 1947. | Transistor 1947. || Integrated circuit chip is of silicon. | IC chip silicon ची.
+#P5-10|5|4
+In electroplating a spoon with silver, the spoon is made the:
+चमच्यावर चांदीचा मुलामा देताना चमचा काय करतात?
+anode|electrolyte|salt bridge|cathode
+anode|electrolyte|salt bridge|cathode
+Silver ions are positive and go to the cathode, where they are deposited. So the spoon is the cathode and pure silver the anode.
+चांदीचे आयन धन; ते cathode वर जमा होतात. म्हणून चमचा cathode, शुद्ध चांदी anode.
+Cathode (ऋणाग्र): Spoon || Anode (धनाग्र): Silver plate || Electrolyte (विद्युत अपघटनी): Silver salt solution || Galvanising (गॅल्व्हनायझिंग): Zinc on iron
+Anode is the metal that gets used up. It is not the thing to be coated.
+Anode चा धातू झिजतो; मुलामा द्यायची वस्तू ती नाही.
+Chromium plating gives shine. | Chromium मुळे चमक. || Copper is purified in the same way. | तांब्याचे शुद्धीकरण याच पद्धतीने. || Law used is Faraday's. | नियम Faraday चा.
+#P5-11|5|3
+A bulb is marked 100 W, 200 V. If it is used at 100 V, its power will be:
+100 W, 200 V असा बल्ब 100 V वर वापरल्यास शक्ती:
+100 W|50 W|25 W|200 W
+=
+R = V²/P = 200²/100 = 400 Ω. At 100 V, P = 100²/400 = 25 W.
+R = 200²/100 = 400 Ω. 100 V वर P = 100²/400 = 25 W.
+Half voltage (निम्मे विभवांतर): Power 1/4 || Half current (निम्मी धारा): Power 1/4 || Resistance (रोध): Taken constant
+50 W is chosen by halving the power. Power goes with the square of voltage.
+शक्ती निम्मी समजून 50 W. शक्ती V² च्या प्रमाणात.
+Bulb looks dim at low voltage. | कमी विभवांतरात बल्ब मंद. || Two such bulbs in series each get 100 V. | असे दोन बल्ब एकसर: प्रत्येकी 100 V. || Stabiliser guards devices from changes in voltage. | Stabiliser विभवांतरातील बदलांपासून रक्षण करतो.
+#P5-12|5|1
+Lightning conductors on tall buildings are made of a thick strip of:
+उंच इमारतींवरील तडितवाहक कशाची जाड पट्टी असते?
+copper|rubber|nichrome|glass
+तांबे|रबर|nichrome|काच
+Copper has low resistance and takes the charge quickly to the ground. Benjamin Franklin made the lightning conductor.
+तांब्याचा रोध कमी; प्रभार लवकर जमिनीत जातो. तडितवाहक Benjamin Franklin यांनी बनवला.
+Pointed end (टोकदार शेंडा): Takes in charge || Copper strip (तांब्याची पट्टी): Path || Plate in the earth (जमिनीतील पत्रा): Gives charge to the ground || Inside a car (मोटारीत): Safe from lightning
+Nichrome is a conductor too, but it has high resistance and would heat up.
+Nichrome वाहक, पण रोध जास्त; तापेल.
+Do not stand under a tree in lightning. | विजा चमकताना झाडाखाली उभे राहू नये. || Damini app warns of lightning. | Damini ॲप विजेचा इशारा देते. || Lightning turns nitrogen of air into oxides. | विजेमुळे हवेतील nitrogen चे oxide बनते.
+#P5-13|5|2
+The green insulated wire in household wiring is the:
+घरगुती जोडणीतील हिरव्या आवरणाची तार म्हणजे:
+live wire|earth wire|neutral wire|fuse wire
+live तार|earth तार|neutral तार|fuse तार
+Earth wire is green. It joins the metal body of a device to the ground, so if there is a leak the current goes to the earth and not through us.
+Earth तार हिरवी. ती उपकरणाचा धातूचा भाग जमिनीला जोडते; गळती झाल्यास धारा जमिनीत जाते.
+Live (लाइव्ह): Red or brown | 220 V || Neutral (न्यूट्रल): Black or blue | 0 V || Earth (अर्थ): Green | safety || Short circuit (शॉर्ट सर्किट): Live touches neutral
+Neutral is also at zero volts, but it completes the circuit.
+Neutral चेही विभव शून्य, पण ती मंडल पूर्ण करते.
+Earth pin is thicker and longer. | Earth ची पिन जाड आणि लांब. || Use a wooden stick to free a person from a live wire. | विजेचा धक्का बसलेल्याला लाकडी काठीने सोडवावे. || MCB has replaced the fuse wire. | आता fuse ऐवजी MCB.
+#P5-14|5|4
+A resistor has bands brown, black, red and silver. Its value is:
+रोधावर तपकिरी, काळा, लाल, रुपेरी पट्ट्या. किंमत:
+100 Ω ± 10%|10 Ω ± 5%|1000 Ω ± 5%|1000 Ω ± 10%
+=
+Brown 1, black 0, red 10². So 10 × 100 = 1000 Ω. Silver means ±10%.
+तपकिरी 1, काळा 0, लाल 10². म्हणून 1000 Ω. रुपेरी ±10%.
+Brown (तपकिरी): 1 || Black (काळा): 0 || Red (लाल): 2 | × 100 || Gold (सोनेरी): 5% || Silver (रुपेरी): 10%
+Options 3 and 4 differ only in the last band. Gold 5, silver 10.
+पर्याय 3, 4 फक्त शेवटच्या पट्टीत वेगळे.
+Asked in Group C 2019. | गट क 2019 मध्ये विचारले. || kΩ = 1000 Ω. | kΩ = 1000 Ω. || Red-red-red is 2200 Ω. | लाल-लाल-लाल: 2200 Ω.
+#P5-15|5|1
+Which is true about the lines of a magnetic field?
+चुंबकीय क्षेत्ररेषांबाबत बरोबर काय?
+They never cross each other|They start at the south pole outside the magnet|They are far apart near the poles|They exist only in iron
+त्या कधीच एकमेकांना छेदत नाहीत|चुंबकाबाहेर त्या दक्षिण ध्रुवातून निघतात|ध्रुवांजवळ त्या विरळ असतात|त्या फक्त लोखंडात असतात
+If two lines crossed, the field at that point would have two directions, which is not possible.
+दोन रेषा छेदल्यास त्या बिंदूला क्षेत्राच्या दोन दिशा झाल्या असत्या; अशक्य.
+Outside (बाहेर): N to S || Near poles (ध्रुवांजवळ): Crowded || Uniform field (एकसमान क्षेत्र): Parallel lines || Round a straight wire (सरळ तारेभोवती): Circles
+Other options are true facts turned upside down.
+इतर पर्याय खऱ्या गोष्टी उलट केलेल्या.
+Right hand thumb rule gives direction round a wire. | उजव्या हाताच्या अंगठ्याचा नियम: तारेभोवतीची दिशा. || Solenoid acts like a bar magnet. | Solenoid पट्टीचुंबकासारखा. || Compass needle points north-south. | होकायंत्राची सुई उत्तर-दक्षिण.
+#P5-16|5|3
+Which logic gate gives output 1 only when all its inputs are 1?
+सर्व inputs 1 असतील तरच output 1 देणारे logic gate:
+OR|NOT|AND|NOR
+=
+AND is like two switches in series: the lamp glows only if both are on.
+AND म्हणजे एकसर दोन स्विच: दोन्ही सुरू तरच दिवा लागतो.
+AND (अँड): Y = A·B | series switches || OR (ऑर): Y = A + B | parallel switches || NOT (नॉट): Turns 1 into 0 || NAND, NOR (नँड, नॉर): Universal gates
+OR gives 1 even if one input is 1.
+OR मध्ये एक input 1 असला तरी output 1.
+Computers work in binary. | संगणक binary वर. || 1 byte = 8 bits. | 1 byte = 8 bits. || Digital signal has only two levels. | Digital संकेतात दोनच स्तर.
+#P5-17|5|2
+Tungsten is used for the filament of a bulb mainly because it has:
+बल्बच्या filament साठी tungsten वापरतात, मुख्य कारण:
+low resistance|a very high melting point|a low cost|low density
+कमी रोध|अतिशय उच्च वितळणांक|कमी किंमत|कमी घनता
+The filament must stay solid at about 2500 °C to give light. Tungsten melts only at 3422 °C.
+प्रकाशासाठी filament सुमारे 2500 °C ला स्थायू राहायला हवा. Tungsten 3422 °C ला वितळते.
+Tungsten (टंगस्टन): Filament || Nichrome (नायक्रोम): Heater || Lead and tin (शिसे, कथिल): Fuse || Copper (तांबे): Wires || Mercury vapour (पाऱ्याची वाफ): Tube light
+The same metal is not used in heaters, as it oxidises in air.
+हवेत oxidise होत असल्याने हीटरमध्ये tungsten नाही.
+Tungsten has the highest melting point of metals. | धातूंत सर्वाधिक वितळणांक tungsten चा. || Degana in Rajasthan has tungsten ore. | राजस्थानातील देगाणा येथे tungsten. || Edison's early bulb used carbon. | Edison च्या बल्बमध्ये carbon.
+#P5-18|5|4
+Which cell can be charged again and again?
+पुन्हा पुन्हा चार्ज करता येणारा घट:
+Dry cell|Daniell cell|Voltaic cell|Lithium-ion cell
+कोरडा घट|Daniell cell|Voltaic cell|Lithium-ion cell
+Cells whose reaction can be reversed are secondary cells: lithium-ion, lead-acid and nickel-cadmium.
+ज्यांची अभिक्रिया उलटवता येते ते दुय्यम घट: lithium-ion, lead-acid, nickel-cadmium.
+Primary (प्राथमिक): Dry cell, Daniell || Secondary (दुय्यम): Lead-acid, Li-ion, Ni-Cd || Fuel cell (इंधन घट): Hydrogen + oxygen | gives water || Dry cell voltage (कोरडा घट): 1.5 V
+Dry cells of today look like rechargeable ones, but are thrown away after use.
+कोरडा घट वापरून टाकून देतात.
+Li-ion battery won the 2019 Nobel Prize in Chemistry. | Li-ion ला 2019 चे रसायनशास्त्राचे Nobel. || Car battery has six cells of 2 V. | मोटारच्या बॅटरीत 2 V चे सहा घट. || Lithium is found at Reasi in Jammu. | जम्मूतील रियासी येथे lithium साठा.
+#P5-19|5|3
+How much charge flows when a current of 0.5 A runs for 10 minutes?
+0.5 A धारा 10 मिनिटे वाहिल्यास प्रभार किती?
+5 C|20 C|300 C|1200 C
+=
+Q = I × t = 0.5 × 600 s = 300 C.
+Q = I × t = 0.5 × 600 s = 300 C.
+Q (प्रभार): I × t || t (काळ): In seconds || One electron (एक इलेक्ट्रॉन): 1.6 × 10⁻¹⁹ C || Faraday (फॅरेडे): 96,500 C
+5 C comes from leaving time in minutes.
+काळ मिनिटांतच ठेवल्यास 5 C.
+mAh on a phone battery is a unit of charge. | Phone वरील mAh हे प्रभाराचे एकक. || 1 Ah = 3600 C. | 1 Ah = 3600 C. || Charge is always a multiple of e. | प्रभार नेहमी e च्या पटीत.
+#P5-20|5|1
+Arrange these from the best to the poorest conductor of electricity:<br>(a) Copper (b) Silver (c) Nichrome (d) Aluminium
+विजेच्या उत्तम वाहकापासून कमी वाहकाकडे लावा:<br>(a) तांबे (b) चांदी (c) nichrome (d) aluminium
+b, a, d, c|a, b, d, c|b, d, a, c|c, d, a, b
+=
+Silver is the best, then copper, aluminium and at the end the alloy nichrome.
+चांदी सर्वोत्तम, मग तांबे, aluminium, शेवटी nichrome संमिश्र.
+Silver (चांदी): 1.6 × 10⁻⁸ Ω m || Copper (तांबे): 1.7 × 10⁻⁸ || Gold (सोने): 2.4 × 10⁻⁸ || Aluminium (ॲल्युमिनियम): 2.8 × 10⁻⁸ || Nichrome (नायक्रोम): About 100 × 10⁻⁸
+Copper is used in most wires, so it seems the best. It is used as it is cheaper than silver.
+बहुतेक तारा तांब्याच्या, म्हणून ते सर्वोत्तम वाटते; ते चांदीपेक्षा स्वस्त म्हणून.
+Alloys have more resistance than pure metals. | संमिश्रांचा रोध शुद्ध धातूंपेक्षा जास्त. || Graphite is a non-metal that conducts. | Graphite हा वाहक अधातू. || Silver is also the best conductor of heat among metals. | धातूंत उष्णतेचीही उत्तम वाहक चांदी.
