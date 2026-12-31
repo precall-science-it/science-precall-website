@@ -1,0 +1,220 @@
+#P15-1|15|3
+Match the gland with its hormone:<br>(a) Thyroid (b) Pancreas (c) Adrenal medulla (d) Parathyroid<br>(i) Parathormone (ii) Adrenaline (iii) Insulin (iv) Thyroxine
+ग्रंथी आणि संप्रेरक जुळवा:<br>(a) थायरॉइड (b) स्वादुपिंड (c) अधिवृक्क मध्यक (d) पॅराथायरॉइड<br>(i) Parathormone (ii) Adrenaline (iii) Insulin (iv) Thyroxine
+a-i, b-iii, c-ii, d-iv|a-iv, b-ii, c-iii, d-i|a-iv, b-iii, c-ii, d-i|a-iii, b-iv, c-ii, d-i
+=
+Thyroid gives thyroxine, pancreas insulin, adrenal medulla adrenaline and parathyroid parathormone.
+थायरॉइड thyroxine, स्वादुपिंड insulin, अधिवृक्क मध्यक adrenaline आणि पॅराथायरॉइड parathormone देते.
+Thyroxine (थायरॉक्सिन): Metabolism | iodine || Insulin (इन्सुलिन): Blood sugar || Adrenaline (ॲड्रेनलिन): Emergency || Parathormone (पॅराथॉर्मोन): Raises calcium || Melatonin (मेलाटोनिन): Pineal | sleep
+Thyroid and parathyroid sound alike and lie together in the neck. Parathyroid is for calcium.
+थायरॉइड आणि पॅराथायरॉइड नावाने आणि जागेने जवळ. पॅराथायरॉइड कॅल्शियमसाठी.
+There are four parathyroid glands. | पॅराथायरॉइड ग्रंथी चार असतात. || The pancreas is both an exocrine and endocrine gland. | स्वादुपिंड ही मिश्र ग्रंथी. || Thymus becomes small with age. | वयानुसार thymus लहान होते.
+#P15-2|15|1
+A person with blood group O can receive blood from:
+O रक्तगटाची व्यक्ती कोणाचे रक्त घेऊ शकते?
+only O|only A and B|only AB|all groups
+फक्त O|फक्त A आणि B|फक्त AB|सर्व गट
+O blood has both antibodies, anti-A and anti-B, in its plasma. So red cells of A, B or AB would clump. It can take only O.
+O गटाच्या plasma मध्ये anti-A आणि anti-B दोन्ही प्रतिपिंडे. म्हणून A, B, AB च्या पेशी गोळा होतात. फक्त O चालते.
+A (ए): Antigen A | antibody b || B (बी): Antigen B | antibody a || AB (एबी): Both antigens | no antibody | receives from all || O (ओ): No antigen | both antibodies | gives to all
+O is the universal donor, not the universal receiver. The question asks "receive".
+O सार्वत्रिक दाता आहे, ग्राही नाही. प्रश्न "घेऊ शकते" असा.
+In plasma donation AB is the universal donor. | Plasma दानात AB सार्वत्रिक दाता. || Bombay group has not even the H antigen. | Bombay गटात H antigen ही नसते. || Blood group is inherited by three alleles I<sup>A</sup>, I<sup>B</sup>, i. | रक्तगट I<sup>A</sup>, I<sup>B</sup>, i या तीन alleles ने ठरतो.
+#P15-3|15|4
+Consider the statements:<br>(a) Arteries carry blood away from the heart.<br>(b) The pulmonary artery carries impure blood.<br>(c) Veins have valves.<br>Which are correct?
+विधानांचा विचार करा:<br>(a) धमन्या हृदयापासून रक्त दूर नेतात.<br>(b) फुप्फुस धमनी अशुद्ध रक्त नेते.<br>(c) शिरांमध्ये झडपा असतात.<br>कोणती बरोबर?
+(a) only|(a) and (b)|(b) and (c)|(a), (b) and (c)
+फक्त (a)|(a) आणि (b)|(b) आणि (c)|(a), (b) आणि (c)
+Arteries take blood away from the heart; most have pure blood, but the pulmonary artery takes impure blood to the lungs. Veins bring blood back at low pressure, so valves stop it from falling back.
+धमन्या रक्त हृदयापासून दूर नेतात; बहुतेकांत शुद्ध रक्त, पण फुप्फुस धमनी अशुद्ध रक्त फुप्फुसांकडे नेते. शिरांत दाब कमी, म्हणून झडपा रक्त मागे येऊ देत नाहीत.
+Artery (धमनी): Thick, elastic | no valves | deep || Vein (शीर): Thin | valves | near skin || Capillary (केशिका): One layer | exchange || Pulmonary vein (फुप्फुस शीर): Pure blood
+An artery is named by direction, not by purity of blood. Then (b) is no problem.
+धमनीची व्याख्या दिशेनुसार, रक्ताच्या शुद्धतेनुसार नाही.
+Swollen leg veins are varicose veins. | पायांच्या फुगलेल्या शिरा म्हणजे varicose veins. || Pulse is felt in an artery. | नाडी धमनीत जाणवते. || Blood is taken for tests from a vein. | तपासणीसाठी रक्त शिरेतून काढतात.
+#P15-4|15|2
+Which part of the brain controls the balance of the body?
+शरीराचा तोल मेंदूचा कोणता भाग सांभाळतो?
+Cerebrum|Cerebellum|Medulla oblongata|Hypothalamus
+प्रमस्तिष्क (Cerebrum)|अनुमस्तिष्क (Cerebellum)|लंबमज्जा (Medulla)|हायपोथॅलॅमस
+The cerebellum, at the back of the head, makes muscles work together and keeps balance. A drunk person staggers as alcohol affects it.
+डोक्याच्या मागील भागातील cerebellum स्नायूंचा समन्वय आणि तोल सांभाळते. मद्याचा परिणाम झाल्याने मद्यपी झुलतो.
+Cerebrum (प्रमस्तिष्क): Thinking, memory | largest || Cerebellum (अनुमस्तिष्क): Balance || Medulla (लंबमज्जा): Heartbeat, breathing || Hypothalamus (हायपोथॅलॅमस): Heat, hunger, thirst || Spinal cord (मज्जारज्जू): Reflex
+Cerebrum and cerebellum differ in a few letters. The longer word is the "little brain" for balance.
+Cerebrum आणि cerebellum मध्ये थोडा फरक. Cerebellum म्हणजे "लहान मेंदू", तोलासाठी.
+Adult brain weighs about 1.4 kg. | प्रौढ मेंदूचे वजन सुमारे 1.4 kg. || There are 12 pairs of cranial and 31 pairs of spinal nerves. | 12 जोड्या मस्तिष्क, 31 जोड्या मज्जारज्जू चेता. || The ear also helps in balance (semicircular canals). | कानही तोलास मदत करतो (semicircular canals).
+#P15-5|15|1
+Assertion (A): Red blood cells have no nucleus when mature.<br>Reason (R): This gives more room for haemoglobin.
+विधान (A): परिपक्व तांबड्या पेशींत केंद्रक नसते.<br>कारण (R): त्यामुळे हिमोग्लोबिनसाठी जास्त जागा मिळते.
+Both are true and (R) explains (A)|Both are true but (R) does not explain (A)|(A) is true, (R) is false|(A) is false, (R) is true
+दोन्ही बरोबर आणि (R) हे (A) चे स्पष्टीकरण|दोन्ही बरोबर पण (R) हे (A) चे स्पष्टीकरण नाही|(A) बरोबर, (R) चूक|(A) चूक, (R) बरोबर
+Red cells of mammals lose the nucleus while they grow. The cell is then nearly full of haemoglobin and carries more oxygen. Without a nucleus it lives only about 120 days.
+सस्तन प्राण्यांच्या तांबड्या पेशी वाढताना केंद्रक गमावतात. मग पेशी हिमोग्लोबिनने भरते आणि जास्त ऑक्सिजन वाहते. केंद्रक नसल्याने ती सुमारे 120 दिवसच जगते.
+RBC (तांबड्या पेशी): No nucleus | 120 days || WBC (श्वेत पेशी): Nucleus | days to years || Platelet (रक्तपट्टिका): No nucleus | 7 to 10 days || Birds and frogs (पक्षी, बेडूक): RBC with nucleus
+This is only for mammals. In frogs, birds and reptiles red cells have a nucleus.
+हे फक्त सस्तन प्राण्यांत. बेडूक, पक्षी, सरीसृप यांच्या तांबड्या पेशींत केंद्रक असते.
+One haemoglobin carries four oxygen molecules. | एक हिमोग्लोबिन चार ऑक्सिजन रेणू वाहते. || Iron of old red cells is used again. | जुन्या पेशींतील लोह पुन्हा वापरले जाते. || RBC count rises at high mountains. | उंच पर्वतावर RBC संख्या वाढते.
+#P15-6|15|3
+The normal blood pressure of a healthy adult is about:
+निरोगी प्रौढाचा सामान्य रक्तदाब सुमारे किती?
+80/120 mm Hg|140/90 mm Hg|120/80 mm Hg|100/140 mm Hg
+=
+120 is the systolic pressure when the ventricles contract and 80 the diastolic pressure when they relax. A steady 140/90 or more is high blood pressure.
+निलये आकुंचन पावताना 120 (systolic), शिथिल होताना 80 (diastolic). सतत 140/90 किंवा जास्त म्हणजे उच्च रक्तदाब.
+Systolic (आकुंचन दाब): 120 || Diastolic (शिथिलन दाब): 80 || High (उच्च): 140/90 or more || Low (कमी): Below 90/60 || Instrument (उपकरण): Sphygmomanometer
+In 80/120 the order is reversed. The larger number is always on top.
+80/120 मध्ये क्रम उलट. मोठा आकडा नेहमी वर.
+Stethoscope was invented by Laennec (1816). | Stethoscope चा शोध Laennec (1816). || Pressure is measured on the upper arm (brachial artery). | दाब दंडावर (brachial धमनी) मोजतात. || High pressure is called the silent killer. | उच्च रक्तदाबाला silent killer म्हणतात.
+#P15-7|15|2
+Which pair is <b>wrong</b>?
+कोणती जोडी <b>चूक</b> आहे?
+Shoulder: ball and socket joint|Knee: pivot joint|Elbow: hinge joint|Skull: fixed joint
+खांदा: उखळीचा सांधा|गुडघा: खिळीचा (pivot) सांधा|कोपर: बिजागरी सांधा|कवटी: अचल सांधा
+The knee is a hinge joint and moves mainly in one direction, like a door. A pivot joint is in the neck, which lets the head turn.
+गुडघा हा बिजागरी सांधा; दरवाजाप्रमाणे मुख्यतः एका दिशेने हलतो. Pivot सांधा मानेत; डोके वळते.
+Ball and socket (उखळीचा): Shoulder, hip || Hinge (बिजागरी): Elbow, knee, fingers || Pivot (खिळीचा): Neck | atlas and axis || Gliding (सरकता): Wrist, ankle || Fixed (अचल): Skull
+Wrist and ankle turn a little and are often marked as hinge. They are gliding joints.
+मनगट आणि घोटा बिजागरी समजले जातात; ते सरकते सांधे.
+Arthritis is swelling of joints. | संधिवात म्हणजे सांध्यांचा दाह. || Uric acid in joints causes gout. | सांध्यांत uric acid साठल्यास gout. || The jaw is the only moving bone of the skull. | कवटीतील फक्त खालचा जबडा हलतो.
+#P15-8|15|4
+At the time of fear the heart beats fast because of:
+भीतीच्या वेळी हृदय वेगाने धडधडते, कारण:
+insulin|thyroxine|oxytocin|adrenaline
+इन्सुलिन|थायरॉक्सिन|ऑक्सिटोसिन|ॲड्रेनलिन
+Adrenaline from the adrenal medulla readies the body for fight or flight: the heart beats faster, the pupils widen and blood sugar rises.
+अधिवृक्क मध्यकातील adrenaline शरीराला लढा किंवा पळा यासाठी तयार करते: ठोके वाढतात, बाहुली मोठी होते, साखर वाढते.
+Adrenaline (ॲड्रेनलिन): Fear, anger | seconds || Cortisol (कॉर्टिसोल): Long stress || Thyroxine (थायरॉक्सिन): Metabolism | slow, lasting || Oxytocin (ऑक्सिटोसिन): Birth, love
+Too much thyroxine also raises the heartbeat, but over weeks and not in a moment.
+जास्त thyroxine नेही ठोके वाढतात, पण आठवड्यांत; क्षणात नाही.
+Adrenaline is given as an injection in severe allergy. | तीव्र ॲलर्जीत adrenaline चे इंजेक्शन देतात. || Sympathetic nerves act with it. | Sympathetic चेतासंस्था त्याच्यासोबत काम करते. || It was the first hormone to be made pure (Takamine, 1901). | शुद्ध रूपात मिळवलेले पहिले संप्रेरक (Takamine, 1901).
+#P15-9|15|2
+A heart beats 72 times a minute and pumps 70 mL each time. The blood pumped in one minute is about:
+हृदय मिनिटाला 72 वेळा धडधडते आणि प्रत्येक वेळी 70 mL रक्त पंप करते. एका मिनिटात किती रक्त?
+1 litre|5 litres|10 litres|50 litres
+1 लिटर|5 लिटर|10 लिटर|50 लिटर
+Cardiac output = heart rate × stroke volume = 72 × 70 = 5040 mL, about 5 litres.
+Cardiac output = ठोके × stroke volume = 72 × 70 = 5040 mL, सुमारे 5 लिटर.
+Heart rate (हृदय गती): 72 per min || Stroke volume (स्ट्रोक व्हॉल्यूम): 70 mL || Cardiac output (हृदय निष्पादन): 5 L per min || One beat (एक ठोका): 0.8 second
+50 comes from a wrong shift of the decimal. 1000 mL is 1 litre.
+दशांश चुकल्यास 50 येते. 1000 mL = 1 लिटर.
+So all the blood goes round once in a minute. | म्हणजे सर्व रक्त मिनिटात एकदा फिरते. || In athletes it can reach 25 litres. | खेळाडूंत ते 25 लिटरपर्यंत जाऊ शकते. || A newborn's heart beats about 140 times a minute. | नवजात बाळाचे ठोके मिनिटाला सुमारे 140.
+#P15-10|15|3
+Which is <b>not</b> a function of blood?
+रक्ताचे कार्य <b>नसलेले</b> कोणते?
+Carrying oxygen|Carrying hormones|Making bile|Fighting germs
+ऑक्सिजन वाहणे|संप्रेरके वाहणे|पित्त बनवणे|जंतूंशी लढणे
+Blood carries gases, food, hormones and wastes, fights germs, clots and spreads heat. Bile is made by the liver.
+रक्त वायू, अन्न, संप्रेरके, टाकाऊ पदार्थ वाहते, जंतूंशी लढते, गोठते, उष्णता पसरवते. पित्त यकृत बनवते.
+RBC (तांबड्या): Oxygen || WBC (श्वेत): Defence || Platelets (पट्टिका): Clotting || Plasma (रक्तद्रव): Food, hormones, urea, heat
+Bile colour comes from broken red cells, so a link is felt. But bile is a product of the liver.
+पित्ताचा रंग तुटलेल्या तांबड्या पेशींपासून, म्हणून संबंध वाटतो. पण पित्त यकृताचे.
+Blood is a fluid connective tissue. | रक्त ही द्रव संयोजी ऊती. || Study of blood is haematology. | रक्ताचा अभ्यास haematology. || A donor can give 350 to 450 mL at a time. | दाता एका वेळी 350 ते 450 mL रक्त देऊ शकतो.
+#P15-11|15|1
+Arrange in the order in which a heartbeat signal passes:
+हृदयाच्या ठोक्याचा आवेग कोणत्या क्रमाने जातो?
+SA node, AV node, Bundle of His, Purkinje fibres|AV node, SA node, Bundle of His, Purkinje fibres|SA node, Bundle of His, AV node, Purkinje fibres|Purkinje fibres, Bundle of His, AV node, SA node
+SA node, AV node, Bundle of His, Purkinje तंतू|AV node, SA node, Bundle of His, Purkinje तंतू|SA node, Bundle of His, AV node, Purkinje तंतू|Purkinje तंतू, Bundle of His, AV node, SA node
+The SA node in the right auricle starts the beat. The AV node holds it for a moment so that the auricles empty, then the Bundle of His and Purkinje fibres carry it to the ventricles.
+उजव्या अलिंदातील SA node ठोका सुरू करतो. अलिंदे रिकामी व्हावीत म्हणून AV node क्षणभर थांबवतो; मग Bundle of His आणि Purkinje तंतू तो निलयांत नेतात.
+SA node (एसए नोड): Pacemaker | 72 per min || AV node (एव्ही नोड): Pacesetter | delay || Bundle of His (बंडल ऑफ हिस): Between ventricles || Purkinje (पुर्किंजे): Ventricle walls
+S comes before A only here: the Signal Starts at the SA node.
+Signal Starts at SA: S ने सुरुवात लक्षात ठेवा.
+P wave of ECG is for auricles, QRS for ventricles. | ECG मधील P लहर अलिंदांची, QRS निलयांची. || The heart beats even if its nerves are cut. | चेता कापल्या तरी हृदय धडधडते. || Average beats in a day are about 1 lakh. | दिवसाला सुमारे 1 लाख ठोके.
+#P15-12|15|4
+Jaundice makes the skin yellow because of more:
+काविळीत त्वचा पिवळी होते, कारण वाढते:
+carotene|melanin|haemoglobin|bilirubin
+carotene|melanin|हिमोग्लोबिन|bilirubin
+Bilirubin is a yellow pigment from the breakdown of old red cells. A sick liver cannot remove it, so it collects in the skin, eyes and urine.
+जुन्या तांबड्या पेशींच्या विघटनातून bilirubin हे पिवळे रंगद्रव्य बनते. आजारी यकृत ते काढू शकत नाही; त्वचा, डोळे, मूत्रात साठते.
+Bilirubin (बिलिरुबिन): Jaundice | normal up to 1.2 mg/dL || Melanin (मेलॅनिन): Skin, hair colour || Carotene (कॅरोटीन): Too many carrots | eyes not yellow || Haemoglobin (हिमोग्लोबिन): Red colour
+Too much carotene also makes the skin yellow, but not the eyes. Jaundice shows in the eyes first.
+जास्त carotene नेही त्वचा पिवळी, पण डोळे नाही. कावीळ आधी डोळ्यांत दिसते.
+Hepatitis A and E spread through water. | Hepatitis A आणि E पाण्यातून पसरतात. || Newborn jaundice is treated by blue light. | नवजात बाळाच्या काविळीवर निळा प्रकाश. || World Hepatitis Day is 28 July. | जागतिक hepatitis दिन 28 जुलै.
+#P15-13|15|2
+Ligaments join:
+अस्थिबंध (ligaments) कशाला जोडतात?
+muscle to bone|bone to bone|muscle to muscle|skin to muscle
+स्नायू हाडाला|हाड हाडाला|स्नायू स्नायूला|त्वचा स्नायूला
+Ligaments are strong bands that hold two bones at a joint. Tendons join muscle to bone.
+Ligament हे सांध्यातील दोन हाडे जोडणारे मजबूत पट्टे. Tendon स्नायू हाडाला जोडतो.
+Ligament (अस्थिबंध): Bone to bone | elastic || Tendon (स्नायुबंध): Muscle to bone | strong, less elastic || Cartilage (कास्थी): Cushion between bones || Achilles tendon (अकिलीस): Heel | strongest
+Remember: Tendon Ties muscle To bone; ligament links "like to like".
+Ligament "like to like": हाडाला हाड. Tendon: स्नायूला हाड.
+Sprain is injury of a ligament, strain of a muscle. | Sprain: ligament ची इजा; strain: स्नायूची. || ACL is a ligament of the knee. | ACL हा गुडघ्यातील ligament. || Cartilage has no blood vessels, so it heals slowly. | Cartilage मध्ये रक्तवाहिन्या नसल्याने हळू बरी होते.
+#P15-14|15|3
+Exchange of gases in the lungs takes place in:
+फुप्फुसांत वायूंची देवाणघेवाण कोठे होते?
+trachea|bronchi|alveoli|larynx
+श्वासनलिका|श्वसनी|वायुकोश (alveoli)|स्वरयंत्र
+Alveoli are tiny air sacs with walls one cell thick and a net of capillaries. Oxygen goes into the blood and carbon dioxide comes out by diffusion.
+वायुकोश हे एका पेशीच्या भिंतीचे, केशिकांनी वेढलेले सूक्ष्म फुगे. विसरणाने ऑक्सिजन रक्तात जातो, कार्बन डायऑक्साइड बाहेर येतो.
+Path of air (हवेचा मार्ग): Nose, pharynx, larynx, trachea, bronchi, bronchioles, alveoli || Alveoli (वायुकोश): Exchange || Larynx (स्वरयंत्र): Voice || Diaphragm (श्वासपटल): Main muscle of breathing
+The trachea and bronchi are only pipes. No gas passes through their thick walls.
+श्वासनलिका आणि श्वसनी फक्त नळ्या; त्यांतून वायूंची देवाणघेवाण होत नाही.
+Smoking breaks alveoli: emphysema. | धूम्रपानाने वायुकोश फुटतात: emphysema. || Surface of alveoli is about 70 to 80 m². | वायुकोशांचा पृष्ठभाग सुमारे 70 ते 80 m². || Diaphragm goes down when we breathe in. | श्वास घेताना श्वासपटल खाली जाते.
+#P15-15|15|1
+Haemophilia is a disease in which:
+हिमोफिलिया या रोगात:
+blood does not clot easily|red cells become sickle shaped|white cells increase|blood pressure rises
+रक्त सहज गोठत नाही|तांबड्या पेशी विळ्याच्या आकाराच्या होतात|श्वेत पेशी वाढतात|रक्तदाब वाढतो
+A gene on the X chromosome is faulty, so clotting factor VIII (type A) or IX (type B) is missing. Even a small cut bleeds long. Mostly males have it and females carry it.
+X गुणसूत्रावरील जनुक सदोष, म्हणून factor VIII (प्रकार A) किंवा IX (प्रकार B) नसतो. लहान जखमेतूनही बराच वेळ रक्त येते. बहुधा पुरुषांत रोग, स्त्रिया वाहक.
+Haemophilia (हिमोफिलिया): X-linked recessive || Sickle cell (सिकल सेल): Autosomal | wrong haemoglobin || Thalassaemia (थॅलॅसेमिया): Less haemoglobin | regular blood needed || Leukaemia (ल्युकेमिया): Cancer of blood
+Haemophilia, sickle cell and thalassaemia are all inherited blood diseases. Tie each to one word: clot, shape, less Hb.
+तिन्ही आनुवंशिक रक्तविकार. प्रत्येकाला एक शब्द: गोठणे, आकार, कमी Hb.
+Colour blindness passes in the same way. | रंगांधता याच पद्धतीने जाते. || World Haemophilia Day is 17 April. | जागतिक हिमोफिलिया दिन 17 एप्रिल. || Queen Victoria was a carrier. | राणी व्हिक्टोरिया वाहक होत्या.
+#P15-16|15|2
+A reflex action, such as pulling the hand from a hot vessel, is controlled by the:
+गरम भांड्यावरून हात झटकन काढणे ही प्रतिक्षिप्त क्रिया कशाच्या नियंत्रणात?
+cerebrum|spinal cord|heart|liver
+प्रमस्तिष्क|मज्जारज्जू|हृदय|यकृत
+The message goes from the skin to the spinal cord and back to the muscle at once, without waiting for the brain. This path is the reflex arc.
+संदेश त्वचेकडून मज्जारज्जूकडे आणि लगेच स्नायूकडे जातो; मेंदूची वाट पाहत नाही. हा मार्ग म्हणजे reflex arc.
+Reflex arc (प्रतिक्षिप्त चाप): Receptor, sensory nerve, spinal cord, motor nerve, muscle || Voluntary (ऐच्छिक): Cerebrum | walking, writing || Involuntary (अनैच्छिक): Medulla | heartbeat
+We feel the pain a moment later, when the message reaches the brain. That does not control the pull.
+वेदना थोड्या वेळाने जाणवते, जेव्हा संदेश मेंदूत पोहोचतो. हात काढणे त्याआधीच.
+Pavlov studied conditioned reflex in dogs. | Pavlov यांनी कुत्र्यांवर conditioned reflex अभ्यासले. || Knee jerk is a simple reflex. | गुडघ्याचा झटका हा साधा reflex. || Blinking is also a reflex, of the brain. | डोळे मिचकावणे हाही reflex, पण मेंदूचा.
+#P15-17|15|4
+A patient has bulging eyes, weight loss and fast heartbeat. The likely cause is too much:
+डोळे बाहेर आलेले, वजन घटलेले आणि ठोके वाढलेले. कोणते संप्रेरक जास्त झाले असावे?
+insulin|growth hormone|melatonin|thyroxine
+इन्सुलिन|वाढ संप्रेरक|मेलाटोनिन|थायरॉक्सिन
+Too much thyroxine makes the body burn food fast, so weight falls and the heart beats quickly. With bulging eyes it is called Graves' disease or exophthalmic goitre.
+जास्त थायरॉक्सिनमुळे अन्न वेगाने जळते; वजन घटते आणि ठोके वाढतात. डोळे बाहेर आल्यास Graves' disease किंवा exophthalmic goitre.
+Thyroxine more (थायरॉक्सिन जास्त): Thin, hot, fast heart || Thyroxine less (थायरॉक्सिन कमी): Fat, cold, tired || In child, less (बालकात कमी): Cretinism || GH more (GH जास्त): Gigantism, acromegaly
+Weight loss is also seen in diabetes, where insulin is less, not more.
+मधुमेहातही वजन घटते, पण तेथे इन्सुलिन कमी असते.
+Thyroid weighs about 25 g and is butterfly shaped. | थायरॉइड सुमारे 25 g, फुलपाखराच्या आकाराची. || It has T₃ and T₄ hormones. | त्यात T₃ आणि T₄ संप्रेरके. || World Thyroid Day is 25 May. | जागतिक थायरॉइड दिन 25 मे.
+#P15-18|15|3
+Which type of muscle never gets tired?
+कोणता स्नायू कधीही थकत नाही?
+Muscle of the arm|Muscle of the leg|Cardiac muscle|Muscle of the face
+हाताचा स्नायू|पायाचा स्नायू|हृदय स्नायू|चेहऱ्याचा स्नायू
+Cardiac muscle has many mitochondria and a steady supply of oxygen, and it rests a little between beats. So it works all through life without tiring.
+हृदय स्नायूत भरपूर तंतुकणिका आणि सतत ऑक्सिजन; दोन ठोक्यांमध्ये थोडी विश्रांती. म्हणून तो आयुष्यभर न थकता काम करतो.
+Skeletal (कंकाल स्नायू): Striped | voluntary | tires || Smooth (मृदू स्नायू): No stripes | involuntary | stomach || Cardiac (हृदय स्नायू): Striped and branched | involuntary
+Cardiac muscle has stripes like skeletal muscle but is not under our will. Both points are asked.
+हृदय स्नायूला कंकाल स्नायूसारखे पट्टे, पण तो अनैच्छिक. दोन्ही मुद्दे विचारतात.
+Largest muscle is the gluteus maximus. | सर्वात मोठा स्नायू gluteus maximus. || Smallest is the stapedius in the ear. | सर्वात लहान कानातील stapedius. || Pericardium covers the heart. | हृदयावरील आवरण pericardium.
+#P15-19|15|1
+Which vaccine or injection saves the next baby of an Rh negative mother who gave birth to an Rh positive child?
+Rh positive बाळ झालेल्या Rh negative आईच्या पुढील बाळाचे रक्षण कशाने होते?
+Anti-D immunoglobulin|BCG|Insulin|Tetanus toxoid
+Anti-D immunoglobulin|BCG|इन्सुलिन|Tetanus toxoid
+Anti-D given within 72 hours of birth destroys the baby's Rh positive cells in the mother before she makes her own antibodies. So the next baby is safe.
+प्रसूतीनंतर 72 तासांत दिलेले anti-D आईच्या रक्तातील बाळाच्या Rh positive पेशी नष्ट करते; आई स्वतःची प्रतिपिंडे बनवत नाही. पुढचे बाळ सुरक्षित.
+Anti-D (अँटी-डी): Rh negative mother || BCG (बीसीजी): TB || Tetanus toxoid (धनुर्वात लस): Mother and child || Erythroblastosis fetalis (एरिथ्रोब्लास्टोसिस): Disease prevented
+Tetanus injection is also given to pregnant women, for a different purpose.
+गर्भवतीला धनुर्वाताचे इंजेक्शनही देतात, पण कारण वेगळे.
+Rh stands for the Rhesus monkey. | Rh म्हणजे Rhesus माकड. || This is passive immunity: ready antibodies. | ही निष्क्रिय रोगप्रतिकारशक्ती: तयार प्रतिपिंडे. || James Harrison of Australia gave plasma for anti-D more than 1100 times. | ऑस्ट्रेलियाचे James Harrison यांनी anti-D साठी 1100 पेक्षा जास्त वेळा plasma दिले.
+#P15-20|15|4
+The largest and the smallest bones of the human body are:
+मानवी शरीरातील सर्वात मोठे आणि सर्वात लहान हाड:
+humerus and incus|tibia and malleus|femur and patella|femur and stapes
+humerus आणि incus|tibia आणि malleus|femur आणि patella|femur आणि stapes
+The femur in the thigh is the longest and strongest bone, about one fourth of our height. The stapes in the middle ear is about 3 mm.
+मांडीतील femur सर्वात लांब आणि मजबूत, उंचीच्या सुमारे एक चतुर्थांश. मध्यकर्णातील stapes सुमारे 3 mm.
+Femur (फीमर): Thigh | longest || Stapes (स्टेपीज): Ear | smallest || Tibia (टिबिया): Second longest || Patella (पॅटेला): Knee cap | largest sesamoid || Clavicle (क्लॅव्हिकल): Breaks most
+Malleus and incus are in the same ear, but stapes is the smallest of the three.
+Malleus, incus ही कानातीलच, पण तिघांत stapes सर्वात लहान.
+Bones have calcium phosphate and collagen. | हाडांत calcium phosphate आणि collagen. || Hyoid bone is not joined to any other bone. | Hyoid हाड दुसऱ्या कोणत्याही हाडाला जोडलेले नाही. || Ribs are 12 pairs; two pairs float. | बरगड्या 12 जोड्या; दोन जोड्या तरंगत्या.
