@@ -1,0 +1,231 @@
+#B26-75
+Soil erosion is the carrying away of the fertile topsoil by water or wind. This layer has most of the humus and nutrients, so its loss makes the land poor.
+मृदा धूप (soil erosion) म्हणजे पाणी किंवा वाऱ्याने सुपीक वरचा थर वाहून जाणे. या थरात ह्युमस आणि अन्नद्रव्ये सर्वाधिक, म्हणून जमीन नापीक होते.
+Soil erosion (मृदा धूप): Loss of topsoil || Pedogenesis (मृदा निर्मिती): Forming of soil || Podsolization (पॉडझोलायझेशन): Washing down of iron and aluminium | cold, wet areas || Laterization (जांभा निर्मिती): Silica washed out | hot, wet areas
+Pedogenesis is the opposite: it is the making of soil. The hard word is put to frighten.
+Pedogenesis म्हणजे उलट: माती तयार होणे. कठीण शब्द घाबरवण्यासाठी दिला आहे.
+It may take 500 years or more to form 2.5 cm of soil. | 2.5 cm माती तयार होण्यास 500 किंवा अधिक वर्षे लागू शकतात. || Types: sheet, rill and gully erosion. | प्रकार: चादर (sheet), ओघळ (rill), घळई (gully) धूप. || Vetiver grass and contour bunds check erosion. | वाळा गवत आणि समपातळी बांध धूप रोखतात.
+#B26-77
+Loam has sand, silt and clay in balanced amounts, along with humus. It holds enough water, lets air pass and is easy to plough. So plants grow best in it.
+पोयटा माती (loam) मध्ये वाळू, गाळ आणि चिकणमाती संतुलित प्रमाणात आणि ह्युमस असते. ती पुरेसे पाणी धरते, हवा खेळती ठेवते आणि मशागतीस सोपी. म्हणून वाढ सर्वोत्तम.
+Sandy soil (वालुकामय): Large grains | water drains fast | good air || Clay soil (चिकणमाती): Finest grains | holds much water | poor air || Loam (पोयटा): Balanced | about 40% sand, 40% silt, 20% clay
+Clay has more nutrients and water, so it looks best. But roots do not get air in it.
+चिकणमातीत अन्नद्रव्ये आणि पाणी जास्त, म्हणून ती उत्तम वाटते. पण मुळांना हवा मिळत नाही.
+Black cotton soil (regur) is clayey and cracks in summer. | काळी कापसाची माती (रेगूर) चिकणमातीयुक्त असून उन्हाळ्यात भेगाळते. || Size: sand 0.02 to 2 mm, silt 0.002 to 0.02 mm, clay below 0.002 mm. | आकार: वाळू 0.02 ते 2 mm, गाळ 0.002 ते 0.02 mm, चिकणमाती 0.002 mm पेक्षा कमी. || World Soil Day is 5 December. | जागतिक मृदा दिन 5 डिसेंबर.
+#B25-76
+Dead patches of plant tissue are called necrotic spots; <i>nekros</i> means dead. Phosphorus is needed for ATP and nucleic acids, so its lack stops growth and leaves become dark or purplish green.
+वनस्पतीच्या ऊतीतील मृत ठिपक्यांना necrotic spots म्हणतात; <i>nekros</i> म्हणजे मृत. ATP आणि न्यूक्लिक आम्लांसाठी स्फुरद लागते, म्हणून कमतरतेने वाढ खुंटते आणि पाने गडद किंवा जांभळट हिरवी होतात.
+Necrosis (नेक्रोसिस): Death of tissue | brown || Chlorosis (क्लोरोसिस): Loss of chlorophyll | yellow || Wilting (कोमेजणे): Loss of water || Leaf curling (पान गुंडाळणे): Virus, sucking insects
+Chlorosis is the most known term, but it means yellow, living tissue. The question says dead tissue.
+Chlorosis हा सर्वपरिचित शब्द, पण त्यात पिवळी, जिवंत ऊती. प्रश्नात मृत ऊती आहे.
+Phosphorus helps root growth, flowering and seed. | स्फुरद मुळांची वाढ, फुले आणि बी यांस मदत करते. || SSP has about 16% P₂O₅ and DAP 46%. | SSP मध्ये सुमारे 16% P₂O₅ आणि DAP मध्ये 46%. || Purple leaves in maize show lack of phosphorus. | मक्याची जांभळी पाने स्फुरदाची कमतरता दाखवतात.
+#B25-77
+Boron helps the plant to take in and use calcium, and both are needed for strong cell walls. It also helps sugar move and pollen tubes grow.
+बोरॉन वनस्पतीला कॅल्शियम घेण्यास आणि वापरण्यास मदत करते; दोन्ही मजबूत पेशीभित्तिकेसाठी लागतात. ते शर्करेचे वहन आणि परागनलिकेची वाढ यांसही मदत करते.
+Boron (बोरॉन): Calcium use, sugar transport || Manganese (मँगनीज): Splitting of water in photosynthesis || Copper (तांबे): Enzymes of respiration || Zinc (जस्त): Making of auxin
+Manganese and magnesium are both linked with photosynthesis; neither is for calcium.
+मँगनीज आणि मॅग्नेशियम दोन्ही प्रकाशसंश्लेषणाशी संबंधित; कॅल्शियमशी नाही.
+Lack of boron: heart rot of beet, cracks in fruit. | बोरॉनची कमतरता: बीटचा heart rot, फळे तडकणे. || Borax is used as boron fertiliser. | बोरॉन खत म्हणून borax वापरतात. || Calcium is a part of the middle lamella (calcium pectate). | कॅल्शियम हा middle lamella चा भाग (calcium pectate).
+#C25-75
+<i>Rhizobium</i> bacteria live in the root nodules of pulses such as gram and tur. They change nitrogen of air into ammonia, which the plant uses, and take sugar in return.
+<i>Rhizobium</i> जीवाणू हरभरा, तूर अशा कडधान्यांच्या मूळग्रंथींत राहतात. ते हवेतील नायट्रोजनचे अमोनियात रूपांतर करतात आणि बदल्यात शर्करा घेतात.
+<i>Rhizobium</i> (रायझोबियम): Legumes | symbiotic || <i>Azotobacter</i> (ॲझोटोबॅक्टर): Free living | air needed || <i>Clostridium</i> (क्लॉस्ट्रिडियम): Free living | without air || <i>Azospirillum</i> (ॲझोस्पिरिलम): Roots of jowar, maize
+Fungi also live with roots (mycorrhiza), but they supply phosphorus, not nitrogen of air.
+बुरशीही मुळांसोबत राहते (mycorrhiza), पण ती स्फुरद देते, हवेतील नायट्रोजन नाही.
+Air has 78% nitrogen, but plants cannot use it directly. | हवेत 78% नायट्रोजन, पण वनस्पती थेट वापरू शकत नाहीत. || Beijerinck first isolated <i>Rhizobium</i> in 1888. | Beijerinck यांनी 1888 मध्ये <i>Rhizobium</i> वेगळा केला. || Pulses therefore need little nitrogen fertiliser. | म्हणून कडधान्यांना नत्र खत कमी लागते.
+#R24-66
+Lime water is calcium hydroxide, a base. It neutralises the acid of the soil and also gives calcium. It is cheap, so farmers use lime on acidic soil.
+चुन्याचे पाणी म्हणजे calcium hydroxide, एक आम्लारी. ते मातीतील आम्लाचे उदासीनीकरण करते आणि कॅल्शियमही देते. ते स्वस्त, म्हणून आम्लधर्मी जमिनीत चुना वापरतात.
+Acidic soil (आम्लधर्मी): Lime | CaCO₃, Ca(OH)₂ || Alkaline soil (अल्कधर्मी): Gypsum, sulphur || Milk of magnesia (मिल्क ऑफ मॅग्नेशिया): Mg(OH)₂ | acidity of stomach || Potash (पोटॅश): Fertiliser
+Milk of magnesia is a base too, but it is a medicine for the stomach, not for fields.
+मिल्क ऑफ मॅग्नेशियाही आम्लारी, पण ते पोटाचे औषध, शेतासाठी नाही.
+Best pH for most crops is 6 to 7.5. | बहुतेक पिकांसाठी उत्तम सामू 6 ते 7.5. || Ammonium sulphate makes soil acidic. | Ammonium sulphate मुळे माती आम्लधर्मी होते. || Tea grows well in acidic soil. | चहा आम्लधर्मी मातीत चांगला येतो.
+#C24-76
+Biofertilisers are living microbes that add nutrients to the soil. Some fix nitrogen and some make phosphorus available. They do not pollute.
+जैवखते म्हणजे मातीत अन्नद्रव्ये वाढवणारे जिवंत सूक्ष्मजीव. काही नत्र स्थिर करतात, काही स्फुरद उपलब्ध करून देतात. ती प्रदूषण करत नाहीत.
+Nitrogen (नत्र): <i>Rhizobium, Azotobacter, Azolla</i>, blue-green algae || Phosphorus (स्फुरद): PSB, mycorrhiza || Potassium (पालाश): <i>Frateuria</i> || Chemical fertiliser (रासायनिक खत): Fast | acidity, pollution
+Increase in acidity is an effect of long use of chemical fertilisers, not of biofertilisers.
+आम्लता वाढणे हा रासायनिक खतांच्या दीर्घ वापराचा परिणाम, जैवखतांचा नाही.
+They should be kept away from sun and chemicals. | ती ऊन आणि रसायनांपासून दूर ठेवावीत. || They cut the need for urea by about a quarter. | त्यांमुळे युरियाची गरज सुमारे एक चतुर्थांश कमी होते. || <i>Rhizobium</i> packets are crop-specific. | <i>Rhizobium</i> ची पाकिटे पिकानुसार वेगळी.
+#MB23-38
+Iron is needed to make chlorophyll. When it is short, the part between the veins turns yellow but the veins stay green. It is seen first in young leaves.
+हरितद्रव्य तयार होण्यास लोह लागते. ते कमी पडल्यास शिरांमधील भाग पिवळा पडतो, शिरा हिरव्या राहतात. हे कोवळ्या पानांत आधी दिसते.
+Iron (लोह): Between veins | young leaves || Magnesium (मॅग्नेशियम): Between veins | old leaves || Nitrogen (नायट्रोजन): Whole old leaf yellow || Calcium, boron (कॅल्शियम, बोरॉन): Tips die
+Nitrogen also causes chlorosis, but over the whole leaf. "Interveinal" is the key word.
+नायट्रोजनमुळेही पाने पिवळी होतात, पण संपूर्ण पान. "Interveinal" हा महत्त्वाचा शब्द.
+Mobile elements (N, P, K, Mg) show signs in old leaves. | गतिशील मूलद्रव्यांची (N, P, K, Mg) लक्षणे जुन्या पानांत. || Immobile (Ca, B, Fe) show in young leaves. | स्थिर मूलद्रव्यांची (Ca, B, Fe) कोवळ्या पानांत. || Remedy: ferrous sulphate or iron chelate. | उपाय: ferrous sulphate किंवा iron chelate.
+#MC23-80
+Khaira is due to lack of zinc. Rusty brown spots come on the leaves of young rice and growth stops. It was first seen at Pantnagar in the Terai of Uttarakhand.
+खैरा जस्ताच्या (zinc) कमतरतेमुळे. कोवळ्या भाताच्या पानांवर तांबूस तपकिरी ठिपके येऊन वाढ खुंटते. तो प्रथम उत्तराखंडच्या तराईतील पंतनगर येथे दिसला.
+Zinc (जस्त): Khaira, white bud, little leaf || Copper (तांबे): Exanthema || Molybdenum (मॉलिब्डेनम): Whiptail || Sodium (सोडियम): Not essential for most plants
+The spots look like a fungal disease such as brown spot. If zinc sulphate cures it, it is khaira.
+ठिपके बुरशीजन्य रोगासारखे दिसतात. Zinc sulphate ने बरे झाल्यास खैरा.
+ASO 2014 also asked khaira. | ASO 2014 मध्येही खैरा विचारला. || Zinc is needed to make tryptophan and auxin. | Tryptophan आणि ऑक्सिन तयार होण्यास जस्त लागते. || Many soils of Maharashtra are short of zinc. | महाराष्ट्रातील अनेक जमिनींत जस्त कमी आहे.
+#B23-67
+Roots breathe with the air in the soil. Too much water fills the air spaces, so the roots do not get oxygen, stop taking water and rot.
+मुळे मातीतील हवेने श्वसन करतात. जास्त पाण्याने हवेच्या जागा भरतात, म्हणून मुळांना ऑक्सिजन मिळत नाही, ती पाणी घेणे थांबवतात आणि कुजतात.
+Overwatering (अति पाणी): No oxygen for roots || Drought (पाण्याचा अभाव): Loss of turgor || Rice (भात): Air channels in roots | grows in water || Mangrove (कांदळवन): Pneumatophores
+Root parasites do increase in wet soil, but this is a later effect. Lack of oxygen is the first cause.
+ओल्या मातीत मुळांवरील परजीवी वाढतात, पण तो नंतरचा परिणाम. ऑक्सिजनचा अभाव हे मूळ कारण.
+A pot has a hole below so that extra water goes out. | जास्त पाणी जाण्यासाठी कुंडीला खाली छिद्र. || An overwatered plant also wilts. | जास्त पाण्यानेही झाड कोमेजते. || Drip irrigation keeps air in the soil. | ठिबक सिंचनाने मातीत हवा राहते.
+#B23-68
+Myxophyceae is another name of Cyanophyceae, the blue-green algae. <i>Nostoc</i>, <i>Anabaena</i> and <i>Tolypothrix</i> fix nitrogen in special cells called heterocysts.
+Myxophyceae हे Cyanophyceae म्हणजे निळ्या-हिरव्या शैवालांचे दुसरे नाव. <i>Nostoc</i>, <i>Anabaena</i>, <i>Tolypothrix</i> हे heterocyst या विशेष पेशींत नत्र स्थिर करतात.
+Myxophyceae (निळी-हिरवी): Fix nitrogen || Chlorophyceae (हिरवी): No nitrogen fixing || Rhodophyceae (लाल): Agar || Phaeophyceae (तपकिरी): Iodine, algin
+The old name Myxophyceae is the difficulty. Myxo means slime, as these algae have a slimy cover.
+Myxophyceae हे जुने नाव हीच अडचण. Myxo म्हणजे श्लेष्म; या शैवालांना श्लेष्मल आवरण असते.
+Heterocysts have no oxygen, as oxygen stops nitrogenase. | ऑक्सिजन nitrogenase ला रोखते, म्हणून heterocyst मध्ये ऑक्सिजन नसतो. || P. K. De showed their role in rice fields (1939). | P. K. De यांनी भातशेतीतील त्यांची भूमिका दाखवली (1939). || They are bacteria: Cyanobacteria. | ते जीवाणू आहेत: Cyanobacteria.
+#R22-45
+Soil has mineral pieces (stones, sand, fine particles), decomposed matter (humus), chemical substances, and colouring matter such as iron oxide and humus which gives its red or black colour. So all four.
+मातीत खनिज कण (दगड, वाळू, बारीक माती), कुजलेले पदार्थ (ह्युमस), रासायनिक पदार्थ आणि लाल-काळा रंग देणारे लोह ऑक्साइड, ह्युमस असे रंगद्रव्य असते. म्हणून चारही.
+Minerals (खनिजे): About 45% || Organic matter (सेंद्रिय पदार्थ): About 5% || Water (पाणी): About 25% || Air (हवा): About 25%
+"Dyes" sounds like factory colours, so (d) is dropped. The key means the natural colouring matter of soil.
+"Dyes" म्हणजे कारखान्यातील रंग वाटतात, म्हणून (d) वगळतात. उत्तरसूचीत मातीतील नैसर्गिक रंगद्रव्य अपेक्षित.
+Red soil: iron oxide; black soil: titaniferous magnetite and humus. | लाल माती: लोह ऑक्साइड; काळी माती: titaniferous magnetite आणि ह्युमस. || Study of soil is pedology. | मातीचा अभ्यास pedology. || Layers of soil: O, A, E, B, C and R horizons. | मातीचे थर: O, A, E, B, C, R.
+#B22-76
+Nitrifying bacteria oxidise ammonium (NH₄⁺) to nitrite and then nitrate (NO₃⁻). <i>Nitrosomonas</i> does the first step and <i>Nitrobacter</i> the second. Plants mostly take up nitrate.
+Nitrifying जीवाणू अमोनियमचे (NH₄⁺) नायट्राइट आणि नंतर नायट्रेट (NO₃⁻) करतात. पहिली पायरी <i>Nitrosomonas</i>, दुसरी <i>Nitrobacter</i>. वनस्पती मुख्यतः नायट्रेट घेतात.
+Fixation (स्थिरीकरण): N₂ to NH₄⁺ | <i>Rhizobium</i> || Nitrification (नायट्रीकरण): NH₄⁺ to NO₃⁻ | <i>Nitrosomonas, Nitrobacter</i> || Denitrification (विनायट्रीकरण): NO₃⁻ to N₂ | <i>Pseudomonas</i> || Ammonification (अमोनीकरण): Protein to NH₄⁺
+The question opens with "nitrogen fixation", which suggests N₂ to NH₄⁺. But it asks about nitrifying bacteria.
+प्रश्नाची सुरुवात "nitrogen fixation" ने, त्यामुळे N₂ ते NH₄⁺ वाटते. पण प्रश्न nitrifying जीवाणूंचा.
+Neem-coated urea slows nitrification. | निंबोळी लेपित युरिया नायट्रीकरण मंद करतो. || Lightning also fixes nitrogen. | विजेमुळेही नत्र स्थिर होते. || Denitrification takes place in soil without air. | विनायट्रीकरण हवा नसलेल्या मातीत होते.
+#B22-80
+In a saline area, irrigation water brings up and leaves behind salts. Salt collects in the soil and spoils its structure. The key takes (a) and (d) as the effects on the soil.
+क्षारयुक्त भागात सिंचनाच्या पाण्याने क्षार वर येऊन मागे राहतात. मातीत क्षार साठतात आणि तिची रचना बिघडते. उत्तरसूचीत मातीवरील परिणाम म्हणून (a) आणि (d).
+Saline soil (क्षारयुक्त): Salts NaCl, Na₂SO₄ | white crust || Alkali or sodic soil (चोपण): Sodium carbonate | pH above 8.5 | gypsum || Waterlogging (पाणथळ): No air || Drainage (निचरा): Remedy for salt
+(b) and (c) also happen, as salt harms plants. They are results in the plant; the paper asks for the cause in the soil.
+क्षारांमुळे (b) आणि (c) ही होतात. ते वनस्पतीतील परिणाम; प्रश्नात मातीतील कारण अपेक्षित.
+Too much canal water made land saline in Sangli and Solapur districts. | कालव्याच्या अतिवापराने सांगली, सोलापूर भागात जमिनी क्षारपड झाल्या. || Barley, cotton and beet bear salt well. | बार्ली, कापूस, बीट क्षार सहन करतात. || EC above 4 dS/m means saline soil. | EC 4 dS/m पेक्षा जास्त म्हणजे क्षारयुक्त माती.
+#B21-67
+Groundwater lies below the surface in spaces of rock. It is taken out by sinking wells and tube wells. Canals, ponds and tanks hold surface water.
+भूजल जमिनीखाली खडकांतील पोकळ्यांत असते. ते विहिरी आणि कूपनलिका खोदून काढतात. कालवे, तळी आणि तलाव यांत पृष्ठभागावरील पाणी.
+Groundwater (भूजल): Well, tube well || Surface water (पृष्ठजल): Canal, pond, tank, river || Drip (ठिबक): Way of giving water | saves most || Recharge pit (पुनर्भरण खड्डा): Puts water back
+Tanks are a common source in Vidarbha and are mixed with wells. A tank only collects rain.
+विदर्भात तलाव हा सामान्य स्रोत. तलाव फक्त पावसाचे पाणी साठवतो.
+Wells are the largest source of irrigation in Maharashtra. | महाराष्ट्रात सिंचनाचा सर्वात मोठा स्रोत विहिरी. || Water-bearing rock is an aquifer. | पाणी धरणारा खडक म्हणजे aquifer. || India uses the most groundwater in the world. | जगात सर्वाधिक भूजल भारत वापरतो.
+#C21-82
+(a) is taken as right: N, S (and in this grouping Fe) are needed in larger amounts. (c) is right: Cu, Zn and Mn are essential micronutrients. (b) is wrong as O, Ca and Mg are macronutrients. (d) is wrong as B, Mo and Cl are essential.
+(a) बरोबर धरले आहे: N, S (आणि या वर्गीकरणात Fe) जास्त प्रमाणात लागतात. (c) बरोबर: Cu, Zn, Mn आवश्यक सूक्ष्मद्रव्ये. (b) चूक: O, Ca, Mg स्थूलद्रव्ये. (d) चूक: B, Mo, Cl आवश्यक आहेत.
+Macronutrients (स्थूल): C, H, O, N, P, K, Ca, Mg, S || Micronutrients (सूक्ष्म): Fe, Mn, Zn, Cu, B, Mo, Cl, Ni || Essential (आवश्यक): Both groups | life cycle not complete without them
+In most books iron is a micronutrient; older books keep it with macronutrients. With (a) doubtful, (c) is still sure, and the key joins the two.
+बहुतेक पुस्तकांत लोह सूक्ष्मद्रव्य; जुन्या पुस्तकांत ते स्थूलमध्ये. (a) शंकास्पद असले तरी (c) निश्चित; उत्तरसूची दोन्ही घेते.
+Rules of essentiality were given by Arnon and Stout (1939). | आवश्यकतेचे निकष Arnon आणि Stout (1939) यांनी दिले. || Primary nutrients: N, P, K. | प्राथमिक अन्नद्रव्ये: N, P, K. || Secondary: Ca, Mg, S. | दुय्यम: Ca, Mg, S.
+#B20-57
+Blue-green algae such as <i>Nostoc</i> and <i>Anabaena</i> grow well in the standing water of rice fields and fix nitrogen. So they are added as a biofertiliser.
+<i>Nostoc</i>, <i>Anabaena</i> अशी निळी-हिरवी शैवाले भाताच्या साचलेल्या पाण्यात चांगली वाढतात आणि नत्र स्थिर करतात. म्हणून जैवखत म्हणून टाकतात.
+Blue-green algae (निळी-हिरवी शैवाले): Rice || <i>Azolla</i> (ॲझोला): Rice || <i>Rhizobium</i> (रायझोबियम): Pulses || <i>Azotobacter</i> (ॲझोटोबॅक्टर): Cereals, vegetables
+<i>Rhizobium</i> is the best known biofertiliser, but it needs legume roots. Rice is not a legume.
+<i>Rhizobium</i> सर्वात परिचित, पण त्याला शेंगवर्गीय मुळे लागतात. भात शेंगवर्गीय नाही.
+They give about 25 to 30 kg nitrogen per hectare. | ती हेक्टरी सुमारे 25 ते 30 kg नत्र देतात. || They need sun and water, as in the paddy field. | त्यांना ऊन आणि पाणी लागते. || They also add organic matter to the soil. | त्या मातीत सेंद्रिय पदार्थही वाढवतात.
+#B19-81
+Sulphur is a part of the amino acids cysteine and methionine, and so of proteins and some vitamins. It is not a part of nucleic acids; DNA and RNA have C, H, O, N and P.
+गंधक cysteine आणि methionine या अमिनो आम्लांचा, म्हणून प्रथिने आणि काही जीवनसत्त्वांचा भाग. ते न्यूक्लिक आम्लांचा भाग नाही; DNA आणि RNA मध्ये C, H, O, N, P असतात.
+Nitrogen (नायट्रोजन): Protein, DNA, chlorophyll || Phosphorus (स्फुरद): DNA, ATP, cell membrane || Magnesium (मॅग्नेशियम): Chlorophyll || Sulphur (गंधक): Cysteine, methionine, vitamin B₁
+Sulphur is in protein and phosphorus in DNA. The Hershey-Chase experiment used just this difference.
+गंधक प्रथिनांत आणि स्फुरद DNA मध्ये. Hershey-Chase प्रयोगात हाच फरक वापरला.
+Smell of onion and garlic is due to sulphur compounds. | कांदा-लसणाचा वास गंधकयुक्त संयुगांमुळे. || Oilseeds need more sulphur. | तेलबियांना गंधक जास्त लागते. || Tea yellow disease is due to lack of sulphur. | चहाचा tea yellow रोग गंधकाच्या कमतरतेने.
+#B19-82
+Asymbiotic means living free, not in partnership. <i>Azotobacter</i> lives free in the soil and fixes nitrogen for cereals such as wheat and jowar, which are monocots.
+Asymbiotic म्हणजे सहजीवनाशिवाय, स्वतंत्र. <i>Azotobacter</i> मातीत स्वतंत्र राहून गहू, ज्वारी अशा एकदल पिकांसाठी नत्र स्थिर करतो.
+Asymbiotic (असहजीवी): <i>Azotobacter, Clostridium</i> || Symbiotic (सहजीवी): <i>Rhizobium</i> | legumes, dicots || Associative (सहयोगी): <i>Azospirillum</i> | maize, jowar
+"Asymbiotic" and "monocot" both reject <i>Rhizobium</i>, which is symbiotic and works with legumes.
+"Asymbiotic" आणि "monocot" हे दोन्ही शब्द <i>Rhizobium</i> ला बाद करतात.
+<i>Azotobacter</i> also makes growth hormones. | <i>Azotobacter</i> वाढ संप्रेरकेही तयार करतो. || It works best in neutral soil with humus. | तो उदासीन, ह्युमसयुक्त मातीत उत्तम काम करतो. || <i>Clostridium pasteurianum</i> fixes nitrogen without air. | <i>Clostridium pasteurianum</i> हवेशिवाय नत्र स्थिर करतो.
+#A16-78
+Zinc is a micro element: the plant needs only a few parts per million. Sulphur, potassium and magnesium are macro elements.
+जस्त (zinc) हे सूक्ष्म मूलद्रव्य: वनस्पतीला दशलक्षात काही भागच लागते. गंधक, पोटॅशियम आणि मॅग्नेशियम ही स्थूल मूलद्रव्ये.
+Micro (सूक्ष्म): Fe, Mn, Zn, Cu, B, Mo, Cl, Ni || Macro (स्थूल): N, P, K, Ca, Mg, S || From air and water (हवा-पाण्यातून): C, H, O
+Magnesium and manganese are mixed: magnesium (Mg) is macro, manganese (Mn) micro.
+मॅग्नेशियम आणि मँगनीज यांचा गोंधळ: Mg स्थूल, Mn सूक्ष्म.
+Micro does not mean less important. | सूक्ष्म म्हणजे कमी महत्त्वाचे नव्हे. || Too much of a micronutrient is poisonous. | सूक्ष्मद्रव्ये जास्त झाल्यास विषारी. || Nickel was the last to be added to the list. | निकेल यादीत शेवटी आले.
+#A16-79
+Carbon, hydrogen and oxygen make the body or framework of the plant: cellulose, starch, sugar and fat are made of them. They form about 94 to 95% of its dry weight.
+कार्बन, हायड्रोजन आणि ऑक्सिजन वनस्पतीचा सांगाडा बनवतात: cellulose, स्टार्च, शर्करा, मेद यांपासून बनतात. कोरड्या वजनाचा सुमारे 94 ते 95% भाग.
+Framework elements (आराखडा मूलद्रव्ये): C, H, O || Protoplasmic elements (जीवद्रव्य मूलद्रव्ये): N, P, S || Catalytic elements (उत्प्रेरक मूलद्रव्ये): Fe, Cu, Zn, Mn || Balancing elements (संतुलक मूलद्रव्ये): K, Ca, Mg
+Option (2) has carbon and oxygen but copper in place of hydrogen. Check all three names.
+पर्याय (2) मध्ये कार्बन आणि ऑक्सिजन आहेत, पण हायड्रोजनऐवजी तांबे. तिन्ही नावे तपासा.
+Carbon comes from CO₂ of air, hydrogen from water. | कार्बन हवेतील CO₂ मधून, हायड्रोजन पाण्यातून. || These are not given as fertiliser. | ही खत म्हणून देत नाहीत. || Van Helmont's willow experiment showed that weight does not come from soil. | Van Helmont च्या विलो प्रयोगाने वजन मातीतून येत नाही हे दाखवले.
+#S16-81
+Potassium helps in water intake and opening of stomata, in the metabolism of organic acids and starts more than 40 enzymes. So all the statements are right.
+पोटॅशियम पाणी शोषण आणि रंध्र उघडणे, सेंद्रिय आम्लांचे चयापचय यांत मदत करते आणि 40 पेक्षा जास्त विकरे क्रियाशील करते. म्हणून सर्व विधाने बरोबर.
+Potassium (पालाश): Stomata, enzymes | strength against disease and drought || Nitrogen (नत्र): Leaves, growth || Phosphorus (स्फुरद): Roots, flowers, seeds || Lack of potassium (कमतरता): Edges of old leaves burn
+Potassium is not a part of any plant compound. It works as an ion, so its work seems small, but it is large.
+पोटॅशियम वनस्पतीतील कोणत्याही संयुगाचा भाग नाही. ते आयन म्हणून काम करते.
+MOP (KCl) has 60% K₂O. | MOP (KCl) मध्ये 60% K₂O. || India imports almost all its potash. | भारत जवळजवळ सर्व पोटॅश आयात करतो. || Ideal N:P:K ratio is taken as 4:2:1. | आदर्श N:P:K प्रमाण 4:2:1 मानतात.
+#S16-82
+Root nodules have a pink-red pigment, leghaemoglobin. It holds oxygen away from the enzyme nitrogenase, which is spoiled by oxygen. So nitrogen fixation can go on.
+मूळग्रंथींत leghaemoglobin हे गुलाबी-लाल रंगद्रव्य असते. ऑक्सिजनने बिघडणाऱ्या nitrogenase विकराला ते ऑक्सिजनपासून वाचवते. म्हणून नत्र स्थिरीकरण चालू राहते.
+Leghaemoglobin (लेगहिमोग्लोबिन): Root nodule | holds oxygen || Haemoglobin (हिमोग्लोबिन): Human blood || Anthocyanin (अँथोसायनिन): Red, purple flowers || Chlorophyll (हरितद्रव्य): Leaves
+Haemoglobin is kept beside it as a trap. "Leg" is from legume.
+शेजारी हिमोग्लोबिन हा सापळा. "Leg" हा शब्द legume वरून.
+A pink nodule on cutting is healthy and working. | कापल्यावर गुलाबी दिसणारी ग्रंथी निरोगी आणि कार्यरत. || Leghaemoglobin is made by plant and bacterium together. | Leghaemoglobin वनस्पती आणि जीवाणू मिळून तयार करतात. || Like haemoglobin it has iron. | हिमोग्लोबिनप्रमाणे त्यात लोह असते.
+#R15-62
+Magnesium (Mg) is a macronutrient, as it is needed in large amounts for chlorophyll. Molybdenum, boron and zinc are micronutrients.
+मॅग्नेशियम (Mg) स्थूल अन्नद्रव्य; हरितद्रव्यासाठी जास्त लागते. मॉलिब्डेनम, बोरॉन, जस्त सूक्ष्म अन्नद्रव्ये.
+Mg (मॅग्नेशियम): Macro | chlorophyll || Mo (मॉलिब्डेनम): Micro | nitrogenase | needed least || B (बोरॉन): Micro | sugar transport || Zn (जस्त): Micro | auxin
+Mg and Mo both begin with M, and Mn too. Only Mg is macro.
+Mg, Mo आणि Mn तिन्ही M ने सुरू. फक्त Mg स्थूल.
+More than 10 mmol per kg dry weight means macro. | प्रति kg कोरड्या वजनात 10 mmol पेक्षा जास्त म्हणजे स्थूल. || The symbol of boron is B, though the paper prints Bo. | बोरॉनची संज्ञा B; प्रश्नपत्रिकेत Bo छापले आहे. || Dolomite gives both calcium and magnesium. | डोलोमाइट कॅल्शियम आणि मॅग्नेशियम दोन्ही देते.
+#A15-82
+<i>Nostoc</i> and <i>Anabaena</i> are blue-green algae with heterocysts that fix free nitrogen. They grow in the water of rice fields and make the soil richer.
+<i>Nostoc</i> आणि <i>Anabaena</i> ही heterocyst असलेली निळी-हिरवी शैवाले मुक्त नत्र स्थिर करतात. ती भातशेतीच्या पाण्यात वाढून माती सुपीक करतात.
+<i>Nostoc, Anabaena</i> (नॉस्टॉक, ॲनाबीना): Blue-green | nitrogen || <i>Chlamydomonas, Chlorella</i> (क्लॅमिडोमोनास, क्लोरेला): Green, one cell || <i>Pandorina, Eudorina</i> (पँडोरिना, युडोरिना): Green colonies || <i>Ulothrix, Ulva</i> (युलोथ्रिक्स, उल्व्हा): Green
+All the wrong pairs are green algae. Only blue-green algae fix nitrogen.
+सर्व चुकीच्या जोड्या हिरव्या शैवालांच्या. नत्र फक्त निळी-हिरवी शैवाले स्थिर करतात.
+Asked also in ASO 2014 (<i>Nostoc</i>). | ASO 2014 मध्येही विचारला (<i>Nostoc</i>). || About 10 kg of dried algae per hectare is applied. | हेक्टरी सुमारे 10 kg वाळलेली शैवाले टाकतात. || <i>Anabaena</i> also lives inside <i>Azolla</i>. | <i>Anabaena</i> हे <i>Azolla</i> मध्येही राहते.
+#S15-77
+Following the key, nitrogen is the answer, as it plays the most important part in growth: it makes protein, DNA and chlorophyll. The other three are also essential, but as micronutrients in tiny amounts.
+उत्तरसूचीनुसार नायट्रोजन, कारण वाढीत त्याची भूमिका सर्वात महत्त्वाची: प्रथिने, DNA, हरितद्रव्य. इतर तीनही आवश्यक, पण अत्यल्प लागणारी सूक्ष्मद्रव्ये.
+Nitrogen (नायट्रोजन): Macro | leafy growth || Molybdenum (मॉलिब्डेनम): Micro || Boron (बोरॉन): Micro || Copper (तांबे): Micro
+Strictly all four are essential elements. The words "important role in growth" point to the macro one.
+काटेकोरपणे चारही आवश्यक. "वाढीत महत्त्वाची भूमिका" हे शब्द स्थूल मूलद्रव्याकडे नेतात.
+Urea has 46% nitrogen. | युरियात 46% नायट्रोजन. || Too much nitrogen makes the plant fall (lodging) and draws pests. | जास्त नत्राने पीक लोळते आणि किडी वाढतात. || Lack of nitrogen first turns old leaves yellow. | नत्राच्या कमतरतेने जुनी पाने आधी पिवळी.
+#S15-79
+Dhaincha (<i>Sesbania</i>) grows fast, has root nodules and is ploughed into the soil while green. It adds nitrogen and humus before cereals such as rice.
+धैंचा (<i>Sesbania</i>) वेगाने वाढतो, मूळग्रंथी असतात आणि हिरवा असतानाच मातीत गाडतात. भातासारख्या धान्यापूर्वी तो नत्र आणि ह्युमस देतो.
+Green manure (हिरवळीचे खत): Dhaincha, sunn hemp (tag), gliricidia || Farmyard manure (शेणखत): Dung + waste || Vermicompost (गांडूळखत): <i>Eisenia fetida</i> || <i>Tridax</i> (दगडी पाला): Weed | used on wounds
+Hibiscus and <i>Tridax</i> are common names, but not legumes. A green manure is usually a legume.
+जास्वंद आणि <i>Tridax</i> परिचित, पण शेंगवर्गीय नाहीत. हिरवळीचे खत सहसा शेंगवर्गीय.
+Dhaincha also improves alkaline land. | धैंचा चोपण जमीनही सुधारतो. || It is ploughed in at 6 to 8 weeks, at flowering. | 6 ते 8 आठवड्यांनी, फुलोऱ्यात गाडतात. || Gliricidia on field borders gives green leaves. | बांधावरील गिरीपुष्प हिरवा पाला देते.
+#R14-68
+Nitrogen fixation needs the enzyme nitrogenase, ferredoxin to give electrons, and ATP for energy (16 ATP for each N₂). Nitrogenase is spoiled by oxygen, so conditions must be without air. So (d) is wrong.
+नत्र स्थिरीकरणाला nitrogenase विकर, इलेक्ट्रॉन देणारे ferredoxin आणि ऊर्जेसाठी ATP (प्रत्येक N₂ साठी 16 ATP) लागते. Nitrogenase ऑक्सिजनने बिघडते, म्हणून ऑक्सिजनविरहित स्थिती हवी. (d) चूक.
+Nitrogenase (नायट्रोजिनेज): Iron + molybdenum || Ferredoxin (फेरेडॉक्सिन): Gives electrons || ATP (एटीपी): Energy || Leghaemoglobin (लेगहिमोग्लोबिन): Keeps oxygen low
+<i>Rhizobium</i> itself breathes with oxygen, so "aerobic" looks right. The enzyme must be kept from oxygen.
+<i>Rhizobium</i> स्वतः ऑक्सिजनने श्वसन करतो, म्हणून "aerobic" बरोबर वाटते. विकराला मात्र ऑक्सिजन चालत नाही.
+Equation: N₂ + 8H⁺ + 8e⁻ + 16ATP give 2NH₃ + H₂. | समीकरण: N₂ + 8H⁺ + 8e⁻ + 16ATP पासून 2NH₃ + H₂. || Haber's process makes ammonia at high heat and pressure. | Haber पद्धतीत अमोनिया उच्च तापमान-दाबाने बनतो. || The first product is ammonia. | पहिला पदार्थ अमोनिया.
+#A14-80
+<i>Nostoc</i> has heterocysts, in which nitrogenase works. So it fixes nitrogen and makes rice fields fertile. The other three are blue-green algae without heterocysts.
+<i>Nostoc</i> मध्ये heterocyst असतात; तेथे nitrogenase काम करते. म्हणून तो नत्र स्थिर करून भातशेती सुपीक करतो. इतर तीन heterocyst नसलेली निळी-हिरवी शैवाले.
+<i>Nostoc</i> (नॉस्टॉक): Threads, heterocyst | nitrogen || <i>Chroococcus, Gloeocapsa</i> (क्रुकोकस, ग्लिओकॅप्सा): Single cells or small groups || <i>Oscillatoria</i> (ऑसिलॅटोरिया): Threads, no heterocyst || <i>Spirulina</i> (स्पिरुलिना): Food
+All four options are blue-green algae, so colour does not help. Look for the heterocyst.
+चारही निळी-हिरवी शैवाले, म्हणून रंगाने उत्तर मिळत नाही. Heterocyst पाहा.
+<i>Nostoc</i> is a partner in some lichens and in <i>Cycas</i> roots. | <i>Nostoc</i> काही lichen आणि <i>Cycas</i> च्या मुळांत राहतो. || It forms jelly-like balls on wet ground. | ओल्या जमिनीवर तो जेलीसारखे गोळे करतो. || <i>Gloeocapsa</i> is an exception that can fix some nitrogen. | <i>Gloeocapsa</i> हा थोडे नत्र स्थिर करणारा अपवाद.
+#A14-82
+Following the key, 16 elements are essential: C, H, O, N, P, K, Ca, Mg, S, Fe, Mn, Zn, Cu, B, Mo and Cl. Newer books add nickel and count 17.
+उत्तरसूचीनुसार 16 आवश्यक मूलद्रव्ये: C, H, O, N, P, K, Ca, Mg, S, Fe, Mn, Zn, Cu, B, Mo, Cl. नवीन पुस्तके निकेल धरून 17 मानतात.
+Macro (स्थूल): 9 | C, H, O, N, P, K, Ca, Mg, S || Micro (सूक्ष्म): 7 | Fe, Mn, Zn, Cu, B, Mo, Cl || Added later (नंतर आलेले): Nickel | total 17
+If the options have 17 and not 16, choose 17. If both are there, 17 is the present count.
+पर्यायात 16 नसून 17 असल्यास 17 निवडा. दोन्ही असल्यास आजची संख्या 17.
+Three come from air and water, the rest from soil. | तीन हवा-पाण्यातून, बाकी मातीतून. || Nickel is needed for the enzyme urease. | Urease विकरासाठी निकेल लागते. || Cobalt is needed by <i>Rhizobium</i>. | <i>Rhizobium</i> ला कोबाल्ट लागतो.
+#A12-22
+Zinc is a micronutrient. Phosphorus and nitrogen are primary and sulphur is a secondary macronutrient.
+जस्त हे सूक्ष्म अन्नद्रव्य. स्फुरद आणि नत्र प्राथमिक, गंधक दुय्यम स्थूल अन्नद्रव्य.
+Primary (प्राथमिक): N, P, K || Secondary (दुय्यम): Ca, Mg, S || Micro (सूक्ष्म): Fe, Mn, Zn, Cu, B, Mo, Cl
+Sulphur is given less often than NPK, so it is taken as micro. It is a macronutrient.
+गंधक NPK पेक्षा कमी वेळा देतात म्हणून ते सूक्ष्म वाटते. ते स्थूल अन्नद्रव्य आहे.
+Asked again in ASO 2016. | ASO 2016 मध्ये पुन्हा विचारला. || Zinc is also needed by humans for growth and immunity. | माणसालाही वाढ आणि प्रतिकारशक्तीसाठी जस्त लागते. || Soil Health Card shows 12 parameters. | मृदा आरोग्य पत्रिकेत 12 घटक असतात.
+#A12-26
+Long use of chemical fertilisers changes the pH and salts of the soil and kills useful microbes and earthworms. Compost and organic farming increase them.
+रासायनिक खतांच्या दीर्घ वापराने मातीचा सामू आणि क्षार बदलतात; उपयुक्त सूक्ष्मजीव आणि गांडुळे मरतात. कंपोस्ट आणि सेंद्रिय शेतीने ती वाढतात.
+Chemical fertiliser (रासायनिक खत): Harms microbes on long use || Compost (कंपोस्ट): Food for microbes || Organic farming (सेंद्रिय शेती): Increases microbes || Irrigation (सिंचन): Gives moisture | harm only in excess
+Microbial "flora" means useful bacteria and fungi, not flowers.
+Microbial "flora" म्हणजे उपयुक्त जीवाणू आणि बुरशी, फुले नाहीत.
+One gram of good soil has crores of bacteria. | एक ग्रॅम चांगल्या मातीत कोट्यवधी जीवाणू. || Extra nitrate goes into groundwater and causes blue baby disease. | जास्त नायट्रेट भूजलात जाऊन blue baby रोग होतो. || Fertiliser washed into lakes causes eutrophication. | तलावात गेलेल्या खताने eutrophication होते.
+#I12-22
+Organic farming does not use chemical fertilisers or chemical insecticides. It uses dung, compost, green manure, neem extract and friendly insects.
+सेंद्रिय शेतीत रासायनिक खते किंवा कीटकनाशके वापरत नाहीत. शेणखत, कंपोस्ट, हिरवळीचे खत, निंबोळी अर्क आणि मित्र कीटक वापरतात.
+Allowed (चालते): Dung, compost, neem, biofertiliser || Not allowed (चालत नाही): Urea, DAP, chemical spray, GM seeds || Sikkim (सिक्कीम): First fully organic State | 2016 || Zero budget natural farming (शून्य खर्च नैसर्गिक शेती): Subhash Palekar
+Use of animal excreta looks unclean, so it is marked. It is the base of organic farming.
+प्राण्यांची विष्ठा अस्वच्छ वाटते म्हणून निवडतात. तीच सेंद्रिय शेतीचा पाया.
+Jeevamrut is made from dung, urine, jaggery, pulse flour and soil. | जीवामृत शेण, गोमूत्र, गूळ, बेसन आणि माती यांपासून. || PGS and NPOP certify organic produce in India. | भारतात PGS आणि NPOP सेंद्रिय उत्पादन प्रमाणित करतात. || Albert Howard is the father of modern organic farming. | आधुनिक सेंद्रिय शेतीचे जनक अल्बर्ट हॉवर्ड.
