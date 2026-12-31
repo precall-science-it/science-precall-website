@@ -1,0 +1,245 @@
+#B26-76
+Citrus canker is caused by the bacterium <i>Xanthomonas citri</i>. Brown, raised, corky spots with a yellow ring appear on leaves, twigs and fruit. It is severe in the acid lime (kagdi limbu).
+लिंबूवर्गीय फळांवरील खैऱ्या रोग (canker) <i>Xanthomonas citri</i> या जीवाणूमुळे होतो. पाने, फांद्या आणि फळांवर पिवळ्या वलयाचे तपकिरी, उंचावलेले खरखरीत ठिपके येतात. कागदी लिंबावर तो जास्त.
+<i>Xanthomonas citri</i> (झँथोमोनास): Bacterium | canker || <i>Ustilago maydis</i> (युस्टिलागो): Fungus | smut of maize || <i>Claviceps microcephala</i> (क्लॅव्हिसेप्स): Fungus | ergot of bajra || <i>Sphacelotheca sorghi</i> (स्फॅसेलोथिका): Fungus | grain smut of jowar
+All the wrong options are fungi. Only one name is of a bacterium, and canker is bacterial.
+सर्व चुकीचे पर्याय बुरशी. एकच नाव जीवाणूचे आणि canker जीवाणूजन्य.
+Remedy: cut the diseased twigs, spray Bordeaux mixture or streptocycline. | उपाय: रोगट फांद्या काढणे, बोर्डो मिश्रण किंवा streptocycline फवारणे. || Citrus greening is spread by the psyllid insect. | Citrus greening हा psyllid (सिला) किडीमुळे पसरतो. || Leaf miner wounds help canker to enter. | नागअळीच्या जखमांतून canker चे जीवाणू शिरतात.
+#R25-58
+Citrus canker is a bacterial disease; the germ is <i>Xanthomonas citri</i>. It enters through stomata and wounds, and rain splash spreads it.
+Citrus canker हा जीवाणूजन्य रोग; जंतू <i>Xanthomonas citri</i>. तो पर्णरंध्रे आणि जखमांतून शिरतो आणि पावसाच्या थेंबांनी पसरतो.
+Bacterial (जीवाणूजन्य): Citrus canker, blight of rice, black arm of cotton || Fungal (बुरशीजन्य): Rust, smut, tikka, ergot || Viral (विषाणूजन्य): Mosaic, leaf curl, bunchy top || Nematode (सूत्रकृमी): Root knot, ear cockle
+Most plant diseases are fungal, so "fungi" is the safe guess. Canker is one of the few asked bacterial ones.
+बहुतेक वनस्पती रोग बुरशीजन्य, म्हणून "बुरशी" हा अंदाज. Canker हा विचारल्या जाणाऱ्या थोड्या जीवाणूजन्य रोगांपैकी एक.
+Asked again in Group B 2026. | Group B 2026 मध्ये पुन्हा विचारला. || First plant disease shown to be bacterial: fire blight of pear (Burrill). | जीवाणूजन्य ठरलेला पहिला वनस्पती रोग: नासपतीचा fire blight (Burrill). || Bacteria need an opening to enter the plant. | वनस्पतीत शिरण्यासाठी जीवाणूंना छिद्र किंवा जखम लागते.
+#MB25-81
+Sulphur is the oldest fungicide and works well on powdery mildew and rusts. The fungus of powdery mildew stays on the surface of the leaf, so sulphur dust or wettable sulphur reaches it easily.
+गंधक हे सर्वात जुने बुरशीनाशक; भुरी (powdery mildew) आणि तांबेरा यांवर प्रभावी. भुरीची बुरशी पानाच्या पृष्ठभागावरच राहते, म्हणून गंधक तिच्यापर्यंत सहज पोहोचते.
+Sulphur (गंधक): Powdery mildew (bhuri), rust | also kills mites || Bordeaux mixture (बोर्डो मिश्रण): Downy mildew (kevda), blight || Seed treatment (बीजप्रक्रिया): Smut, damping off || Wilt (मर): Fungus in soil | sulphur does not reach
+Wilts and damping off come from the soil. A dust on the leaf cannot control them.
+मर आणि रोपे कोलमडणे मातीतून येतात. पानावरील धुरळणी त्यांना रोखू शकत नाही.
+Bhuri attacks grapes, peas and mango blossom. | भुरी द्राक्षे, वाटाणा आणि आंब्याच्या मोहोरावर येते. || Sulphur should not be used in great heat as leaves burn. | कडक उन्हात गंधक वापरू नये; पाने करपतात. || <i>Erysiphe</i> causes powdery mildew. | <i>Erysiphe</i> मुळे भुरी रोग होतो.
+#MB25-82
+Grain smut (kani) of sorghum is caused by the fungus <i>Sphacelotheca sorghi</i>. In place of grains, small sacs full of black powder are formed. It passes through the seed.
+ज्वारीची दाणे काणी <i>Sphacelotheca sorghi</i> या बुरशीमुळे होते. दाण्यांऐवजी काळ्या पुडीने भरलेल्या पिशव्या तयार होतात. ती बियाण्यातून पसरते.
+<i>Sphacelotheca sorghi</i> (ज्वारीची काणी): Grain smut || <i>Exobasidium vexans</i> (चहा): Blister blight of tea || <i>Cercospora zingiberi</i> (आले): Leaf spot of ginger || <i>Alternaria brassicae</i> (मोहरी): Leaf blight of mustard
+The second word of the name often gives the crop: sorghi is sorghum, zingiberi ginger, brassicae mustard.
+नावाचा दुसरा शब्द अनेकदा पीक सांगतो: sorghi ज्वारी, zingiberi आले, brassicae मोहरी.
+Remedy: treat the seed with sulphur before sowing. | उपाय: पेरणीपूर्वी बियाण्यास गंधकाची प्रक्रिया. || Loose smut of wheat is controlled by hot water treatment. | गव्हाची काजळी उष्णजल प्रक्रियेने रोखतात. || Solapur is known for rabi jowar (Maldandi). | सोलापूर रब्बी ज्वारीसाठी (मालदांडी) प्रसिद्ध.
+#MC25-81
+Bordeaux mixture is made of copper sulphate, lime and water. Sodium sulphate is not used.
+बोर्डो मिश्रण मोरचूद (copper sulphate), चुना आणि पाणी यांचे असते. Sodium sulphate वापरत नाहीत.
+Bordeaux mixture (बोर्डो मिश्रण): Copper sulphate + lime + water | 1:1:100 for 1% || Burgundy mixture (बर्गंडी मिश्रण): Copper sulphate + sodium carbonate || Lime sulphur (चुना-गंधक): Lime + sulphur | mildew, mites || Bordeaux paste (बोर्डो पेस्ट): Thick form | for tree trunks
+Two options have the word sulphate. Copper sulphate is the main part; sodium sulphate only looks like it.
+दोन पर्यायांत sulphate आहे. Copper sulphate मुख्य घटक; sodium sulphate फक्त सारखे दिसते.
+P. M. A. Millardet found it in France in 1885. | P. M. A. Millardet यांनी 1885 मध्ये फ्रान्समध्ये शोधले. || It was first used on downy mildew of grapes. | प्रथम द्राक्षावरील केवड्यासाठी वापरले. || Copper sulphate is blue vitriol, CuSO₄·5H₂O. | मोरचूद म्हणजे CuSO₄·5H₂O.
+#C25-76
+Tikka is the leaf spot disease of groundnut caused by <i>Cercospora personata</i> and <i>C. arachidicola</i>. Round dark spots come on the leaves, which fall early, so pods stay small.
+टिक्का हा भुईमुगावरील पानांच्या ठिपक्यांचा रोग; <i>Cercospora personata</i> आणि <i>C. arachidicola</i> मुळे होतो. पानांवर गोल गडद ठिपके येऊन पाने लवकर गळतात, शेंगा लहान राहतात.
+<i>Cercospora</i> (सर्कोस्पोरा): Tikka of groundnut || <i>Puccinia</i> (पक्सिनिया): Rust (tambera) || <i>Ustilago</i> (युस्टिलागो): Smut (kani) || <i>Aspergillus</i> (ॲस्परजिलस): Aflatoxin in stored groundnut
+<i>Aspergillus</i> is also linked with groundnut, but after harvest in the store. Tikka is a disease of the leaf in the field.
+<i>Aspergillus</i> ही भुईमुगाशी संबंधित, पण काढणीनंतर साठवणीत. टिक्का शेतातील पानांचा रोग.
+Asked in 2016, 2024 and 2025. | 2016, 2024 आणि 2025 मध्ये विचारला. || Later names: <i>Cercosporidium</i>, <i>Phaeoisariopsis</i>. | नंतरची नावे: <i>Cercosporidium</i>, <i>Phaeoisariopsis</i>. || Spray: carbendazim or mancozeb. | फवारणी: carbendazim किंवा mancozeb.
+#R24-57
+Leaf blight of wheat is caused by <i>Alternaria triticina</i>. Brown spots grow and join, and the leaf looks burnt. Prasada and Prabhu described it in India.
+गव्हावरील पानांचा करपा <i>Alternaria triticina</i> मुळे होतो. तपकिरी ठिपके वाढून एकत्र येतात आणि पान जळल्यासारखे दिसते. प्रसाद आणि प्रभू यांनी भारतात त्याचे वर्णन केले.
+<i>Alternaria triticina</i> (अल्टरनेरिया): Leaf blight || <i>Ustilago nuda</i> (युस्टिलागो): Loose smut || <i>Puccinia</i> (पक्सिनिया): Rusts || <i>Helminthosporium sativum</i> (हेल्मिंथोस्पोरियम): Spot blotch, foot rot
+<i>Helminthosporium</i> also marks wheat leaves, so it is a near option. "Leaf blight" is the name for the <i>Alternaria</i> disease.
+<i>Helminthosporium</i> मुळेही गव्हाच्या पानांवर ठिपके येतात, म्हणून जवळचा पर्याय. "Leaf blight" हे नाव <i>Alternaria</i> च्या रोगाचे.
+Early blight of potato and tomato: <i>Alternaria solani</i>. | बटाटा-टोमॅटोचा लवकर येणारा करपा: <i>Alternaria solani</i>. || Black point of wheat grain is also linked with <i>Alternaria</i>. | गव्हाच्या दाण्यावरील काळा ठिपकाही <i>Alternaria</i> शी संबंधित. || <i>Triticum</i> is the genus of wheat. | <i>Triticum</i> ही गव्हाची प्रजाती.
+#MB24-80
+In RNA silencing (RNA interference) the plant is given a gene that makes double-stranded RNA of the virus. The plant then cuts all matching RNA, so the virus cannot multiply. The resistance is very strong.
+RNA silencing (RNA interference) मध्ये वनस्पतीत विषाणूचे दुहेरी RNA तयार करणारे जनुक घालतात. मग वनस्पती जुळणारे सर्व RNA कापते आणि विषाणू वाढू शकत नाही. प्रतिकार फार मजबूत असतो.
+RNA silencing (आरएनए सायलेन्सिंग): Gene is stopped at mRNA | transgenic || Transduction (ट्रान्सडक्शन): Virus carries genes between bacteria || Hybridization (संकरण): Crossing two varieties || Plant breeding (वनस्पती पैदास): Slow choice over generations
+Hybridization and breeding also give resistant plants, but these are not transgenic. The word transgenic decides.
+संकरण आणि पैदाशीनेही प्रतिकारक्षम वाण मिळतात, पण ते transgenic नसतात. Transgenic हा शब्द निर्णायक.
+Papaya resistant to ring spot virus saved the crop in Hawaii. | Ring spot विषाणूला प्रतिकारक पपईने हवाईतील पीक वाचवले. || Fire and Mello got the 2006 Nobel Prize for RNAi. | RNAi साठी Fire आणि Mello यांना 2006 चे नोबेल. || RNAi is also used against root-knot nematode of tobacco. | तंबाखूच्या मूळगाठ सूत्रकृमीविरुद्धही RNAi वापरतात.
+#MC24-80
+Mycorrhizae make roots strong and healthy, and crop rotation breaks the life cycle of pests because their food plant is not there next season. Both are safe for nature. Chemical pesticides pollute, and lichens do not control pests.
+Mycorrhizae मुळे मुळे मजबूत राहतात; पीक फेरपालटाने किडींचे जीवनचक्र तुटते, कारण पुढील हंगामात त्यांचे खाद्य पीक नसते. दोन्ही निसर्गासाठी सुरक्षित. रासायनिक कीटकनाशके प्रदूषण करतात आणि lichen किडींचे नियंत्रण करत नाही.
+Mycorrhizae (कवकमूळ): Fungus + root | phosphorus || Crop rotation (पीक फेरपालट): Breaks pest cycle | legume adds nitrogen || Chemical pesticide (रासायनिक कीटकनाशक): Residue, resistance || IPM (एकात्मिक कीड नियंत्रण): All methods together | chemicals last
+Lichens are nature-friendly, but that is not enough. They have no role in pest control.
+Lichen पर्यावरणपूरक आहे, पण तेवढे पुरेसे नाही. कीड नियंत्रणात त्याची भूमिका नाही.
+Trap crop: marigold for the fruit borer of tomato. | सापळा पीक: टोमॅटोवरील फळ पोखरणाऱ्या अळीसाठी झेंडू. || Pheromone traps catch male moths. | कामगंध (pheromone) सापळे नर पतंग पकडतात. || Yellow sticky traps catch whitefly and aphids. | पिवळे चिकट सापळे पांढरी माशी आणि मावा पकडतात.
+#B24-68
+Loose smut of wheat: <i>Ustilago segetum</i>. Black stem rust: <i>Puccinia graminis</i>. Tikka: <i>Cercosporidium personatum</i>. Leaf spot of turmeric: <i>Taphrina maculans</i>. So a-iii, b-iv, c-ii, d-i.
+गव्हाची काजळी: <i>Ustilago segetum</i>. काळा तांबेरा: <i>Puccinia graminis</i>. टिक्का: <i>Cercosporidium personatum</i>. हळदीवरील पानांचे ठिपके: <i>Taphrina maculans</i>. म्हणून a-iii, b-iv, c-ii, d-i.
+Smut (काणी, काजळी): <i>Ustilago</i> | black powder || Rust (तांबेरा): <i>Puccinia</i> | rust-coloured powder || Leaf spot (पानांवरील ठिपके): <i>Cercospora, Taphrina</i> || Blight (करपा): <i>Alternaria, Phytophthora</i>
+Rust and smut both give powder. Black powder in the ear is smut; brown on leaf and stem is rust.
+तांबेरा आणि काणी दोन्हींत पूड. कणसात काळी पूड म्हणजे काणी; पान-खोडावर तपकिरी म्हणजे तांबेरा.
+<i>Berberis</i> (barberry) is the second host of wheat rust. | गव्हाच्या तांबेऱ्याचा दुसरा पोषिंदा <i>Berberis</i>. || Father of Indian plant pathology: E. J. Butler. | भारतीय वनस्पती रोगशास्त्राचे जनक: E. J. Butler. || K. C. Mehta studied wheat rusts in India. | K. C. मेहता यांनी भारतात गव्हाच्या तांबेऱ्याचा अभ्यास केला.
+#C24-75
+The fungus <i>Cercospora</i> causes tikka of groundnut. Dark round spots, with a yellow ring in the early type, come on the leaves.
+<i>Cercospora</i> बुरशीमुळे भुईमुगाचा टिक्का रोग होतो. पानांवर गडद गोल ठिपके येतात; लवकर येणाऱ्या प्रकारात भोवती पिवळे वलय असते.
+Early leaf spot (लवकर येणारा ठिपका): <i>C. arachidicola</i> | yellow ring || Late leaf spot (उशिरा येणारा ठिपका): <i>C. personata</i> | darker || <i>Fusarium</i> (फ्युजारियम): Wilt (mar) || <i>Colletotrichum</i> (कोलेटोट्रिकम): Red rot, anthracnose
+"Tikka" sounds like rust (tambera) to some. Spots, not powder, are the sign of tikka.
+"टिक्का" काहींना तांबेऱ्यासारखा वाटतो. टिक्क्याचे लक्षण ठिपके, पूड नाही.
+Repeated in 2025, only with fuller names. | 2025 मध्ये पूर्ण नावांसह पुन्हा आला. || Groundnut: <i>Arachis hypogaea</i>. | भुईमूग: <i>Arachis hypogaea</i>. || Its pods grow under the soil. | त्याच्या शेंगा जमिनीखाली वाढतात.
+#R23-43
+<i>Anguina tritici</i> is the first plant-parasitic nematode to be found (Needham, 1743). It turns wheat grains into dark galls: the ear cockle disease. With a bacterium it causes tundu disease.
+<i>Anguina tritici</i> ही प्रथम सापडलेली वनस्पती परजीवी सूत्रकृमी (Needham, 1743). ती गव्हाच्या दाण्यांचे काळपट गाठींत रूपांतर करते: ear cockle रोग. जीवाणूसोबत ती tundu रोग करते.
+<i>Anguina tritici</i> (अँग्विना): Wheat | ear cockle || <i>Meloidogyne</i> (मेलॉयडोगाइन): Vegetables | root knot || <i>Heterodera</i> (हेटरोडेरा): Wheat, barley | molya, cyst || <i>Aphelenchoides besseyi</i> (ॲफेलेन्कॉइड्स): Rice | white tip
+<i>tritici</i> comes from <i>Triticum</i>, the genus of wheat. The name gives the answer.
+<i>tritici</i> हा शब्द <i>Triticum</i> (गहू) वरून. नावातच उत्तर आहे.
+Galls float in 20% salt water and can be removed from seed. | 20% मिठाच्या पाण्यात गाठी तरंगतात, त्या बियाण्यातून काढता येतात. || Marigold in rotation lessens root-knot nematode. | फेरपालटात झेंडू घेतल्यास मूळगाठ सूत्रकृमी कमी होतात. || Study of nematodes is nematology. | सूत्रकृमींचा अभ्यास म्हणजे nematology.
+#MC23-82
+Ergot of bajra is caused by <i>Claviceps microcephala</i> (<i>C. fusiformis</i>), not by <i>Cercospora personata</i>, which causes tikka. The other three pairs are right.
+बाजरीचा अरगट (ergot) <i>Claviceps microcephala</i> (<i>C. fusiformis</i>) मुळे होतो, <i>Cercospora personata</i> मुळे नाही; त्यामुळे टिक्का होतो. इतर तीन जोड्या बरोबर.
+Ergot (अरगट): <i>Claviceps</i> | sticky honeydew, then poison bodies || Red rot (लाल कुज): <i>Colletotrichum falcatum</i> | sugarcane | alcohol smell || Canker (खैऱ्या): <i>Xanthomonas citri</i> || Black rust (काळा तांबेरा): <i>Puccinia graminis tritici</i>
+The question asks for the wrong pair. A student who sees a right pair first marks it in a hurry.
+प्रश्न चुकीची जोडी विचारतो. बरोबर जोडी आधी दिसल्यास घाईत तीच निवडली जाते.
+Eating ergot causes vomiting and giddiness (ergotism). | अरगट खाल्ल्यास उलट्या, चक्कर (ergotism). || Ergot gives medicines that stop bleeding after childbirth. | अरगटापासून प्रसूतीनंतरचा रक्तस्राव थांबवणारी औषधे मिळतात. || Grain is dipped in 20% salt water to remove ergot. | अरगट काढण्यासाठी धान्य 20% मिठाच्या पाण्यात टाकतात.
+#R22-44
+Viroids are much smaller than viruses, are only a circle of RNA, and infect plants. They have no protein coat, so (c) is wrong. T. O. Diener found them in 1971.
+व्हायरॉइड विषाणूंपेक्षा खूप लहान, फक्त वर्तुळाकार RNA आणि वनस्पतींना संसर्ग करणारे. त्यांना प्रथिनांचे आवरण नसते, म्हणून (c) चूक. T. O. Diener यांनी 1971 मध्ये शोधले.
+Viroid (व्हायरॉइड): RNA only | plants || Virus (विषाणू): DNA or RNA + protein || Virusoid (व्हायरुसॉइड): Needs a helper virus || Prion (प्रायॉन): Protein only | animals
+Three of the four options have (c). Know one fact, that the viroid is naked RNA, and you have the answer.
+चारपैकी तीन पर्यायांत (c) आहे. व्हायरॉइड म्हणजे आवरणरहित RNA हे एक तथ्य पुरेसे.
+First known viroid: potato spindle tuber. | पहिला ज्ञात व्हायरॉइड: potato spindle tuber. || Citrus exocortis is also a viroid disease. | Citrus exocortis हाही व्हायरॉइड रोग. || Viroids do not make any protein. | व्हायरॉइड कोणतेही प्रथिन तयार करत नाहीत.
+#B22-81
+An endemic pest stays in the same area and appears there year after year, usually at a low level. Examples are the rice gall midge in some regions and the mango hopper.
+Endemic कीड एकाच भागात राहते आणि दरवर्षी तेथे येते, सहसा कमी प्रमाणात. उदा. काही भागांतील भातावरील गादमाशी.
+Endemic (प्रदेशनिष्ठ): Same area, every year || Epidemic (साथ): Sudden, severe, wide area || Sporadic (तुरळक): Few places, sometimes || Persistent (सतत): Whole year on the crop | scale insects
+"Few localities" sounds like endemic, but it describes a sporadic pest. The key words are "same area year after year".
+"काही ठिकाणी" हे endemic सारखे वाटते, पण ते sporadic किडीचे वर्णन. महत्त्वाचे शब्द "त्याच भागात दरवर्षी".
+The level at which control should start is the ETL (economic threshold level). | नियंत्रण सुरू करण्याची पातळी म्हणजे ETL (economic threshold level). || Desert locust is an epidemic, migratory pest. | वाळवंटी टोळ ही स्थलांतरित, साथीची कीड. || Locust Warning Organisation is at Jodhpur. | टोळ इशारा संघटना जोधपूर येथे.
+#C22-80
+Neem contains azadirachtin. Insects do not eat the treated leaves, do not moult properly and lay fewer eggs. DDT, aldrin and BHC are man-made chlorine compounds.
+कडुनिंबात azadirachtin असते. फवारलेली पाने कीटक खात नाहीत, त्यांची कात नीट टाकली जात नाही आणि अंडी कमी होतात. DDT, aldrin आणि BHC ही मानवनिर्मित क्लोरीन संयुगे.
+Neem (कडुनिंब): Azadirachtin || Chrysanthemum (शेवंती वर्ग): Pyrethrin || Tobacco (तंबाखू): Nicotine || <i>Derris</i> (डेरिस): Rotenone | fish poison || DDT, BHC, aldrin (डीडीटी इ.): Synthetic organochlorines
+Three of the options have man-made names. Ask only which one can be in a plant.
+तीन नावे मानवनिर्मित रसायनांची. वनस्पतीत कोणते असू शकते एवढेच विचारा.
+5% neem seed extract is used on many crops. | 5% निंबोळी अर्क अनेक पिकांवर वापरतात. || India won the case against the neem patent in Europe. | युरोपमधील नीम पेटंटविरुद्धचा खटला भारताने जिंकला. || Urea in India is coated with neem oil to slow the loss of nitrogen. | नायट्रोजनचा व्यय कमी करण्यासाठी भारतात युरियाला निंबोळी तेलाचा लेप.
+#C22-82
+Both are living pesticides. The bacterium Bt makes crystal (Cry) proteins that break the gut of caterpillars. The fungus <i>Beauveria bassiana</i> grows into the body of insects and kills them.
+दोन्ही जैविक कीटकनाशके. Bt जीवाणू Cry प्रथिने तयार करतो; ती अळ्यांच्या आतड्याला छिद्रे पाडतात. <i>Beauveria bassiana</i> बुरशी कीटकांच्या शरीरात वाढून त्यांना मारते.
+Bt (बीटी): Bacterium | caterpillars || <i>Beauveria bassiana</i> (बिव्हेरिया): Fungus | white muscardine || <i>Metarhizium</i> (मेटाऱ्हायझियम): Fungus | green muscardine | humani || NPV (एनपीव्ही): Virus | <i>Helicoverpa</i> || <i>Trichoderma</i> (ट्रायकोडर्मा): Fungus | kills disease fungi
+Fungi are known for causing disease in crops, so statement II is doubted. Some fungi attack insects.
+बुरशी पिकांवर रोग आणते म्हणून विधान II वर शंका येते. काही बुरशी कीटकांवर हल्ला करतात.
+The Cry gene was put in cotton to make Bt cotton (India, 2002). | Cry जनुक कापसात घालून Bt कापूस (भारत, 2002). || Silkworms are also harmed by <i>Beauveria</i>. | <i>Beauveria</i> मुळे रेशीम अळ्यांनाही रोग होतो. || Bt toxin works only in an alkaline gut, so it is safe for humans. | Bt चे विष अल्कधर्मी आतड्यातच काम करते, म्हणून माणसाला सुरक्षित.
+#B21-66
+Black or stem rust of wheat is caused by the fungus <i>Puccinia graminis tritici</i>. Brown and later black powder comes on the stem, and grains stay thin.
+गव्हाचा काळा किंवा खोडावरील तांबेरा <i>Puccinia graminis tritici</i> या बुरशीमुळे होतो. खोडावर तपकिरी, नंतर काळी पूड येते आणि दाणे बारीक राहतात.
+Black rust (काळा तांबेरा): <i>P. graminis tritici</i> | stem || Brown rust (नारिंगी तांबेरा): <i>P. recondita</i> | leaf || Yellow rust (पिवळा तांबेरा): <i>P. striiformis</i> | stripes, cool areas || <i>P. purpurea</i> (ज्वारीचा तांबेरा): Rust of jowar || <i>Plasmopara viticola</i> (केवडा): Downy mildew of grape
+<i>Puccinia purpurea</i> is also a rust, but of jowar. "tritici" shows wheat.
+<i>Puccinia purpurea</i> हाही तांबेरा, पण ज्वारीचा. "tritici" म्हणजे गहू.
+Rust fungus has five kinds of spores. | तांबेरा बुरशीचे पाच प्रकारचे बीजाणू. || Ug99 is a dangerous race of black rust from Uganda. | Ug99 हा युगांडातील घातक काळा तांबेरा. || Best remedy is to sow resistant varieties. | सर्वोत्तम उपाय प्रतिकारक्षम वाण.
+#C21-81
+Most insecticides act on the nervous system. Organophosphates and carbamates stop the enzyme acetylcholinesterase, so nerves keep on firing, the insect trembles, is paralysed and dies.
+बहुतेक कीटकनाशके चेतासंस्थेवर काम करतात. Organophosphates आणि carbamates हे acetylcholinesterase विकर रोखतात; चेतातंतू सतत उत्तेजित राहून कीटक थरथरतो, पंगू होतो आणि मरतो.
+Organophosphate (ऑर्गनोफॉस्फेट): Malathion | stops cholinesterase || Carbamate (कार्बामेट): Carbaryl | same action || Organochlorine (ऑर्गनोक्लोरीन): DDT | sodium channels of nerves || Fumigant (धुरी): Phosphine | breathing
+Fumigants enter by breathing, so "respiratory" is marked. Most insecticides, whatever the way they enter, hit the nerves.
+धुरीजन्य औषधे श्वासातून जातात, म्हणून "श्वसन" निवडतात. बहुतेक कीटकनाशके कोठूनही शिरली तरी चेतासंस्थेवर काम करतात.
+Atropine is the antidote for organophosphate poisoning. | Organophosphate विषबाधेवर atropine हा उतारा. || Nerve gas sarin works in the same way. | Sarin हा nerve gas याच पद्धतीने काम करतो. || The red triangle on the label means extremely poisonous. | लेबलवरील लाल त्रिकोण म्हणजे अत्यंत विषारी.
+#B20-56
+In tobacco mosaic, caused by the TMV virus, chlorophyll is destroyed in patches. Light and dark green areas look like a mosaic, and the leaves shrink and curl.
+तंबाखूचा मोझॅक TMV विषाणूमुळे होतो; हरितद्रव्य ठिकठिकाणी नष्ट होते. फिकट आणि गडद हिरवे पट्टे मोझॅकसारखे दिसतात आणि पाने आखडतात.
+Mosaic (मोझॅक): Virus | patchy leaf || Canker (खैऱ्या): Bacteria | corky spots || Smut (काणी): Fungus | black powder in grain || <i>Rhizoctonia</i> (ऱ्हायझोक्टोनिया): Fungus | root rot
+Citrus canker also marks leaves, but as raised spots, not as a loss of green in patches.
+Canker मुळेही पानांवर खुणा येतात, पण उंचावलेले ठिपके; हिरवेपणा जात नाही.
+TMV was the first virus to be crystallised (Stanley, 1935). | स्फटिकरूपात मिळालेला पहिला विषाणू TMV (Stanley, 1935). || It spreads by touch and tools; smokers can carry it. | तो स्पर्श आणि अवजारांनी पसरतो. || Yellow vein mosaic of okra is spread by whitefly. | भेंडीचा पिवळा शिरा मोझॅक पांढऱ्या माशीने पसरतो.
+#B19-80
+The right type for the pest, how well it works and the right dose decide the result. Colour has no effect, so (d) is out.
+किडीसाठी योग्य प्रकार, औषधाची कार्यक्षमता आणि योग्य मात्रा यांवर परिणाम ठरतो. रंगाचा परिणाम नाही, म्हणून (d) बाद.
+Type (प्रकार): Contact, stomach or systemic || Efficiency (कार्यक्षमता): Kills the target pest || Dose (मात्रा): Less gives resistance | more gives residue || Colour of label (लेबलचा रंग): Shows the level of poison
+The colour of the triangle on the packet is important, but it is not the colour of the insecticide.
+पाकिटावरील त्रिकोणाचा रंग महत्त्वाचा, पण तो कीटकनाशकाचा रंग नाही.
+Toxicity order: red, yellow, blue, green. | विषारीपणाचा क्रम: लाल, पिवळा, निळा, हिरवा. || Spray in the evening to save honey bees. | मधमाशा वाचवण्यासाठी संध्याकाळी फवारणी. || Harvest only after the waiting period. | प्रतीक्षा कालावधीनंतरच काढणी.
+#C19-81
+The MPSC key takes both Bordeaux mixture and sulphur. Sulphur is the main remedy for powdery mildew; copper fungicides such as Bordeaux mixture also check it. Endosulfan is for insects.
+MPSC उत्तरसूचीनुसार बोर्डो मिश्रण आणि गंधक दोन्ही. भुरीवर गंधक हा मुख्य उपाय; बोर्डो मिश्रणासारखी ताम्रयुक्त बुरशीनाशकेही ती रोखतात. Endosulfan कीटकांसाठी.
+Powdery mildew (भुरी): White powder on upper side | sulphur || Downy mildew (केवडा): Yellow above, growth below | Bordeaux mixture, metalaxyl || Endosulfan (एंडोसल्फान): Insecticide | banned || Alum (तुरटी): Clears water
+"Only sulphur" is strongly tempting as it is the best known remedy. The key accepts the wider option.
+"फक्त गंधक" हा मोठा मोह, कारण तो सर्वपरिचित उपाय. उत्तरसूचीत व्यापक पर्याय आहे.
+MPSC asked sulphur again for powdery mildew in 2025. | 2025 मध्ये भुरीसाठी गंधक पुन्हा विचारले. || Bhuri is severe in dry, cool weather. | भुरी कोरड्या, थंड हवामानात जास्त. || Bordeaux mixture should be used fresh. | बोर्डो मिश्रण ताजेच वापरावे.
+#R18-42
+Lack of copper causes exanthema in citrus: blisters and slits in the bark from which gum comes out. Twigs dry from the tip as it grows worse.
+तांब्याच्या कमतरतेने लिंबूवर्गीय झाडांत exanthema होतो: सालीवर फोड आणि भेगा पडून डिंक येतो. वाढल्यास फांद्या शेंड्याकडून वाळतात.
+Exanthema (एक्झँथेमा): Copper || White bud (पांढरी कळी): Zinc | maize || Khaira (खैरा): Zinc | rice || Whiptail (व्हिपटेल): Molybdenum | cauliflower || Heart rot (हार्ट रॉट): Boron | beet
+Dieback is also linked with copper, but it means drying from the tip. Gum and blisters mean exanthema.
+Dieback ही तांब्याशी संबंधित, पण त्यात शेंड्याकडून वाळणे. डिंक आणि फोड म्हणजे exanthema.
+Reclamation disease of cereals is also due to copper. | धान्यांचा reclamation रोगही तांब्याच्या कमतरतेने. || Copper is a part of plastocyanin in photosynthesis. | प्रकाशसंश्लेषणातील plastocyanin मध्ये तांबे असते. || Remedy is a spray of copper sulphate. | उपाय: copper sulphate ची फवारणी.
+#B18-82
+Late blight of potato is caused by <i>Phytophthora infestans</i>. Black patches come on the leaves in cool, wet weather and tubers rot. It brought the Irish famine of 1845.
+बटाट्याचा उशिरा येणारा करपा <i>Phytophthora infestans</i> मुळे होतो. थंड, दमट हवेत पानांवर काळे चट्टे येतात आणि कंद कुजतात. त्यामुळे 1845 चा आयरिश दुष्काळ पडला.
+Late blight (उशिरा करपा): <i>Phytophthora infestans</i> || Early blight (लवकर करपा): <i>Alternaria solani</i> | rings like a target || Damping off (रोपे कोलमडणे): <i>Pythium</i> || White rust (पांढरा तांबेरा): <i>Albugo candida</i> | mustard
+Early and late blight are two diseases with two germs. Read the first word.
+लवकर आणि उशिरा येणारा करपा हे वेगळे रोग, वेगळे जंतू. पहिला शब्द वाचा.
+<i>Phytophthora</i> means plant destroyer. | <i>Phytophthora</i> म्हणजे वनस्पती नष्ट करणारा. || Anton de Bary, father of plant pathology, proved its cause. | वनस्पती रोगशास्त्राचे जनक Anton de Bary यांनी कारण सिद्ध केले. || It also attacks tomato. | तो टोमॅटोवरही येतो.
+#C18-57
+Bunchy top is a virus disease of the banana. New leaves stay short and crowd at the top like a bunch. It is spread by the banana aphid.
+Bunchy top हा केळीचा विषाणूजन्य रोग (पर्णगुच्छ). नवी पाने आखूड राहून शेंड्यावर गुच्छासारखी दिसतात. तो केळीवरील माव्यामुळे पसरतो.
+Banana (केळी): Bunchy top | Panama wilt | Sigatoka || Papaya (पपई): Ring spot, leaf curl || Citrus (लिंबूवर्गीय): Canker, tristeza || Sugarcane (ऊस): Red rot, grassy shoot
+Papaya too has a crown of leaves at the top. The common name bunchy top is given with banana.
+पपईलाही शेंड्यावर पानांचा झुपका असतो. Bunchy top हे नाव केळीसोबत विचारले जाते.
+Aphid: <i>Pentalonia nigronervosa</i>. | मावा: <i>Pentalonia nigronervosa</i>. || Remedy: remove diseased plants and use tissue culture plants. | उपाय: रोगट झाडे काढणे, ऊतीसंवर्धित रोपे वापरणे. || Jalgaon is the leading banana district of Maharashtra. | जळगाव हा महाराष्ट्रातील प्रमुख केळी जिल्हा.
+#B17-80
+Endosulfan is an organochlorine insecticide. It harmed people in Kasaragod, Kerala, where it was sprayed on cashew. The Supreme Court stopped its use in 2011.
+Endosulfan हे ऑर्गनोक्लोरीन कीटकनाशक. केरळमधील कासरगोड येथे काजूवर फवारल्याने लोकांना गंभीर त्रास झाला. सर्वोच्च न्यायालयाने 2011 मध्ये त्यावर बंदी घातली.
+Insecticide (कीटकनाशक): Endosulfan, DDT, malathion || Fungicide (बुरशीनाशक): Sulphur, mancozeb, Bordeaux mixture || Herbicide (तणनाशक): 2,4-D, glyphosate, atrazine || Bactericide (जीवाणूनाशक): Streptocycline || Rodenticide (उंदीरनाशक): Zinc phosphide
+"Sulfan" looks like sulphur, a fungicide. Endosulfan kills insects.
+"Sulfan" हे sulphur सारखे दिसते; ते बुरशीनाशक. Endosulfan कीटक मारते.
+It is on the list of the Stockholm Convention. | ते स्टॉकहोम कराराच्या यादीत आहे. || Such chemicals that stay long are POPs. | दीर्घकाळ टिकणारी अशी रसायने म्हणजे POPs. || They collect in fat and grow along the food chain. | ती मेदात साठून अन्नसाखळीत वाढतात.
+#B17-82
+2,4-D is a selective weed killer. It is a synthetic auxin that kills broad-leaved (dicot) weeds in wheat, maize and sugarcane without harm to the crop.
+2,4-D हे निवडक तणनाशक. हे कृत्रिम ऑक्सिन गहू, मका, उसातील रुंद पानांची (द्विदल) तणे मारते, पिकाला इजा करत नाही.
+2,4-D (2,4-डी): Selective | broad-leaved weeds || Glyphosate (ग्लायफोसेट): Kills all plants || Atrazine (ॲट्राझिन): Maize, sugarcane || Alachlor (ॲलाक्लोर): Before weeds come up
+The name in numbers looks like a common pesticide such as DDT. DDT is for insects, 2,4-D for weeds.
+आकडे असलेले नाव DDT सारख्या कीटकनाशकासारखे वाटते. DDT कीटकांसाठी, 2,4-D तणांसाठी.
+Weed of gajar gavat: <i>Parthenium hysterophorus</i>. | गाजर गवत: <i>Parthenium hysterophorus</i>. || The Mexican beetle <i>Zygogramma</i> eats it. | मेक्सिकन भुंगा <i>Zygogramma</i> ते खातो. || Full form: 2,4-dichlorophenoxyacetic acid. | पूर्ण रूप: 2,4-dichlorophenoxyacetic acid.
+#A16-77
+Tikka is found on groundnut. The fungus <i>Cercospora</i> makes dark round spots on the leaves, and yield can fall by a large part.
+टिक्का भुईमुगावर आढळतो. <i>Cercospora</i> बुरशीमुळे पानांवर गडद गोल ठिपके येतात आणि उत्पादन मोठ्या प्रमाणात घटते.
+Groundnut (भुईमूग): Tikka, rust, collar rot || Tomato (टोमॅटो): Leaf curl, blight || Cotton (कापूस): Black arm, wilt || Lemon (लिंबू): Canker
+Lemon also has round spots, but those are canker. Match tikka only with groundnut.
+लिंबावरही गोल ठिपके येतात, पण तो canker. टिक्का फक्त भुईमुगाशी जोडा.
+Asked again in 2024 and 2025. | 2024 आणि 2025 मध्ये पुन्हा विचारला. || Junagadh has the ICAR research institute on groundnut. | जुनागढ येथे ICAR ची भुईमूग संशोधन संस्था. || Rosette of groundnut is a virus disease. | भुईमुगाचा rosette हा विषाणूजन्य रोग.
+#R15-60
+Agrimycin is an antibiotic mixture of streptomycin and oxytetracycline. It is sprayed against bacterial diseases such as citrus canker and black arm of cotton.
+Agrimycin हे streptomycin आणि oxytetracycline चे मिश्रण (प्रतिजैविक). Citrus canker, कापसाचा black arm अशा जीवाणूजन्य रोगांवर फवारतात.
+Agrimycin, streptocycline (ॲग्रिमायसिन): Bacteria || Bordeaux, sulphur, carbendazim (बोर्डो इ.): Fungi || Viral diseases (विषाणूजन्य रोग): No medicine | control the insect carrier || Tetracycline (टेट्रासायक्लिन): Mycoplasma diseases such as little leaf of brinjal
+Its tetracycline part also acts on mycoplasma, so (4) is a close option. The main use is against bacteria.
+त्यातील tetracycline मायकोप्लाझ्मावरही काम करते, म्हणून (4) जवळचा पर्याय. मुख्य उपयोग जीवाणूंवर.
+Use of streptomycin on crops is being stopped to check resistance. | प्रतिरोध टाळण्यासाठी पिकांवरील streptomycin चा वापर कमी केला जात आहे. || Aureofungin is an antibiotic against fungi. | Aureofungin हे बुरशीविरोधी प्रतिजैविक. || Waksman discovered streptomycin. | Streptomycin चा शोध वॅक्समन यांनी लावला.
+#A15-80
+Bordeaux mixture is made from copper sulphate and lime (calcium hydroxide) in water. Lime takes away the acid of copper sulphate so that leaves do not burn.
+बोर्डो मिश्रण मोरचूद आणि चुना पाण्यात मिसळून करतात. चुना मोरचुदाची आम्लता कमी करतो, म्हणून पाने करपत नाहीत.
+Copper sulphate (मोरचूद): Kills fungus || Lime (चुना): Removes acidity, helps sticking || 1% mixture (1% मिश्रण): 1 kg + 1 kg + 100 L water || Test (चाचणी): Iron knife should not turn red
+Lime and sulphur make another remedy, lime sulphur. The copper is the mark of Bordeaux mixture.
+चुना आणि गंधक मिळून वेगळे औषध lime sulphur. बोर्डोची खूण म्हणजे तांबे.
+Do not mix in a metal pot; use plastic or earthen. | धातूच्या भांड्यात करू नये; प्लास्टिक किंवा मातीचे वापरावे. || Named after the Bordeaux region of France. | फ्रान्समधील बोर्डो प्रदेशावरून नाव. || MPSC asked its parts again in 2025. | 2025 मध्ये घटक पुन्हा विचारले.
+#I14-80
+Chlorosis is yellowing of leaves for want of chlorophyll. Iron is needed to make chlorophyll; without it young leaves turn yellow while veins stay green. It is common in lime-rich soil.
+Chlorosis म्हणजे हरितद्रव्याअभावी पाने पिवळी पडणे. हरितद्रव्य तयार होण्यास लोह लागते; त्याशिवाय कोवळी पाने पिवळी पडतात, शिरा हिरव्या राहतात. चुनखडीयुक्त जमिनीत हे सामान्य.
+Iron (लोह): Young leaves yellow || Nitrogen, magnesium (नायट्रोजन, मॅग्नेशियम): Old leaves yellow || Boron (बोरॉन): Tip dies, fruit cracks || Molybdenum (मॉलिब्डेनम): Whiptail
+Magnesium and nitrogen are not in the options. Among those given, only iron is tied to chlorophyll.
+मॅग्नेशियम आणि नायट्रोजन पर्यायात नाहीत. दिलेल्यांत फक्त लोह हरितद्रव्याशी संबंधित.
+Remedy: spray of ferrous sulphate (hirakas). | उपाय: ferrous sulphate (हिराकस) ची फवारणी. || Iron does not move from old leaves to new. | लोह जुन्या पानांतून नव्यात जात नाही. || Sugarcane "kevda" in Maharashtra is due to lack of iron. | उसावरील "केवडा" (पिवळेपणा) लोहाच्या कमतरतेने.
+#I14-85
+Benomyl is a systemic fungicide of the benzimidazole group. It is used to protect fruit from moulds in the field and in storage.
+Benomyl हे benzimidazole गटातील आंतरप्रवाही बुरशीनाशक. शेतात आणि साठवणीत फळांना बुरशीपासून वाचवण्यासाठी वापरतात.
+Benomyl (बेनोमिल): Fungicide for fruit || Benzoic acid (बेंझोइक आम्ल): Preservative of squash, jam || Sodium thiosulphate (थायोसल्फेट): "Hypo" of photography || Sulphur dioxide (सल्फर डायऑक्साइड): Dried fruit, grapes
+Benzoic acid also stops moulds, but in processed food such as squash, not on whole fruit.
+Benzoic acid ही बुरशी रोखते, पण स्क्वॅशसारख्या प्रक्रिया केलेल्या पदार्थांत, संपूर्ण फळांवर नाही.
+Systemic means it moves inside the plant. | आंतरप्रवाही म्हणजे वनस्पतीच्या आत पसरणारे. || Benomyl changes to carbendazim in the plant. | वनस्पतीत benomyl चे carbendazim होते. || Its use has been stopped in many countries. | अनेक देशांत त्याचा वापर बंद.
+#S14-82
+Khaira of rice is due to lack of zinc; brown spots appear on lower leaves. Y. L. Nene explained it in 1966. Powdery mildew is caused by a fungus (<i>Erysiphe</i> / <i>Blumeria</i>), not by lack of potassium. So only (a).
+भाताचा खैरा रोग जस्ताच्या कमतरतेने; खालच्या पानांवर तपकिरी ठिपके. Y. L. Nene यांनी 1966 मध्ये कारण दाखवले. भुरी बुरशीमुळे (<i>Erysiphe</i> / <i>Blumeria</i>), पोटॅशियमच्या कमतरतेने नाही. म्हणून फक्त (a).
+Khaira (खैरा): Zinc | rice || White bud (पांढरी कळी): Zinc | maize || Potassium (पोटॅशियम): Edges of old leaves burn || Powdery mildew (भुरी): Fungus
+Khaira and khairya (canker of citrus) sound alike in Marathi. One is deficiency of zinc, the other bacterial.
+मराठीत खैरा आणि खैऱ्या (canker) सारखे वाटतात. एक जस्ताची कमतरता, दुसरा जीवाणूजन्य.
+Remedy: zinc sulphate, 20 to 25 kg per hectare. | उपाय: zinc sulphate, हेक्टरी 20 ते 25 kg. || Deficiency diseases do not spread from plant to plant. | कमतरतेचे रोग एका झाडाकडून दुसऱ्याकडे पसरत नाहीत. || Blast of rice: <i>Pyricularia oryzae</i>. | भाताचा करपा (blast): <i>Pyricularia oryzae</i>.
+#R13-54
+All four are right. DDT killed malaria mosquitoes and typhus lice, and so it saved many lives in World War II. But it is very poisonous to fish, does not break down easily and collects in body fat.
+चारही बरोबर. DDT ने मलेरियाचे डास आणि टायफसच्या उवा मारल्या, म्हणून दुसऱ्या महायुद्धात अनेक जीव वाचले. पण ते माशांना फार विषारी, सहज विघटित होत नाही आणि मेदात साठते.
+Useful side (उपयोग): Malaria, typhus || Harmful side (हानी): Fish, thin eggshells of birds || Biomagnification (जैवविशालन): Rises at each step of food chain || Paul Müller (पॉल म्युलर): Nobel 1948
+"High toxicity towards fish" is doubted by many as DDT is known for birds. It is true as well.
+DDT पक्ष्यांच्या संदर्भात प्रसिद्ध म्हणून "माशांना विषारी" यावर शंका येते. तेही खरे आहे.
+Rachel Carson wrote <i>Silent Spring</i> (1962) on it. | रॅचेल कार्सन यांनी त्यावर <i>Silent Spring</i> (1962) लिहिले. || DDT is banned in farming in India (1989). | भारतात शेतीसाठी DDT वर बंदी (1989). || It was first made by Zeidler in 1874. | ते प्रथम Zeidler यांनी 1874 मध्ये तयार केले.
+#A12-35
+The key gives neem. Neem seeds and leaves have azadirachtin, which is used as a pesticide on a large scale. Jatropha is grown mainly for biodiesel.
+उत्तरसूचीनुसार कडुनिंब. कडुनिंबाच्या बिया आणि पानांत azadirachtin असते; ते कीडनाशक म्हणून मोठ्या प्रमाणात वापरतात. Jatropha मुख्यतः जैवडिझेलसाठी.
+Neem (कडुनिंब): Azadirachtin | pesticide || <i>Jatropha</i> (मोगली एरंड): Biodiesel || <i>Ipomoea</i> (बेशरम): Weed | poisonous to cattle || Karanj (करंज): Oil | biodiesel, also on pests
+"All the above" is tempting, as farmers use many bitter plants in dashparni ark. The key accepts only neem.
+दशपर्णी अर्कात अनेक कडू वनस्पती वापरतात म्हणून "वरील सर्व" हा मोह. उत्तरसूचीत फक्त कडुनिंब.
+Neem: <i>Azadirachta indica</i>, family Meliaceae. | कडुनिंब: <i>Azadirachta indica</i>, कुळ Meliaceae. || Dashparni ark is made from ten kinds of leaves. | दशपर्णी अर्क दहा प्रकारच्या पानांपासून. || Neem cake is also used as manure against nematodes. | निंबोळी पेंड सूत्रकृमींविरुद्ध खत म्हणूनही वापरतात.

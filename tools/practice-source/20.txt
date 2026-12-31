@@ -1,0 +1,220 @@
+#P20-1|20|3
+Match the crop and disease:<br>(a) Sugarcane (b) Rice (c) Bajra (d) Okra<br>(i) Blast (ii) Yellow vein mosaic (iii) Red rot (iv) Ergot
+पीक आणि रोग यांच्या जोड्या लावा:<br>(a) ऊस (b) भात (c) बाजरी (d) भेंडी<br>(i) ब्लास्ट (करपा) (ii) पिवळा शिरा मोझॅक (iii) लाल कुज (iv) अरगट
+a-i, b-iii, c-iv, d-ii|a-iii, b-iv, c-i, d-ii|a-iii, b-i, c-iv, d-ii|a-iii, b-i, c-ii, d-iv
+=
+Red rot is of sugarcane, blast of rice, ergot of bajra and yellow vein mosaic of okra.
+लाल कुज उसाची, ब्लास्ट भाताचा, अरगट बाजरीचा आणि पिवळा शिरा मोझॅक भेंडीचा.
+Red rot (लाल कुज): <i>Colletotrichum falcatum</i> || Blast (करपा): <i>Pyricularia oryzae</i> || Ergot (अरगट): <i>Claviceps</i> || Yellow vein mosaic (पिवळा शिरा मोझॅक): Virus | whitefly
+Bajra has downy mildew (gosavi) and ergot. Both are asked; ergot is on the ear.
+बाजरीवर गोसावी (downy mildew) आणि अरगट दोन्ही येतात. अरगट कणसावर येतो.
+Red rot is called the cancer of sugarcane. | लाल कुजीला उसाचा कर्करोग म्हणतात. || The cane splits red inside with white patches. | ऊस चिरल्यास आत लाल आणि पांढरे पट्टे दिसतात. || Gosavi of bajra: <i>Sclerospora graminicola</i>. | बाजरीचा गोसावी: <i>Sclerospora graminicola</i>.
+#P20-2|20|1
+The insect that spreads leaf curl of cotton, tomato and papaya is:
+कापूस, टोमॅटो आणि पपईचा leaf curl (बोकड्या / पर्णगुच्छ) रोग पसरवणारा कीटक कोणता?
+whitefly|honey bee|locust|termite
+पांढरी माशी|मधमाशी|टोळ|वाळवी
+Whitefly (<i>Bemisia tabaci</i>) sucks sap and carries the leaf curl virus from sick to healthy plants. So control of the virus means control of the whitefly.
+पांढरी माशी (<i>Bemisia tabaci</i>) रस शोषते आणि leaf curl चा विषाणू रोगट झाडाकडून निरोगी झाडाकडे नेते. म्हणून विषाणूचे नियंत्रण म्हणजे पांढऱ्या माशीचे नियंत्रण.
+Whitefly (पांढरी माशी): Leaf curl, yellow vein mosaic || Aphid (मावा): Bunchy top of banana, papaya ring spot || Thrips (फुलकिडे): Tomato spotted wilt || Leafhopper (तुडतुडे): Tungro of rice, little leaf of brinjal
+Only sucking insects spread plant viruses this way. Locust and termite chew.
+फक्त रस शोषणारे कीटक असे विषाणू पसरवतात. टोळ आणि वाळवी कुरतडतात.
+Yellow sticky traps catch whitefly. | पिवळे चिकट सापळे पांढरी माशी पकडतात. || There is no direct medicine for plant viruses. | वनस्पती विषाणूंवर थेट औषध नाही. || Sticky honeydew brings black sooty mould. | चिकट मधासारख्या स्रावावर काळी बुरशी (sooty mould) वाढते.
+#P20-3|20|2
+Bt cotton protects itself mainly from:
+Bt कापूस मुख्यतः कशापासून स्वतःचे संरक्षण करतो?
+whitefly|bollworm|wilt fungus|weeds
+पांढरी माशी|बोंडअळी|मर रोगाची बुरशी|तणे
+Bt cotton has the cry gene of <i>Bacillus thuringiensis</i>. When the bollworm eats it, the protein makes holes in its gut and it dies.
+Bt कापसात <i>Bacillus thuringiensis</i> चे cry जनुक असते. बोंडअळीने तो खाल्ल्यास प्रथिनामुळे तिच्या आतड्याला छिद्रे पडून ती मरते.
+Cry1Ac, Cry2Ab (क्राय जनुके): Cotton bollworms || Cry1Ab (क्राय1Ab): Corn borer || Sucking pests (रस शोषणाऱ्या किडी): Bt does not control | whitefly, aphid, jassid || Pink bollworm (गुलाबी बोंडअळी): Has become resistant
+Farmers think Bt cotton needs no spray at all. Sucking pests still attack it.
+Bt कापसाला फवारणी लागतच नाही असे वाटते. रस शोषणाऱ्या किडी तरीही येतात.
+Bt cotton is the only GM crop grown widely in India, from 2002. | भारतात मोठ्या प्रमाणात घेतले जाणारे एकमेव GM पीक Bt कापूस, 2002 पासून. || A border of non-Bt cotton is called refuge. | कडेला लावलेला non-Bt कापूस म्हणजे refuge. || GEAC approves GM crops in India. | भारतात GM पिकांना GEAC मान्यता देते.
+#P20-4|20|4
+Which pair is <b>wrong</b>?
+कोणती जोडी <b>चूक</b> आहे?
+Glyphosate: herbicide|Malathion: insecticide|Mancozeb: fungicide|Zinc phosphide: fungicide
+ग्लायफोसेट: तणनाशक|मॅलॅथिऑन: कीटकनाशक|मँकोझेब: बुरशीनाशक|झिंक फॉस्फाइड: बुरशीनाशक
+Zinc phosphide is a rat poison. In the stomach it gives phosphine gas, which kills the rat. The other three pairs are right.
+Zinc phosphide हे उंदरांचे विष. पोटात त्यापासून phosphine वायू तयार होऊन उंदीर मरतो. इतर तीन जोड्या बरोबर.
+Herbicide (तणनाशक): 2,4-D, glyphosate, atrazine || Insecticide (कीटकनाशक): Malathion, DDT || Fungicide (बुरशीनाशक): Sulphur, mancozeb || Rodenticide (उंदीरनाशक): Zinc phosphide, warfarin || Nematicide (सूत्रकृमीनाशक): Carbofuran
+Zinc sulphate is a fertiliser for khaira and zinc phosphide a poison. The two names are close.
+Zinc sulphate हे खैऱ्यासाठी खत आणि zinc phosphide हे विष. नावे जवळची.
+Aluminium phosphide tablets are used in grain stores. | धान्य कोठारात aluminium phosphide च्या गोळ्या वापरतात. || Warfarin stops blood from clotting. | Warfarin रक्त गोठू देत नाही. || Rats spoil grain and spread leptospirosis. | उंदीर धान्य नासतात आणि leptospirosis पसरवतात.
+#P20-5|20|3
+Consider the statements:<br>(a) Khaira of rice is due to lack of zinc.<br>(b) Whiptail of cauliflower is due to lack of molybdenum.<br>(c) Heart rot of beet is due to lack of iron.<br>Which are correct?
+विधानांचा विचार करा:<br>(a) भाताचा खैरा जस्ताच्या कमतरतेने होतो.<br>(b) फुलकोबीचा whiptail मॉलिब्डेनमच्या कमतरतेने होतो.<br>(c) बीटचा heart rot लोहाच्या कमतरतेने होतो.<br>कोणती बरोबर?
+(a) and (c)|(b) and (c)|(a) and (b)|(a), (b) and (c)
+(a) आणि (c)|(b) आणि (c)|(a) आणि (b)|(a), (b) आणि (c)
+(a) and (b) are right. Heart rot of beet is due to lack of boron, not iron.
+(a) आणि (b) बरोबर. बीटचा heart rot बोरॉनच्या कमतरतेने होतो, लोहाच्या नाही.
+Zinc (जस्त): Khaira, white bud || Molybdenum (मॉलिब्डेनम): Whiptail || Boron (बोरॉन): Heart rot, fruit cracking || Copper (तांबे): Exanthema || Calcium (कॅल्शियम): Blossom end rot of tomato
+Iron causes chlorosis of young leaves. It has no "rot" disease.
+लोहामुळे कोवळ्या पानांचा chlorosis होतो. त्याचा "rot" रोग नाही.
+Cracks in pomegranate fruit are linked with boron and uneven watering. | डाळिंब फळे तडकणे बोरॉन आणि अनियमित पाण्याशी संबंधित. || Molybdenum is a part of nitrogenase. | मॉलिब्डेनम nitrogenase विकराचा भाग. || These elements are needed in small amounts: micronutrients. | ही कमी प्रमाणात लागणारी सूक्ष्म अन्नद्रव्ये.
+#P20-6|20|1
+Assertion (A): Crop rotation lessens the attack of pests.<br>Reason (R): The pest does not get its host plant in the next season.
+विधान (A): पीक फेरपालटाने किडींचा प्रादुर्भाव कमी होतो.<br>कारण (R): पुढील हंगामात किडीला तिचे पोषक पीक मिळत नाही.
+Both are true and (R) explains (A)|Both are true but (R) does not explain (A)|(A) is true, (R) is false|Both are false
+दोन्ही बरोबर आणि (R) हे (A) चे स्पष्टीकरण|दोन्ही बरोबर पण (R) हे (A) चे स्पष्टीकरण नाही|(A) बरोबर, (R) चूक|दोन्ही चूक
+Many pests live on one crop or its family. When another crop is grown, they starve and their number falls. So the reason explains the statement.
+अनेक किडी एकाच पिकावर किंवा त्याच्या कुळावर जगतात. दुसरे पीक घेतल्यास त्या उपाशी राहून संख्या घटते. म्हणून कारण हे स्पष्टीकरण.
+Crop rotation (पीक फेरपालट): Different crops by turn || Mixed cropping (मिश्र पीक): Two crops together || Monoculture (एकपीक पद्धत): Same crop each year | more pests || Trap crop (सापळा पीक): Draws the pest away
+Crop rotation is known for adding nitrogen by legumes. That is another gain, not the reason for fewer pests.
+फेरपालट शेंगवर्गीय पिकांमुळे नत्र वाढवण्यासाठी प्रसिद्ध. तो दुसरा फायदा; किडी कमी होण्याचे कारण नाही.
+Rotate crops of different families. | वेगवेगळ्या कुळांतील पिकांची फेरपालट करा. || Deep summer ploughing kills pupae in the soil. | उन्हाळी खोल नांगरटीने जमिनीतील कोष मरतात. || These are cultural methods of pest control. | या मशागतीय नियंत्रण पद्धती.
+#P20-7|20|2
+Which of these is used for biological control of sugarcane borer?
+उसावरील खोडकिडीच्या जैविक नियंत्रणासाठी काय वापरतात?
+<i>Rhizobium</i>|<i>Trichogramma</i>|2,4-D|<i>Nosema</i>
+=
+<i>Trichogramma</i> is a tiny wasp that lays its eggs inside the eggs of the borer. The borer egg dies before the larva is born. Cards with these eggs (Trichocards) are tied on leaves.
+<i>Trichogramma</i> ही सूक्ष्म गांधीलमाशी खोडकिडीच्या अंड्यांत स्वतःची अंडी घालते. अळी बाहेर येण्यापूर्वीच किडीचे अंडे नष्ट होते. ही अंडी असलेली कार्डे (ट्रायकोकार्ड) पानांना बांधतात.
+<i>Trichogramma</i> (ट्रायकोग्रामा): Egg parasite || <i>Chrysoperla</i> (क्रायसोपर्ला): Aphids, whitefly || Ladybird beetle (लेडीबर्ड): Aphids || <i>Cryptolaemus</i> (क्रिप्टोलेमस): Mealy bug || <i>Trichoderma</i> (ट्रायकोडर्मा): Fungus against disease fungi
+<i>Trichogramma</i> and <i>Trichoderma</i> begin alike. The first is an insect against insects, the second a fungus against fungi.
+<i>Trichogramma</i> आणि <i>Trichoderma</i> सारखे सुरू होतात. पहिला कीटकाविरुद्ध कीटक, दुसरी बुरशीविरुद्ध बुरशी.
+Do not spray insecticide after tying Trichocards. | ट्रायकोकार्ड बांधल्यानंतर कीटकनाशक फवारू नये. || <i>Nosema</i> is a parasite that harms silkworm and honey bee. | <i>Nosema</i> हा रेशीम अळी आणि मधमाशीचा परजीवी. || Vedalia beetle controlled cottony cushion scale of citrus. | Vedalia भुंग्याने लिंबूवर्गीय cottony cushion scale रोखला.
+#P20-8|20|4
+A white powder like flour on the upper surface of grape leaves in cool, dry weather shows:
+थंड, कोरड्या हवेत द्राक्षाच्या पानांच्या वरच्या बाजूस पिठासारखी पांढरी पूड दिसते. हा कोणता रोग?
+downy mildew|rust|canker|powdery mildew
+केवडा (downy mildew)|तांबेरा|खैऱ्या (canker)|भुरी (powdery mildew)
+Powdery mildew (bhuri) grows on the upper surface as white powder and likes dry, cool air. The fungus of grape is <i>Uncinula necator</i>.
+भुरी पानाच्या वरच्या बाजूस पांढऱ्या पुडीसारखी वाढते आणि तिला कोरडी, थंड हवा मानवते. द्राक्षावरील बुरशी <i>Uncinula necator</i>.
+Powdery mildew (भुरी): Upper side | dry weather | sulphur || Downy mildew (केवडा): Oily yellow spots above, white growth below | wet weather | copper || Rust (तांबेरा): Brown powder || Canker (खैऱ्या): Corky spots
+Both mildews give a white growth. Look at the side of the leaf and the weather.
+दोन्ही रोगांत पांढरी वाढ दिसते. पानाची बाजू आणि हवामान पाहा.
+Nashik is the grape capital of India. | नाशिक ही भारताची द्राक्ष राजधानी. || ICAR's grape research centre is at Manjari, Pune. | ICAR चे द्राक्ष संशोधन केंद्र मांजरी, पुणे येथे. || Unseasonal rain in winter brings downy mildew. | हिवाळ्यातील अवकाळी पावसाने केवडा वाढतो.
+#P20-9|20|2
+The Irish famine of 1845 was caused by a disease of:
+1845 चा आयरिश दुष्काळ कोणत्या पिकाच्या रोगामुळे पडला?
+wheat|potato|rice|maize
+गहू|बटाटा|भात|मका
+Late blight, caused by <i>Phytophthora infestans</i>, destroyed the potato crop, the main food of Ireland. About ten lakh people died and many left the country.
+<i>Phytophthora infestans</i> मुळे होणाऱ्या उशिरा येणाऱ्या करप्याने आयर्लंडचे मुख्य अन्न असलेले बटाटा पीक नष्ट झाले. सुमारे दहा लाख लोक मरण पावले आणि अनेकांनी देश सोडला.
+Irish famine (आयरिश दुष्काळ): Late blight of potato | 1845 || Bengal famine (बंगाल दुष्काळ): Brown spot of rice | 1943 | <i>Helminthosporium oryzae</i> || Coffee in Ceylon (श्रीलंका): Rust | <i>Hemileia vastatrix</i> || Ergotism (अरगटिझम): Rye | Europe
+The Bengal famine is the Indian example and is of rice. Do not exchange the two.
+बंगालचा दुष्काळ हे भारतातील उदाहरण आणि भाताचे. दोन्हींची अदलाबदल करू नका.
+After coffee rust, Ceylon turned to tea. | कॉफीच्या तांबेऱ्यानंतर श्रीलंका चहाकडे वळली. || Potato came to India with the Portuguese. | बटाटा पोर्तुगीजांमुळे भारतात आला. || Growing one variety everywhere is risky. | सर्वत्र एकच वाण घेणे धोक्याचे.
+#P20-10|20|3
+Root-knot disease of tomato and brinjal is caused by:
+टोमॅटो आणि वांग्याचा मूळगाठ (root-knot) रोग कशामुळे होतो?
+a virus|a bacterium|a nematode|lack of zinc
+विषाणू|जीवाणू|सूत्रकृमी|जस्ताची कमतरता
+The nematode <i>Meloidogyne</i> enters the root and makes swellings. The plant cannot take water well, so it stays small and wilts by day.
+<i>Meloidogyne</i> सूत्रकृमी मुळात शिरून गाठी तयार करते. झाडाला पाणी नीट घेता येत नाही, म्हणून ते खुजे राहते आणि दिवसा कोमेजते.
+Root knot (मूळगाठ): <i>Meloidogyne</i> | harmful || Root nodule (मूळग्रंथी): <i>Rhizobium</i> | useful, fixes nitrogen || Crown gall (क्राऊन गॉल): <i>Agrobacterium</i> | bacterium || Club root (क्लब रूट): <i>Plasmodiophora</i> | cabbage
+Swellings on pulses are useful nodules. Those on tomato are a disease. The crop tells the difference.
+कडधान्यांच्या मुळांवरील गाठी उपयुक्त. टोमॅटोवरील गाठी म्हणजे रोग. पिकावरून फरक कळतो.
+Marigold roots give out a chemical that harms nematodes. | झेंडूची मुळे सूत्रकृमींना मारक रसायन सोडतात. || Nodules rub off easily; knots do not. | मूळग्रंथी सहज निघतात; गाठी निघत नाहीत. || <i>Agrobacterium</i> is used in genetic engineering to carry genes. | जनुक अभियांत्रिकीत जनुक वाहण्यासाठी <i>Agrobacterium</i> वापरतात.
+#P20-11|20|1
+In the label of a pesticide, the colour of the triangle for the most poisonous class is:
+कीटकनाशकाच्या लेबलवर सर्वाधिक विषारी गटाच्या त्रिकोणाचा रंग कोणता?
+red|yellow|blue|green
+लाल|पिवळा|निळा|हिरवा
+Red is extremely toxic, yellow highly, blue moderately and green slightly toxic. The class is fixed by the LD₅₀ value.
+लाल अत्यंत विषारी, पिवळा अति विषारी, निळा मध्यम आणि हिरवा कमी विषारी. वर्ग LD₅₀ मूल्यावरून ठरतो.
+Red (लाल): Extremely toxic | LD₅₀ 1 to 50 || Yellow (पिवळा): Highly toxic | 51 to 500 || Blue (निळा): Moderately toxic | 501 to 5000 || Green (हिरवा): Slightly toxic | above 5000
+A low LD₅₀ means more poison, as a small dose kills. This reverse relation is a trap.
+LD₅₀ कमी म्हणजे विष जास्त, कारण कमी मात्रा मारते. हा उलटा संबंध सापळा ठरतो.
+LD₅₀ is the dose that kills half of the test animals. | LD₅₀ म्हणजे चाचणीतील निम्मे प्राणी मरणारी मात्रा. || Its unit is mg per kg of body weight. | एकक: mg प्रति kg शरीर वजन. || Insecticides Act of India: 1968. | भारताचा कीटकनाशक कायदा: 1968.
+#P20-12|20|4
+Match the disease with the type of pathogen:<br>(a) Tobacco mosaic (b) Blight of rice leaf (c) Wilt of tur (d) Ear cockle of wheat<br>(i) Nematode (ii) Virus (iii) Fungus (iv) Bacterium
+रोग आणि रोगकारकाचा प्रकार जुळवा:<br>(a) तंबाखू मोझॅक (b) भाताचा पानांवरील जीवाणूजन्य करपा (c) तुरीचा मर (d) गव्हाचा ear cockle<br>(i) सूत्रकृमी (ii) विषाणू (iii) बुरशी (iv) जीवाणू
+a-ii, b-iii, c-iv, d-i|a-iv, b-ii, c-iii, d-i|a-ii, b-iv, c-i, d-iii|a-ii, b-iv, c-iii, d-i
+=
+Mosaic is viral, leaf blight of rice bacterial (<i>Xanthomonas oryzae</i>), wilt of tur fungal (<i>Fusarium udum</i>) and ear cockle is caused by the nematode <i>Anguina tritici</i>.
+मोझॅक विषाणूजन्य, भाताचा पानांचा करपा जीवाणूजन्य (<i>Xanthomonas oryzae</i>), तुरीचा मर बुरशीजन्य (<i>Fusarium udum</i>) आणि ear cockle सूत्रकृमी <i>Anguina tritici</i> मुळे.
+Virus (विषाणू): TMV | mosaic, curl || Bacteria (जीवाणू): <i>Xanthomonas</i> | canker, blight of rice || Fungus (बुरशी): <i>Fusarium</i> | wilt || Nematode (सूत्रकृमी): <i>Anguina, Meloidogyne</i>
+"Blight" is mostly fungal, as in potato. For rice leaf it is bacterial.
+"Blight" बहुतेक वेळा बुरशीजन्य, उदा. बटाटा. भाताच्या पानांचा जीवाणूजन्य.
+Tur sterility mosaic is spread by a mite. | तुरीचा वांझ (sterility mosaic) रोग कोळीमुळे पसरतो. || Wilt is reduced by resistant varieties and rotation. | प्रतिकारक्षम वाण आणि फेरपालटाने मर कमी होतो. || Bacterial blight of rice was severe in Bihar in 1963. | 1963 मध्ये बिहारमध्ये भाताचा जीवाणूजन्य करपा मोठ्या प्रमाणात आला.
+#P20-13|20|2
+<i>Trichoderma</i> is used by farmers for:
+शेतकरी <i>Trichoderma</i> कशासाठी वापरतात?
+killing weeds|treating seed and soil against disease fungi|ripening fruit|fixing nitrogen
+तणे मारण्यासाठी|बियाणे आणि मातीतील रोगकारक बुरशीविरुद्ध|फळे पिकवण्यासाठी|नत्र स्थिरीकरणासाठी
+<i>Trichoderma viride</i> is a helpful green fungus. It grows over harmful fungi such as <i>Fusarium</i> and <i>Rhizoctonia</i>, takes their food and kills them. So wilt and root rot are reduced.
+<i>Trichoderma viride</i> ही उपयुक्त हिरवी बुरशी. ती <i>Fusarium</i>, <i>Rhizoctonia</i> अशा हानिकारक बुरशींवर वाढून त्यांचे अन्न घेते आणि त्यांना मारते. त्यामुळे मर आणि मूळकुज कमी होते.
+<i>Trichoderma</i> (ट्रायकोडर्मा): Biofungicide || <i>Rhizobium</i> (रायझोबियम): Nitrogen || PSB (पीएसबी): Makes phosphorus available || <i>Beauveria</i> (बिव्हेरिया): Kills insects
+It is a fungus used against fungi. Do not give a chemical fungicide with it, as it will also die.
+ही बुरशीविरुद्ध वापरली जाणारी बुरशी. सोबत रासायनिक बुरशीनाशक देऊ नये; तीही मरेल.
+Order of seed treatment: fungicide, insecticide, then biofertiliser. | बीजप्रक्रियेचा क्रम: बुरशीनाशक, कीटकनाशक, शेवटी जैवखत. || It is mixed with dung manure before use. | वापरण्यापूर्वी ते शेणखतात मिसळतात. || Usual rate for seed is 4 to 5 g per kg. | बियाण्यासाठी प्रमाण साधारण 4 ते 5 g प्रति kg.
+#P20-14|20|1
+Pheromone traps catch insects by using:
+कामगंध (pheromone) सापळे कीटक कशाने पकडतात?
+the smell of the female insect|bright light|sticky yellow colour|sugar syrup
+मादी कीटकाचा गंध|तेजस्वी प्रकाश|चिकट पिवळा रंग|साखरेचा पाक
+A lure in the trap gives the smell by which the female calls the male. Male moths come and are caught, so females lay fewer fertile eggs.
+सापळ्यातील ल्युअर मादी नराला बोलावते तो गंध सोडते. नर पतंग येऊन अडकतात, म्हणून फलित अंडी कमी होतात.
+Pheromone trap (कामगंध सापळा): Male moths | smell || Light trap (प्रकाश सापळा): Night insects || Yellow sticky trap (पिवळा चिकट सापळा): Whitefly, aphid || Blue sticky trap (निळा चिकट सापळा): Thrips
+All four are real methods of trapping. The word pheromone means a chemical signal within a species.
+चारही खऱ्या पद्धती. Pheromone म्हणजे एकाच जातीतील रासायनिक संदेश.
+Each lure works for one kind of insect only. | प्रत्येक ल्युअर एकाच प्रकारच्या कीटकासाठी. || About five traps per hectare are used for watching the pest. | निरीक्षणासाठी हेक्टरी सुमारे पाच सापळे. || Ants also use pheromones to mark a path. | मुंग्याही मार्ग दाखवण्यासाठी pheromone वापरतात.
+#P20-15|20|3
+The fall armyworm (<i>Spodoptera frugiperda</i>), seen in India from 2018, mainly attacks:
+2018 पासून भारतात दिसलेली लष्करी अळी (<i>Spodoptera frugiperda</i>) मुख्यतः कोणत्या पिकावर येते?
+grape|groundnut|maize|banana
+द्राक्षे|भुईमूग|मका|केळी
+Fall armyworm came from America through Africa and was first seen in Karnataka in 2018. It eats the central leaves (whorl) of maize. An inverted Y on its head helps to know it.
+ही अळी अमेरिकेतून आफ्रिकामार्गे आली; 2018 मध्ये कर्नाटकात प्रथम दिसली. ती मक्याच्या पोंग्यातील पाने खाते. डोक्यावरील उलटा Y ही तिची ओळख.
+Fall armyworm (लष्करी अळी): Maize || Pink bollworm (गुलाबी बोंडअळी): Cotton || Pod borer <i>Helicoverpa</i> (घाटेअळी): Gram, tur || Stem borer (खोडकिडा): Rice, sugarcane || Fruit and shoot borer (फळ-शेंडे अळी): Brinjal
+It can also feed on jowar and sugarcane, but maize is its main crop.
+ती ज्वारी आणि उसावरही येते, पण मुख्य पीक मका.
+The moth can fly 100 km in a night. | पतंग एका रात्रीत 100 km उडू शकतो. || Birds on perches eat the larvae. | पक्षिथांब्यांवरील पक्षी अळ्या खातात. || White grub (humani) attacks roots of sugarcane and groundnut. | हुमणी ऊस आणि भुईमुगाची मुळे खाते.
+#P20-16|20|4
+Hot water treatment of sugarcane setts and wheat seed is given to:
+उसाच्या बेण्याला आणि गव्हाच्या बियाण्याला उष्णजल प्रक्रिया कशासाठी देतात?
+make them sweeter|increase weight|remove the seed coat|kill germs inside without harming the bud
+गोडवा वाढवण्यासाठी|वजन वाढवण्यासाठी|बीजावरण काढण्यासाठी|डोळ्याला इजा न करता आतील रोगजंतू मारण्यासाठी
+Water at about 50 to 54 °C kills the germ inside while the bud or embryo remains alive. It is used for grassy shoot of sugarcane and loose smut of wheat.
+सुमारे 50 ते 54 °C पाण्यात आतील जंतू मरतो, पण डोळा किंवा भ्रूण जिवंत राहतो. उसाचा गवताळ वाढ रोग आणि गव्हाच्या काजळीसाठी वापरतात.
+Hot water (उष्णजल): Loose smut, grassy shoot || Sulphur (गंधक): Grain smut of jowar || Salt water (मिठाचे पाणी): Removes ergot, light seed || <i>Trichoderma</i> (ट्रायकोडर्मा): Wilt, root rot
+A chemical on the outside cannot reach a germ within the seed. Heat or a systemic fungicide can.
+बाहेरून लावलेले रसायन बियाण्यातील जंतूपर्यंत पोहोचत नाही. उष्णता किंवा आंतरप्रवाही औषध पोहोचते.
+Loose smut of wheat lives inside the embryo. | गव्हाची काजळी भ्रूणात राहते. || The temperature must be exact, or the seed dies. | तापमान अचूक हवे, नाहीतर बी मरते. || Seed treatment is the cheapest way to prevent disease. | बीजप्रक्रिया हा रोग टाळण्याचा सर्वात स्वस्त उपाय.
+#P20-17|20|1
+The bacterium used to put foreign genes into plants is:
+वनस्पतीत परके जनुक घालण्यासाठी कोणता जीवाणू वापरतात?
+<i>Agrobacterium tumefaciens</i>|<i>Rhizobium</i>|<i>Nitrobacter</i>|<i>Lactobacillus</i>
+=
+<i>Agrobacterium tumefaciens</i> causes crown gall. In nature it puts a part of its Ti plasmid into the plant. Scientists replace the harmful part with a useful gene, so it is called a natural genetic engineer.
+<i>Agrobacterium tumefaciens</i> मुळे crown gall होतो. निसर्गतः तो Ti plasmid चा भाग वनस्पतीत घालतो. शास्त्रज्ञ हानिकारक भागाऐवजी उपयुक्त जनुक ठेवतात, म्हणून त्याला नैसर्गिक जनुक अभियंता म्हणतात.
+<i>Agrobacterium</i> (ॲग्रोबॅक्टेरियम): Ti plasmid | dicots || Gene gun (जीन गन): Gold particles | monocots || Restriction enzyme (रिस्ट्रिक्शन विकर): Cuts DNA || Ligase (लायगेज): Joins DNA
+<i>Rhizobium</i> is a close relative that also lives with roots, but it fixes nitrogen.
+<i>Rhizobium</i> जवळचा नातेवाईक आणि मुळांसोबत राहतो, पण तो नत्र स्थिर करतो.
+Golden Rice has genes for making vitamin A. | Golden Rice मध्ये जीवनसत्त्व A साठीची जनुके. || CRISPR-Cas9 edits genes; Nobel 2020. | CRISPR-Cas9 जनुक संपादन करते; नोबेल 2020. || India released two genome-edited rice varieties in 2025. | भारताने 2025 मध्ये दोन genome-edited भात वाण जाहीर केले.
+#P20-18|20|2
+Oily spot disease (telya), which damages pomegranate in Maharashtra, is caused by:
+महाराष्ट्रातील डाळिंबावरील तेल्या रोग कशामुळे होतो?
+a fungus|a bacterium|a virus|a mite
+बुरशी|जीवाणू|विषाणू|कोळी
+Telya is bacterial blight caused by <i>Xanthomonas axonopodis</i> pv. <i>punicae</i>. Dark oily spots come on leaf and fruit, and the fruit cracks in L or Y shape.
+तेल्या म्हणजे <i>Xanthomonas axonopodis</i> pv. <i>punicae</i> मुळे होणारा जीवाणूजन्य करपा. पान आणि फळांवर तेलकट काळे ठिपके येऊन फळ L किंवा Y आकारात तडकते.
+Telya (तेल्या): Pomegranate | bacterium || Canker (खैऱ्या): Citrus | bacterium || Wilt (मर): Pomegranate | fungus <i>Ceratocystis</i> || Bhuri (भुरी): Grape | fungus
+Wilt of pomegranate is by a fungus. The oily spot is by a bacterium.
+डाळिंबाचा मर बुरशीमुळे. तेल्या जीवाणूमुळे.
+National Research Centre on Pomegranate is at Solapur. | राष्ट्रीय डाळिंब संशोधन केंद्र सोलापूर येथे. || Bhagwa is the main export variety. | भगवा हा मुख्य निर्यातक्षम वाण. || Rainy season (mrig bahar) fruit suffers more. | पावसाळी (मृग बहार) फळांवर जास्त प्रादुर्भाव.
+#P20-19|20|3
+Which is the <b>last</b> step to be used in Integrated Pest Management?
+एकात्मिक कीड व्यवस्थापनात कोणती पायरी <b>शेवटी</b> वापरतात?
+Resistant varieties|Friendly insects|Chemical pesticides|Crop rotation
+प्रतिकारक्षम वाण|मित्र कीटक|रासायनिक कीटकनाशके|पीक फेरपालट
+IPM begins with resistant varieties, clean farming, traps and friendly insects. A chemical is sprayed only when the pest crosses the economic threshold level.
+IPM मध्ये प्रतिकारक्षम वाण, स्वच्छ मशागत, सापळे आणि मित्र कीटक यांनी सुरुवात. कीड आर्थिक नुकसान पातळी (ETL) ओलांडल्यासच रसायन फवारतात.
+Cultural (मशागतीय): Rotation, deep ploughing || Mechanical (यांत्रिक): Traps, hand picking || Biological (जैविक): <i>Trichogramma</i>, Bt, NPV || Chemical (रासायनिक): Last, exact dose
+IPM does not ban chemicals. It keeps them for the end.
+IPM रसायनांवर बंदी घालत नाही. ती शेवटी वापरते.
+Friendly insects die if broad pesticides are sprayed early. | लवकर व्यापक कीटकनाशक फवारल्यास मित्र कीटक मरतात. || ETL means economic threshold level. | ETL म्हणजे economic threshold level. || NPV virus is used against gram pod borer. | घाटेअळीविरुद्ध NPV विषाणू वापरतात.
+#P20-20|20|4
+A farmer wants 100 litres of 1% Bordeaux mixture. How much copper sulphate and lime are needed?
+शेतकऱ्याला 100 लिटर 1% बोर्डो मिश्रण हवे आहे. मोरचूद आणि चुना किती लागेल?
+10 kg and 10 kg|100 g and 100 g|1 kg and 5 kg|1 kg and 1 kg
+10 kg आणि 10 kg|100 g आणि 100 g|1 kg आणि 5 kg|1 kg आणि 1 kg
+1% means 1 kg in 100 litres. The ratio is 1 : 1 : 100, so 1 kg copper sulphate, 1 kg lime and 100 litres of water.
+1% म्हणजे 100 लिटरमध्ये 1 kg. प्रमाण 1 : 1 : 100, म्हणून 1 kg मोरचूद, 1 kg चुना आणि 100 लिटर पाणी.
+1% mixture (1% मिश्रण): 1 : 1 : 100 || 0.5% mixture (0.5% मिश्रण): 0.5 : 0.5 : 100 || Bordeaux paste (बोर्डो पेस्ट): 1 : 1 : 10 | on trunk || pH (सामू): Neutral or slightly alkaline
+100 g in 100 litres is 0.1%. Change kilograms and grams with care.
+100 लिटरमध्ये 100 g म्हणजे 0.1%. किलो आणि ग्रॅम नीट बदला.
+Dissolve the two in separate pots, then mix together. | दोन्ही वेगळ्या भांड्यांत विरघळवून मग एकत्र करा. || If a knife turns reddish in it, add more lime. | चाकूवर तांबूस थर आल्यास आणखी चुना घाला. || Use it on the same day. | त्याच दिवशी वापरा.
