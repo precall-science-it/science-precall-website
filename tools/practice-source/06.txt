@@ -1,0 +1,220 @@
+#P6-1|6|2
+The half-life of a substance is 5 days. How much of 80 g will be left after 20 days?
+एका पदार्थाचे अर्धायुष्य 5 दिवस. 80 g पैकी 20 दिवसांनंतर किती उरेल?
+20 g|5 g|10 g|0 g
+=
+20 ÷ 5 = 4 half-lives. 80 → 40 → 20 → 10 → 5 g.
+20 ÷ 5 = 4 अर्धायुष्ये. 80 → 40 → 20 → 10 → 5 g.
+n (एन): Time ÷ half-life = 4 || Left (उरलेले): 80 × (1/2)⁴ = 5 g || Decayed (क्षय): 75 g
+10 g comes if only three steps are taken. Count the arrows.
+तीनच पायऱ्या घेतल्यास 10 g. बाण मोजा.
+Half-life is not changed by the starting amount. | सुरुवातीच्या प्रमाणाने अर्धायुष्य बदलत नाही. || Iodine-131 has a half-life of 8 days. | Iodine-131 चे अर्धायुष्य 8 दिवस. || U-238 has 450 crore years. | U-238 चे 450 कोटी वर्षे.
+#P6-2|6|4
+Match the scientist and the discovery:<br>(a) Röntgen (b) Becquerel (c) Chadwick (d) Rutherford<br>(i) Neutron (ii) Nucleus (iii) X-rays (iv) Radioactivity
+शास्त्रज्ञ आणि शोध जुळवा:<br>(a) Röntgen (b) Becquerel (c) Chadwick (d) Rutherford<br>(i) न्यूट्रॉन (ii) केंद्रक (iii) क्ष-किरण (iv) किरणोत्सारिता
+a-iv, b-iii, c-i, d-ii|a-iii, b-iv, c-ii, d-i|a-iii, b-i, c-iv, d-ii|a-iii, b-iv, c-i, d-ii
+=
+Röntgen: X-rays 1895. Becquerel: radioactivity 1896. Rutherford: nucleus 1911. Chadwick: neutron 1932.
+Röntgen: क्ष-किरण 1895. Becquerel: किरणोत्सारिता 1896. Rutherford: केंद्रक 1911. Chadwick: न्यूट्रॉन 1932.
+1895 (1895): X-rays || 1896 (1896): Radioactivity || 1897 (1897): Electron | Thomson || 1898 (1898): Radium, polonium || 1911 (1911): Nucleus || 1932 (1932): Neutron
+X-rays and radioactivity came a year apart. Röntgen first, Becquerel next.
+क्ष-किरण आणि किरणोत्सारिता एका वर्षाच्या अंतराने. आधी Röntgen, मग Becquerel.
+Rutherford also named the proton. | प्रोटॉन हे नाव Rutherford यांचे. || Chadwick got the Nobel Prize in 1935. | Chadwick यांना 1935 मध्ये नोबेल. || Goldstein saw canal rays in 1886. | Goldstein यांनी 1886 मध्ये canal किरण पाहिले.
+#P6-3|6|1
+In a nuclear reactor, cadmium or boron rods are used to:
+अणुभट्टीत cadmium किंवा boron च्या कांड्या कशासाठी?
+absorb extra neutrons|slow down neutrons|cool the reactor|produce neutrons
+जादा न्यूट्रॉन शोषण्यासाठी|न्यूट्रॉनचा वेग कमी करण्यासाठी|भट्टी थंड करण्यासाठी|न्यूट्रॉन निर्माण करण्यासाठी
+These control rods take in neutrons, so the chain reaction stays steady or stops when the rods go in fully.
+या नियंत्रक कांड्या न्यूट्रॉन शोषतात; साखळी अभिक्रिया स्थिर राहते, पूर्ण आत घातल्यास थांबते.
+Control rod (नियंत्रक कांडी): Absorbs | Cd, B || Moderator (मंदायक): Slows | heavy water, graphite || Coolant (शीतक): Takes heat | water, sodium || Fuel (इंधन): U-235, Pu-239
+Slowing is the work of the moderator. Absorb and slow are the two words to keep apart.
+वेग कमी करणे moderator चे काम. शोषणे आणि मंद करणे वेगळे.
+Fast breeder reactors need no moderator. | Fast breeder ला moderator लागत नाही. || Chernobyl disaster was on 26 April 1986. | चेर्नोबिल दुर्घटना 26 एप्रिल 1986. || Heavy water plants: Nangal, Manuguru, Thal (Raigad). | जड पाणी: नांगल, मनुगुरू, थळ (रायगड).
+#P6-4|6|3
+Arrange in the order of increasing wavelength:
+वाढत्या तरंगलांबीनुसार क्रम लावा:
+Radio, infrared, visible, X-ray|X-ray, gamma, visible, infrared|Gamma, X-ray, visible, infrared|Visible, X-ray, infrared, radio
+रेडिओ, अवरक्त, दृश्य, क्ष-किरण|क्ष-किरण, गॅमा, दृश्य, अवरक्त|गॅमा, क्ष-किरण, दृश्य, अवरक्त|दृश्य, क्ष-किरण, अवरक्त, रेडिओ
+From short to long: gamma, X-ray, ultraviolet, visible, infrared, microwave, radio.
+लहान ते मोठी: गॅमा, क्ष-किरण, अतिनील, दृश्य, अवरक्त, मायक्रोवेव्ह, रेडिओ.
+Gamma (गॅमा): Below 0.01 nm || X-ray (क्ष-किरण): 0.01 to 10 nm || Visible (दृश्य): 400 to 700 nm || Infrared (अवरक्त): 700 nm to 1 mm || Radio (रेडिओ): Above 1 m
+Order of frequency and energy is the reverse. See which one is asked.
+वारंवारता आणि ऊर्जेचा क्रम उलट. काय विचारले ते पाहा.
+Violet has the shortest visible wavelength, red the longest. | दृश्य प्रकाशात जांभळा सर्वात कमी, लाल सर्वात जास्त. || 5G uses radio waves up to millimetre size. | 5G मध्ये मिलीमीटरपर्यंतच्या रेडिओ लहरी. || All of them have the same speed in vacuum. | निर्वातात सर्वांचा वेग समान.
+#P6-5|6|1
+Assertion (A): Alpha rays bend in an electric field.<br>Reason (R): Alpha particles carry positive charge.
+विधान (A): अल्फा किरण विद्युत क्षेत्रात वळतात.<br>कारण (R): अल्फा कणांवर धन प्रभार असतो.
+Both are true and (R) explains (A)|Both are true but (R) does not explain (A)|(A) is true, (R) is false|(A) is false, (R) is true
+दोन्ही बरोबर आणि (R) हे (A) चे स्पष्टीकरण|दोन्ही बरोबर पण (R) हे (A) चे स्पष्टीकरण नाही|(A) बरोबर, (R) चूक|(A) चूक, (R) बरोबर
+A charged particle feels force in an electric field. Alpha has +2 charge, so it turns to the negative plate.
+विद्युत क्षेत्रात प्रभारित कणावर बल लागते. अल्फाचा प्रभार +2, म्हणून ऋण पट्टीकडे वळतो.
+Alpha (अल्फा): To negative plate || Beta (बीटा): To positive plate || Gamma (गॅमा): No bending || Beta bends more (बीटा जास्त वळतो): Very light
+Alpha has more charge than beta but bends less, as it is about 7,000 times heavier.
+अल्फाचा प्रभार जास्त, पण सुमारे 7,000 पट जड असल्याने कमी वळतो.
+Alpha makes zinc sulphide glow. | अल्फाने zinc sulphide चमकते. || Cloud chamber shows paths of particles. | Cloud chamber मध्ये कणांचे मार्ग दिसतात. || C. T. R. Wilson made it. | तो C. T. R. Wilson यांनी बनवला.
+#P6-6|6|4
+Which pair is <b>wrong</b>?
+कोणती जोडी <b>चूक</b> आहे?
+Cobalt-60: cancer|Iodine-131: thyroid|Carbon-14: age of fossils|Uranium-235: smoke detector
+Cobalt-60: कर्करोग|Iodine-131: थायरॉइड|Carbon-14: जीवाश्मांचे वय|Uranium-235: धूर शोधक
+Smoke detectors use americium-241. Uranium-235 is the fuel of reactors.
+धूर शोधकात americium-241. Uranium-235 अणुभट्टीचे इंधन.
+Am-241 (अमेरिशियम): Smoke detector || Co-60 (कोबाल्ट): Cancer, food || I-131 (आयोडीन): Thyroid || P-32 (फॉस्फरस): Leukaemia || Tc-99m (टेक्नेशियम): Scans || U-235 (युरेनियम): Reactor
+Cobalt-60 also preserves food. One isotope may have two uses, so check all pairs.
+Cobalt-60 अन्न टिकवण्यासाठीही. एका समस्थानिकाचे दोन उपयोग असू शकतात.
+Radioactive tracers find leaks in pipes. | Tracer ने पाइपमधील गळती शोधतात. || Isotopes were named by Soddy. | Isotope हे नाव Soddy यांचे. || Plutonium-238 gives power to space probes. | अवकाशयानांना Plutonium-238 ऊर्जा देते.
+#P6-7|6|2
+A nucleus ²³⁸₉₂U gives out one alpha and then two beta particles. The atomic number becomes:
+²³⁸₉₂U केंद्रकातून एक अल्फा आणि मग दोन बीटा कण बाहेर पडले. अणुअंक किती होईल?
+90|92|94|88
+=
+Alpha: 92 – 2 = 90. Two betas: 90 + 2 = 92. The mass number is 238 – 4 = 234, so it is an isotope of uranium, U-234.
+अल्फा: 92 – 2 = 90. दोन बीटा: 90 + 2 = 92. वस्तुमानांक 238 – 4 = 234; म्हणजे युरेनियमचेच समस्थानिक U-234.
+1 alpha (1 अल्फा): Z – 2 | A – 4 || 1 beta (1 बीटा): Z + 1 | A same || Isotope (समस्थानिक): One alpha + two beta || Isobar (समभारिक): One beta
+90 is the answer if betas are forgotten, 88 if they are subtracted.
+बीटा विसरल्यास 90, वजा केल्यास 88.
+Beta comes from the nucleus, not from the shells. | बीटा केंद्रकातून येतो, कक्षांतून नाही. || A neutron becomes a proton + electron. | न्यूट्रॉनचे प्रोटॉन + इलेक्ट्रॉन. || The uranium series ends at lead. | युरेनियम मालिका शिशावर संपते.
+#P6-8|6|3
+Which rays are used in a TV remote control?
+TV रिमोटमध्ये कोणते किरण वापरतात?
+Ultraviolet|X-rays|Infrared|Gamma
+अतिनील|क्ष-किरण|अवरक्त (infrared)|गॅमा
+A small LED in the remote sends infrared pulses, which we cannot see. The TV reads the pattern of pulses.
+रिमोटमधील LED न दिसणारे अवरक्त स्पंद पाठवतो; TV त्यांचा नमुना ओळखतो.
+Infrared (अवरक्त): Remote, night vision, muscle pain || Ultraviolet (अतिनील): Water purifier, fake notes || X-ray (क्ष-किरण): Bones, baggage || Gamma (गॅमा): Cancer, food
+A phone camera can show the light of a remote, though our eye cannot.
+मोबाइल कॅमेऱ्यात रिमोटचा प्रकाश दिसतो, डोळ्याला नाही.
+Infrared does not pass through walls; radio does. | अवरक्त भिंतीतून जात नाही; रेडिओ जातात. || Our body also gives out infrared. | आपले शरीरही अवरक्त किरण सोडते. || Thermal scanners measure it for fever. | Thermal scanner ताप मोजण्यासाठी तेच वापरतो.
+#P6-9|6|1
+Consider the statements:<br>(a) Fusion takes place in the Sun.<br>(b) A hydrogen bomb is based on fusion.<br>(c) India's nuclear power plants work on fusion.<br>Which are correct?
+विधानांचा विचार करा:<br>(a) सूर्यात संमीलन होते.<br>(b) हायड्रोजन बाँब संमीलनावर आधारित.<br>(c) भारतातील अणुवीज केंद्रे संमीलनावर चालतात.<br>कोणती बरोबर?
+(a) and (b)|(b) and (c)|(a) and (c)|All
+(a) आणि (b)|(b) आणि (c)|(a) आणि (c)|सर्व
+The Sun and the hydrogen bomb work by fusion. All present power plants work by fission; fusion plants are still being tested.
+सूर्य आणि हायड्रोजन बाँब संमीलनावर. सर्व सध्याची वीज केंद्रे विखंडनावर; संमीलन केंद्रे प्रयोगावस्थेत.
+Fusion (संमीलन): Sun, H-bomb, ITER, tokamak || Fission (विखंडन): Atom bomb, reactor || ITER (आयटर): France | India is a partner || SST-1, ADITYA (आदित्य): Gandhinagar tokamaks
+Fusion makes news often, so (c) may look true. No plant sells such power yet.
+संमीलनाच्या बातम्या येतात म्हणून (c) बरोबर वाटते. अजून एकही व्यावसायिक केंद्र नाही.
+Fusion fuel is deuterium and tritium. | संमीलनाचे इंधन deuterium आणि tritium. || China's EAST is called artificial sun. | चीनच्या EAST ला कृत्रिम सूर्य म्हणतात. || Fusion makes less long-lived waste. | संमीलनात दीर्घकालीन कचरा कमी.
+#P6-10|6|4
+X-rays were used in medicine soon after discovery because they:
+शोधानंतर लगेच वैद्यकात क्ष-किरण वापरले गेले, कारण ते:
+kill all germs|are seen by the eye|are stopped by flesh|pass through flesh but are stopped by bones
+सर्व जंतू मारतात|डोळ्यांना दिसतात|मांसाने अडतात|मांसातून जातात पण हाडे अडवतात
+Bones have calcium, whose atoms are heavier, so they absorb X-rays and look white on the film. Flesh lets the rays pass and looks dark.
+हाडांतील कॅल्शियमचे अणू जड, म्हणून ती क्ष-किरण शोषतात आणि फिल्मवर पांढरी दिसतात. मांसातून किरण जातात, तेथे काळे.
+Bone (हाड): White | absorbs || Flesh (मांस): Grey || Air in lungs (फुप्फुसातील हवा): Black || Barium meal (बेरियम): Shows stomach | absorbs X-rays
+Option (3) turns the fact round. Read which one stops the rays.
+पर्याय (3) उलट सांगतो. कोण अडवते ते वाचा.
+Röntgen's first picture was of his wife's hand. | पहिले छायाचित्र Röntgen यांच्या पत्नीच्या हाताचे. || X means unknown. | X म्हणजे अज्ञात. || X-rays are avoided in pregnancy. | गर्भारपणात क्ष-किरण टाळतात.
+#P6-11|6|2
+Isotopes of an element have the same number of:
+एका मूलद्रव्याच्या समस्थानिकांत काय समान असते?
+neutrons|protons|nucleons|both protons and neutrons
+न्यूट्रॉन|प्रोटॉन|न्यूक्लिऑन|प्रोटॉन आणि न्यूट्रॉन दोन्ही
+Isotopes have the same atomic number (protons) but different neutrons, so their mass numbers differ, as H-1, H-2 and H-3.
+समस्थानिकांचा अणुअंक (प्रोटॉन) समान, न्यूट्रॉन वेगळे; म्हणून वस्तुमानांक वेगळा, जसे H-1, H-2, H-3.
+Isotope (समस्थानिक): Same protons | C-12, C-14 || Isobar (समभारिक): Same mass number | C-14, N-14 || Isotone (आयसोटोन): Same neutrons | C-14, O-16 || Isoelectronic (समइलेक्ट्रॉनी): Same electrons | Na⁺, Ne
+Take the letter clue: isotoPe Proton, isotoNe Neutron, isobAr A (mass).
+अक्षरांची खूण: isotoPe Proton, isotoNe Neutron, isobAr A.
+Chemical nature of isotopes is the same. | समस्थानिकांचे रासायनिक गुणधर्म सारखे. || Tin has the most stable isotopes, 10. | कथिलाची सर्वाधिक 10 स्थिर समस्थानिके. || Protium has no neutron. | Protium मध्ये न्यूट्रॉन नाही.
+#P6-12|6|3
+The first nuclear power station of India is at:
+भारतातील पहिले अणुवीज केंद्र कोठे?
+Kudankulam|Rawatbhata|Tarapur|Kaiga
+कुडनकुलम|रावतभाटा|तारापूर|कैगा
+Tarapur in Palghar district of Maharashtra has given power since 1969.
+पालघर जिल्ह्यातील तारापूर 1969 पासून वीज देते.
+Tarapur (तारापूर): 1969 | Maharashtra || Kudankulam (कुडनकुलम): Largest | with Russia || Jaitapur (जैतापूर): Proposed | Ratnagiri, with France || Apsara (अप्सरा): 1956 | research reactor, Trombay
+Apsara of 1956 was first as a reactor, but it was for research. For electricity it is Tarapur.
+1956 ची Apsara पहिली अणुभट्टी, पण संशोधनासाठी. विजेसाठी तारापूर.
+NPCIL runs the plants. | केंद्रे NPCIL चालवते. || Dhruva and CIRUS were at Trombay too. | Dhruva, CIRUS ही ट्रॉम्बे येथे. || Atomic Energy Commission was formed in 1948. | अणुऊर्जा आयोग 1948.
+#P6-13|6|1
+The device used to detect radioactive radiation is:
+किरणोत्सारी किरण ओळखण्याचे उपकरण कोणते?
+Geiger-Müller counter|Seismograph|Barometer|Galvanometer
+Geiger-Müller counter|भूकंपमापक|वायुभारमापक|Galvanometer
+Radiation makes ions in the gas of the GM tube, and each gives a small pulse, heard as a click or shown as a count.
+किरण GM नळीतील वायूत आयन बनवतात; प्रत्येकाचा छोटा स्पंद "टिक" आवाजाने किंवा आकड्याने कळतो.
+GM counter (जीएम काउंटर): Radiation || Dosimeter badge (डोसिमीटर): Dose of worker || Seismograph (भूकंपमापक): Earthquake || Barometer (वायुभारमापक): Air pressure || Galvanometer (गॅल्व्हानोमीटर): Small current
+A galvanometer also gives a reading of tiny current. But it does not sense rays.
+Galvanometer सूक्ष्म विद्युतधारा दाखवतो, किरण नाही.
+Hans Geiger worked with Rutherford. | Hans Geiger हे Rutherford यांचे सहकारी. || Scintillation counter glows when hit. | Scintillation counter किरणांनी चमकतो. || Photo film also gets dark by rays. | किरणांनी छायाचित्र फिल्मही काळी होते.
+#P6-14|6|4
+Which radiation has the greatest ionising power?
+सर्वाधिक आयनीकरण क्षमता कोणाची?
+Gamma|X-ray|Beta|Alpha
+गॅमा|क्ष-किरण|बीटा|अल्फा
+Alpha is heavy, slow and has double positive charge, so it pulls out many electrons from the atoms on its way. For the same reason it stops soon.
+अल्फा जड, मंद आणि दुप्पट धन प्रभाराचा; मार्गातील अणूंतून अनेक इलेक्ट्रॉन काढतो. त्याच कारणाने लवकर थांबतो.
+Ionising (आयनीकरण): α 10,000 : β 100 : γ 1 || Penetrating (भेदन): α 1 : β 100 : γ 10,000 || Outside body (शरीराबाहेर): Gamma most harmful || Inside body (शरीरात): Alpha most harmful
+Gamma is thought to be the strongest in everything. It is first in penetration only.
+गॅमा सर्वच बाबतीत पुढे वाटतो. तो फक्त भेदनात पहिला.
+Radon gas in houses gives alpha and causes lung cancer. | घरातील रेडॉन अल्फा देतो; फुप्फुसाचा कर्करोग होऊ शकतो. || Alexander Litvinenko was poisoned with polonium-210. | Litvinenko यांना polonium-210 ने विषबाधा. || Ionising rays harm DNA. | आयनीकारक किरण DNA ला इजा करतात.
+#P6-15|6|2
+Ultraviolet lamps are used in water purifiers because UV:
+पाणी शुद्धीकरण यंत्रात अतिनील दिवे का वापरतात?
+removes salts|destroys the DNA of germs|makes water cool|removes dust
+क्षार काढतात|जंतूंचे DNA नष्ट करतात|पाणी थंड करतात|धूळ काढतात
+UV light of about 254 nm harms the DNA of bacteria and viruses, so they cannot multiply. It does not remove salts or dirt.
+सुमारे 254 nm चा UV प्रकाश जीवाणू-विषाणूंच्या DNA ला इजा करतो; त्यांची वाढ थांबते. तो क्षार किंवा घाण काढत नाही.
+UV (यूव्ही): Kills germs || RO (आरओ): Removes salts || Carbon filter (कार्बन फिल्टर): Smell, chlorine || Alum (तुरटी): Settles mud || Chlorine (क्लोरीन): Kills germs | lasting
+UV and RO come in one machine, so their work is mixed. Salt is removed by RO only.
+UV आणि RO एकाच यंत्रात, म्हणून गोंधळ. क्षार फक्त RO काढते.
+UV has no effect if water is muddy. | गढूळ पाण्यात UV चा परिणाम कमी. || Hospitals use UV lamps in operation theatres. | शस्त्रक्रियागृहात UV दिवे. || Arsenic and fluoride need RO or other methods. | अर्सेनिक, फ्लोराइडसाठी RO किंवा इतर पद्धती.
+#P6-16|6|1
+1 curie is equal to:
+1 क्युरी म्हणजे:
+3.7 × 10¹⁰ becquerel|3.7 × 10⁶ becquerel|1 becquerel|931 becquerel
+=
+One curie is 3.7 × 10¹⁰ decays per second, about the activity of 1 g of radium-226.
+एक क्युरी म्हणजे सेकंदाला 3.7 × 10¹⁰ क्षय; सुमारे 1 g radium-226 ची सक्रियता.
+1 Ci (1 क्युरी): 3.7 × 10¹⁰ Bq || 1 Bq (1 बेकेरेल): 1 decay/s || 1 Rd (1 रदरफोर्ड): 10⁶ Bq || 931 (931): MeV per u
+931 is a known number of nuclear physics but belongs to mass and energy.
+931 हा केंद्रकीय भौतिकीतील परिचित आकडा, पण वस्तुमान-ऊर्जेचा.
+Curie is a very large unit for medicine; millicurie is used. | वैद्यकात क्युरी फार मोठे; millicurie वापरतात. || Banana has a little radioactive potassium-40. | केळ्यात थोडे किरणोत्सारी potassium-40. || Sievert is named after Rolf Sievert. | Sievert हे नाव Rolf Sievert यांच्यावरून.
+#P6-17|6|3
+Which scan uses a strong magnet and radio waves?
+शक्तिशाली चुंबक आणि रेडिओ लहरी कोणत्या तपासणीत?
+CT scan|Sonography|MRI|PET scan
+=
+In MRI hydrogen nuclei of body water line up in a strong magnetic field. Radio waves disturb them and the signals they give back make the picture.
+MRI मध्ये शरीरातील पाण्याची हायड्रोजन केंद्रके शक्तिशाली चुंबकीय क्षेत्रात रांगेत येतात. रेडिओ लहरींनी ती हलतात आणि परतीच्या संकेतांतून प्रतिमा.
+MRI (एमआरआय): Soft parts, brain | no X-ray || CT (सीटी): X-ray | bones, bleeding || Sonography (सोनोग्राफी): Sound | baby || PET (पेट): Positron | cancer
+CT and MRI machines look alike, round tunnels. The CT has X-rays, the MRI a magnet.
+CT आणि MRI यंत्रे सारखी दिसतात. CT मध्ये क्ष-किरण, MRI मध्ये चुंबक.
+Metal objects are not allowed near an MRI. | MRI जवळ धातूच्या वस्तू चालत नाहीत. || Lauterbur and Mansfield got the 2003 Nobel Prize. | Lauterbur, Mansfield यांना 2003 चे नोबेल. || Liquid helium cools its magnet. | त्याचे चुंबक द्रव हीलियमने थंड ठेवतात.
+#P6-18|6|2
+The energy of the Sun comes from the change of:
+सूर्याची ऊर्जा कशाच्या रूपांतरातून येते?
+helium into hydrogen|hydrogen into helium|uranium into lead|carbon into oxygen
+हीलियमचे हायड्रोजन|हायड्रोजनचे हीलियम|युरेनियमचे शिसे|कार्बनचे ऑक्सिजन
+Four hydrogen nuclei join to form one helium nucleus. The helium is about 0.7% lighter, and this mass comes out as energy.
+चार हायड्रोजन केंद्रके मिळून एक हीलियम. हीलियम सुमारे 0.7% हलके; तेवढे वस्तुमान ऊर्जा होते.
+Fuel (इंधन): Hydrogen | about 73% of the Sun || Product (उत्पादन): Helium | about 25% || Temperature (तापमान): 1.5 crore °C at centre || Light time (प्रकाशाचा वेळ): 8 min 20 s
+Options (1) and (2) are reverses. Light nuclei join into a heavier one.
+पर्याय (1) आणि (2) उलट. हलकी केंद्रके मिळून जड बनते.
+Helium was first found in the Sun's light (1868). | हीलियम प्रथम सूर्याच्या प्रकाशात सापडला (1868). || That was in the eclipse seen from Guntur, India. | ते भारतातील गुंटूर येथून पाहिलेल्या ग्रहणात. || Sun is about 460 crore years old. | सूर्याचे वय सुमारे 460 कोटी वर्षे.
+#P6-19|6|4
+A sample has 1/16 of its original radioactive atoms left after 40 minutes. Its half-life is:
+एका नमुन्यात 40 मिनिटांनंतर मूळ किरणोत्सारी अणूंपैकी 1/16 उरले. अर्धायुष्य किती?
+20 minutes|5 minutes|2.5 minutes|10 minutes
+20 मिनिटे|5 मिनिटे|2.5 मिनिटे|10 मिनिटे
+1/16 = (1/2)⁴, so four half-lives have passed. 40 ÷ 4 = 10 minutes.
+1/16 = (1/2)⁴, म्हणजे चार अर्धायुष्ये. 40 ÷ 4 = 10 मिनिटे.
+1/2 (1/2): 1 half-life || 1/4 (1/4): 2 || 1/8 (1/8): 3 || 1/16 (1/16): 4 || 1/32 (1/32): 5
+2.5 comes from 40 ÷ 16. Divide by the number of half-lives, not by 16.
+40 ÷ 16 केल्यास 2.5. अर्धायुष्यांच्या संख्येने भागा, 16 ने नाही.
+C-11 used in PET has a half-life of 20 minutes. | PET मधील C-11 चे अर्धायुष्य 20 मिनिटे. || Short half-life is good for medicine. | वैद्यकासाठी कमी अर्धायुष्य चांगले. || Waste with long half-life is stored deep underground. | दीर्घ अर्धायुष्याचा कचरा खोल जमिनीत साठवतात.
+#P6-20|6|3
+Which of these is <b>not</b> an electromagnetic wave?
+विद्युतचुंबकीय लहर <b>नसलेली</b> कोणती?
+Microwave|Light|Ultrasound|Gamma ray
+मायक्रोवेव्ह|प्रकाश|Ultrasound|गॅमा किरण
+Ultrasound is sound of more than 20,000 Hz. It is a mechanical wave and needs a medium. The rest need none.
+Ultrasound म्हणजे 20,000 Hz पेक्षा जास्त ध्वनी. ती यांत्रिक लहर, माध्यम लागते. इतरांना नाही.
+Electromagnetic (विद्युतचुंबकीय): Transverse | no medium || Sound (ध्वनी): Longitudinal | needs medium || Ultrasound (श्रव्यातीत): Bat, SONAR, sonography || Cathode, alpha, beta (कॅथोड, अल्फा, बीटा): Particles
+Ultrasound and ultraviolet begin alike. One is sound, the other light.
+Ultrasound आणि ultraviolet ची सुरुवात सारखी. एक ध्वनी, दुसरा प्रकाश.
+On the Moon astronauts talk by radio as sound cannot travel. | चंद्रावर ध्वनी जात नाही म्हणून रेडिओने बोलतात. || Speed of sound in water is about 1500 m/s. | पाण्यात ध्वनीचा वेग सुमारे 1500 m/s. || Alpha and beta are also not waves of this kind. | अल्फा, बीटा याही या प्रकारच्या लहरी नाहीत.

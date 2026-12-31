@@ -1,0 +1,343 @@
+#R26-56
+The nuclear force depends on spin. It is stronger when the spins of the two nucleons are parallel. That is why the deuteron (one proton + one neutron) exists only with parallel spins.
+केंद्रकीय बल फिरकीवर (spin) अवलंबून असते. दोन न्यूक्लिऑनची फिरकी समांतर असल्यास ते अधिक तीव्र. म्हणूनच deuteron (एक प्रोटॉन + एक न्यूट्रॉन) फक्त समांतर फिरकीत स्थिर असतो.
+Nuclear force (केंद्रकीय बल): Strongest | short range 10⁻¹⁵ m || Electromagnetic (विद्युतचुंबकीय): Second | long range || Weak force (क्षीण बल): Beta decay || Gravity (गुरुत्व): Weakest | long range
+"Repulsive" is true only at very short distance, below about 0.7 fm. It has no link with parallel spin.
+"प्रतिकर्षी" हे फक्त 0.7 fm पेक्षा कमी अंतरावर. त्याचा समांतर फिरकीशी संबंध नाही.
+Nuclear force does not depend on charge. | केंद्रकीय बल प्रभारावर अवलंबून नसते. || Yukawa explained it by mesons (Nobel 1949). | Yukawa यांनी mesons ने स्पष्ट केले (नोबेल 1949). || It is saturated: each nucleon pulls only near ones. | ते संतृप्त: न्यूक्लिऑन फक्त शेजाऱ्यांना आकर्षित करतो.
+#B26-67
+In fission a slow neutron splits a heavy uranium-235 nucleus. Much energy and 2 to 3 new neutrons come out, and these split more nuclei: a chain reaction. All four are true.
+विखंडनात मंद न्यूट्रॉन जड uranium-235 केंद्रक फोडतो. खूप ऊर्जा आणि 2 ते 3 न्यूट्रॉन बाहेर पडून आणखी केंद्रके फोडतात: साखळी अभिक्रिया. चारही सत्य.
+Fission (विखंडन): Heavy splits | reactor, atom bomb || Fusion (संमीलन): Light join | Sun, hydrogen bomb || Moderator (मंदायक): Heavy water, graphite || Control rods (नियंत्रक कांड्या): Cadmium, boron
+The options say "only". When every statement is a plain fact, choose all.
+पर्यायांत "only" आहे. सर्व विधाने साधी सत्ये असल्यास "सर्व" निवडा.
+Otto Hahn and Strassmann found fission in 1938. | विखंडनाचा शोध Otto Hahn आणि Strassmann, 1938. || One fission of U-235 gives about 200 MeV. | U-235 च्या एका विखंडनातून सुमारे 200 MeV. || Fermi made the first reactor in 1942. | पहिली अणुभट्टी Fermi, 1942.
+#R25-55
+In beta decay a neutron changes into a proton and sends out an electron with an antineutrino; in positive beta decay a positron comes with a neutrino.
+बीटा क्षयात न्यूट्रॉनचे प्रोटॉन होते; इलेक्ट्रॉन आणि antineutrino बाहेर पडतो. धन बीटा क्षयात positron सोबत neutrino.
+Alpha decay (अल्फा क्षय): Helium nucleus || Beta decay (बीटा क्षय): Electron + antineutrino || Gamma decay (गॅमा क्षय): Photon only || X-ray (क्ष-किरण): From electron shells
+Gamma and X-ray both give only photons. The neutrino comes only with beta.
+गॅमा आणि क्ष-किरण फक्त photon देतात. Neutrino फक्त बीटासोबत.
+Pauli predicted the neutrino in 1930. | Pauli यांनी 1930 मध्ये neutrino चे भाकीत केले. || It has no charge and almost no mass. | त्याला प्रभार नाही, वस्तुमान नगण्य. || India-based Neutrino Observatory was planned in Theni, Tamil Nadu. | INO प्रकल्प थेनी, तमिळनाडू येथे नियोजित.
+#MB25-72
+Only (a) is right. Half-life is a time, not a length; the Sun works by fusion; gamma rays have no charge.
+फक्त (a) बरोबर. अर्धायुष्य हा काळ, लांबी नाही; सूर्यात संमीलन; गॅमा किरणांना प्रभार नाही.
+Curie (क्युरी): 3.7 × 10¹⁰ decays per second || Becquerel (बेकेरेल): SI unit | 1 per second || Half-life (अर्धायुष्य): Second, day, year || Sun (सूर्य): Hydrogen to helium | fusion
+(c) looks right for a quick reader: energy, Sun, hydrogen are fine; only "fission" is wrong.
+(c) घाईत बरोबर वाटते: सूर्य, हायड्रोजन ठीक; फक्त "fission" चूक.
+1 Ci is the activity of 1 g radium. | 1 Ci म्हणजे 1 g रेडियमची सक्रियता. || Gray and sievert measure dose. | Gray आणि sievert मात्रा मोजतात. || Half-life does not change with heat or pressure. | अर्धायुष्य उष्णता-दाबाने बदलत नाही.
+#MC25-72
+All three take place in nature: alpha gives a helium nucleus, beta an electron (or positron) and gamma a high-energy photon.
+निसर्गात तिन्ही होतात: अल्फा हीलियम केंद्रक, बीटा इलेक्ट्रॉन (किंवा positron), गॅमा उच्च ऊर्जेचा photon देते.
+Alpha (अल्फा): +2 charge | mass 4 || Beta (बीटा): –1 or +1 | very light || Gamma (गॅमा): No charge, no mass || Change in Z (Z मधील बदल): Alpha –2 | beta +1 | gamma 0
+Positrons are rare in nature, so option (2) may be doubted. The option is still correct as given.
+निसर्गात positron क्वचित, म्हणून पर्याय (2) वर शंका. तरी विधान बरोबर.
+Uranium-238 ends as lead-206. | Uranium-238 शेवटी lead-206 होते. || Radon gas comes from radium. | रेडॉन वायू रेडियमपासून. || Becquerel saw natural radioactivity in 1896. | नैसर्गिक किरणोत्सारिता Becquerel, 1896.
+#B25-66
+X-rays are electromagnetic waves (a) of very short wavelength, about 0.01 to 10 nm (b). They have no charge, so fields do not bend them; (c) and (d) are false.
+क्ष-किरण विद्युतचुंबकीय लहरी (a), तरंगलांबी फार कमी, सुमारे 0.01 ते 10 nm (b). प्रभार नसल्याने क्षेत्रात वळत नाहीत; (c), (d) चूक.
+X-rays (क्ष-किरण): No charge | Röntgen, 1895 || Cathode rays (कॅथोड किरण): Electrons | bend || Gamma (गॅमा): Shorter than X-rays || Speed (वेग): 3 × 10⁸ m/s
+X-rays are made by electrons hitting a metal, so they seem negative. The rays themselves have no charge.
+क्ष-किरण इलेक्ट्रॉन धातूवर आदळून तयार होतात, म्हणून ऋण वाटतात. किरणांना प्रभार नाही.
+Röntgen got the first Nobel Prize in Physics (1901). | भौतिकशास्त्राचे पहिले नोबेल Röntgen यांना (1901). || Bones stop X-rays, flesh lets them pass. | हाडे क्ष-किरण अडवतात, मांस जाऊ देते. || Lead aprons protect the worker. | शिशाचे ॲप्रन रक्षण करते.
+#B25-67
+Alpha is a helium nucleus, beta an electron, curie the unit of radioactivity and gamma a photon of high energy. So a-iii, b-ii, c-i, d-iv.
+अल्फा हीलियम केंद्रक, बीटा इलेक्ट्रॉन, क्युरी एकक, गॅमा उच्च ऊर्जेचा photon. म्हणून a-iii, b-ii, c-i, d-iv.
+Alpha (अल्फा): He²⁺ | stopped by paper || Beta (बीटा): e⁻ | stopped by aluminium || Gamma (गॅमा): Photon | needs thick lead || Curie (क्युरी): Unit
+Options (3) and (4) both have a-iii. Then beta = electron decides.
+पर्याय (3), (4) दोन्हींत a-iii. मग बीटा = इलेक्ट्रॉन निर्णायक.
+Rutherford named alpha and beta rays. | अल्फा, बीटा ही नावे Rutherford यांची. || Villard found gamma rays in 1900. | गॅमा किरण Villard, 1900. || Alpha is the most ionising. | अल्फा सर्वाधिक आयनीकरण करतो.
+#C25-68
+Gamma rays have no charge, so a magnetic field does not turn them. Alpha, beta and cathode rays are charged particles.
+गॅमा किरणांना प्रभार नाही, म्हणून चुंबकीय क्षेत्रात वळत नाहीत. अल्फा, बीटा, कॅथोड किरण प्रभारित कण.
+Bend (वळतात): Alpha, beta, cathode, proton || Do not bend (वळत नाहीत): Gamma, X-ray, light, neutron || Beta (बीटा): Bends more as it is light || Alpha (अल्फा): Bends less | opposite side
+Cathode rays have "ray" in the name but are electrons. They bend like beta.
+कॅथोड किरणांच्या नावात "किरण", पण ते इलेक्ट्रॉन; बीटासारखे वळतात.
+J. J. Thomson studied cathode rays and found the electron. | J. J. Thomson यांनी कॅथोड किरणांतून इलेक्ट्रॉन शोधला. || Old TV tubes used cathode rays. | जुन्या TV मध्ये कॅथोड किरण. || Force on a moving charge is F = qvB. | गतिमान प्रभारावरील बल F = qvB.
+#R24-56
+The wavelength of X-rays is about 1 Å, the same as the gap between atoms in a crystal. So the crystal bends (diffracts) them and its structure is found.
+क्ष-किरणांची तरंगलांबी सुमारे 1 Å, स्फटिकातील अणूंमधील अंतराएवढी. म्हणून स्फटिकात त्यांचे विवर्तन होऊन रचना कळते.
+X-ray (क्ष-किरण): Crystal structure | Bragg's law || Gamma (गॅमा): Nucleus, cancer || Ultraviolet (अतिनील): Germs, fake notes || Infrared (अवरक्त): Bonds in molecules, heat
+Gamma rays are stronger, but their wavelength is too short for the gap between atoms.
+गॅमा अधिक तीव्र, पण तरंगलांबी अणूंमधील अंतरापेक्षा खूप कमी.
+Bragg's law: nλ = 2d sin θ. | Bragg नियम: nλ = 2d sin θ. || W. H. and W. L. Bragg, father and son, got the 1915 Nobel Prize. | Bragg पिता-पुत्रांना 1915 चे नोबेल. || DNA structure was found with X-rays. | DNA ची रचना क्ष-किरणांनी कळली.
+#MB24-71
+Alpha (positive) and beta (negative) bend to opposite sides, while gamma goes straight. So the beam splits in three with fixed paths.
+अल्फा (धन) आणि बीटा (ऋण) विरुद्ध दिशांना वळतात, गॅमा सरळ जातो. म्हणून ठरावीक मार्गांचे तीन भाग.
+Alpha (अल्फा): Bends little | one side || Beta (बीटा): Bends much | other side || Gamma (गॅमा): Straight || Rule (नियम): Fleming's left hand
+Option (3) also says three parts, but "random paths" is wrong. The field gives a definite direction.
+पर्याय (3) मध्येही तीन भाग, पण "random" चूक. क्षेत्र निश्चित दिशा देते.
+In an electric field alpha goes to the negative plate. | विद्युत क्षेत्रात अल्फा ऋण पट्टीकडे. || Beta goes to the positive plate. | बीटा धन पट्टीकडे. || One atom does not give all three at once. | एकच अणू एकाच वेळी तिन्ही देत नाही.
+#MB24-72
+Gamma rays are photons without charge, so electric and magnetic fields do not affect them. Their ionising power is the least.
+गॅमा किरण प्रभाररहित photon, म्हणून विद्युत-चुंबकीय क्षेत्राचा परिणाम नाही. आयनीकरण क्षमता सर्वात कमी.
+Ionising power (आयनीकरण क्षमता): Alpha > beta > gamma | 10000 : 100 : 1 || Penetration (भेदनक्षमता): Gamma > beta > alpha || Two positive units (दोन धन प्रभार): Alpha || Negative (ऋण): Beta
+100 times is right for alpha against beta, not for gamma. The number is put in a wrong place.
+100 पट हे अल्फा-बीटासाठी; गॅमासाठी नाही.
+The two powers are in opposite order. | दोन्ही क्षमता उलट क्रमात. || Gamma rays sterilise syringes. | गॅमा किरणांनी syringes निर्जंतुक करतात. || Cobalt-60 is a common source of gamma. | Cobalt-60 हा गॅमाचा नेहमीचा स्रोत.
+#MC24-72
+Uranium (U-235) undergoes fission and is the usual fuel of nuclear power plants.
+युरेनियमचे (U-235) विखंडन होते; अणुवीज केंद्रांचे नेहमीचे इंधन.
+Uranium (युरेनियम): U-235 | 0.7% in nature || Plutonium (प्लुटोनियम): Pu-239 | fast breeder || Thorium (थोरियम): Becomes U-233 || Radium (रेडियम): Old cancer treatment || Helium (हीलियम): Not radioactive
+Radium and polonium are radioactive too, but they do not give a chain reaction.
+रेडियम, पोलोनियम किरणोत्सारी, पण साखळी अभिक्रिया देत नाहीत.
+Uranium in India: Jaduguda (Jharkhand). | भारतात युरेनियम: जादुगुडा (झारखंड). || Tarapur (1969) is India's first nuclear power station. | तारापूर (1969) भारताचे पहिले अणुवीज केंद्र. || Enriched fuel has 3 to 5% U-235. | समृद्ध इंधनात 3 ते 5% U-235.
+#R23-39
+An alpha particle has 2 protons and 2 neutrons. On its loss the atomic number falls by 2 and the mass number by 4.
+अल्फा कणात 2 प्रोटॉन, 2 न्यूट्रॉन. तो गेल्यावर अणुअंक 2 ने, अणुवस्तुमानांक 4 ने कमी.
+Alpha (अल्फा): Z – 2 | A – 4 || Beta minus (बीटा ऋण): Z + 1 | A same || Gamma (गॅमा): No change || Example (उदाहरण): U-238 to Th-234
+Option (3) is for beta, option (4) for gamma. All three decays are hidden in the options.
+पर्याय (3) बीटासाठी, (4) गॅमासाठी. पर्यायांतच तिन्ही क्षय.
+Asked in Assistant 2015 also. | सहायक 2015 मध्येही. || The element moves two places left in the periodic table. | मूलद्रव्य आवर्तसारणीत दोन घरे डावीकडे सरकते. || This rule is by Soddy and Fajans. | हा नियम Soddy आणि Fajans यांचा.
+#MB23-33
+Gamma rays have no mass or charge and very high energy, so they pass deepest. Thick lead or concrete is needed to stop them.
+गॅमा किरणांना वस्तुमान-प्रभार नाही, ऊर्जा खूप; म्हणून सर्वात खोल जातात. थांबवण्यास जाड शिसे किंवा काँक्रीट.
+Alpha (अल्फा): Paper, skin || Beta, positron (बीटा): Few mm of aluminium || Gamma (गॅमा): Several cm of lead || Neutron (न्यूट्रॉन): Water, concrete
+Electron and positron are of the same mass, so neither can be the single answer.
+इलेक्ट्रॉन आणि positron समान; म्हणून एकमेव उत्तर त्यांपैकी असू शकत नाही.
+Alpha is most dangerous if it goes inside the body. | अल्फा शरीरात गेल्यास सर्वात घातक. || Positron is used in PET scan. | PET scan मध्ये positron. || Anderson found the positron in 1932. | Positron चा शोध Anderson, 1932.
+#B21-56
+A neutron with energy of 0.025 eV is in balance with matter at room temperature, so it is called a thermal neutron. Its speed is about 2200 m/s.
+0.025 eV ऊर्जेचा न्यूट्रॉन सामान्य तापमानाच्या पदार्थाशी समतोलात, म्हणून thermal neutron. वेग सुमारे 2200 m/s.
+Thermal (औष्णिक): 0.025 eV | splits U-235 || Epithermal (एपिथर्मल): 0.025 to 1 eV || Slow (मंद): Up to about 1 keV | general name || Fast (जलद): Above about 1 MeV
+A thermal neutron is also slow, so (4) is tempting. The value 0.025 eV is fixed for thermal.
+Thermal न्यूट्रॉन मंदच, म्हणून (4) आकर्षक. 0.025 eV हे thermal साठी निश्चित.
+Chadwick found the neutron in 1932. | न्यूट्रॉनचा शोध Chadwick, 1932. || Moderators slow the neutrons. | Moderator न्यूट्रॉनचा वेग कमी करतात. || India's PFBR at Kalpakkam uses fast neutrons. | कल्पक्कमची PFBR जलद न्यूट्रॉन वापरते.
+#C21-71
+Henri Becquerel found radioactivity in 1896 when a uranium salt marked a covered photographic plate.
+Henri Becquerel यांना 1896 मध्ये युरेनियम क्षाराने झाकलेल्या छायाचित्र पट्टीवर खूण केल्याचे दिसले; किरणोत्सारितेचा शोध.
+Becquerel (बेकेरेल): Radioactivity, 1896 || Curies (क्युरी दांपत्य): Polonium, radium, 1898 || Rutherford (रदरफोर्ड): Nucleus, 1911 || Einstein (आइनस्टाइन): E = mc², 1905 || Röntgen (राँटजेन): X-rays, 1895
+Marie Curie gave the word "radioactivity" but was not its discoverer.
+"Radioactivity" हा शब्द मारी क्युरी यांचा, पण शोध त्यांचा नाही.
+Becquerel and the Curies shared the 1903 Nobel Prize. | Becquerel आणि क्युरी दांपत्याला 1903 चे नोबेल. || Artificial radioactivity: Irène and Frédéric Joliot-Curie, 1934. | कृत्रिम किरणोत्सारिता: Joliot-Curie, 1934. || The SI unit is named after Becquerel. | SI एकक Becquerel यांच्या नावाने.
+#C21-73
+1 u = 1.66 × 10⁻²⁷ kg. By E = mc² this is 931 MeV.
+1 u = 1.66 × 10⁻²⁷ kg. E = mc² नुसार ही ऊर्जा 931 MeV.
+1 u (1 यू): 931 MeV || Electron (इलेक्ट्रॉन): 0.511 MeV || Proton (प्रोटॉन): 938 MeV || 1 eV (1 ईव्ही): 1.6 × 10⁻¹⁹ J
+The options differ by 10 only. Learn the exact number 931.
+पर्यायांत फक्त 10 चा फरक. 931 हा नेमका आकडा पाठ करा.
+1 u is one twelfth of the mass of C-12. | 1 u म्हणजे C-12 च्या वस्तुमानाचा बारावा भाग. || Missing mass of a nucleus becomes binding energy. | केंद्रकातील घटलेले वस्तुमान म्हणजे बंधन ऊर्जा. || Iron-56 is among the most stable nuclei. | Iron-56 सर्वात स्थिर केंद्रकांपैकी.
+#R20-53
+While alive a body keeps the same share of C-14. After death no new carbon enters and C-14 decays, so the ratio of C-14 to C-12 goes on falling. This is the reason why C-14 is used for dating.
+जिवंत असताना C-14 चे प्रमाण कायम. मृत्यूनंतर नवीन कार्बन येत नाही, C-14 चा क्षय होतो; म्हणून प्रमाण सतत घटते. याच कारणाने C-14 कालमापनासाठी वापरतात.
+C-14 (सी-14): Radioactive | half-life about 5730 years || C-12 (सी-12): Stable | 98.9% || C-13 (सी-13): Stable | 1.1% || Uranium-lead (युरेनियम-शिसे): Age of rocks
+Option (4) says they are not related. The falling ratio is just what the method measures.
+पर्याय (4) संबंध नाही म्हणतो. घटते प्रमाण हेच ही पद्धत मोजते.
+It works up to about 50,000 years. | सुमारे 50,000 वर्षांपर्यंत उपयोगी. || Willard Libby made it (Nobel in Chemistry, 1960). | Willard Libby (रसायनशास्त्र नोबेल, 1960). || C-14 forms in air from nitrogen by cosmic rays. | हवेत नायट्रोजनपासून cosmic किरणांनी C-14 बनतो.
+#R20-55
+25 years is 2 half-lives (25 ÷ 12.5). What is left is (1/2)² = 1/4 = 0.25.
+25 वर्षे म्हणजे 2 अर्धायुष्ये (25 ÷ 12.5). उरलेला भाग (1/2)² = 1/4 = 0.25.
+After 1 half-life (1 नंतर): 1/2 || After 2 (2 नंतर): 1/4 || After 3 (3 नंतर): 1/8 || Formula (सूत्र): N = N₀ (1/2)ⁿ
+Zero is marked by those who think half + half = whole. Each time only half of what is left decays.
+निम्मे + निम्मे = सर्व असे समजून शून्य निवडतात. प्रत्येक वेळी उरलेल्याचा निम्मा भाग जातो.
+Tritium is H-3, with 1 proton and 2 neutrons. | Tritium म्हणजे H-3: 1 प्रोटॉन, 2 न्यूट्रॉन. || It becomes helium-3 by beta decay. | बीटा क्षयाने helium-3 होतो. || Deuterium + tritium is the fuel of fusion (ITER). | संमीलनाचे इंधन deuterium + tritium (ITER).
+#R19-5
+Both facts are universally true: beta (negative) goes deeper than alpha (positive), and gamma (neutral) deeper than beta. Statement (c) is too general to be the result of these two.
+दोन्ही सत्य: बीटा (ऋण) अल्फापेक्षा (धन), गॅमा (उदासीन) बीटापेक्षा खोल जातो. विधान (c) फार व्यापक, म्हणून या दोनांचा निष्कर्ष म्हणून धरले नाही.
+Alpha (अल्फा): Few cm in air || Beta (बीटा): Few metres in air || Gamma (गॅमा): Hundreds of metres || Neutron (न्यूट्रॉन): Neutral | also goes deep
+Options (3) and (4) are about logic. The key takes the plain truth of a and b.
+पर्याय (3), (4) तर्काचे. सूची a आणि b चे साधे सत्य मानते.
+Penetration depends on charge, mass and energy. | भेदनक्षमता प्रभार, वस्तुमान आणि ऊर्जेवर. || Neutrinos can cross the whole Earth. | Neutrino पूर्ण पृथ्वी ओलांडू शकतात. || Geiger counter finds these rays. | हे किरण Geiger counter ओळखतो.
+#R16-46
+The key marks both wrong. Small tumours are found with X-rays, CT, MRI and gamma rays, not ultraviolet. Infrared is in fact used to study compounds (IR spectroscopy), so by science (b) can be taken as right. Remember the key for this paper.
+सूचीनुसार दोन्ही चूक. लहान गाठी क्ष-किरण, CT, MRI, गॅमाने शोधतात, अतिनील नाही. अवरक्त किरण संयुगांच्या अभ्यासासाठी (IR spectroscopy) वापरतात, म्हणून शास्त्रानुसार (b) बरोबर मानता येते. या प्रश्नासाठी सूची लक्षात ठेवा.
+Ultraviolet (अतिनील): Germs, fake notes, vitamin D || Infrared (अवरक्त): Heat, night vision, IR spectroscopy || X-ray (क्ष-किरण): Bones, CT || Gamma (गॅमा): Cancer treatment
+If the same statement comes again, check (b) with care, as books list IR for finding groups in molecules.
+पुन्हा आल्यास (b) नीट तपासा; पुस्तकांत IR चा उपयोग रेणूतील गट ओळखण्यासाठी दिला आहे.
+Herschel found infrared in 1800. | अवरक्त किरणांचा शोध Herschel, 1800. || Ritter found ultraviolet in 1801. | अतिनील: Ritter, 1801. || Remote controls use infrared. | रिमोट कंट्रोलमध्ये अवरक्त.
+#R16-53
+TV waves, ultraviolet, X-rays and sunlight are all electromagnetic waves. They need no medium and travel at the speed of light.
+TV लहरी, अतिनील, क्ष-किरण, सूर्यप्रकाश सर्व विद्युतचुंबकीय. माध्यम लागत नाही; प्रकाशाच्या वेगाने जातात.
+Order by wavelength (तरंगलांबी क्रम): Radio > micro > infrared > visible > UV > X-ray > gamma || Mechanical waves (यांत्रिक लहरी): Sound, water || Type (प्रकार): Transverse
+TV waves carry sound and pictures, so they seem different. They are radio waves.
+TV लहरी आवाज-चित्र नेतात म्हणून वेगळ्या वाटतात. त्या रेडिओ लहरीच.
+Maxwell predicted them (1865), Hertz made them (1887). | भाकीत Maxwell (1865), निर्मिती Hertz (1887). || Energy rises as wavelength falls: E = hc/λ. | तरंगलांबी घटली की ऊर्जा वाढते: E = hc/λ. || J. C. Bose worked on millimetre waves. | जगदीशचंद्र बोस यांनी मिलीमीटर लहरींवर काम केले.
+#R16-67
+The key takes only (b). A neutron bomb gives less blast but many neutrons, so buildings mostly stand while people die. In (a) the two bombs are of the "same power", so one is not twice as dangerous.
+सूचीत फक्त (b). न्यूट्रॉन बाँबमध्ये स्फोट कमी, न्यूट्रॉन जास्त; इमारती बहुधा टिकतात, माणसे मरतात. (a) मध्ये दोन्ही "समान क्षमतेचे", म्हणून दुप्पट घातक नाही.
+Atom bomb (अणुबाँब): Fission || Hydrogen bomb (हायड्रोजन बाँब): Fusion, started by fission | far bigger || Neutron bomb (न्यूट्रॉन बाँब): Radiation || Dirty bomb (डर्टी बाँब): Common explosive + radioactive dust
+A hydrogen bomb is usually much stronger, so (a) looks right. Read "of the same capacity".
+हायड्रोजन बाँब सहसा जास्त शक्तिशाली म्हणून (a) बरोबर वाटते. "समान क्षमतेचा" हे शब्द वाचा.
+India tested at Pokhran in 1974 and 1998. | भारताच्या चाचण्या पोखरण 1974 आणि 1998. || 1974 test was named Smiling Buddha. | 1974 ची चाचणी: Smiling Buddha. || National Technology Day is 11 May. | राष्ट्रीय तंत्रज्ञान दिन 11 मे.
+#A16-71
+Radio waves are electromagnetic waves, so in vacuum they go at the speed of light, 3 × 10⁸ m/s.
+रेडिओ लहरी विद्युतचुंबकीय, म्हणून निर्वातात प्रकाशाच्या वेगाने, 3 × 10⁸ m/s.
+Radio wave (रेडिओ लहर): 3 × 10⁸ m/s || Sound (ध्वनी): 343 m/s in air || Light (प्रकाश): 3 × 10⁸ m/s || Relation (संबंध): v = f λ
+A radio gives sound, so people think of the speed of sound. The wave is not sound.
+रेडिओतून आवाज येतो म्हणून ध्वनीचा वेग आठवतो. लहर ध्वनी नाही.
+Asked in Rajyaseva 2014 also. | राज्यसेवा 2014 मध्येही. || FM band is 88 to 108 MHz. | FM पट्टा 88 ते 108 MHz. || A signal from the Moon takes 1.3 s. | चंद्रावरून संदेश 1.3 s मध्ये येतो.
+#I16-72
+Becquerel (Bq) is the SI unit: one decay per second. Curie and rutherford are older units.
+Becquerel (Bq) हे SI एकक: सेकंदाला एक क्षय. Curie आणि rutherford जुनी एकके.
+Becquerel (बेकेरेल): 1 decay/s || Curie (क्युरी): 3.7 × 10¹⁰ Bq || Rutherford (रदरफोर्ड): 10⁶ Bq || Sievert (सिव्हर्ट): Effect on body || Chadwick (चॅडविक): Discoverer of neutron | no unit
+Curie is the most known, but it is not SI. The word S.I. decides.
+क्युरी सर्वात परिचित, पण SI नाही. "S.I." हा शब्द निर्णायक.
+Normal background dose is about 2.4 mSv a year. | नैसर्गिक मात्रा वर्षाला सुमारे 2.4 mSv. || Gray is energy taken in per kg. | Gray म्हणजे प्रति kg शोषलेली ऊर्जा. || Roentgen measures X-rays. | Roentgen क्ष-किरण मोजते.
+#R15-53
+Ordinary glass absorbs ultraviolet rays. Quartz, fluorite and rock salt let them pass, so UV instruments use quartz.
+साधी काच अतिनील किरण शोषते. Quartz, fluorite, सैंधव त्यांना जाऊ देतात; म्हणून UV उपकरणांत quartz.
+Glass (काच): Stops UV || Quartz (क्वार्ट्झ): Passes UV | UV lamp || Rock salt (सैंधव): Passes infrared too || Ozone (ओझोन): Stops UV
+Glass and quartz both are silica and clear to the eye. For UV they behave differently.
+काच आणि quartz दोन्ही सिलिका, पारदर्शक. UV साठी वागणूक वेगळी.
+So we do not tan behind a window. | म्हणून काचेमागे त्वचा रापत नाही. || Crookes glass in goggles stops UV. | Crookes काचेचे गॉगल UV रोखतात. || Tube lights change UV into light with phosphor. | ट्यूबलाइटमध्ये phosphor UV चा प्रकाश करतो.
+#A15-73
+An alpha particle is a helium nucleus (2 protons, 2 neutrons). So the atomic number falls by 2 and the mass number by 4.
+अल्फा कण म्हणजे हीलियम केंद्रक (2 प्रोटॉन, 2 न्यूट्रॉन). म्हणून अणुअंक 2 ने, वस्तुमानांक 4 ने कमी.
+Alpha (अल्फा): ⁴₂He || Ra-226 (आरए-226): Becomes Rn-222 | 88 to 86 || Beta (बीटा): ⁰₋₁e || Neutrons lost (कमी झालेले न्यूट्रॉन): 2
+Option (2) changes the two numbers. The mass number is always the bigger change.
+पर्याय (2) मध्ये आकडे उलट. वस्तुमानांकातील बदल मोठा.
+Asked again in Rajyaseva 2023. | राज्यसेवा 2023 मध्ये पुन्हा. || Helium gas in the ground comes from alpha decay. | जमिनीतील हीलियम वायू अल्फा क्षयातून. || Smoke detectors use americium-241, an alpha source. | धूर शोधकात americium-241.
+#S15-83
+A small dose of gamma rays from cobalt-60 stops the growing cells of onion and potato, so they do not sprout for months. The food does not become radioactive.
+Cobalt-60 मधील गॅमा किरणांची अल्प मात्रा कांदा-बटाट्याच्या वाढणाऱ्या पेशी थांबवते; महिनोन्महिने कोंब येत नाहीत. अन्न किरणोत्सारी होत नाही.
+Gamma (गॅमा): Goes deep | onion, spices, mango || Alpha (अल्फा): Stopped by skin of potato || Ultraviolet (अतिनील): Surface only || Microwave (मायक्रोवेव्ह): Cooks it
+UV also kills germs, but it cannot go inside the onion.
+UV जंतू मारतो, पण कांद्याच्या आत जाऊ शकत नाही.
+KRUSHAK centre at Lasalgaon, Nashik does this. | लासलगाव (नाशिक) येथील KRUSHAK केंद्रात हे करतात. || Green Radura is the sign of such food. | अशा अन्नाचे चिन्ह हिरवे Radura. || Asked in Assistant 2012 also. | सहायक 2012 मध्येही.
+#R14-43
+Radio waves have the same speed as light in vacuum, as both are electromagnetic waves.
+दोन्ही विद्युतचुंबकीय, म्हणून निर्वातात रेडिओ लहरी आणि प्रकाशाचा वेग समान.
+Same (समान): Speed || Different (वेगळे): Wavelength, frequency, energy || Radio (रेडिओ): Longest wavelength || Gamma (गॅमा): Shortest wavelength
+"Double" and "greater" cannot be, as nothing goes faster than light in vacuum.
+"दुप्पट", "जास्त" शक्य नाही; निर्वातातील प्रकाशापेक्षा वेगवान काही नाही.
+Asked in Assistant 2016 also. | सहायक 2016 मध्येही. || Marconi sent radio across the Atlantic in 1901. | Marconi यांनी 1901 मध्ये अटलांटिकपार संदेश पाठवला. || Radar uses radio and microwaves. | Radar मध्ये रेडिओ-मायक्रोवेव्ह.
+#R14-51
+Microwaves shake the water in food and heat it quickly. There is no flame, nutrients are lost less because of the short time, and the heat kills germs. So a, b and d.
+मायक्रोवेव्ह अन्नातील पाण्याचे रेणू हलवून लवकर तापवतात. ज्योत नाही, कमी वेळामुळे पोषण कमी नष्ट, उष्णतेने जंतू मरतात. म्हणून a, b, d.
+Frequency (वारंवारता): 2.45 GHz | wavelength 12 cm || Glass, plastic (काच, प्लास्टिक): Waves pass || Metal (धातू): Reflects, sparks | not used || Heating (तापणे): Water, fat molecules turn
+(c) is not a gain; a change of the food is no advantage.
+(c) हा फायदा नाही; अन्नात बदल होणे म्हणजे लाभ नव्हे.
+Percy Spencer found it in 1945 from a melted chocolate. | Percy Spencer, 1945: वितळलेल्या चॉकलेटवरून शोध. || Wi-Fi also uses 2.4 GHz. | Wi-Fi ही 2.4 GHz वापरते. || A dry plate does not heat, as it has no water. | कोरडी प्लेट तापत नाही; पाणी नसते.
+#R13-52
+A heavier particle hits more atoms and stops soon. Alpha is about 7,000 times heavier than beta, so it penetrates less. Statement one explains two.
+जड कण जास्त अणूंवर आदळून लवकर थांबतो. अल्फा बीटापेक्षा सुमारे 7,000 पट जड, म्हणून कमी खोल जातो. विधान एक दोनचे स्पष्टीकरण.
+Alpha (अल्फा): Mass 4 u | paper stops || Beta (बीटा): 1/1836 u | aluminium stops || Gamma (गॅमा): No mass | lead || Penetration ratio (भेदनाचे प्रमाण): 1 : 100 : 10000
+The general rule explains the special case, not the reverse. So (1), not (2).
+सामान्य नियम विशिष्ट उदाहरण स्पष्ट करतो, उलट नाही. म्हणून (1).
+Charge also matters: alpha has double charge. | प्रभारही महत्त्वाचा: अल्फाचा दुप्पट. || Alpha travels about 5 cm in air. | अल्फा हवेत सुमारे 5 cm जातो. || Rutherford's gold foil test used alpha particles. | Rutherford यांच्या सोन्याच्या पत्र्याच्या प्रयोगात अल्फा कण.
+#R13-70
+Statement (g) is wrong: W. F. Libby got the Nobel Prize in Chemistry (1960), not Physics. The rest are accepted; 5568 years is the old Libby value, now 5730.
+विधान (g) चूक: W. F. Libby यांना रसायनशास्त्राचे नोबेल (1960), भौतिकशास्त्राचे नाही. इतर मान्य; 5568 हे जुने Libby मूल्य, आता 5730.
+Half-life of C-14 (C-14 चे अर्धायुष्य): 5568 old | 5730 now || Libby (लिबी): Chemistry, 1960 || Used for (उपयोग): Wood, bones, cloth || Not for (नाही): Rocks, metal
+Radioactivity seems a topic of physics. Many Nobel Prizes for it are in Chemistry: Rutherford 1908, Curie 1911, Libby 1960.
+किरणोत्सारिता भौतिकशास्त्राची वाटते. अनेक नोबेल रसायनशास्त्रात: Rutherford 1908, क्युरी 1911, Libby 1960.
+The method was made in 1949 at Chicago. | पद्धत 1949, शिकागो. || Age of rocks: uranium-lead or potassium-argon. | खडकांचे वय: युरेनियम-शिसे, पोटॅशियम-आर्गॉन. || Tree rings also tell age: dendrochronology. | झाडाच्या वलयांवरून वय: dendrochronology.
+#A13-74
+A nuclear reactor gives energy by the controlled fission of uranium. The heat makes steam, which turns the turbine.
+अणुभट्टीत युरेनियमच्या नियंत्रित विखंडनातून ऊर्जा. उष्णतेने वाफ, वाफेने turbine फिरतो.
+Reactor (अणुभट्टी): Controlled fission || Atom bomb (अणुबाँब): Uncontrolled fission || Sun (सूर्य): Fusion || Coolant (शीतक): Water, heavy water, liquid sodium || Shield (संरक्षण): Concrete, lead
+"Chemical reaction" is of electrons and gives far less energy. This is of the nucleus.
+रासायनिक अभिक्रिया इलेक्ट्रॉनची, ऊर्जा फार कमी. ही केंद्रकाची.
+1 kg U-235 gives energy like about 2,500 to 3,000 tonnes of coal. | 1 kg U-235 = सुमारे 2,500 ते 3,000 टन कोळसा. || Apsara (1956) was Asia's first reactor. | Apsara (1956) आशियातील पहिली अणुभट्टी. || Heavy water is D₂O. | जड पाणी D₂O.
+#I13-21
+In the Sun's core four hydrogen nuclei join into helium at about 1.5 crore °C. The lost mass comes out as energy: fusion.
+सूर्याच्या गाभ्यात सुमारे 1.5 कोटी °C ला चार हायड्रोजन केंद्रके मिळून हीलियम. घटलेले वस्तुमान ऊर्जा होते: संमीलन.
+Fusion (संमीलन): Sun, stars, hydrogen bomb || Fission (विखंडन): Reactor || Fuel of Sun (सूर्याचे इंधन): Hydrogen || Surface (पृष्ठभाग): About 5,500 °C
+Fission and fusion differ in a few letters. Fusion = fuse, join.
+Fission आणि fusion सारखे. Fusion म्हणजे जोडणे.
+Hans Bethe explained it (Nobel 1967). | Hans Bethe यांनी स्पष्ट केले (नोबेल 1967). || Sunlight takes about 8 minutes 20 seconds. | सूर्यप्रकाशाला सुमारे 8 मिनिटे 20 सेकंद. || Aditya-L1 (2023) studies the Sun. | Aditya-L1 (2023) सूर्याचा अभ्यास करते.
+#I13-24
+Uranium is for the reactor, cobalt for cancer, iodine for goitre and carbon for the age of fossils. So a-iv, b-i, c-ii, d-iii.
+युरेनियम अणुभट्टीसाठी, कोबाल्ट कर्करोगासाठी, आयोडीन गलगंडासाठी, कार्बन जीवाश्मांच्या वयासाठी. म्हणून a-iv, b-i, c-ii, d-iii.
+Cobalt-60 (कोबाल्ट-60): Cancer, sterilising || Iodine-131 (आयोडीन-131): Thyroid || Carbon-14 (कार्बन-14): Dating || Phosphorus-32 (फॉस्फरस-32): Blood cancer, plant study || Sodium-24 (सोडियम-24): Blood flow || Americium-241 (अमेरिशियम-241): Smoke detector
+Options (2) and (4) both begin with a-iv. Iodine for thyroid settles it.
+पर्याय (2), (4) दोन्ही a-iv. आयोडीन = थायरॉइड निर्णायक.
+Technetium-99m is the most used in scans. | Scan मध्ये सर्वाधिक Technetium-99m. || These are made in reactors at BARC. | BARC च्या अणुभट्ट्यांत बनतात. || Isotopes: same protons, different neutrons. | समस्थानिक: प्रोटॉन समान, न्यूट्रॉन वेगळे.
+#R12-33
+"Little Boy" on Hiroshima (6 August 1945) had uranium-235 and "Fat Man" on Nagasaki (9 August) plutonium-239. So both.
+हिरोशिमावरील "Little Boy" (6 ऑगस्ट 1945) मध्ये uranium-235, नागासाकीवरील "Fat Man" (9 ऑगस्ट) मध्ये plutonium-239. म्हणून दोन्ही.
+Hiroshima (हिरोशिमा): Little Boy | uranium || Nagasaki (नागासाकी): Fat Man | plutonium || Oppenheimer (ओपेनहायमर): Manhattan Project || Both (दोन्ही): Fission
+"Only uranium" is the common belief. The two bombs were of different types.
+"फक्त युरेनियम" हा सर्वसाधारण समज. दोन्ही बाँब वेगळ्या प्रकारचे.
+First test "Trinity" was on 16 July 1945. | पहिली चाचणी "Trinity" 16 जुलै 1945. || IAEA was formed in 1957 at Vienna. | IAEA 1957, व्हिएन्ना. || Smallest mass for a chain reaction is critical mass. | साखळी अभिक्रियेसाठी किमान वस्तुमान: critical mass.
+#R12-35
+Marie Curie, with Pierre Curie, found polonium and radium in 1898 in the ore pitchblende. Radium is the option here.
+मारी क्युरी यांनी Pierre Curie सोबत 1898 मध्ये pitchblende खनिजात polonium आणि radium शोधले. येथे पर्याय radium.
+Radium (रेडियम): Curies, 1898 || Uranium (युरेनियम): Klaproth, 1789 || Thorium (थोरियम): Berzelius, 1828 || Plutonium (प्लुटोनियम): Seaborg, 1940
+Uranium was used in her work but was known for 100 years already.
+त्यांनी युरेनियमवर काम केले, पण ते 100 वर्षांपूर्वीच माहीत होते.
+She got Nobel Prizes in Physics (1903) and Chemistry (1911). | त्यांना भौतिकशास्त्र (1903) आणि रसायनशास्त्र (1911) नोबेल. || Polonium is named after Poland. | Polonium हे नाव पोलंडवरून. || Her birthday, 7 November, is National Cancer Awareness Day in India. | त्यांचा जन्मदिन 7 नोव्हेंबर भारतात कर्करोग जागरूकता दिन.
+#R12-36
+In a CT scan an X-ray tube turns round the body and a computer joins the pictures of thin slices.
+CT scan मध्ये क्ष-किरण नळी शरीराभोवती फिरते आणि संगणक पातळ कापांच्या प्रतिमा जोडतो.
+CT scan (सीटी स्कॅन): X-rays || MRI (एमआरआय): Magnet + radio waves | hydrogen || Sonography (सोनोग्राफी): Ultrasound || PET (पेट): Positrons || ECG, EEG (ईसीजी, ईईजी): Electric signals
+Sound waves are for sonography. Each method has its own wave.
+ध्वनी लहरी सोनोग्राफीसाठी. प्रत्येक तपासणीची लहर वेगळी.
+Hounsfield and Cormack got the 1979 Nobel Prize for it. | Hounsfield आणि Cormack यांना 1979 चे नोबेल. || CT = computed tomography. | CT = computed tomography. || MRI has no harmful radiation. | MRI मध्ये घातक किरण नाहीत.
+#R12-41
+By 2011 India had 20 working nuclear reactors at six places. The question counts reactors as plants, so about twenty.
+2011 पर्यंत भारतात सहा ठिकाणी 20 अणुभट्ट्या कार्यरत होत्या. प्रश्नात अणुभट्टी म्हणजे प्रकल्प धरले, म्हणून सुमारे वीस.
+Tarapur (तारापूर): Maharashtra | first, 1969 || Rawatbhata (रावतभाटा): Rajasthan || Kalpakkam (कल्पक्कम): Tamil Nadu || Narora (नरोरा): U.P. || Kakrapar (काकरापार): Gujarat || Kaiga (कैगा): Karnataka || Kudankulam (कुडनकुलम): Tamil Nadu | largest
+Six or seven are the places, twenty the reactors. No option is near six, so choose twenty.
+ठिकाणे सहा-सात, अणुभट्ट्या वीस. सहाच्या जवळ पर्याय नाही, म्हणून वीस.
+Now there are more than 20 at 7 to 8 places. | आता 7 ते 8 ठिकाणी 20 पेक्षा जास्त. || Work on Tarapur began in the 1960s; it gave power from 1969. | तारापूरचे काम 1960 च्या दशकात; वीज 1969 पासून. || Homi Bhabha is the father of India's nuclear programme. | होमी भाभा भारतीय अणुकार्यक्रमाचे जनक.
+#R12-42
+Around 2010 to 2012 nuclear plants gave about 13% of the world's electricity. It has since come down to about 9 to 10%.
+2010-2012 च्या सुमारास जगातील सुमारे 13% वीज अणुऊर्जेतून. आता ते सुमारे 9 ते 10%.
+World (जग): 13% then | 9 to 10% now || India (भारत): About 3% || France (फ्रान्स): 65 to 70% | highest share || Coal (कोळसा): Largest source of the world
+3% is India's share, so it is a trap. The question asks about the world.
+3% हा भारताचा वाटा, म्हणून सापळा. प्रश्न जगाचा.
+U.S.A. has the most reactors. | सर्वाधिक अणुभट्ट्या अमेरिकेत. || Germany closed its last ones in 2023. | जर्मनीने 2023 मध्ये शेवटच्या बंद केल्या. || India aims at 100 GW nuclear power by 2047. | भारताचे 2047 पर्यंत 100 GW अणुऊर्जेचे लक्ष्य.
+#R12-47
+Monazite sand on the coast of Kerala, Tamil Nadu and Odisha has thorium. India's third stage of nuclear power is based on it.
+केरळ, तमिळनाडू, ओडिशा किनाऱ्यावरील monazite वाळूत थोरियम. भारताच्या अणुकार्यक्रमाचा तिसरा टप्पा त्यावर आधारित.
+Stage 1 (टप्पा 1): Natural uranium | PHWR || Stage 2 (टप्पा 2): Plutonium | fast breeder, Kalpakkam || Stage 3 (टप्पा 3): Thorium to U-233 || Monazite (मोनाझाइट): Thorium + rare earths
+India's present fuel is uranium. The words "future" and "monazite" point to thorium.
+सध्याचे इंधन युरेनियम. "भविष्य" आणि "monazite" या शब्दांवरून थोरियम.
+India has about one fourth of the world's thorium. | जगातील सुमारे एक चतुर्थांश थोरियम भारतात. || Thorium itself does not fission; it becomes U-233. | थोरियम थेट विखंडित होत नाही; U-233 होते. || KAMINI at Kalpakkam runs on U-233. | कल्पक्कमची KAMINI U-233 वर चालते.
+#R12-51
+Carbon-14 is radioactive and decays at a known rate after death, so it tells the age of plant and animal remains.
+Carbon-14 किरणोत्सारी; मृत्यूनंतर ठरावीक वेगाने क्षय होतो, म्हणून अवशेषांचे वय कळते.
+C-14 (सी-14): 6 protons, 8 neutrons | radioactive || C-13 (सी-13): 7 neutrons | stable || C-12 (सी-12): 6 neutrons | standard of atomic mass
+C-12 and C-13 are stable, so they cannot work as a clock.
+C-12, C-13 स्थिर, म्हणून घड्याळासारखे वापरता येत नाहीत.
+C-14 and N-14 are isobars. | C-14 आणि N-14 समभारिक. || Half-life is about 5730 years. | अर्धायुष्य सुमारे 5730 वर्षे. || Iron Age sites of Tamil Nadu were dated this way. | तमिळनाडूतील लोहयुगीन स्थळांचे वय याच पद्धतीने.
+#A12-32
+Gamma rays pass deep into onions and potatoes and stop their buds from growing.
+गॅमा किरण कांदा-बटाट्यात खोल जाऊन कोंब वाढणे थांबवतात.
+Low dose (अल्प मात्रा): Stops sprouting || Medium dose (मध्यम मात्रा): Kills insects | mango, grain || High dose (उच्च मात्रा): Kills germs | spices || Source (स्रोत): Cobalt-60, caesium-137
+Beta also goes through paper, but it stops within a few mm of the vegetable.
+बीटा कागदातून जातो, पण भाजीत काही mm मध्येच थांबतो.
+Asked again in ASO 2015. | ASO 2015 मध्ये पुन्हा. || Mangoes sent to the U.S.A. are treated so. | अमेरिकेला जाणाऱ्या आंब्यांवर ही प्रक्रिया. || Navi Mumbai (Vashi) has a spice unit of BRIT. | वाशी, नवी मुंबई येथे BRIT चा मसाला प्रकल्प.
+#S12-34
+Radiotherapy kills cancer cells with X-rays, gamma rays or radioactive substances. Therapy means treatment.
+Radiotherapy मध्ये क्ष-किरण, गॅमा किरण किंवा किरणोत्सारी पदार्थांनी कर्करोग पेशी मारतात. Therapy म्हणजे उपचार.
+Radiotherapy (रेडिओथेरपी): Treatment by rays || Chemotherapy (केमोथेरपी): By medicines || Radiometry (रेडिओमेट्री): Measuring rays || Radiopacity (रेडिओओपॅसिटी): Not letting X-rays pass || Radiology (रेडिओलॉजी): Pictures by rays
+All options begin with "radio". The ending tells the meaning.
+सर्व पर्याय "radio" ने सुरू. शेवटावरून अर्थ कळतो.
+Tata Memorial Hospital, Mumbai is known for cancer care. | टाटा मेमोरियल, मुंबई कर्करोग उपचारासाठी प्रसिद्ध. || Bhabhatron is India's cobalt machine. | भाभाट्रॉन हे भारतीय कोबाल्ट यंत्र. || Cancer cells divide fast, so rays hurt them more. | कर्करोग पेशी वेगाने विभाजित होतात, म्हणून किरणांचा परिणाम जास्त.
+#A11-22
+After 3 half-lives (1/2)³ = 1/8 is left. So the part decayed is 1 – 1/8 = 7/8.
+3 अर्धायुष्यांनंतर (1/2)³ = 1/8 उरतो. म्हणून क्षय झालेला भाग 1 – 1/8 = 7/8.
+Left (उरलेले): 1/8 || Decayed (क्षय झालेले): 7/8 || Time (वेळ): 3 × 4 = 12 hours || Formula (सूत्र): Left = (1/2)ⁿ
+1/8 is what remains. The question asks what will decay.
+1/8 हा उरलेला भाग. प्रश्न क्षय झालेल्या भागाचा.
+4 hours is extra information here. | येथे 4 तास ही जादा माहिती. || After 10 half-lives less than 0.1% is left. | 10 अर्धायुष्यांनंतर 0.1% पेक्षा कमी. || Mean life = 1.44 × half-life. | सरासरी आयुष्य = 1.44 × अर्धायुष्य.
+#A11-29
+Penetration rises as mass and charge fall: gamma > beta > alpha.
+वस्तुमान आणि प्रभार कमी तसे भेदन जास्त: गॅमा > बीटा > अल्फा.
+Penetration (भेदन): γ > β > α || Ionising (आयनीकरण): α > β > γ || Speed (वेग): γ > β > α || Mass (वस्तुमान): α > β > γ
+Option (2) is the order of ionising power. The two orders are the reverse of each other.
+पर्याय (2) हा आयनीकरणाचा क्रम. दोन्ही क्रम उलट.
+Alpha speed is about 1/10 to 1/20 of light. | अल्फाचा वेग प्रकाशाच्या सुमारे 1/10 ते 1/20. || Beta can be near the speed of light. | बीटा प्रकाशाच्या जवळपास वेगाचा असू शकतो. || Lead is used as a shield as it is dense. | घनता जास्त म्हणून शिशाचे कवच.
+#I11-37
+E = mc² with m = 1 mg = 10⁻⁶ kg: 10⁻⁶ × (3 × 10⁸)² = 10⁻⁶ × 9 × 10¹⁶ = 9 × 10¹⁰ J.
+E = mc², m = 1 mg = 10⁻⁶ kg: 10⁻⁶ × (3 × 10⁸)² = 10⁻⁶ × 9 × 10¹⁶ = 9 × 10¹⁰ J.
+1 kg (1 किग्रॅ): 9 × 10¹⁶ J || 1 g (1 ग्रॅ): 9 × 10¹³ J || 1 mg (1 मिग्रॅ): 9 × 10¹⁰ J || Einstein (आइनस्टाइन): 1905
+Two slips: not squaring c, and not turning mg into kg. 1 mg = 10⁻⁶ kg.
+दोन चुका: c चा वर्ग न करणे, mg चे kg न करणे. 1 mg = 10⁻⁶ kg.
+9 × 10¹⁰ J is 25,000 units of electricity. | 9 × 10¹⁰ J म्हणजे 25,000 युनिट वीज. || Einstein's Nobel (1921) was for the photoelectric effect. | आइनस्टाइनचे नोबेल (1921) photoelectric effect साठी. || The Sun loses about 40 lakh tonnes of mass a second. | सूर्य दर सेकंदाला सुमारे 40 लाख टन वस्तुमान गमावतो.
+#S11-24
+Splitting a heavy nucleus such as uranium into lighter ones with release of energy is nuclear fission.
+युरेनियमसारखे जड केंद्रक फुटून हलकी केंद्रके आणि ऊर्जा मिळणे म्हणजे विखंडन (fission).
+Fission (विखंडन): Splitting | heavy || Fusion (संमीलन): Joining | light || Energy per kg (प्रति kg ऊर्जा): Fusion more || Waste (कचरा): Fission has long-lived waste
+"Fusion" is the first option and looks the same. Fission comes from fissure, a crack.
+"Fusion" पहिलाच पर्याय, सारखा दिसतो. Fission म्हणजे फुटणे (fissure).
+U-235 commonly gives barium and krypton. | U-235 पासून सहसा barium आणि krypton. || Lise Meitner explained fission. | विखंडनाचे स्पष्टीकरण Lise Meitner. || Fusion needs crores of degrees of heat. | संमीलनासाठी कोट्यवधी अंश तापमान.
+#S11-40
+Gamma rays are photons with no rest mass. The key gives gamma. X-rays also are photons without mass, so option (4) is true too in science; among rays of radioactivity the answer is gamma.
+गॅमा किरण हे वस्तुमान नसलेले photon. सूचीत गॅमा. क्ष-किरणही वस्तुमानरहित photon, म्हणून शास्त्रानुसार (4) ही बरोबर; किरणोत्सारी किरणांत उत्तर गॅमा.
+Alpha (अल्फा): 4 u || Beta (बीटा): 1/1836 u || Gamma (गॅमा): 0 || X-ray (क्ष-किरण): 0 | from electrons, not nucleus
+The set alpha, beta, gamma is of radioactivity. X is the odd one there, so choose gamma.
+अल्फा, बीटा, गॅमा हा किरणोत्सारितेचा गट. X त्याबाहेरचा, म्हणून गॅमा.
+Gamma comes from the nucleus, X-rays from the shells. | गॅमा केंद्रकातून, क्ष-किरण कक्षांतून. || Photon has energy E = hf. | Photon ची ऊर्जा E = hf. || Light also has no rest mass. | प्रकाशालाही स्थिर वस्तुमान नाही.
