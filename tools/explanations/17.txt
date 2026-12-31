@@ -1,0 +1,343 @@
+#R25-59
+<i>Spirogyra</i> is a green alga of ponds and slow streams. It floats in silky green masses, so it is called pond scum. Its chloroplast is a spiral ribbon, and its family is Zygnemataceae. It is a freshwater alga, so (b) is wrong.
+<i>Spirogyra</i> हे तळी आणि संथ प्रवाहातील हिरवे शैवाल. ते रेशमी हिरव्या पुंजक्यांनी तरंगते, म्हणून pond scum. त्याचे हरितलवक सर्पिल पट्टीसारखे असते आणि कुळ Zygnemataceae. ते गोड्या पाण्यातील, म्हणून (b) चूक.
+<i>Spirogyra</i> (स्पायरोगायरा): Fresh water | spiral chloroplast || <i>Ulva</i> (उल्व्हा): Sea | sea lettuce || <i>Sargassum</i> (सरगॅसम): Sea | brown || <i>Chlamydomonas</i> (क्लॅमिडोमोनास): One cell | cup-shaped chloroplast
+Three of the four options have (b). Removing one wrong statement gives the answer at once.
+चारपैकी तीन पर्यायांत (b) आहे. एक चूक विधान ओळखले की उत्तर लगेच मिळते.
+It is also called water silk or mermaid's tresses. | त्याला water silk किंवा mermaid's tresses असेही म्हणतात. || Its sexual reproduction is conjugation. | त्याचे लैंगिक प्रजनन म्हणजे conjugation (संयुग्मन). || The chloroplast has pyrenoids, which store starch. | हरितलवकात स्टार्च साठवणारे pyrenoids असतात.
+#R25-62
+Marijuana is made from the dried flowers, leaves and seeds of <i>Cannabis sativa</i>, the hemp plant. The active substance is THC. Charas (hashish) comes from its resin.
+गांजा (marijuana) <i>Cannabis sativa</i> या वनस्पतीची वाळलेली फुले, पाने आणि बियांपासून बनतो. त्यातील क्रियाशील घटक THC. तिच्या राळेपासून चरस (hashish) मिळते.
+<i>Cannabis sativa</i> (गांजाचे झाड): Ganja, charas, bhang | THC || <i>Papaver somniferum</i> (अफू): Opium, morphine, heroin || <i>Erythroxylum coca</i> (कोका): Cocaine || <i>Nicotiana tabacum</i> (तंबाखू): Nicotine || <i>Mentha spicata</i> (पुदिना): Mint
+Opium poppy is also a source of narcotics, but from the milk of its unripe fruit, not from flowers and leaves.
+अफूपासूनही अमली पदार्थ मिळतात, पण ते कच्च्या बोंडातील चिकापासून, फुले-पानांपासून नाही.
+NDPS Act, 1985 controls these drugs in India. | भारतात NDPS कायदा, 1985 या पदार्थांवर नियंत्रण ठेवतो. || Hemp fibre from the stem is a bast fibre. | खोडापासूनचे हेम्प तंतू हे bast तंतू. || 26 June is the day against drug abuse. | 26 जून हा अमली पदार्थविरोधी दिन.
+#MC25-82
+Linnaeus published <i>Systema Naturae</i> in 1735. In it he put nature into the animal, plant and mineral kingdoms.
+लिनियस यांनी <i>Systema Naturae</i> 1735 मध्ये प्रसिद्ध केले. त्यात त्यांनी निसर्गाची प्राणी, वनस्पती आणि खनिज अशी सृष्टी मांडली.
+<i>Systema Naturae</i> (सिस्टिमा नॅचुरी): 1735 | tenth edition 1758 for animal names || <i>Genera Plantarum</i> (जेनेरा प्लँटारम): Linnaeus 1737 || <i>Species Plantarum</i> (स्पीशीज प्लँटारम): 1753 | start of plant names || <i>Philosophia Botanica</i> (फिलॉसॉफिया बोटॅनिका): 1751
+The years 1737 and 1753 also belong to his books. Fix 1735 for Systema and 1753 for Species Plantarum.
+1737 आणि 1753 हीही त्यांच्याच पुस्तकांची वर्षे. Systema 1735 आणि Species Plantarum 1753 असे पक्के करा.
+Bentham and Hooker also wrote a <i>Genera Plantarum</i> (1862 to 1883). | बेंथम आणि हूकर यांचेही <i>Genera Plantarum</i> (1862 ते 1883) आहे. || Linnaeus was from Sweden. | लिनियस स्वीडनचे होते. || His plant system was based mainly on stamens, so it is called sexual system. | त्यांची वनस्पती पद्धत मुख्यतः पुंकेसरांवर, म्हणून sexual system.
+#B25-75
+<i>Chlamydomonas</i> is an alga, <i>Funaria</i> a moss (bryophyte), <i>Lycopodium</i> a club moss (pteridophyte) and <i>Cycas</i> a gymnosperm. So a-iv, b-iii, c-ii, d-i.
+<i>Chlamydomonas</i> शैवाल, <i>Funaria</i> मॉस (bryophyte), <i>Lycopodium</i> क्लब मॉस (pteridophyte) आणि <i>Cycas</i> अनावृत्तबीजी. म्हणून a-iv, b-iii, c-ii, d-i.
+Algae (शैवाल): <i>Chlamydomonas, Spirogyra, Ulva</i> || Bryophyta (ब्रायोफायटा): <i>Funaria, Riccia, Marchantia</i> || Pteridophyta (टेरिडोफायटा): <i>Lycopodium, Selaginella, Equisetum</i>, ferns || Gymnosperms (अनावृत्तबीजी): <i>Cycas, Pinus, Thuja</i>
+<i>Lycopodium</i> is called club moss, but it is not a moss. It has vascular tissue, so it is a pteridophyte.
+<i>Lycopodium</i> ला club moss म्हणतात, पण ते मॉस नाही. त्याला संवहनी ऊती असतात, म्हणून टेरिडोफायटा.
+The same question came in Group C mains 2023. | हाच प्रश्न Group C मुख्य 2023 मध्ये आला. || <i>Cycas</i> looks like a palm but bears naked seeds. | <i>Cycas</i> ताडासारखे दिसते पण बिया उघड्या असतात. || <i>Selaginella</i> "sanjivani" becomes green again on getting water. | <i>Selaginella</i> "संजीवनी" पाणी मिळताच पुन्हा हिरवी होते.
+#R24-58
+Bryophytes grow on moist land, but their male cells must swim in water to reach the egg. As they need both land and water, like the frog, they are called amphibians of the plant kingdom.
+ब्रायोफायटा ओलसर जमिनीवर वाढतात, पण त्यांच्या नर युग्मकांना अंडपेशीपर्यंत पोहण्यासाठी पाणी लागते. बेडकाप्रमाणे जमीन आणि पाणी दोन्ही लागतात, म्हणून त्यांना वनस्पती सृष्टीतील उभयचर म्हणतात.
+Bryophyta (ब्रायोफायटा): Amphibians of plants | no vascular tissue || Pteridophyta (टेरिडोफायटा): First vascular land plants | "botanical snakes" || Gymnosperms (अनावृत्तबीजी): Naked seeds || Angiosperms (आवृत्तबीजी): Seeds in fruit
+Pteridophytes also need water for fertilisation. The title "amphibians" belongs only to bryophytes.
+टेरिडोफायटालाही फलनासाठी पाणी लागते. "उभयचर" हे नाव फक्त ब्रायोफायटाचे.
+Asked again: Group C 2021. | पुन्हा विचारला: Group C 2021. || Bryophytes have rhizoids in place of roots. | ब्रायोफायटात मुळांऐवजी मूलाभ (rhizoids) असतात. || <i>Sphagnum</i> (peat moss) holds much water and forms peat. | <i>Sphagnum</i> (पीट मॉस) भरपूर पाणी धरते आणि पीट तयार करते.
+#R24-62
+Heroin is made from morphine, which is taken from opium, the dried latex of the unripe fruit of the poppy (<i>Papaver somniferum</i>). Chemically heroin is diacetylmorphine.
+अफूच्या (<i>Papaver somniferum</i>) कच्च्या बोंडातील चीक वाळवून अफू मिळते; तिच्यातील morphine पासून हेरॉइन बनते. रासायनिक नाव diacetylmorphine.
+Poppy (अफू): Opium | morphine, codeine, heroin || Coca (कोका): Cocaine | leaves || Hemp (हेम्प): Ganja, charas, bhang || Bajra (बाजरी): Food grain
+Coca gives cocaine. Both names end in "-ine"/"-in", so they are often mixed.
+कोकापासून कोकेन मिळते. दोन्ही नावे सारखी वाटल्याने गोंधळ होतो.
+Poppy is grown under licence in Madhya Pradesh, Rajasthan and Uttar Pradesh. | अफूची लागवड परवान्याने मध्य प्रदेश, राजस्थान, उत्तर प्रदेशात. || Khaskhas is the seed of the poppy and has no drug effect. | खसखस म्हणजे अफूचे बी; त्यात नशा नसते. || Morphine is a strong medicine for pain. | Morphine हे तीव्र वेदनाशामक.
+#MB24-79
+Carolus Linnaeus of Sweden is the father of taxonomy. He gave each living thing a name of two parts and arranged them in groups.
+स्वीडनचे कॅरोलस लिनियस हे वर्गीकरणशास्त्राचे जनक. त्यांनी प्रत्येक सजीवाला दोन भागांचे नाव दिले आणि गटांत मांडणी केली.
+Linnaeus (लिनियस): Father of taxonomy || Robert Brown (रॉबर्ट ब्राऊन): Nucleus, 1831 || Lamarck (लॅमार्क): Use and disuse | word "biology" || Robert Hooke (रॉबर्ट हुक): Cell, 1665
+Robert Brown and Robert Hooke have the same first name. Hooke saw the cell, Brown the nucleus.
+रॉबर्ट ब्राऊन आणि रॉबर्ट हुक यांचे पहिले नाव सारखे. हुक यांनी पेशी, ब्राऊन यांनी केंद्रक पाहिले.
+The word taxonomy was coined by A. P. de Candolle in 1813. | Taxonomy हा शब्द A. P. de Candolle यांनी 1813 मध्ये दिला. || Father of Indian taxonomy: H. Santapau. | भारतीय वर्गीकरणशास्त्राचे जनक: H. Santapau. || Aristotle: father of zoology and biology. | ॲरिस्टॉटल: प्राणीशास्त्र आणि जीवशास्त्राचे जनक.
+#MB24-82
+From big to small the order is kingdom, division (phylum), class, order, family, genus, species. So class (b), order (a), family (d), genus (c).
+मोठ्याकडून लहानाकडे क्रम: सृष्टी, विभाग (संघ), वर्ग, गण, कुळ, प्रजाती, जाती. म्हणून वर्ग (b), गण (a), कुळ (d), प्रजाती (c).
+Class (वर्ग): Mammalia || Order (गण): Primates || Family (कुळ): Hominidae || Genus (प्रजाती): <i>Homo</i> || Species (जाती): <i>sapiens</i>
+Order and family are exchanged most often. Learn: King Philip Came Over For Good Soup.
+गण आणि कुळ यांची अदलाबदल होते. सूत्र: King Philip Came Over For Good Soup.
+Going up from species, common features become fewer. | जातीकडून वर जाताना समान लक्षणे कमी होतात. || Division is used for plants, phylum for animals. | वनस्पतींसाठी division, प्राण्यांसाठी phylum. || Any unit of classification is a taxon. | वर्गीकरणाचे कोणतेही एकक म्हणजे taxon.
+#MC24-81
+Antoine Laurent de Jussieu gave the first natural system in <i>Genera Plantarum</i> in 1789, the year of the French Revolution. Bentham and Hooker's system came later and became the best known.
+Antoine Laurent de Jussieu यांनी 1789 मध्ये (फ्रेंच राज्यक्रांतीचे वर्ष) <i>Genera Plantarum</i> मध्ये पहिली नैसर्गिक पद्धत दिली. बेंथम आणि हूकर यांची पद्धत नंतर आली आणि सर्वाधिक प्रसिद्ध झाली.
+de Jussieu (द जुसिए): 1789 | first natural system || A. P. de Candolle (द कँडोल): 1813 | word taxonomy || Bentham and Hooker (बेंथम आणि हूकर): 1862 to 1883 | best known natural system || Linnaeus (लिनियस): 1753 | artificial
+Bentham and Hooker is the usual answer for "natural system". The word "first" changes it here.
+"नैसर्गिक पद्धत" म्हटले की बेंथम आणि हूकर आठवतात. येथे "पहिली" हा शब्द उत्तर बदलतो.
+Phylogenetic systems came after Darwin's book of 1859. | Phylogenetic पद्धती डार्विनच्या 1859 च्या पुस्तकानंतर आल्या. || Theophrastus divided plants into herbs, shrubs and trees. | थिओफ्रास्टस यांनी वनस्पतींचे रोपटे, झुडूप आणि वृक्ष असे गट केले. || His uncle Bernard de Jussieu also worked on this system. | त्यांचे काका Bernard de Jussieu यांनीही या पद्धतीवर काम केले.
+#B24-66
+Chlorophyceae are green algae: <i>Spirogyra</i>. Phaeophyceae are brown: <i>Sargassum</i>. Rhodophyceae are red: <i>Polysiphonia</i>. Xanthophyceae are yellow-green: <i>Botrydium</i>. So a-iii, b-i, c-iv, d-ii.
+Chlorophyceae हिरवी शैवाले: <i>Spirogyra</i>. Phaeophyceae तपकिरी: <i>Sargassum</i>. Rhodophyceae लाल: <i>Polysiphonia</i>. Xanthophyceae पिवळी-हिरवी: <i>Botrydium</i>. म्हणून a-iii, b-i, c-iv, d-ii.
+Chlorophyceae (हिरवी): Chlorophyll a, b | starch || Phaeophyceae (तपकिरी): Fucoxanthin | laminarin | kelp || Rhodophyceae (लाल): Phycoerythrin | floridean starch | agar || Xanthophyceae (पिवळी-हिरवी): Xanthophyll | oil
+The Greek words give the colour: chloro green, phaeo brown, rhodo red, xantho yellow.
+ग्रीक शब्द रंग सांगतात: chloro हिरवा, phaeo तपकिरी, rhodo लाल, xantho पिवळा.
+Agar is got from <i>Gelidium</i> and <i>Gracilaria</i> (red algae). | अगर <i>Gelidium</i> आणि <i>Gracilaria</i> (लाल शैवाल) पासून. || Iodine is got from <i>Laminaria</i>, a brown alga. | आयोडीन <i>Laminaria</i> या तपकिरी शैवालापासून. || The Sargasso Sea is named after <i>Sargassum</i>. | सरगॅसो समुद्राचे नाव <i>Sargassum</i> वरून.
+#C24-77
+<i>Rhizopus</i> is a fungus, the bread mould. So the last statement is incorrect. Examples of bryophytes are <i>Riccia</i>, <i>Marchantia</i> and <i>Funaria</i>.
+<i>Rhizopus</i> ही बुरशी, पावावरील बुरशी. म्हणून शेवटचे विधान चूक. ब्रायोफायटाची उदाहरणे: <i>Riccia</i>, <i>Marchantia</i>, <i>Funaria</i>.
+Bryophytes (ब्रायोफायटा): Rhizoids | need water | no xylem, phloem || <i>Rhizopus</i> (ऱ्हायझोपस): Fungus | chitin wall | bread || <i>Rhizobium</i> (रायझोबियम): Bacterium | root nodules || Rhizome (भूमिगत खोड): Stem | ginger
+Rhizoid, <i>Rhizopus</i>, <i>Rhizobium</i> and rhizome begin alike ("rhiza" is root) but are four different things.
+Rhizoid, <i>Rhizopus</i>, <i>Rhizobium</i>, rhizome सारखे सुरू होतात ("rhiza" म्हणजे मूळ), पण चारही वेगळे.
+The main plant body of a bryophyte is the gametophyte. | ब्रायोफायटाचे मुख्य शरीर gametophyte. || Bryophytes help to form soil on bare rock. | ब्रायोफायटा उघड्या खडकावर माती तयार होण्यास मदत करतात. || <i>Rhizopus</i> is called black bread mould. | <i>Rhizopus</i> ला black bread mould म्हणतात.
+#R23-67
+Compositae is the old name of Asteraceae, the family of sunflower. Clusiaceae is the new name of Guttiferae, the family of kokum. So this pair is wrong.
+Compositae हे Asteraceae (सूर्यफूल कुळ) चे जुने नाव. Clusiaceae हे Guttiferae (कोकम कुळ) चे नवे नाव. म्हणून ही जोडी चूक.
+Compositae (कंपॉझिटी): Asteraceae | sunflower || Labiatae (लॅबिएटी): Lamiaceae | tulsi || Palmae (पामी): Arecaceae | coconut || Umbelliferae (अंबेलिफेरी): Apiaceae | coriander || Cruciferae (क्रुसिफेरी): Brassicaceae | mustard || Gramineae (ग्रॅमिनी): Poaceae | wheat
+Eight families have two valid names. The new ones all end in -aceae, so all look right; you have to learn the pairs.
+आठ कुळांना दोन मान्य नावे आहेत. नवी सर्व -aceae ने संपतात म्हणून बरोबर वाटतात; जोड्या पाठ कराव्या लागतात.
+Leguminosae: Fabaceae. Guttiferae: Clusiaceae. | Leguminosae: Fabaceae. Guttiferae: Clusiaceae. || Sunflower is an inflorescence (head), not one flower. | सूर्यफूल हा फुलोरा (head), एक फूल नाही. || Ratnagiri and Sindhudurg are known for kokum. | कोकमासाठी रत्नागिरी आणि सिंधुदुर्ग प्रसिद्ध.
+#MB23-36
+Green algae have chlorophyll a and b, brown algae fucoxanthin and red algae phycoerythrin. By elimination (d) takes phycocyanin. So a-i, b-iii, c-ii, d-iv.
+हिरव्या शैवालात chlorophyll a आणि b, तपकिरी शैवालात fucoxanthin आणि लाल शैवालात phycoerythrin. उरलेले phycocyanin (d) ला. म्हणून a-i, b-iii, c-ii, d-iv.
+Chlorophyceae (हिरवी): Chlorophyll a, b || Phaeophyceae (तपकिरी): Fucoxanthin | chlorophyll a, c || Rhodophyceae (लाल): Phycoerythrin || Cyanophyceae (निळी-हिरवी): Phycocyanin
+In books phycocyanin belongs to blue-green algae, and Chrysophyceae (golden algae) have fucoxanthin. The first three pairs decide this question.
+पुस्तकांत phycocyanin निळ्या-हिरव्या शैवालाचे, आणि Chrysophyceae (सोनेरी शैवाल) मध्ये fucoxanthin असते. पहिल्या तीन जोड्यांनी उत्तर ठरते.
+Red algae can live deepest in the sea as their pigment takes blue light. | लाल शैवाल समुद्रात सर्वात खोल जगते; त्याचे रंगद्रव्य निळा प्रकाश घेते. || The Red Sea gets its name from the red blooms of <i>Trichodesmium</i>. | <i>Trichodesmium</i> च्या लाल थरामुळे तांबड्या समुद्राला नाव मिळाले असे मानतात. || Phyco- means algae; phycology is the study of algae. | Phyco- म्हणजे शैवाल; phycology म्हणजे शैवालांचा अभ्यास.
+#MB23-37
+<i>Zamia</i> belongs to Cycadales and <i>Pinus</i> to Coniferales, so (a) and (b) are right. <i>Taxus</i> is of Taxales (or Coniferales), not Gnetales. <i>Thuja</i> is of Coniferales; Pteridospermales are extinct seed ferns.
+<i>Zamia</i> Cycadales आणि <i>Pinus</i> Coniferales मध्ये, म्हणून (a) आणि (b) बरोबर. <i>Taxus</i> Taxales (किंवा Coniferales) मध्ये, Gnetales मध्ये नाही. <i>Thuja</i> Coniferales मध्ये; Pteridospermales हे नष्ट झालेले बीज-नेचे.
+Cycadales (सायकॅडेल्स): <i>Cycas, Zamia</i> || Coniferales (कोनिफेरेल्स): <i>Pinus, Cedrus, Thuja</i> || Gnetales (नीटेल्स): <i>Gnetum, Ephedra</i> || Ginkgoales (गिंकगोएल्स): <i>Ginkgo biloba</i> | living fossil
+<i>Thuja</i> is a common garden plant of today. An order of extinct plants cannot hold it.
+<i>Thuja</i> ही आजची सामान्य बागेतील वनस्पती. नष्ट झालेल्या गणात ती येऊ शकत नाही.
+<i>Taxus</i> gives taxol, a medicine for cancer. | <i>Taxus</i> पासून taxol हे कर्करोगावरील औषध. || <i>Ephedra</i> gives ephedrine, used in asthma. | <i>Ephedra</i> पासून दम्यावरील ephedrine. || <i>Zamia pygmaea</i> is the smallest gymnosperm; <i>Sequoia</i> the tallest. | <i>Zamia pygmaea</i> सर्वात लहान, <i>Sequoia</i> सर्वात उंच अनावृत्तबीजी.
+#MC23-79
+The Swiss botanist A. P. de Candolle coined the word taxonomy in 1813 in <i>Théorie élémentaire de la botanique</i>. Taxis = arrangement, nomos = law.
+स्विस वनस्पतिशास्त्रज्ञ A. P. de Candolle यांनी 1813 मध्ये <i>Théorie élémentaire de la botanique</i> मध्ये taxonomy हा शब्द दिला. Taxis = मांडणी, nomos = नियम.
+Coined the word (शब्द दिला): A. P. de Candolle || Father of taxonomy (जनक): Linnaeus || Systematics (सिस्टिमॅटिक्स): Study of variety and relations || New systematics (नवीन सिस्टिमॅटिक्स): Julian Huxley, 1940
+The father of a subject and the one who gave its name can differ. Linnaeus is the father, de Candolle gave the name.
+विषयाचे जनक आणि नाव देणारे वेगळे असू शकतात. जनक लिनियस, नाव दिले de Candolle यांनी.
+Asked also in ASO 2014. | ASO 2014 मध्येही विचारला. || The term phylogeny was given by Haeckel. | Phylogeny ही संज्ञा हेकेल यांनी दिली. || Ecology was named by Haeckel too. | Ecology हे नावही हेकेल यांचेच.
+#MC23-81
+<i>Chlamydomonas</i>: alga; <i>Funaria</i>: moss; <i>Lycopodium</i>: pteridophyte; <i>Cycas</i>: gymnosperm. So a-iv, b-iii, c-ii, d-i. The four groups show the order of evolution.
+<i>Chlamydomonas</i>: शैवाल; <i>Funaria</i>: मॉस; <i>Lycopodium</i>: टेरिडोफायटा; <i>Cycas</i>: अनावृत्तबीजी. म्हणून a-iv, b-iii, c-ii, d-i. हे चार गट उत्क्रांतीचा क्रम दाखवतात.
+Algae (शैवाल): Simple body, thallus | mostly water || Bryophyta (ब्रायोफायटा): Stem and leaf like parts | no vessels || Pteridophyta (टेरिडोफायटा): True root, stem, leaf | no seed || Gymnosperms (अनावृत्तबीजी): Seed | no fruit
+<i>Funaria</i> and "fungi" sound alike, but <i>Funaria</i> is a green moss.
+<i>Funaria</i> आणि "fungi" सारखे वाटतात, पण <i>Funaria</i> हे हिरवे मॉस.
+Asked again in Group B 2025, word for word. | Group B 2025 मध्ये जसाच्या तसा पुन्हा आला. || <i>Chlamydomonas</i> has two flagella and an eye spot. | <i>Chlamydomonas</i> ला दोन कशाभिका आणि नेत्रबिंदू. || <i>Lycopodium</i> powder was used in fireworks. | <i>Lycopodium</i> ची पूड फटाक्यांत वापरत.
+#B23-66
+Chaetophorales is an order of green algae, so it belongs to Chlorophyta. <i>Chaetophora</i>, <i>Stigeoclonium</i> and <i>Fritschiella</i> are examples.
+Chaetophorales हा हिरव्या शैवालांचा गण, म्हणून तो Chlorophyta मध्ये. <i>Chaetophora</i>, <i>Stigeoclonium</i>, <i>Fritschiella</i> ही उदाहरणे.
+Chlorophyta (क्लोरोफायटा): Green | Volvocales, Ulotrichales, Chaetophorales || Charophyta (कॅरोफायटा): Stoneworts | <i>Chara</i> || Cyanophyta (सायनोफायटा): Blue-green | <i>Nostoc</i> || Rhodophyta (ऱ्होडोफायटा): Red | <i>Polysiphonia</i>
+Charophyta looks close in spelling to Chaetophorales. The two are different groups.
+Charophyta आणि Chaetophorales यांचे स्पेलिंग जवळचे. दोन्ही वेगळे गट.
+<i>Fritschiella</i> grows on damp soil and is named after F. E. Fritsch. | <i>Fritschiella</i> ओलसर मातीवर वाढते; नाव F. E. Fritsch यांच्यावरून. || Land plants are thought to have come from green algae. | जमिनीवरील वनस्पती हिरव्या शैवालांपासून आल्या असे मानतात. || M. O. P. Iyengar is the father of Indian phycology. | M. O. P. Iyengar हे भारतीय शैवालशास्त्राचे जनक.
+#B22-82
+In gymnosperms the seeds lie open on scales of a cone, not inside a fruit. Gymnos = naked, sperma = seed. Pine, deodar and <i>Cycas</i> are examples.
+अनावृत्तबीजींत बिया शंकूच्या खवल्यांवर उघड्या असतात, फळात नसतात. Gymnos = उघडे, sperma = बी. पाइन, देवदार, <i>Cycas</i> ही उदाहरणे.
+Gymnosperms (अनावृत्तबीजी): Naked seeds | cones | no fruit || Angiosperms (आवृत्तबीजी): Seeds in fruit | flowers || Cryptogams (अपुष्प): No flowers, no seeds | spores || Tracheophyta (संवहनी): All plants with xylem and phloem
+Tracheophyta includes gymnosperms, but also ferns and flowering plants. The special name for naked seeds is gymnosperm.
+Tracheophyta मध्ये अनावृत्तबीजी येतात, पण नेचे आणि सपुष्पही. उघड्या बियांचे खास नाव gymnosperm.
+Chilgoza is the seed of <i>Pinus gerardiana</i>. | चिलगोजा म्हणजे <i>Pinus gerardiana</i> चे बी. || Turpentine and resin come from pine. | टर्पेंटाइन आणि राळ पाइनपासून. || Most gymnosperms are evergreen trees. | बहुतेक अनावृत्तबीजी सदाहरित वृक्ष.
+#C21-80
+Bryophytes live on land but need water for fertilisation, because the sperm swims to the egg. So they are the amphibians of the plant kingdom.
+ब्रायोफायटा जमिनीवर राहतात, पण शुक्रपेशी अंडपेशीकडे पोहत जातात म्हणून फलनाला पाणी लागते. त्यामुळे ते वनस्पती सृष्टीतील उभयचर.
+Liverworts (लिव्हरवर्ट): <i>Riccia, Marchantia</i> || Mosses (मॉस): <i>Funaria, Sphagnum</i> || Hornworts (हॉर्नवर्ट): <i>Anthoceros</i> || Animal amphibian (प्राणी उभयचर): Frog
+Do not take water plants such as lotus as amphibians. The name is for the need of water in breeding.
+कमळासारख्या जलवनस्पती उभयचर नाहीत. हे नाव प्रजननातील पाण्याच्या गरजेवरून.
+Same question in Rajyaseva 2024. | राज्यसेवा 2024 मध्ये हाच प्रश्न. || Shiv Ram Kashyap is the father of Indian bryology. | शिवराम कश्यप हे भारतीय bryology चे जनक. || The sporophyte of a moss depends on the gametophyte. | मॉसचा sporophyte हा gametophyte वर अवलंबून असतो.
+#C21-84
+The white button mushroom is <i>Agaricus bisporus</i>. It is the most grown mushroom in the world and gives protein, vitamin D and little fat.
+पांढरे बटन मशरूम म्हणजे <i>Agaricus bisporus</i>. जगात सर्वाधिक लागवड होणारे अळिंबी; प्रथिने आणि जीवनसत्त्व D मिळते, मेद कमी.
+<i>Agaricus bisporus</i> (बटन): White button | cool climate || <i>Pleurotus</i> (धिंगरी): Oyster | easy to grow || <i>Volvariella volvacea</i> (भात पेंढा अळिंबी): Paddy straw | hot climate || <i>Eremothecium ashbyi</i> (एरेमोथेसियम): Makes vitamin B₂
+<i>Pleurotus florida</i> is also white. It is shaped like an oyster shell, not like a button.
+<i>Pleurotus florida</i> ही पांढरे असते. त्याचा आकार शिंपल्यासारखा, बटनासारखा नाही.
+Mushrooms are fungi and do not make food by photosynthesis. | अळिंबी बुरशी आहे; ती प्रकाशसंश्लेषण करत नाही. || Solan in Himachal Pradesh is the mushroom city of India. | हिमाचलमधील सोलन हे भारताचे mushroom city. || <i>Amanita</i> is a deadly poisonous mushroom. | <i>Amanita</i> हे अतिशय विषारी अळिंबी.
+#R20-61
+Aristotle is the father of biology, Theophrastus of botany, Hippocrates of medicine and Mendel of genetics. So a-iv, b-iii, c-i, d-ii.
+ॲरिस्टॉटल जीवशास्त्राचे, थिओफ्रास्टस वनस्पतिशास्त्राचे, हिपोक्रेट्स वैद्यकशास्त्राचे आणि मेंडेल आनुवंशिकीचे जनक. म्हणून a-iv, b-iii, c-i, d-ii.
+Aristotle (ॲरिस्टॉटल): Biology, zoology || Theophrastus (थिओफ्रास्टस): Botany | <i>Historia Plantarum</i> || Hippocrates (हिपोक्रेट्स): Medicine || Mendel (मेंडेल): Genetics | pea plant || Linnaeus (लिनियस): Taxonomy
+Theophrastus was the pupil of Aristotle, so the two are exchanged. Plants belong to the pupil.
+थिओफ्रास्टस हे ॲरिस्टॉटलचे शिष्य, म्हणून अदलाबदल होते. वनस्पती शिष्याच्या.
+Father of Indian medicine: Charaka; of surgery: Sushruta. | भारतीय वैद्यकाचे जनक: चरक; शल्यचिकित्सेचे: सुश्रुत. || Father of microbiology: Leeuwenhoek or Pasteur (as asked). | सूक्ष्मजीवशास्त्राचे जनक: लेव्हेनहूक किंवा पाश्चर. || William Roxburgh is the father of Indian botany. | विल्यम रॉक्सबर्ग हे भारतीय वनस्पतिशास्त्राचे जनक.
+#B20-52
+R. H. Whittaker (1969) gave the five kingdoms: Monera, Protista, Fungi, Plantae and Animalia. So only (b) is right.
+R. H. Whittaker (1969) यांनी पाच सृष्टी दिल्या: Monera, Protista, Fungi, Plantae आणि Animalia. म्हणून फक्त (b) बरोबर.
+Monera (मोनेरा): Bacteria, blue-green algae | no true nucleus || Protista (प्रोटिस्टा): One cell, true nucleus | <i>Amoeba</i> || Fungi (कवक): Chitin | saprophyte || Plantae (वनस्पती): Cellulose | makes food || Animalia (प्राणी): No cell wall
+Mammalia is a class, and Annelida and Porifera are phyla. They cannot be kingdoms.
+Mammalia हा वर्ग, Annelida आणि Porifera हे संघ. त्या सृष्टी असू शकत नाहीत.
+Viruses are not placed in the five kingdoms. | विषाणूंना पाच सृष्टींत स्थान नाही. || Carl Woese gave three domains (1990): Bacteria, Archaea, Eukarya. | Carl Woese यांनी तीन domains दिले (1990): Bacteria, Archaea, Eukarya. || Two kingdoms: Linnaeus; three: Haeckel; four: Copeland. | दोन सृष्टी: लिनियस; तीन: हेकेल; चार: कोपलँड.
+#B20-55
+Algae and fungi have a simple body called thallus, with no root, stem or leaves. So in the old system they were put in Thallophyta.
+शैवाल आणि बुरशीचे शरीर साधे, मूळ-खोड-पान नसलेले (thallus). म्हणून जुन्या पद्धतीत त्यांना Thallophyta मध्ये ठेवले.
+Thallophyta (थॅलोफायटा): Algae, fungi, lichens | thallus || Bryophyta (ब्रायोफायटा): Mosses || Gymnosperms, angiosperms (बीजधारी): With seeds || Algae and fungi (शैवाल आणि बुरशी): Green, makes food | not green, does not
+In the five kingdom system fungi are a separate kingdom. If the options follow the old system, choose thallophytes.
+पाच सृष्टी पद्धतीत बुरशीची वेगळी सृष्टी. पर्याय जुन्या पद्धतीचे असल्यास thallophytes निवडा.
+Study of fungi is mycology, of algae phycology. | बुरशीचा अभ्यास mycology, शैवालांचा phycology. || Food stored in fungi is glycogen, in green algae starch. | बुरशीत glycogen, हिरव्या शैवालात स्टार्च साठतो. || Eichler (1883) placed plants in Cryptogams and Phanerogams. | Eichler (1883) यांनी वनस्पतींचे अपुष्प आणि सपुष्प असे गट केले.
+#C19-80
+Bryophytes do not have xylem and phloem, so they are non-vascular. Pteridophytes, such as ferns, are the first plants with vascular tissue.
+ब्रायोफायटात xylem आणि phloem नसतात, म्हणून ते असंवहनी. नेच्यांसारखे टेरिडोफायटा या संवहनी ऊती असलेल्या पहिल्या वनस्पती.
+Bryophyta (ब्रायोफायटा): Non-vascular | main body gametophyte | rhizoids || Pteridophyta (टेरिडोफायटा): Vascular | main body sporophyte | true roots || Common to both (दोन्हींत समान): Spores | no seeds | need water to breed
+"Seeded" is wrong for both. A feature common to both cannot be the difference.
+"Seeded" दोन्हींसाठी चूक. दोन्हींत समान असलेले लक्षण फरक ठरू शकत नाही.
+Bryophytes stay small as they cannot lift water high. | पाणी उंच नेता येत नसल्याने ब्रायोफायटा लहान राहतात. || Tallest moss is <i>Dawsonia</i>. | सर्वात उंच मॉस <i>Dawsonia</i>. || Vascular cryptogams is another name for pteridophytes. | टेरिडोफायटाचे दुसरे नाव vascular cryptogams.
+#R18-44
+Carolus Linnaeus gave the binomial system: every living thing has a genus name and a species name in Latin, e.g. <i>Homo sapiens</i>. For plants it starts from <i>Species Plantarum</i> (1753).
+कॅरोलस लिनियस यांनी द्विनाम पद्धत दिली: प्रत्येक सजीवाला लॅटिनमध्ये प्रजाती आणि जातीचे नाव, उदा. <i>Homo sapiens</i>. वनस्पतींसाठी सुरुवात <i>Species Plantarum</i> (1753) पासून.
+Linnaeus (लिनियस): Binomial nomenclature || Bentham and Hooker (बेंथम आणि हूकर): Natural system || Theophrastus (थिओफ्रास्टस): Father of botany || Hutchinson (हचिन्सन): Phylogenetic system
+Gaspard Bauhin used two-word names earlier (1623). The credit in exams goes to Linnaeus.
+गॅस्पार्ड बोहिन यांनी आधी (1623) दोन शब्दी नावे वापरली होती. परीक्षेत श्रेय लिनियस यांना.
+Genus begins with a capital letter, species with a small one. | प्रजातीचे पहिले अक्षर कॅपिटल, जातीचे लहान. || Handwritten names are underlined, each word separately. | हाताने लिहिताना प्रत्येक शब्द वेगळा अधोरेखित करतात. || Same question in Rajyaseva 2014. | राज्यसेवा 2014 मध्ये हाच प्रश्न.
+#B18-81
+Pteridophytes have xylem and phloem but make only spores, not seeds. Ferns, <i>Selaginella</i> and <i>Equisetum</i> belong here.
+टेरिडोफायटात xylem आणि phloem असतात पण बिया नसतात, फक्त बीजाणू (spores). नेचे, <i>Selaginella</i>, <i>Equisetum</i> यात येतात.
+Bryophyta (ब्रायोफायटा): Vessels no | seeds no || Pteridophyta (टेरिडोफायटा): Vessels yes | seeds no || Gymnosperms (अनावृत्तबीजी): Vessels yes | seeds yes | fruit no || Angiosperms (आवृत्तबीजी): Vessels, seeds, fruit yes
+Bryophytes also make spores and no seeds. The word "vascular" takes the answer to pteridophytes.
+ब्रायोफायटाही बीजाणू तयार करतात, बिया नाहीत. "Vascular" हा शब्द उत्तर टेरिडोफायटाकडे नेतो.
+Brown dots under a fern leaf are sori with spores. | नेच्याच्या पानाखालचे तपकिरी ठिपके म्हणजे sori. || Young fern leaves are coiled (circinate). | नेच्याची कोवळी पाने गुंडाळलेली (circinate) असतात. || <i>Azolla</i>, a water fern, is a biofertiliser for rice. | <i>Azolla</i> हा जलनेचा भातासाठी जैवखत.
+#C18-55
+Yellow-green algae are Xanthophyceae; xanthos means yellow. They have more xanthophyll and carotene than chlorophyll. <i>Vaucheria</i> and <i>Botrydium</i> are examples.
+पिवळी-हिरवी शैवाले म्हणजे Xanthophyceae; xanthos म्हणजे पिवळा. त्यांत xanthophyll आणि carotene जास्त. उदा. <i>Vaucheria</i>, <i>Botrydium</i>.
+Chlorophyceae (क्लोरोफायसी): Green || Cyanophyceae (सायनोफायसी): Blue-green || Phaeophyceae (फिओफायसी): Brown || Xanthophyceae (झँथोफायसी): Yellow-green || Rhodophyceae (ऱ्होडोफायसी): Red
+Chlorophyceae also is "green", but only green. For "yellow-green" look for xantho.
+Chlorophyceae ही "हिरवी", पण फक्त हिरवी. "पिवळी-हिरवी" साठी xantho शोधा.
+F. E. Fritsch placed algae in 11 classes. | F. E. Fritsch यांनी शैवालांचे 11 वर्ग केले. || Diatoms: Bacillariophyceae, with silica walls. | डायटम: Bacillariophyceae, सिलिकाची भित्तिका. || Xanthophyll also makes autumn leaves yellow. | पानगळीत पाने पिवळी होण्याचे कारणही xanthophyll.
+#C18-56
+Mucorales, such as <i>Mucor</i> and <i>Rhizopus</i>, have black sporangia at the tips of their threads. So they are called black moulds or pin moulds.
+<i>Mucor</i>, <i>Rhizopus</i> अशा Mucorales बुरशींच्या तंतूंच्या टोकांवर काळ्या बीजाणुधानी असतात. म्हणून त्यांना black moulds किंवा pin moulds म्हणतात.
+Black mould (काळी बुरशी): <i>Rhizopus, Mucor</i> | bread || Blue, green mould (निळी, हिरवी बुरशी): <i>Penicillium</i> | citrus, cheese || <i>Aspergillus</i> (ॲस्परजिलस): Yellow-green or black | aflatoxin from <i>A. flavus</i> || Yeast (यीस्ट): One cell | bread, alcohol
+<i>Penicillium</i> is the best known fungus and is blue-green. Do not take its colour for Mucorales.
+<i>Penicillium</i> सर्वात परिचित आणि निळी-हिरवी. तिचा रंग Mucorales ला देऊ नका.
+"Black fungus" (mucormycosis) after COVID-19 is caused by Mucorales. | COVID-19 नंतरची "काळी बुरशी" (mucormycosis) Mucorales मुळे. || Common bread mould: <i>Rhizopus stolonifer</i>. | पावावरील बुरशी: <i>Rhizopus stolonifer</i>. || Calcium propionate is added to bread to stop mould. | बुरशी टाळण्यासाठी पावात calcium propionate घालतात.
+#R17-59
+A lichen is an alga and a fungus living together. The fungus takes in water and minerals and gives shelter; the alga makes food by photosynthesis. Both gain, so it is symbiosis (mutualism).
+दगडफूल (lichen) म्हणजे एकत्र राहणारे शैवाल आणि बुरशी. बुरशी पाणी-खनिजे शोषते आणि आधार देते; शैवाल प्रकाशसंश्लेषणाने अन्न बनवते. दोघांना लाभ, म्हणून सहजीवन.
+Alga (शैवाल, phycobiont): Makes food || Fungus (बुरशी, mycobiont): Water, minerals, shelter || Mycorrhiza (कवकमूळ): Fungus + root of higher plant || Stele (स्टील): Vascular part | absent in lichen
+Option (1) exchanges the two roles. Remember that only the green partner can make food.
+पर्याय (1) मध्ये भूमिका उलट आहेत. अन्न फक्त हिरवा साथीदार बनवू शकतो.
+Lichens do not grow where air has much SO₂, so they show air pollution. | SO₂ जास्त असलेल्या हवेत lichen वाढत नाही, म्हणून ते प्रदूषणाचे सूचक. || Litmus comes from the lichen <i>Roccella</i>. | लिटमस <i>Roccella</i> या lichen पासून. || Dagad phool of Maharashtrian masala is a lichen (<i>Parmelia</i>). | मसाल्यातील दगडफूल हे lichen (<i>Parmelia</i>).
+#B17-81
+Ferns have xylem and phloem, true roots and leaves, and make spores but no seeds. These are the features of Pteridophyta.
+नेच्यांत xylem आणि phloem, खरी मुळे आणि पाने असतात; बीजाणू तयार होतात, बिया नाहीत. ही Pteridophyta ची लक्षणे.
+Pteridophyta (टेरिडोफायटा): <i>Nephrolepis, Pteris, Adiantum</i> | spores || Bryophyta (ब्रायोफायटा): Mosses || Gymnosperms (अनावृत्तबीजी): <i>Cycas</i> | fern-like leaves but seeds || Angiosperms (आवृत्तबीजी): Flowers
+<i>Cycas</i> has leaves like a fern, but it makes seeds. Look at the spores under the leaf.
+<i>Cycas</i> ची पाने नेच्यासारखी, पण त्याला बिया येतात. पानाखालचे बीजाणू पाहा.
+Pteron is Greek for feather. | ग्रीक pteron म्हणजे पिसारा. || <i>Adiantum</i> is the maidenhair or walking fern. | <i>Adiantum</i> म्हणजे maidenhair किंवा walking fern. || Tree ferns such as <i>Cyathea</i> grow in the Western Ghats. | <i>Cyathea</i> सारखे वृक्षनेचे पश्चिम घाटात वाढतात.
+#R16-47
+Apta is <i>Bauhinia racemosa</i> with small, thick and rough leaves. Kanchan is <i>Bauhinia purpurea</i> or <i>variegata</i> with larger and smoother leaves. So both statements are wrong.
+आपटा म्हणजे <i>Bauhinia racemosa</i>; पाने लहान, जाड आणि खरखरीत. कांचन म्हणजे <i>Bauhinia purpurea</i> किंवा <i>variegata</i>; पाने मोठी आणि गुळगुळीत. म्हणून दोन्ही विधाने चूक.
+Apta (आपटा): <i>Bauhinia racemosa</i> | small, rough | white flowers || Kanchan (कांचन): <i>B. purpurea, variegata</i> | large, smooth | pink flowers || Shami (शमी): <i>Prosopis cineraria</i> | also worshipped on Dussehra
+Both statements describe Apta. The question asks about Kanchan.
+दोन्ही विधाने आपट्याचे वर्णन करतात. प्रश्न कांचनचा आहे.
+Leaves of <i>Bauhinia</i> have two lobes, like a camel's foot. | <i>Bauhinia</i> ची पाने दोन भागांची, उंटाच्या पावलासारखी. || The genus is named after the Bauhin brothers. | प्रजातीचे नाव बोहिन बंधूंवरून. || Apta leaves were used for making bidis in some places. | काही ठिकाणी आपट्याची पाने विडीसाठी वापरत.
+#R16-57
+Isabgol is the husk of the seeds of <i>Plantago ovata</i>. It takes up water and swells into a jelly, and so gives relief from constipation.
+इसबगोल म्हणजे <i>Plantago ovata</i> च्या बियांवरील भुसा. तो पाणी शोषून जेलीसारखा फुगतो आणि बद्धकोष्ठतेवर आराम देतो.
+<i>Plantago ovata</i> (इसबगोल): Husk | stomach || <i>Pongamia pinnata</i> (करंज): Seed oil | biodiesel || <i>Ougeinia oojeinensis</i> (तिवस): Timber || <i>Ocimum sanctum</i> (तुळस): Cough, cold
+Tulsi is the most known medicinal plant, but it is for cough and cold, not constipation.
+तुळस सर्वात परिचित औषधी, पण ती खोकला-सर्दीसाठी, बद्धकोष्ठतेसाठी नाही.
+Gujarat and Rajasthan grow most of India's isabgol. | भारतातील बहुतेक इसबगोल गुजरात आणि राजस्थानात. || Isabgol is a soluble fibre. | इसबगोल हा विद्राव्य तंतू (soluble fibre). || Quinine: <i>Cinchona</i>; digoxin: <i>Digitalis</i>; vincristine: <i>Catharanthus</i> (sadaphuli). | क्विनाईन: <i>Cinchona</i>; digoxin: <i>Digitalis</i>; vincristine: <i>Catharanthus</i> (सदाफुली).
+#I16-81
+Eichler placed Bryophyta in two classes: Hepaticae (liverworts) and Musci (mosses). The third class, Anthocerotae (hornworts), was made separate later. The paper prints 1813; Eichler's system is of 1883.
+Eichler यांनी Bryophyta चे दोन वर्ग केले: Hepaticae (लिव्हरवर्ट) आणि Musci (मॉस). Anthocerotae (हॉर्नवर्ट) हा तिसरा वर्ग नंतर वेगळा झाला. प्रश्नपत्रिकेत 1813 छापले आहे; Eichler यांची पद्धत 1883 ची.
+Hepaticae (हिपॅटिसी): Flat body | <i>Riccia, Marchantia</i> || Musci (मसाय): Stem and small leaves | <i>Funaria</i> || Anthocerotae (अँथोसिरोटी): Hornworts | <i>Anthoceros</i>
+Three classes are taught today. The question asks what Eichler said, and that is two.
+आज तीन वर्ग शिकवतात. प्रश्न Eichler यांचे मत विचारतो, ते दोन.
+Hepar means liver; the plant looks like a lobed liver. | Hepar म्हणजे यकृत; वनस्पती यकृताच्या खंडांसारखी दिसते. || <i>Marchantia</i> multiplies by gemmae in small cups. | <i>Marchantia</i> लहान कपांतील gemmae ने वाढते. || Eichler gave Cryptogamae and Phanerogamae. | Eichler यांनी Cryptogamae आणि Phanerogamae हे गट दिले.
+#I16-82
+The first International Botanical Congress was held in Paris in 1867. There A. de Candolle's laws of plant naming (Paris Code) were accepted.
+पहिली आंतरराष्ट्रीय वनस्पतिशास्त्र परिषद 1867 मध्ये पॅरिस येथे झाली. तेथे A. de Candolle यांचे वनस्पती नामकरणाचे नियम (Paris Code) स्वीकारले गेले.
+Paris (पॅरिस): 1867 | first laws of naming || Vienna (व्हिएन्ना): 1905 | Vienna Code || Shenzhen (शेनझेन): 2017 || Madrid (माद्रिद): 2024
+The year 1867 is in two options. Vienna is linked with 1905, so take Paris.
+1867 हे वर्ष दोन पर्यायांत आहे. व्हिएन्ना 1905 शी संबंधित, म्हणून पॅरिस घ्या.
+The code for plants, algae and fungi is ICN (earlier ICBN). | वनस्पती, शैवाल, बुरशी यांची संहिता ICN (पूर्वी ICBN). || For animals it is ICZN. | प्राण्यांसाठी ICZN. || The Congress is now held every six years. | परिषद आता दर सहा वर्षांनी होते.
+#S16-80
+Holotype: the original specimen chosen by the author. Lectotype: chosen later from the original material when the holotype is missing. Neotype: chosen when all the original material is missing. Isotype: duplicate of the holotype. So a-ii, b-iii, c-i, d-iv.
+Holotype: लेखकाने निवडलेला मूळ नमुना. Lectotype: holotype नसल्यास मूळ साहित्यातून नंतर निवडलेला. Neotype: सर्व मूळ साहित्य हरवल्यास निवडलेला. Isotype: holotype ची प्रत. म्हणून a-ii, b-iii, c-i, d-iv.
+Holotype (होलोटाइप): Original one || Isotype (आयसोटाइप): Duplicate || Lectotype (लेक्टोटाइप): Selected later || Syntype (सिनटाइप): Two or more cited together || Neotype (निओटाइप): New
+Lectotype and neotype are the confusing pair. Neo means new: nothing old is left.
+Lectotype आणि neotype ही गोंधळाची जोडी. Neo म्हणजे नवीन: जुने काहीच उरले नाही.
+Dried specimens are kept in a herbarium. | वाळवलेले नमुने हर्बेरियममध्ये ठेवतात. || The largest herbarium in India is at Howrah (Kolkata). | भारतातील सर्वात मोठे हर्बेरियम हावडा (कोलकाता) येथे. || BSI was set up in 1890. | BSI ची स्थापना 1890 मध्ये.
+#R15-64
+As given in the MPSC key, roots are used most. Roots store the active chemicals and can be dried and kept for long, e.g. ashwagandha, shatavari and sarpagandha.
+MPSC उत्तरसूचीनुसार मुळे सर्वाधिक वापरली जातात. मुळांत क्रियाशील रसायने साठतात आणि ती वाळवून दीर्घकाळ ठेवता येतात, उदा. अश्वगंधा, शतावरी, सर्पगंधा.
+Roots (मुळे): Ashwagandha, shatavari, sarpagandha || Bark (साल): Cinchona, arjuna || Leaves (पाने): Adulsa, tulsi || Seeds (बिया): Isabgol, nutmeg
+Home remedies mostly use leaves, so leaves are marked. The data of medicinal plants puts roots first.
+घरगुती उपायांत पाने जास्त, म्हणून पाने निवडतात. औषधी वनस्पतींच्या आकडेवारीत मुळे पहिली.
+Reserpine from sarpagandha (<i>Rauvolfia serpentina</i>) lowers blood pressure. | सर्पगंधातील (<i>Rauvolfia serpentina</i>) reserpine रक्तदाब कमी करते. || Taking out roots kills the plant, so many are in danger. | मुळे काढल्याने वनस्पती मरते, म्हणून अनेक जाती धोक्यात. || AYUSH Ministry was formed in 2014. | आयुष मंत्रालय 2014 मध्ये स्थापन झाले.
+#S15-78
+A lichen is made of two organisms, an alga and a fungus, living as one body. So it is called a dual plant.
+Lichen हे शैवाल आणि बुरशी या दोन सजीवांचे एकच शरीर. म्हणून त्याला dual plant म्हणतात.
+Lichen (दगडफूल): Alga + fungus | dual plant || Algae (शैवाल): Make food || Fungi (बुरशी): Saprophyte or parasite || Bryophytes (ब्रायोफायटा): Amphibians of plants
+"Dual" is about two organisms, "amphibian" about two places. Do not mix the two titles.
+"Dual" म्हणजे दोन सजीव, "amphibian" म्हणजे दोन अधिवास. दोन्ही नावे मिसळू नका.
+Types: crustose, foliose and fruticose. | प्रकार: crustose, foliose, fruticose. || Lichens are the first to grow on bare rock (pioneer). | उघड्या खडकावर प्रथम वाढणारे (pioneer) lichen. || Reindeer moss is a lichen, not a moss. | Reindeer moss हे lichen, मॉस नाही.
+#R14-57
+Carolus Linnaeus introduced binomial naming of plants in <i>Species Plantarum</i> in 1753.
+कॅरोलस लिनियस यांनी 1753 मध्ये <i>Species Plantarum</i> मध्ये वनस्पतींची द्विनाम पद्धत सुरू केली.
+First word (पहिला शब्द): Genus | capital letter || Second word (दुसरा शब्द): Species | small letter || Author (लेखक): L. for Linnaeus | <i>Mangifera indica</i> L. || Bessey (बेसी): Phylogenetic system
+Theophrastus is the father of botany and much older, so he looks right. He used no binomial names.
+थिओफ्रास्टस वनस्पतिशास्त्राचे जनक म्हणून योग्य वाटतात. त्यांनी द्विनाम वापरले नाही.
+Asked again in Rajyaseva 2018. | राज्यसेवा 2018 मध्ये पुन्हा विचारला. || Names are in Latin so that they do not change. | नावे बदलू नयेत म्हणून लॅटिनमध्ये. || Trinomial names are used for subspecies. | उपजातींसाठी त्रिनाम वापरतात.
+#A14-81
+The word taxonomy was coined by A. P. de Candolle in 1813. It is the science of naming and arranging living things.
+Taxonomy हा शब्द A. P. de Candolle यांनी 1813 मध्ये दिला. सजीवांचे नामकरण आणि मांडणी यांचे हे शास्त्र.
+de Candolle (द कँडोल): Word "taxonomy" || Linnaeus (लिनियस): Father of taxonomy || Haeckel (हेकेल): Words "ecology", "phylogeny" || Aristotle (ॲरिस्टॉटल): Father of biology
+Linnaeus is the common wrong answer. "Coined the term" always means who made the word.
+लिनियस हे नेहमीचे चुकीचे उत्तर. "Coined the term" म्हणजे शब्द कोणी तयार केला.
+Asked again in Group C mains 2023. | Group C मुख्य 2023 मध्ये पुन्हा विचारला. || Steps: identification, naming, classification. | पायऱ्या: ओळख, नामकरण, वर्गीकरण. || The word biology was used by Lamarck and Treviranus in 1802. | Biology हा शब्द लॅमार्क आणि ट्रेव्हिरॅनस यांनी 1802 मध्ये वापरला.
+#I14-81
+Bentham and Hooker's natural system (1862 to 1883) is the best known and the most used, as the descriptions were made from actual plants. Herbaria in India and Britain follow it.
+बेंथम आणि हूकर यांची नैसर्गिक पद्धत (1862 ते 1883) सर्वात प्रसिद्ध आणि वापरात, कारण वर्णने प्रत्यक्ष वनस्पतींवरून केली. भारत आणि ब्रिटनमधील हर्बेरियम ती वापरतात.
+Bentham and Hooker (बेंथम आणि हूकर): Natural || Linnaeus (लिनियस): Artificial, sexual || Engler (एंग्लर): Phylogenetic || Bessey (बेसी): Phylogenetic
+The first natural system was by de Jussieu (1789). "Best and most popular" points to Bentham and Hooker.
+पहिली नैसर्गिक पद्धत de Jussieu यांची (1789). "सर्वोत्तम आणि लोकप्रिय" म्हणजे बेंथम आणि हूकर.
+A fault of the system: gymnosperms lie between dicots and monocots. | पद्धतीतील दोष: अनावृत्तबीजी द्विदल आणि एकदल यांच्या मध्ये. || Dicots were divided into Polypetalae, Gamopetalae and Monochlamydeae. | द्विदलांचे Polypetalae, Gamopetalae, Monochlamydeae असे भाग. || Hooker travelled in Sikkim to collect plants. | हूकर यांनी सिक्कीममध्ये वनस्पती गोळा केल्या.
+#I14-82
+Species is the basic unit of classification. It is a group of similar individuals that can breed together and give fertile young ones.
+जाती (species) हे वर्गीकरणाचे मूलभूत एकक. आपापसांत प्रजनन करून प्रजननक्षम संतती देणाऱ्या सारख्या जीवांचा हा गट.
+Species (जाती): Smallest, basic unit || Genus (प्रजाती): Group of related species || Family (कुळ): Group of genera || Order (गण): Group of families || Kingdom (सृष्टी): Largest
+In Marathi "प्रजाती" is genus and "जाती" is species. The two words are easily mixed.
+मराठीत "प्रजाती" म्हणजे genus आणि "जाती" म्हणजे species. शब्द सहज मिसळतात.
+The biological species idea was given by Ernst Mayr. | जैविक जाती संकल्पना Ernst Mayr यांनी दिली. || A mule is sterile, so horse and donkey are different species. | खेचर वंध्य असते, म्हणून घोडा आणि गाढव वेगळ्या जाती. || John Ray first used the word species in this sense. | John Ray यांनी species हा शब्द या अर्थाने प्रथम वापरला.
+#S14-79
+Only the genus name begins with a capital letter; the species name begins with a small letter, e.g. <i>Mangifera indica</i>. So statement (2) is not true.
+फक्त प्रजातीचे नाव कॅपिटल अक्षराने सुरू होते; जातीचे नाव लहान अक्षराने, उदा. <i>Mangifera indica</i>. म्हणून विधान (2) चूक.
+Correct (बरोबर): <i>Homo sapiens</i> || Wrong (चूक): <i>Homo Sapiens</i>, <i>homo sapiens</i> || Printed (छापील): Italics || Handwritten (हस्तलिखित): Underlined separately
+The question asks for "not true". The other three statements are the usual rules.
+प्रश्न "सत्य नाही" विचारतो. इतर तीन विधाने नेहमीचे नियम.
+No two species can have the same scientific name. | दोन जातींना एकच शास्त्रीय नाव असू शकत नाही. || The oldest valid name is kept: law of priority. | सर्वात जुने वैध नाव ठेवतात: law of priority. || When genus and species are the same it is a tautonym (<i>Naja naja</i>), allowed only for animals. | दोन्ही नावे सारखी असल्यास tautonym (<i>Naja naja</i>); फक्त प्राण्यांत चालते.
+#S14-81
+Cyanophyta (cyano = blue) are the blue-green algae, so (a) is right. <i>Batrachospermum</i> is a freshwater red alga and does not fix nitrogen. <i>Nostoc</i> and <i>Anabaena</i> do.
+Cyanophyta (cyano = निळा) म्हणजे निळी-हिरवी शैवाले, म्हणून (a) बरोबर. <i>Batrachospermum</i> हे गोड्या पाण्यातील लाल शैवाल; ते नायट्रोजन स्थिर करत नाही. <i>Nostoc</i> आणि <i>Anabaena</i> करतात.
+<i>Nostoc, Anabaena</i> (नॉस्टॉक, ॲनाबीना): Blue-green | fix nitrogen in heterocysts || <i>Batrachospermum</i> (बॅट्राकोस्पर्मम): Red alga | frog-spawn alga || <i>Spirulina</i> (स्पिरुलिना): Blue-green | protein food
+The hard name makes one mark "both". A nitrogen-fixing alga is nearly always blue-green.
+कठीण नावामुळे "दोन्ही" निवडले जाते. नायट्रोजन स्थिर करणारे शैवाल जवळजवळ नेहमी निळे-हिरवे असते.
+Blue-green algae are in fact bacteria: Cyanobacteria (Monera). | निळी-हिरवी शैवाले खरे तर जीवाणू: Cyanobacteria (Monera). || They first filled the air with oxygen. | त्यांनीच प्रथम वातावरणात ऑक्सिजन भरला. || <i>Anabaena azollae</i> lives in the leaf of <i>Azolla</i>. | <i>Anabaena azollae</i> हे <i>Azolla</i> च्या पानात राहते.
+#I12-38
+The cell wall of fungi is made of chitin, a tough sugar polymer that has nitrogen. The same substance is in the outer cover of insects.
+बुरशीची पेशीभित्तिका chitin या कठीण, नायट्रोजनयुक्त शर्करा बहुवारिकाची असते. कीटकांच्या बाह्य कवचातही हेच असते.
+Fungi (बुरशी): Chitin || Plants (वनस्पती): Cellulose || Bacteria (जीवाणू): Peptidoglycan (murein) || Diatoms (डायटम): Silica || Animals (प्राणी): No cell wall
+Cellulose is in plants, and fungi were once called plants. That is why cellulose is the trap.
+Cellulose वनस्पतींत असते आणि पूर्वी बुरशीला वनस्पती मानत. म्हणून cellulose हा सापळा.
+Chitin is a polymer of N-acetylglucosamine. | Chitin हे N-acetylglucosamine चे बहुवारिक. || Fungi store glycogen like animals. | बुरशी प्राण्यांप्रमाणे glycogen साठवते. || Glucose and sucrose dissolve in water, so they cannot make a wall. | ग्लुकोज आणि सुक्रोज पाण्यात विरघळतात, म्हणून त्यांची भित्तिका होऊ शकत नाही.
+#S12-32
+<i>Spirogyra</i> is a common green alga of ponds, and algae never have flowers. <i>Mucor</i> and <i>Penicillium</i> are fungi and <i>Helianthus</i> is the sunflower.
+<i>Spirogyra</i> हे तळ्यातील सामान्य हिरवे शैवाल; शैवालांना फुले नसतात. <i>Mucor</i> आणि <i>Penicillium</i> बुरशी, <i>Helianthus</i> म्हणजे सूर्यफूल.
+<i>Spirogyra</i> (स्पायरोगायरा): Alga | water || <i>Mucor</i> (म्युकर): Fungus | bread || <i>Penicillium</i> (पेनिसिलियम): Fungus | penicillin || <i>Helianthus</i> (सूर्यफूल): Angiosperm | flowers
+Three of the four have no flowers. The word "algae" is the key, not "no flower".
+चारपैकी तिघांना फुले नसतात. "शैवाल" हा शब्द महत्त्वाचा, "फूल नाही" नाही.
+Algae make about half of the oxygen on Earth. | पृथ्वीवरील सुमारे निम्मा ऑक्सिजन शैवाले तयार करतात. || Too much algae in a pond is an algal bloom. | तळ्यात शैवालांची अतिवाढ म्हणजे algal bloom. || <i>Chlorella</i> is used as food for space travellers in research. | <i>Chlorella</i> अंतराळवीरांच्या अन्नासाठी संशोधनात वापरतात.
+#I11-26
+Musci is the class of mosses, which are bryophytes. Filicinae (ferns), Lycopodium (Lycopodinae) and Equisetinae (horsetails) are pteridophytes.
+Musci हा मॉसचा वर्ग; मॉस ब्रायोफायटा. Filicinae (नेचे), Lycopodium (Lycopodinae) आणि Equisetinae (horsetails) टेरिडोफायटा.
+Filicinae (फिलिसिनी): Ferns || Lycopodinae (लायकोपोडिनी): Club moss, <i>Selaginella</i> || Equisetinae (इक्विसेटिनी): Horsetail || Psilotinae (सायलोटिनी): <i>Psilotum</i> || Musci (मसाय): Mosses, Bryophyta
+Club moss (Lycopodium) sounds like a moss. It is a pteridophyte, so it is not the answer.
+Club moss (Lycopodium) मॉससारखे वाटते. ते टेरिडोफायटा, म्हणून ते उत्तर नाही.
+<i>Equisetum</i> has silica and was used to clean utensils. | <i>Equisetum</i> मध्ये सिलिका असल्याने भांडी घासण्यासाठी वापरत. || Classes of Bryophyta: Hepaticae, Anthocerotae, Musci. | Bryophyta चे वर्ग: Hepaticae, Anthocerotae, Musci. || Coal was made mostly by giant pteridophytes. | कोळसा मुख्यतः महाकाय टेरिडोफायटापासून बनला.
+#S11-21
+<i>Spirogyra</i> has chlorophyll a and b in a ribbon-like chloroplast, so it is a green alga (Chlorophyceae).
+<i>Spirogyra</i> मध्ये पट्टीसारख्या हरितलवकात chlorophyll a आणि b असतात, म्हणून ते हिरवे शैवाल (Chlorophyceae).
+Green (हिरवे): <i>Spirogyra, Chlorella, Ulva</i> || Blue-green (निळे-हिरवे): <i>Nostoc, Oscillatoria, Spirulina</i> || Red (लाल): <i>Gelidium, Polysiphonia</i> || Brown (तपकिरी): <i>Sargassum, Laminaria</i>
+<i>Spirulina</i> is blue-green and <i>Spirogyra</i> is green. The names are close.
+<i>Spirulina</i> निळे-हिरवे आणि <i>Spirogyra</i> हिरवे. नावे जवळची.
+<i>Spirulina</i> has about 60% protein. | <i>Spirulina</i> मध्ये सुमारे 60% प्रथिने. || <i>Spirogyra</i> feels slimy because of mucilage. | श्लेष्मामुळे <i>Spirogyra</i> बुळबुळीत लागते. || Its threads are not branched. | त्याचे तंतू अशाखित असतात.
+#S11-26
+The MPSC key gives (4). Science books say something else: <i>Spirogyra</i> multiplies by breaking into pieces (vegetative fragmentation) and also sexually by conjugation. By that, option (3) is right. Learn the science, but know what the key says.
+MPSC उत्तरसूचीनुसार (4). विज्ञानाची पुस्तके वेगळे सांगतात: <i>Spirogyra</i> चे तुकडे होऊन (शाकीय) आणि conjugation ने लैंगिक प्रजननही होते. त्यानुसार पर्याय (3) बरोबर. शास्त्र लक्षात ठेवा आणि उत्तरसूची काय म्हणते तेही.
+Vegetative (शाकीय): Fragmentation | good season || Sexual (लैंगिक): Conjugation | two threads join by tubes | zygospore || <i>Chlamydomonas</i> (क्लॅमिडोमोनास): Zoospores || Yeast (यीस्ट): Budding
+In a later paper the same matter may be marked by science. Then choose "vegetative and sexual".
+पुढील परीक्षेत हाच मुद्दा शास्त्रानुसार विचारल्यास "शाकीय आणि लैंगिक" निवडा.
+Conjugation in <i>Spirogyra</i> is ladder-like (scalariform) or lateral. | <i>Spirogyra</i> मधील conjugation शिडीसारखे (scalariform) किंवा बाजूचे (lateral). || The zygospore passes the dry season. | Zygospore कोरडा काळ काढतो. || Conjugation is also seen in <i>Paramecium</i> and bacteria. | Conjugation <i>Paramecium</i> आणि जीवाणूंतही दिसते.
+#S11-28
+The sunflower seed has two cotyledons, its leaves have net veins and it has a tap root. So it is a dicotyledonous plant of the family Asteraceae.
+सूर्यफुलाच्या बीला दोन बीजपत्रे, पानांत जाळीदार शिरा आणि सोटमूळ असते. म्हणून ती Asteraceae कुळातील द्विदल वनस्पती.
+Dicot (द्विदल): Sunflower, gram, mango || Monocot (एकदल): Maize, wheat, onion || Gymnosperm (अनावृत्तबीजी): Pine | no flowers || Pteridophyta (टेरिडोफायटा): Fern | no seeds
+The sunflower is often taught with cereals as a crop. It is an oilseed and a dicot.
+सूर्यफूल अनेकदा धान्य पिकांसोबत शिकवतात. ते तेलबिया पीक आणि द्विदल आहे.
+Scientific name: <i>Helianthus annuus</i>. | शास्त्रीय नाव: <i>Helianthus annuus</i>. || Ray florets are outside, disc florets inside. | बाहेर ray florets, आत disc florets. || Young sunflower heads turn with the Sun (heliotropism). | कोवळी सूर्यफुले सूर्याबरोबर वळतात (heliotropism).

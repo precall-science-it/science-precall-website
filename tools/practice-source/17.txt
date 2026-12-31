@@ -1,0 +1,220 @@
+#P17-1|17|3
+Which plant group was the first to have xylem and phloem?
+xylem आणि phloem सर्वप्रथम कोणत्या वनस्पती गटात आढळतात?
+Algae|Bryophyta|Pteridophyta|Gymnosperms
+शैवाल|ब्रायोफायटा|टेरिडोफायटा|अनावृत्तबीजी
+Pteridophytes were the first land plants with vascular tissue. With xylem they could lift water, so they grew tall and formed large forests.
+संवहनी ऊती असलेल्या पहिल्या भूवनस्पती म्हणजे टेरिडोफायटा. xylem मुळे पाणी वर नेता आले, म्हणून त्या उंच वाढल्या आणि मोठी जंगले तयार झाली.
+Pteridophyta (टेरिडोफायटा): First vascular || Gymnosperms (अनावृत्तबीजी): First seeds || Angiosperms (आवृत्तबीजी): First flowers and fruits || Bryophyta (ब्रायोफायटा): First land plants
+"First on land" is bryophytes and "first vascular" is pteridophytes. One word changes the answer.
+"जमिनीवर प्रथम" ब्रायोफायटा आणि "प्रथम संवहनी" टेरिडोफायटा. एका शब्दाने उत्तर बदलते.
+The Carboniferous period was the age of pteridophytes. | Carboniferous हा टेरिडोफायटांचा काळ. || The Jurassic was the age of gymnosperms. | Jurassic हा अनावृत्तबीजींचा काळ. || <i>Rhynia</i> is a fossil of an early vascular plant. | <i>Rhynia</i> हे आरंभीच्या संवहनी वनस्पतीचे जीवाश्म.
+#P17-2|17|1
+Match the product and its source:<br>(a) Agar (b) Penicillin (c) Turpentine (d) Litmus<br>(i) Lichen (ii) Red alga (iii) Pine (iv) Fungus
+पदार्थ आणि स्रोत यांच्या जोड्या लावा:<br>(a) अगर (b) पेनिसिलिन (c) टर्पेंटाइन (d) लिटमस<br>(i) दगडफूल (ii) लाल शैवाल (iii) पाइन (iv) बुरशी
+a-ii, b-iv, c-iii, d-i|a-iv, b-ii, c-iii, d-i|a-ii, b-i, c-iii, d-iv|a-iii, b-iv, c-ii, d-i
+=
+Agar comes from red algae such as <i>Gelidium</i>, penicillin from the fungus <i>Penicillium</i>, turpentine from pine resin and litmus from the lichen <i>Roccella</i>.
+अगर <i>Gelidium</i> सारख्या लाल शैवालापासून, पेनिसिलिन <i>Penicillium</i> बुरशीपासून, टर्पेंटाइन पाइनच्या राळेपासून आणि लिटमस <i>Roccella</i> या दगडफुलापासून.
+Algae (शैवाल): Agar, algin, iodine || Fungi (बुरशी): Penicillin, yeast, citric acid || Gymnosperm (अनावृत्तबीजी): Turpentine, chilgoza || Lichen (दगडफूल): Litmus, spice
+Litmus is a chemical paper of the school laboratory, so people think it is synthetic. It is a natural dye.
+लिटमस प्रयोगशाळेतील कागद म्हणून कृत्रिम वाटतो. तो नैसर्गिक रंग आहे.
+Agar is used for growing bacteria. | जीवाणू वाढवण्यासाठी अगर वापरतात. || Algin from brown algae is used in ice cream. | तपकिरी शैवालातील algin आइस्क्रीममध्ये वापरतात. || Canada balsam comes from <i>Abies balsamea</i>. | Canada balsam <i>Abies balsamea</i> पासून.
+#P17-3|17|2
+In the five kingdom system, blue-green algae are placed in:
+पाच सृष्टी पद्धतीत निळी-हिरवी शैवाले कोठे येतात?
+Plantae|Monera|Protista|Fungi
+=
+Blue-green algae (cyanobacteria) have no true nucleus and no organelles with membrane. So they are prokaryotes and go in Monera with bacteria.
+निळ्या-हिरव्या शैवालांत (cyanobacteria) खरे केंद्रक किंवा आवरणयुक्त अंगके नसतात. म्हणून ते आदिकेंद्रकी आणि जीवाणूंसोबत Monera मध्ये.
+Monera (मोनेरा): Bacteria, cyanobacteria || Protista (प्रोटिस्टा): <i>Amoeba, Euglena</i>, diatoms || Fungi (कवक): Yeast, mushroom || Plantae (वनस्पती): Green algae to angiosperms
+The word "algae" and the green colour lead to Plantae. Look at the nucleus, not the colour.
+"शैवाल" शब्द आणि हिरवा रंग Plantae कडे नेतो. रंग नाही, केंद्रक पाहा.
+<i>Nostoc</i> fixes nitrogen in heterocysts. | <i>Nostoc</i> हे heterocyst मध्ये नायट्रोजन स्थिर करते. || Stromatolites are fossils made by cyanobacteria. | Stromatolites हे cyanobacteria चे जीवाश्म. || Whittaker's five criteria include cell type, body, nutrition, reproduction and relations. | Whittaker चे निकष: पेशी प्रकार, शरीररचना, पोषण, प्रजनन, नातेसंबंध.
+#P17-4|17|4
+Which pair of plant and medicinal use is <b>wrong</b>?
+वनस्पती आणि औषधी उपयोगाची कोणती जोडी <b>चूक</b> आहे?
+Cinchona: malaria|Sadaphuli: cancer|Sarpagandha: high blood pressure|Adulsa: diabetes
+सिंकोना: मलेरिया|सदाफुली: कर्करोग|सर्पगंधा: उच्च रक्तदाब|अडुळसा: मधुमेह
+Adulsa (<i>Adhatoda vasica</i>) is used for cough; its leaves have vasicine. The other three are correct.
+अडुळसा (<i>Adhatoda vasica</i>) खोकल्यावर; पानांत vasicine असते. इतर तीन बरोबर.
+Cinchona (सिंकोना): Quinine | bark || Sadaphuli (सदाफुली): Vincristine, vinblastine | blood cancer || Sarpagandha (सर्पगंधा): Reserpine | root || Adulsa (अडुळसा): Vasicine | cough || Gudmar (गुडमार): Diabetes
+Sadaphuli is a common garden plant, so its use in cancer is not believed. It is true.
+सदाफुली सामान्य बागेतील झाड, म्हणून कर्करोगातील उपयोग खरा वाटत नाही. तो खरा आहे.
+Aspirin was developed from salicin of the willow tree. | Aspirin विलो झाडातील salicin वरून विकसित झाले. || Ashwagandha is <i>Withania somnifera</i>. | अश्वगंधा म्हणजे <i>Withania somnifera</i>. || Artemisinin comes from <i>Artemisia annua</i>. | Artemisinin <i>Artemisia annua</i> पासून.
+#P17-5|17|3
+Consider the statements:<br>(a) Fungi do not have chlorophyll.<br>(b) Yeast is a unicellular fungus.<br>(c) Mushroom makes its own food.<br>Which are correct?
+विधानांचा विचार करा:<br>(a) बुरशीत हरितद्रव्य नसते.<br>(b) यीस्ट ही एकपेशीय बुरशी आहे.<br>(c) अळिंबी स्वतःचे अन्न बनवते.<br>कोणती बरोबर?
+(a) and (c)|(b) and (c)|(a) and (b)|All
+(a) आणि (c)|(b) आणि (c)|(a) आणि (b)|सर्व
+Fungi lack chlorophyll and live on dead or living matter. A mushroom takes food from rotting straw or wood, so (c) is wrong. Yeast has one cell and multiplies by budding.
+बुरशीत हरितद्रव्य नसते; ती मृत किंवा जिवंत पदार्थांवर जगते. अळिंबी कुजणाऱ्या पेंढ्या-लाकडातून अन्न घेते, म्हणून (c) चूक. यीस्ट एकपेशीय असून कलिकायनाने वाढते.
+Yeast (यीस्ट): One cell | budding | bread, alcohol || <i>Penicillium</i> (पेनिसिलियम): Threads | antibiotic || Mushroom (अळिंबी): Fruiting body of a fungus || <i>Puccinia</i> (तांबेरा): Parasite | rust of wheat
+A mushroom grows from soil like a plant, so it seems to make food. It has no green colour.
+अळिंबी वनस्पतीसारखी मातीतून उगवते म्हणून अन्न बनवते असे वाटते. तिला हिरवा रंग नसतो.
+Yeast: <i>Saccharomyces cerevisiae</i>. | यीस्ट: <i>Saccharomyces cerevisiae</i>. || Threads of a fungus are hyphae; together mycelium. | बुरशीचे तंतू hyphae; एकत्रित mycelium. || Father of mycology: P. A. Micheli. | Mycology चे जनक: P. A. Micheli.
+#P17-6|17|2
+Which of these is the correct way to print the scientific name of the banyan?
+वडाचे शास्त्रीय नाव छापण्याची योग्य पद्धत कोणती?
+Ficus Benghalensis|<i>Ficus benghalensis</i>|<i>ficus benghalensis</i>|FICUS BENGHALENSIS
+=
+The name is printed in italics; the genus begins with a capital and the species with a small letter.
+नाव इटॅलिकमध्ये छापतात; प्रजातीचे पहिले अक्षर कॅपिटल, जातीचे लहान.
+<i>Ficus benghalensis</i> (वड): Banyan | national tree || <i>Ficus religiosa</i> (पिंपळ): Peepal || <i>Ficus racemosa</i> (उंबर): Cluster fig || <i>Ficus carica</i> (अंजीर): Fig
+Though the word comes from Bengal, a place name, the species name still has a small letter.
+शब्द बंगाल या स्थळावरून असला तरी जातीचे नाव लहान अक्षरानेच.
+All figs belong to Moraceae. | सर्व अंजीरवर्गीय Moraceae कुळातील. || Figs are pollinated by a tiny wasp. | अंजिरांचे परागण लहान गांधीलमाशी करते. || The Great Banyan is in the Botanic Garden at Howrah. | प्रसिद्ध महावटवृक्ष हावड्याच्या वनस्पती उद्यानात.
+#P17-7|17|1
+Assertion (A): Lichens are used to judge air pollution.<br>Reason (R): Lichens cannot live where sulphur dioxide is high.
+विधान (A): हवेचे प्रदूषण ओळखण्यासाठी lichen चा उपयोग होतो.<br>कारण (R): सल्फर डायऑक्साइड जास्त असलेल्या ठिकाणी lichen जगू शकत नाही.
+Both are true and (R) explains (A)|Both are true but (R) does not explain (A)|(A) is true, (R) is false|(A) is false, (R) is true
+दोन्ही बरोबर आणि (R) हे (A) चे स्पष्टीकरण|दोन्ही बरोबर पण (R) हे (A) चे स्पष्टीकरण नाही|(A) बरोबर, (R) चूक|(A) चूक, (R) बरोबर
+Lichens take in everything directly from air and rain. Sulphur dioxide harms their algal partner. So a place with many lichens has clean air.
+Lichen सर्व काही थेट हवा आणि पावसातून घेते. SO₂ मुळे त्यातील शैवालाला इजा होते. म्हणून जिथे lichen भरपूर तिथे हवा स्वच्छ.
+Lichen (दगडफूल): SO₂ in air || <i>E. coli</i> (ई. कोलाय): Sewage in water || Frog (बेडूक): Health of wetland || <i>Tubifex</i> worm (ट्युबिफेक्स): Polluted water with less oxygen
+Some indicators show pollution by being present (E. coli); lichens show it by being absent.
+काही सूचक असण्याने प्रदूषण दाखवतात (E. coli); lichen नसण्याने दाखवते.
+Main source of SO₂ is burning of coal. | SO₂ चा मुख्य स्रोत कोळसा जाळणे. || Lichens grow only a few millimetres a year. | Lichen वर्षाला काही मिलिमीटरच वाढते. || <i>Cladonia</i> is food for reindeer. | <i>Cladonia</i> हे रेनडिअरचे अन्न.
+#P17-8|17|4
+Which pair shows gymnosperm and angiosperm in this order?
+अनावृत्तबीजी आणि आवृत्तबीजी या क्रमाने कोणती जोडी आहे?
+Mango, pine|Fern, pine|<i>Cycas</i>, fern|Deodar, coconut
+आंबा, पाइन|नेचा, पाइन|<i>Cycas</i>, नेचा|देवदार, नारळ
+Deodar (<i>Cedrus deodara</i>) bears naked seeds in cones. The coconut has flowers and its seed lies inside a fruit.
+देवदारला (<i>Cedrus deodara</i>) शंकूत उघड्या बिया असतात. नारळाला फुले येतात आणि बी फळात असते.
+Gymnosperms (अनावृत्तबीजी): Pine, deodar, <i>Cycas, Thuja</i>, <i>Ginkgo</i> || Angiosperms (आवृत्तबीजी): Mango, coconut, grass, rose || Neither (दोन्ही नाही): Fern, moss
+<i>Cycas</i> and coconut look alike, both like palms. The coconut has a fruit, so it is an angiosperm.
+<i>Cycas</i> आणि नारळ सारखे दिसतात. नारळाला फळ असते, म्हणून तो आवृत्तबीजी.
+Deodar is the State tree of Himachal Pradesh. | देवदार हा हिमाचल प्रदेशचा राज्यवृक्ष. || The smallest flowering plant is <i>Wolffia</i>. | सर्वात लहान सपुष्प वनस्पती <i>Wolffia</i>. || Double fertilisation is found only in angiosperms. | दुहेरी फलन आवृत्तबीजींत आढळते.
+#P17-9|17|3
+Arrange in the correct order from the largest group to the smallest: family, kingdom, species, order.
+मोठ्याकडून लहान गटाकडे योग्य क्रम लावा: कुळ, सृष्टी, जाती, गण.
+Kingdom, family, order, species|Order, kingdom, family, species|Kingdom, order, family, species|Species, family, order, kingdom
+सृष्टी, कुळ, गण, जाती|गण, सृष्टी, कुळ, जाती|सृष्टी, गण, कुळ, जाती|जाती, कुळ, गण, सृष्टी
+The full order is kingdom, division, class, order, family, genus, species. Order is bigger than family.
+पूर्ण क्रम: सृष्टी, विभाग, वर्ग, गण, कुळ, प्रजाती, जाती. गण कुळापेक्षा मोठा.
+Mango (आंबा): Order Sapindales | family Anacardiaceae | genus <i>Mangifera</i> | species <i>indica</i> || Ending of order (गणाचा शेवट): -ales || Ending of family (कुळाचा शेवट): -aceae
+Option (4) is the same order reversed. Read "largest to smallest" with care.
+पर्याय (4) हा उलटा क्रम. "मोठ्याकडून लहानाकडे" नीट वाचा.
+There are seven main steps in the hierarchy. | पदानुक्रमात सात मुख्य पायऱ्या. || Animal families end in -idae (Felidae). | प्राणी कुळांचा शेवट -idae (Felidae). || A cat and a tiger share the family Felidae. | मांजर आणि वाघ Felidae कुळातील.
+#P17-10|17|1
+<i>Azolla</i>, used as a biofertiliser in rice fields, is a:
+भातशेतीत जैवखत म्हणून वापरले जाणारे <i>Azolla</i> हे काय आहे?
+water fern|moss|green alga|flowering plant
+जलनेचा|मॉस|हिरवे शैवाल|सपुष्प वनस्पती
+<i>Azolla</i> is a small floating fern. In its leaves lives <i>Anabaena azollae</i>, a blue-green alga that fixes nitrogen from air. When <i>Azolla</i> rots, rice gets the nitrogen.
+<i>Azolla</i> हा तरंगणारा लहान नेचा. त्याच्या पानांत <i>Anabaena azollae</i> हे निळे-हिरवे शैवाल राहते आणि हवेतील नायट्रोजन स्थिर करते. <i>Azolla</i> कुजल्यावर भाताला नायट्रोजन मिळतो.
+<i>Azolla</i> (ॲझोला): Fern + <i>Anabaena</i> | rice || <i>Rhizobium</i> (रायझोबियम): Legumes | nodules || <i>Azotobacter</i> (ॲझोटोबॅक्टर): Free in soil | cereals || <i>Azospirillum</i> (ॲझोस्पिरिलम): Jowar, maize
+It floats and looks like algae. It has roots and leaves, so it is a fern.
+ते तरंगते आणि शैवालासारखे दिसते. त्याला मुळे आणि पाने असतात, म्हणून नेचा.
+<i>Azolla</i> is also good feed for cattle and poultry. | <i>Azolla</i> हे जनावरे आणि कोंबड्यांचे चांगले खाद्य. || It turns red in strong sun. | तीव्र उन्हात ते लालसर होते. || A thick layer of it lessens mosquitoes. | त्याच्या दाट थराने डास कमी होतात.
+#P17-11|17|2
+The largest flower in the world belongs to:
+जगातील सर्वात मोठे फूल कोणत्या वनस्पतीचे?
+<i>Wolffia</i>|<i>Rafflesia</i>|Lotus|<i>Victoria</i>
+<i>Wolffia</i>|<i>Rafflesia</i>|कमळ|<i>Victoria</i>
+The flower of <i>Rafflesia arnoldii</i> of Indonesia is about 1 m wide. It is a full parasite on roots of a vine, without leaves or stem, and smells of rotten meat to attract flies.
+इंडोनेशियातील <i>Rafflesia arnoldii</i> चे फूल सुमारे 1 m रुंद. ही वेलीच्या मुळांवरील पूर्ण परजीवी; पाने, खोड नसते; माश्यांना आकर्षित करण्यासाठी कुजलेल्या मांसासारखा वास येतो.
+<i>Rafflesia</i> (रॅफ्लेशिया): Largest flower || <i>Wolffia</i> (वुल्फिया): Smallest flowering plant || <i>Victoria amazonica</i> (व्हिक्टोरिया): Largest floating leaf || <i>Amorphophallus titanum</i> (टायटन अरम): Largest unbranched inflorescence
+<i>Victoria</i> is known for the largest floating leaves, not flower.
+<i>Victoria</i> सर्वात मोठ्या तरंगत्या पानांसाठी प्रसिद्ध, फुलासाठी नाही.
+Tallest angiosperm: <i>Eucalyptus regnans</i>. | सर्वात उंच आवृत्तबीजी: <i>Eucalyptus regnans</i>. || Largest seed: coco de mer (<i>Lodoicea</i>). | सर्वात मोठे बी: coco de mer (<i>Lodoicea</i>). || Smallest seeds are of orchids. | सर्वात लहान बिया ऑर्किडच्या.
+#P17-12|17|4
+Match the plant with its use:<br>(a) <i>Cinchona</i> (b) Sisal (c) Teak (d) <i>Jatropha</i><br>(i) Biodiesel (ii) Timber (iii) Fibre (iv) Medicine
+वनस्पती आणि उपयोग यांच्या जोड्या लावा:<br>(a) <i>Cinchona</i> (b) घायपात (c) साग (d) <i>Jatropha</i><br>(i) जैवडिझेल (ii) इमारती लाकूड (iii) तंतू (iv) औषध
+a-i, b-iii, c-ii, d-iv|a-iv, b-ii, c-iii, d-i|a-iii, b-iv, c-ii, d-i|a-iv, b-iii, c-ii, d-i
+=
+<i>Cinchona</i> bark gives quinine, sisal leaves give rope fibre, teak is a hard timber and <i>Jatropha</i> seeds give oil for biodiesel.
+<i>Cinchona</i> च्या सालीपासून क्विनाईन, घायपाताच्या पानांपासून दोरीचे तंतू, साग हे कठीण लाकूड आणि <i>Jatropha</i> च्या बियांपासून जैवडिझेल.
+Teak (साग): <i>Tectona grandis</i> || Sisal (घायपात): <i>Agave sisalana</i> | leaf fibre || <i>Jatropha curcas</i> (मोगली एरंड): Biodiesel || Karanj (करंज): Biodiesel | <i>Pongamia</i>
+<i>Jatropha</i> oil is not for eating; the seed is poisonous.
+<i>Jatropha</i> चे तेल खाण्यायोग्य नाही; बी विषारी असते.
+Bidi leaves: tendu (<i>Diospyros melanoxylon</i>). | विडीची पाने: तेंदू (<i>Diospyros melanoxylon</i>). || Cricket bats are made from willow. | क्रिकेट बॅट विलोच्या लाकडाची. || Allapalli in Gadchiroli is known for teak. | गडचिरोलीतील आलापल्ली सागासाठी प्रसिद्ध.
+#P17-13|17|1
+<i>Euglena</i> is a problem for two-kingdom classification because it:
+<i>Euglena</i> मुळे दोन सृष्टी पद्धतीत अडचण येते, कारण ते:
+has chlorophyll like plants and moves like animals|has no nucleus|is a virus|has flowers
+वनस्पतीसारखे हरितद्रव्य आणि प्राण्यासारखी हालचाल असते|त्याला केंद्रक नसते|ते विषाणू आहे|त्याला फुले असतात
+<i>Euglena</i> makes food in light, but in the dark it can take in food like an animal. It has no cell wall and swims with a flagellum. So it goes into Protista.
+<i>Euglena</i> प्रकाशात अन्न बनवते, पण अंधारात प्राण्याप्रमाणे अन्न घेऊ शकते. त्याला पेशीभित्तिका नसते आणि ते कशाभिकेने पोहते. म्हणून ते Protista मध्ये.
+<i>Euglena</i> (युग्लिना): Plant and animal link || Virus (विषाणू): Living and non-living link || Lungfish (फुप्फुसमासा): Fishes and amphibians || <i>Archaeopteryx</i> (आर्किओप्टेरिक्स): Reptiles and birds
+It has a clear nucleus, so it is not Monera.
+त्याला स्पष्ट केंद्रक असते, म्हणून ते Monera नाही.
+The outer flexible cover of <i>Euglena</i> is the pellicle. | <i>Euglena</i> चे लवचीक आवरण म्हणजे pellicle. || Haeckel made the kingdom Protista in 1866. | हेकेल यांनी 1866 मध्ये Protista सृष्टी दिली. || It has a red eye spot to sense light. | प्रकाश ओळखण्यासाठी त्याला लाल नेत्रबिंदू.
+#P17-14|17|3
+Which of these is <b>not</b> a feature of bryophytes?
+पुढीलपैकी कोणते ब्रायोफायटाचे लक्षण <b>नाही</b>?
+Rhizoids|Need of water for fertilisation|Xylem and phloem|Spores
+मूलाभ (rhizoids)|फलनासाठी पाण्याची गरज|xylem आणि phloem|बीजाणू
+Bryophytes have no vascular tissue. Water passes from cell to cell, so they remain small and grow in damp shade.
+ब्रायोफायटात संवहनी ऊती नसतात. पाणी पेशीपासून पेशीकडे जाते, म्हणून ते लहान राहतात आणि ओलसर सावलीत वाढतात.
+Present (असते): Rhizoids, spores, gametophyte as main body || Absent (नसते): True roots, xylem, phloem, seeds, flowers
+Spores are also made by ferns, so the student thinks of ferns. The question is about what is missing.
+बीजाणू नेच्यांतही असतात, म्हणून नेचे आठवतात. प्रश्न काय नसते याचा आहे.
+Moss on old walls grows best in the rainy season. | जुन्या भिंतींवरील मॉस पावसाळ्यात चांगले वाढते. || <i>Sphagnum</i> was used to dress wounds. | <i>Sphagnum</i> जखमांवर बांधण्यासाठी वापरत. || <i>Buxbaumia</i> is a saprophytic moss. | <i>Buxbaumia</i> हे मृतोपजीवी मॉस.
+#P17-15|17|2
+Iodine is obtained from which of these?
+पुढीलपैकी कशापासून आयोडीन मिळते?
+<i>Spirogyra</i>|<i>Laminaria</i>|<i>Chlorella</i>|<i>Nostoc</i>
+=
+<i>Laminaria</i> (kelp) is a large brown alga of the sea. It collects iodine from sea water in its body.
+<i>Laminaria</i> (kelp) हे समुद्रातील मोठे तपकिरी शैवाल. ते समुद्राच्या पाण्यातील आयोडीन शरीरात साठवते.
+<i>Laminaria</i> (लॅमिनेरिया): Iodine, algin || <i>Gelidium</i> (जेलिडियम): Agar || <i>Chlorella</i> (क्लोरेला): Protein food || <i>Nostoc</i> (नॉस्टॉक): Nitrogen
+Three are freshwater forms. Iodine comes from sea algae, so choose the marine one.
+तीन गोड्या पाण्यातील आहेत. आयोडीन समुद्री शैवालापासून, म्हणून समुद्री शैवाल निवडा.
+<i>Macrocystis</i>, a giant kelp, can be over 40 m long. | <i>Macrocystis</i> हे महाकाय kelp 40 m पेक्षा लांब वाढू शकते. || Lack of iodine causes goitre. | आयोडीनच्या कमतरतेने गलगंड. || <i>Porphyra</i>, a red alga, is eaten as nori. | <i>Porphyra</i> हे लाल शैवाल nori म्हणून खातात.
+#P17-16|17|4
+Who proposed the three-domain system of Bacteria, Archaea and Eukarya?
+Bacteria, Archaea आणि Eukarya ही तीन domain पद्धत कोणी मांडली?
+Whittaker|Haeckel|Copeland|Carl Woese
+=
+Carl Woese used the RNA of ribosomes (16S rRNA) and in 1990 put life into three domains. Archaea live in very hot, salty or airless places.
+Carl Woese यांनी रायबोझोममधील RNA (16S rRNA) वापरून 1990 मध्ये सजीवांचे तीन domain केले. Archaea अतिशय उष्ण, खारट किंवा हवा नसलेल्या जागी राहतात.
+Linnaeus (लिनियस): 2 kingdoms || Haeckel (हेकेल): 3 || Copeland (कोपलँड): 4 || Whittaker (व्हिटेकर): 5, in 1969 || Woese (वूझ): 3 domains, 6 kingdoms
+"Three" is also of Haeckel, but his were kingdoms: Plantae, Animalia, Protista.
+"तीन" हेकेल यांचेही, पण त्या सृष्टी होत्या: Plantae, Animalia, Protista.
+Methane makers (methanogens) of gobar gas are Archaea. | गोबर गॅसमधील मिथेन तयार करणारे जीव Archaea. || Domain is above kingdom. | Domain हा सृष्टीपेक्षा वरचा स्तर. || Halophiles live in salt lakes. | Halophiles खाऱ्या सरोवरांत राहतात.
+#P17-17|17|1
+State tree and state flower of Maharashtra are:
+महाराष्ट्राचा राज्यवृक्ष आणि राज्यफूल कोणते?
+mango and tamhan (jarul)|banyan and lotus|teak and kaas|neem and hibiscus
+आंबा आणि ताम्हण (जारूळ)|वड आणि कमळ|साग आणि कास|कडुनिंब आणि जास्वंद
+Mango (<i>Mangifera indica</i>) is the State tree and tamhan or jarul (<i>Lagerstroemia speciosa</i>) with its mauve flowers is the State flower.
+आंबा (<i>Mangifera indica</i>) राज्यवृक्ष आणि जांभळ्या फुलांचे ताम्हण किंवा जारूळ (<i>Lagerstroemia speciosa</i>) राज्यफूल.
+State animal (राज्यप्राणी): Shekru | giant squirrel || State bird (राज्यपक्षी): Hariyal | green pigeon || State butterfly (राज्य फुलपाखरू): Blue Mormon (nilvant) || National tree and flower (राष्ट्रीय वृक्ष, फूल): Banyan, lotus
+Banyan and lotus are national symbols. The question says State.
+वड आणि कमळ राष्ट्रीय चिन्हे. प्रश्न राज्याचा आहे.
+Maharashtra was the first to name a State butterfly (2015). | राज्य फुलपाखरू जाहीर करणारे महाराष्ट्र पहिले राज्य (2015). || Shekru: <i>Ratufa indica</i>. | शेकरू: <i>Ratufa indica</i>. || Bhimashankar is known for the shekru. | भीमाशंकर शेकरूसाठी प्रसिद्ध.
+#P17-18|17|3
+Aflatoxin, a poison found in badly stored groundnut and maize, is made by:
+नीट न साठवलेल्या भुईमूग आणि मक्यातील aflatoxin हे विष कोण तयार करते?
+<i>Rhizopus</i>|<i>Penicillium</i>|<i>Aspergillus flavus</i>|Yeast
+<i>Rhizopus</i>|<i>Penicillium</i>|<i>Aspergillus flavus</i>|यीस्ट
+<i>Aspergillus flavus</i> grows on damp grain and nuts and makes aflatoxin, which harms the liver and may cause cancer. Drying the produce well before storage prevents it.
+<i>Aspergillus flavus</i> ओलसर धान्य आणि शेंगदाण्यांवर वाढते आणि aflatoxin तयार करते; ते यकृताला हानी करते आणि कर्करोग होऊ शकतो. साठवण्यापूर्वी नीट वाळवल्यास ते टळते.
+Aflatoxin (ॲफ्लाटॉक्सिन): <i>Aspergillus flavus</i> | liver || Ergot (अरगट): <i>Claviceps</i> | bajra, rye | LSD || Citric acid (सायट्रिक आम्ल): <i>Aspergillus niger</i> || Penicillin (पेनिसिलिन): <i>Penicillium</i>
+Not all <i>Aspergillus</i> is harmful: <i>A. niger</i> is used to make citric acid.
+सर्व <i>Aspergillus</i> हानिकारक नाहीत: <i>A. niger</i> पासून सायट्रिक आम्ल बनवतात.
+Heat of cooking does not remove aflatoxin fully. | शिजवण्याने aflatoxin पूर्ण जात नाही. || Poisons made by fungi are mycotoxins. | बुरशीची विषे म्हणजे mycotoxins. || Export of groundnut is refused when aflatoxin is high. | Aflatoxin जास्त असल्यास भुईमूग निर्यात नाकारली जाते.
+#P17-19|17|2
+A plant has vessels and seeds but no flowers or fruits. It is most likely:
+एका वनस्पतीत संवहनी ऊती आणि बिया आहेत, पण फुले किंवा फळे नाहीत. ती बहुधा कोणती?
+<i>Funaria</i>|<i>Pinus</i>|Fern|Bamboo
+<i>Funaria</i>|<i>Pinus</i>|नेचा|बांबू
+Seeds without fruits mean a gymnosperm, so <i>Pinus</i>. <i>Funaria</i> has no vessels, the fern has no seeds, and bamboo is a flowering plant.
+फळाशिवाय बिया म्हणजे अनावृत्तबीजी, म्हणून <i>Pinus</i>. <i>Funaria</i> मध्ये संवहनी ऊती नाहीत, नेच्याला बिया नाहीत, बांबू सपुष्प.
+Vessels? (संवहनी ऊती?): No: bryophyte || Seeds? (बिया?): No: pteridophyte || Fruit? (फळ?): No: gymnosperm | yes: angiosperm
+Bamboo flowers very rarely, once in many years, so it seems flowerless. It is a grass, an angiosperm.
+बांबूला अनेक वर्षांत एकदाच फुले येतात म्हणून फुले नसल्यासारखे वाटते. ते गवत, आवृत्तबीजी.
+Mizoram's "mautam" famine is linked with bamboo flowering. | मिझोरममधील "mautam" दुष्काळ बांबूच्या फुलोऱ्याशी संबंधित. || Pine needles lessen loss of water. | पाइनची सुईसारखी पाने पाण्याचा व्यय कमी करतात. || Wood of gymnosperms is softwood. | अनावृत्तबीजींचे लाकूड softwood.
+#P17-20|17|4
+<i>Mycorrhiza</i> is an association between:
+<i>Mycorrhiza</i> हे कोणामधील सहजीवन आहे?
+alga and fungus|bacteria and root|fern and alga|fungus and root of a higher plant
+शैवाल आणि बुरशी|जीवाणू आणि मूळ|नेचा आणि शैवाल|बुरशी आणि उच्च वनस्पतीचे मूळ
+The threads of the fungus spread far in soil and bring phosphorus and water to the root. The plant gives sugar in return. Pine and orchids grow poorly without it.
+बुरशीचे तंतू मातीत दूर पसरून मुळाला स्फुरद आणि पाणी देतात. वनस्पती बदल्यात शर्करा देते. पाइन आणि ऑर्किड त्याशिवाय नीट वाढत नाहीत.
+Mycorrhiza (कवकमूळ): Fungus + root | phosphorus || Lichen (दगडफूल): Alga + fungus || Root nodule (मूळगाठ): <i>Rhizobium</i> + legume | nitrogen || <i>Azolla</i> (ॲझोला): Fern + <i>Anabaena</i>
+Mycorrhiza and lichen both have a fungus. "Rhiza" means root, so root must be in the answer.
+दोन्हींत बुरशी असते. "Rhiza" म्हणजे मूळ, म्हणून उत्तरात मूळ हवे.
+VAM fungi such as <i>Glomus</i> are used as biofertiliser. | <i>Glomus</i> सारख्या VAM बुरशी जैवखत म्हणून वापरतात. || Frank gave the term mycorrhiza in 1885. | Frank यांनी 1885 मध्ये mycorrhiza ही संज्ञा दिली. || Most land plants have mycorrhiza. | बहुतेक भूवनस्पतींत mycorrhiza असते.
