@@ -52,6 +52,8 @@ SUBJECTS = [('physics','Physics','भौतिकशास्त्र'),('chemi
             ('health','Health and environment','आरोग्य आणि पर्यावरण')]
 # the particle drawing of each topic, see js/matter.js (img/topics/NN.webp is a still of the same drawing)
 SHAPES = 'motion sound light heat electricity radiation atom table metals acids carbon butterfly fish bird heart cell fern flower soil wheat vitamins virus vaccine earth'.split()
+# the 3D object (js/lab.js) of each subject on the home page
+OBJECTS = {'physics': 'cradle', 'chemistry': 'flask', 'zoology': 'butterfly', 'botany': 'flower', 'health': 'virus'}
 # real questions shown on the home page
 LIVE = ['C25-69', 'C21-72', 'R24-58', 'C22-84', 'C24-79']
 # code -> (exam name, filter group)
@@ -453,14 +455,15 @@ def main():
     h = re.sub(r'(<!--pyq-->)\d+', rf'\g<1>{len(qs)}', h)
     h = re.sub(r'(<!--prac-->)\d+', rf'\g<1>{len(ps)}', h)
     ch = ''
-    for n, (sid, en, mr) in enumerate(SUBJECTS):
+    for sid, en, mr in SUBJECTS:
         ts = [t for t in TOPICS if t[1] == sid]
-        ch += f'''  <section class="stage g-{sid}" id="{sid}" data-shapes="{' '.join(SHAPES[t[0]-1] for t in ts)}" data-side="{'right' if n % 2 else 'left'}">
+        ch += f'''  <section class="room g-{sid}" id="{sid}">
     <div class="in">
-      <h2>{en} <span lang="mr">{mr}</span></h2>
+      <h2><span class="mega" lang="mr">{mr}</span> <span class="en">{en}</span></h2>
       <p>{sum(len(by[t[0]]) for t in ts)} questions asked by MPSC, in {len(ts)} topics</p>
-      <ul>
-''' + ''.join(f'''        <li><a href="{'notes' if t[0] in notes else 'pyq'}/{slug(t)}.html"><strong>{t[2]}</strong> <span lang="mr">{t[3]}</span><b>{len(by[t[0]])}</b></a></li>
+      <div class="obj" data-obj="{OBJECTS[sid]}"><img src="img/lab/{OBJECTS[sid]}.webp" alt="" width="900" height="900" loading="lazy" /></div>
+      <ul style="--n:{len(ts)}">
+''' + ''.join(f'''        <li><a href="{'notes' if t[0] in notes else 'pyq'}/{slug(t)}.html"><b title="MPSC questions">{len(by[t[0]])}</b><strong lang="mr">{t[3]}</strong> <span>{t[2]}</span></a></li>
 ''' for t in ts) + '      </ul>\n    </div>\n  </section>\n'
     h = re.sub(r'(<!--chapters-->).*?(<!--/chapters-->)', lambda m: f'{m[1]}\n{ch}  {m[2]}', h, flags=re.S)
     Q = {q['id']: q for q in qs}; lv = ''

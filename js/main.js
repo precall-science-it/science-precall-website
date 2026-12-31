@@ -322,7 +322,7 @@ function initHeader() {
   if (!h || !window.Matter) return;
   const cv = document.createElement('canvas'); cv.setAttribute('aria-hidden', 'true'); h.prepend(cv);
   const word = h.dataset.shape[0] === '=', small = () => innerWidth <= 760;
-  const at = () => { const a = cv.clientWidth / cv.clientHeight; return small() ? [0, -.02, Math.min(.74, a * .8)] : [.52, 0, Math.min(word ? .95 : .8, a * .36)]; };
+  const at = () => { const a = cv.clientWidth / cv.clientHeight; return small() ? [0, -.02, Math.min(.74, a * .8)] : [.52, word ? 0 : -.08, Math.min(word ? .95 : .7, a * .36)]; };
   const go = () => {
     const p = at(), m = Matter(cv, { shape: 'dust', x: p[0], y: p[1], s: p[2], n: small() ? 7000 : 13000 });
     if (!m) { cv.remove(); return; }
