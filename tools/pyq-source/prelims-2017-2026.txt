@@ -1041,8 +1041,8 @@ Copper and Tin|Copper and Zinc|Copper and Nickel|Copper and Iron
 #C24-71|8|2
 The molecule which has the largest dipole moment among the following is ______.
 खालीलपैकी सर्वात मोठा डायपोल मोमेन्ट असलेला रेणू आहे ______.
-C|C|C|C
-H|H|C|H
+CH₄|CHCl₃|CCl₄|CHI₃
+=
 #C24-72|13|3
 In Peteromyzon, the anticoagulant is secreted by ______.
 पेट्रोमायझोनमध्ये ______ द्वारे अँटीकोआगुलंट स्त्रवले जातात.
@@ -1056,8 +1056,8 @@ Reptilia|Mammalia|Amphibia|Aves
 #C24-74|12|4
 Match the below mentioned animal with their order:<br>(a) Indian earthworm (b) Indian Cattle leech (c) Honey bee (d) Bedbug<br>(i) Hemiptera (ii) Opisthopora (iii) Gnathobdellida (iv) Hymenoptera
 खाली नमूद केलेले प्राणी आणि त्यांच्या ऑर्डर प्रमाणे जोड्या जुळवा:<br>(a) भारतीय गांडूळ (b) भारतीय गायीचा घृतकर्ण (लिच) (c) मधमाशी (d) पलंगातील कीटक (ढेकूण)<br>(i) हेमिप्टेरा (ii) ओपिस्टोपोरा (iii) गनाथोब्डेलिडा (iv) हायमेनोप्टेरा
-a|a|a|a
--|-|-|-
+a-iv, b-i, c-iii, d-ii|a-ii, b-iii, c-i, d-iv|a-iii, b-i, c-ii, d-iv|a-ii, b-iii, c-iv, d-i
+=
 #C24-75|20|2
 Tikka disease of Groundnut is caused by:
 भूईमुगावरील टिका रोग कोणामुळे होतो?
@@ -1096,8 +1096,8 @@ Air pollution|Soil erosion|Disruption of natural flow|Disruption of natural habi
 #C25-67|5|2
 A house uses 1 fan of 100 W for 10 hours/day, 2 bulbs of 50 W each 5 hours/day. If electricity costs ₹ 5 per unit (kWh), calculate the monthly electricity bill for 30 days.
 एका घरामध्ये एक 100 W क्षमतेचा पंखा दररोज 10 तास चालवला जातो, दोन 50 W क्षमतेचे बल्ब दररोज पाच तास चालवले जातात. जर विजेचा दर प्रति युनिट (kWh) 5 रुपये असेल तर 30 दिवसासाठी महिन्याचे वीजबील किती रुपये येईल?
-₹|₹|₹|₹
-|||
+₹ 150|₹ 225|₹ 300|₹ 375
+=
 #C25-68|6|3
 Which of the following rays will not change direction in presence of magnetic field?
 खालीलपैकी कोणते किरण चुंबकाच्या सान्निध्यात दिशा बदलत नाहीत?
@@ -1156,10 +1156,10 @@ Heparin|Sodium citrate|Sodium nitrate|Gum
 #C25-79|22|3
 Match the viral diseases and causative viruses.<br>a. AIDS b. Chickenpox c. Liver damage and cirrhosis d. Hemorrhagic fever<br>I. Dengue virus II. Hepatitis B virus III. Varicella-zoster virus IV. Human Immunodeficiency virus
 विषाणूजन्य रोग व कारणीभूत विषाणू यांच्या जोड्या लावा.<br>a. एड्स् b. कांजिण्या c. लिव्हर डॅमेज व सिरोसिस d. रक्तस्त्रावी ताप<br>I. डेंग्यू विषाणू II. हिपॅटाईटीस बी विषाणू III. व्हेरिसेला झोस्टर विषाणू IV. मानवी इम्यूनोडेफीसीयन्सी विषाणू
-a|a|a|a
--|-|-|-
+a-III, b-II, c-IV, d-I|a-II, b-IV, c-III, d-I|a-IV, b-III, c-II, d-I|a-III, b-IV, c-I, d-II
+=
 #C25-80|15|2
 How much % of ‘plasma’ is present in human blood?
 मानवी रक्तामध्ये ‘प्लाझ्मा’ किती टक्के असतो?
-4|5|6|2
-5|5|0|0
+45|55|60|20
+=
