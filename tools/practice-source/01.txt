@@ -1,0 +1,220 @@
+#P1-1|1|2
+Which pair of quantities has the same dimensions?
+कोणत्या जोडीतील राशींची मिती समान आहे?
+Force and pressure|Work and torque|Power and energy|Momentum and force
+बल आणि दाब|कार्य आणि बलाघूर्ण|शक्ती आणि ऊर्जा|संवेग आणि बल
+Work = force × distance, and torque = force × arm. Both have ML²T⁻², though one is energy and the other a turning effect.
+कार्य = बल × अंतर, बलाघूर्ण = बल × भुजा. दोघांची मिती ML²T⁻², पण अर्थ वेगळा.
+Force (बल): MLT⁻² || Pressure (दाब): ML⁻¹T⁻² || Power (शक्ती): ML²T⁻³ || Impulse and momentum (आवेग, संवेग): MLT⁻¹ | also a same pair
+Power and energy are near in meaning. Power has one more T⁻¹.
+शक्ती आणि ऊर्जा जवळच्या वाटतात; शक्तीत आणखी एक T⁻¹.
+Stress and pressure also have the same dimensions. | प्रतिबल आणि दाब यांची मितीही समान. || Unit of torque is N m, not joule. | बलाघूर्णाचे एकक N m, joule नाही. || Angle has a unit but no dimensions. | कोनाला एकक आहे, मिती नाही.
+#P1-2|1|4
+A car starts from rest and reaches 72 km/h in 10 s. Its acceleration is:
+गाडी स्थिर स्थितीतून 10 s मध्ये 72 km/h वेग गाठते. त्वरण किती?
+7.2 m/s²|3.6 m/s²|20 m/s²|2 m/s²
+=
+72 km/h = 72 × 5/18 = 20 m/s. a = (20 − 0)/10 = 2 m/s².
+72 km/h = 72 × 5/18 = 20 m/s. a = (20 − 0)/10 = 2 m/s².
+First (पहिले): v = u + at || Second (दुसरे): s = ut + ½at² || Third (तिसरे): v² = u² + 2as || Distance here (येथील अंतर): 100 m
+7.2 comes from dividing km/h straight by seconds. Change the unit first.
+7.2 हे km/h ला थेट सेकंदांनी भागल्याने. आधी एकक बदला.
+Slope of a velocity-time graph is acceleration. | वेग-काळ आलेखाचा चढ म्हणजे त्वरण. || Slowing down is negative acceleration. | वेग कमी होणे म्हणजे ऋण त्वरण. || Constant velocity means zero acceleration. | स्थिर वेग म्हणजे त्वरण शून्य.
+#P1-3|1|1
+Assertion (A): Passengers fall forward when a moving bus stops suddenly.<br>Reason (R): The body of the passenger tends to stay in motion because of inertia.
+विधान (A): चालती बस अचानक थांबल्यास प्रवासी पुढे झुकतात.<br>कारण (R): जडत्वामुळे प्रवाशाचे शरीर गतीत राहू पाहते.
+Both are true and (R) explains (A)|Both are true but (R) does not explain (A)|(A) is true, (R) is false|(A) is false, (R) is true
+दोन्ही बरोबर आणि (R) हे (A) चे स्पष्टीकरण|दोन्ही बरोबर पण (R) हे (A) चे स्पष्टीकरण नाही|(A) बरोबर, (R) चूक|(A) चूक, (R) बरोबर
+The feet stop with the bus, but the upper body goes on moving. This is inertia of motion, from Newton's first law.
+पाय बससोबत थांबतात, पण वरचे शरीर पुढे जात राहते. हे गतीचे जडत्व; Newton चा पहिला नियम.
+Inertia of rest (विराम जडत्व): Dust falls on beating a carpet || Inertia of motion (गतीचे जडत्व): Bus stops | forward || Inertia of direction (दिशेचे जडत्व): Car turns | thrown outward
+When the bus starts suddenly, passengers go back. That is inertia of rest.
+बस अचानक सुरू झाल्यास प्रवासी मागे जातात; ते विराम जडत्व.
+Mass is the measure of inertia. | जडत्वाचे माप म्हणजे वस्तुमान. || Seat belts protect against inertia. | Seat belt जडत्वापासून रक्षण करतो. || First law also defines force. | पहिला नियम बलाची व्याख्या देतो.
+#P1-4|1|3
+Match the instrument with its use:<br>(a) Hygrometer (b) Hydrometer (c) Altimeter (d) Tachometer<br>(i) Height of aircraft (ii) Speed of rotation (iii) Density of liquid (iv) Humidity
+उपकरण आणि उपयोग जुळवा:<br>(a) Hygrometer (b) Hydrometer (c) Altimeter (d) Tachometer<br>(i) विमानाची उंची (ii) फिरण्याचा वेग (iii) द्रवाची घनता (iv) आर्द्रता
+a-iii, b-iv, c-i, d-ii|a-iv, b-iii, c-ii, d-i|a-iv, b-iii, c-i, d-ii|a-i, b-iii, c-iv, d-ii
+=
+Hygrometer: humidity. Hydrometer: density of liquids. Altimeter: height. Tachometer: turns per minute of an engine.
+Hygrometer: आर्द्रता. Hydrometer: द्रवाची घनता. Altimeter: उंची. Tachometer: इंजिनाचे प्रति मिनिट फेरे.
+Fathometer (फॅदोमीटर): Depth of sea || Barometer (वायुदाबमापी): Air pressure || Pyrometer (पायरोमीटर): Very high temperature || Lactometer (लॅक्टोमीटर): Milk || Speedometer (स्पीडोमीटर): Speed of vehicle
+Hygro and hydro differ by one letter. Hygro: moisture. Hydro: water.
+Hygro आणि hydro मध्ये एका अक्षराचा फरक. Hygro: आर्द्रता.
+Altimeter works on fall of pressure with height. | Altimeter उंचीनुसार घटणाऱ्या दाबावर. || Hydrometer works on Archimedes' principle. | Hydrometer Archimedes च्या तत्त्वावर. || Sphygmomanometer measures blood pressure. | Sphygmomanometer रक्तदाब मोजतो.
+#P1-5|1|2
+If the distance between two bodies is doubled, the gravitational force between them becomes:
+दोन वस्तूंमधील अंतर दुप्पट केल्यास त्यांच्यातील गुरुत्वीय बल किती होते?
+half|one fourth|double|four times
+निम्मे|एक चतुर्थांश|दुप्पट|चौपट
+F = G m₁m₂/r². Force goes down with the square of the distance, so twice the distance gives 1/4 of the force.
+F = G m₁m₂/r². बल अंतराच्या वर्गाच्या व्यस्त प्रमाणात; अंतर दुप्पट, तर बल 1/4.
+Distance × 2 (अंतर दुप्पट): Force 1/4 || Distance × 3 (अंतर तिप्पट): Force 1/9 || One mass × 2 (एक वस्तुमान दुप्पट): Force 2 times || Both masses × 2 (दोन्ही दुप्पट): Force 4 times
+"Half" is chosen by forgetting the square.
+वर्ग विसरल्याने "निम्मे" निवडतात.
+G is the same everywhere, g changes. | G सर्वत्र समान, g बदलतो. || Cavendish measured G in 1798. | G चे मापन Cavendish (1798). || Tides are due to the pull of the Moon and Sun. | भरती-ओहोटी चंद्र-सूर्याच्या आकर्षणाने.
+#P1-6|1|4
+Which of these is <b>not</b> an example of Newton's third law?
+Newton च्या तिसऱ्या नियमाचे उदाहरण <b>नसलेले</b> कोणते?
+A gun kicks back|A rocket goes up|A swimmer pushes water back|Dust falls from a beaten carpet
+बंदूक मागे धक्का देते|रॉकेट वर जाते|पोहणारा पाणी मागे ढकलतो|सतरंजी झटकल्यावर धूळ पडते
+Dust stays at rest while the carpet moves: this is inertia, the first law. The others have an equal and opposite push.
+सतरंजी हलते, धूळ स्थिर राहते: हे जडत्व, पहिला नियम. इतरांत समान आणि विरुद्ध बल.
+First law (पहिला): Carpet, bus, coin on card || Second law (दुसरा): Catching a ball | F = ma || Third law (तिसरा): Rocket, gun, walking, boat
+All four are common examples in books. Ask if there is a push back.
+चारही पुस्तकातील उदाहरणे. उलट धक्का आहे का ते पाहा.
+Rocket also uses conservation of momentum. | रॉकेटमध्ये संवेग अक्षय्यताही. || Rocket can work in vacuum. | रॉकेट निर्वातातही चालते. || Action and reaction never cancel, as they act on two bodies. | क्रिया-प्रतिक्रिया एकमेकांना रद्द करत नाहीत; वस्तू वेगळ्या.
+#P1-7|1|1
+Consider the statements:<br>(a) Escape velocity from the Earth is about 11.2 km/s.<br>(b) Escape velocity depends on the mass of the body thrown.<br>(c) The Moon has no atmosphere partly because its escape velocity is low.<br>Which are correct?
+विधानांचा विचार करा:<br>(a) पृथ्वीवरून मुक्तिवेग सुमारे 11.2 km/s.<br>(b) मुक्तिवेग फेकलेल्या वस्तूच्या वस्तुमानावर अवलंबून.<br>(c) चंद्रावर वातावरण नाही, याचे एक कारण कमी मुक्तिवेग.<br>कोणती बरोबर?
+(a) and (c)|(a) and (b)|(b) and (c)|(a), (b) and (c)
+(a) आणि (c)|(a) आणि (b)|(b) आणि (c)|(a), (b) आणि (c)
+Escape velocity = √(2gR). It depends on the planet and not on the body. On the Moon it is about 2.4 km/s, so gases escape.
+मुक्तिवेग = √(2gR). तो ग्रहावर अवलंबून, वस्तूवर नाही. चंद्रावर तो सुमारे 2.4 km/s; वायू निसटतात.
+Earth (पृथ्वी): 11.2 km/s || Moon (चंद्र): 2.4 km/s || Jupiter (गुरू): About 60 km/s || Orbital speed (कक्षीय वेग): 7.9 km/s near Earth
+A heavy body seems to need more speed. It needs more energy, not more speed.
+जड वस्तूला जास्त वेग लागेल असे वाटते; जास्त ऊर्जा लागते, वेग तोच.
+Escape velocity = √2 × orbital velocity. | मुक्तिवेग = √2 × कक्षीय वेग. || Black hole: even light cannot escape. | कृष्णविवर: प्रकाशही निसटत नाही. || Sound cannot be heard on the Moon. | चंद्रावर आवाज ऐकू येत नाही.
+#P1-8|1|3
+A piece of ice floats in a glass of water. When it melts, the level of water:
+ग्लासातील पाण्यावर बर्फ तरंगतो. तो वितळल्यावर पाण्याची पातळी:
+rises|falls|stays the same|first rises and then falls
+वाढते|घटते|तेवढीच राहते|आधी वाढते मग घटते
+Floating ice pushes away water equal to its own weight. On melting it becomes just that much water, so the level does not change.
+तरंगणारा बर्फ स्वतःच्या वजनाइतके पाणी विस्थापित करतो. वितळून तेवढेच पाणी होते; पातळी तीच.
+Floating ice (तरंगणारा बर्फ): Level same || Ice on land (जमिनीवरील बर्फ): Sea level rises || Archimedes (आर्किमिडीज): Upthrust = weight of liquid displaced || Density of ice (बर्फाची घनता): 0.92 | about 1/10 above water
+Global warming raises the sea, so "rises" is marked. That is from ice on land and from warming of water.
+जागतिक तापमानवाढीने समुद्र वाढतो म्हणून "वाढते" वाटते; तो जमिनीवरील बर्फामुळे.
+Ship floats as its average density is less than water. | जहाजाची सरासरी घनता पाण्यापेक्षा कमी म्हणून तरंगते. || It is easier to swim in the sea. | समुद्रात पोहणे सोपे. || Submarine sinks by filling water in its tanks. | पाणबुडी टाक्यांत पाणी भरून बुडते.
+#P1-9|1|2
+A pressure applied to a liquid in a closed vessel is passed on equally in all directions. This law is used in:
+बंद भांड्यातील द्रवावर दिलेला दाब सर्व दिशांना समान पोहोचतो. या नियमाचा उपयोग कशात?
+aeroplane wing|hydraulic brake|thermos flask|barometer
+विमानाचा पंख|hydraulic brake|थर्मास|वायुदाबमापी
+This is Pascal's law. A small force on a small piston gives a large force on a large piston, as in hydraulic brakes, lift and press.
+हा Pascal चा नियम. लहान दट्ट्यावरील कमी बल मोठ्या दट्ट्यावर जास्त बल देते: hydraulic brake, lift, press.
+Pascal (पास्कल): Hydraulic lift, brake || Bernoulli (बर्नोली): Wing, sprayer || Archimedes (आर्किमिडीज): Ship, submarine || Stokes (स्टोक्स): Falling through a fluid
+The aeroplane wing also uses a fluid law, but Bernoulli's.
+विमानाचा पंखही द्रायूचा नियम वापरतो, पण Bernoulli चा.
+Pressure is the same, force is different: F₁/A₁ = F₂/A₂. | दाब समान, बल वेगळे: F₁/A₁ = F₂/A₂. || JCB machines are hydraulic. | JCB यंत्रे hydraulic. || Unit pascal is N/m². | Pascal = N/m².
+#P1-10|1|4
+Which planet has the largest number of known moons (as counted in 2025)?
+2025 च्या मोजणीनुसार सर्वाधिक ज्ञात उपग्रह कोणत्या ग्रहाला?
+Jupiter|Uranus|Neptune|Saturn
+गुरू|युरेनस|नेपच्यून|शनी
+In March 2025, 128 new moons of Saturn were accepted, taking its total to 274. Jupiter has fewer than 100.
+मार्च 2025 मध्ये शनीचे 128 नवे उपग्रह मान्य झाले; एकूण 274. गुरूचे 100 पेक्षा कमी.
+Saturn (शनी): Most moons | Titan || Jupiter (गुरू): Largest moon Ganymede || Mars (मंगळ): 2 | Phobos, Deimos || Earth (पृथ्वी): 1 || Mercury, Venus (बुध, शुक्र): None
+Jupiter is the largest planet and led the count for a short time in 2023.
+गुरू सर्वात मोठा आणि 2023 मध्ये काही काळ आघाडीवर होता.
+Titan has a thick atmosphere. | Titan ला दाट वातावरण. || Galileo found the four large moons of Jupiter in 1610. | गुरूचे चार मोठे उपग्रह Galileo (1610). || Rings are made of ice and rock. | कडी बर्फ आणि खडकांची.
+#P1-11|1|2
+A force of 20 N moves a box 5 m in its own direction in 4 s. The power used is:
+20 N बल पेटीला बलाच्या दिशेने 4 s मध्ये 5 m हलवते. शक्ती किती?
+100 W|25 W|400 W|16 W
+=
+Work = F × s = 20 × 5 = 100 J. Power = 100/4 = 25 W.
+कार्य = F × s = 100 J. शक्ती = 100/4 = 25 W.
+Work (कार्य): F s cos θ | joule || Power (शक्ती): W/t | watt || Zero work (कार्य शून्य): Force at 90° or no movement || Negative work (ऋण कार्य): Friction
+100 is the work. Divide it by time for power.
+100 हे कार्य. शक्तीसाठी वेळेने भागा.
+Pushing a wall that does not move does no work. | न हलणाऱ्या भिंतीवर कार्य शून्य. || Coolie carrying a load on level ground does no work against gravity. | सपाट जमिनीवर ओझे नेणारा हमाल गुरुत्वाविरुद्ध कार्य करत नाही. || 1 kW = 1000 W. | 1 kW = 1000 W.
+#P1-12|1|1
+In the SI system, which is a basic (fundamental) unit?
+SI पद्धतीत मूलभूत एकक कोणते?
+Candela|Newton|Joule|Watt
+=
+SI has seven basic units: metre, kilogram, second, ampere, kelvin, mole and candela. Newton, joule and watt are derived.
+SI मध्ये सात मूलभूत एकके: metre, kilogram, second, ampere, kelvin, mole, candela. Newton, joule, watt साधित.
+Length (लांबी): metre || Mass (वस्तुमान): kilogram || Current (विद्युतधारा): ampere || Temperature (तापमान): kelvin || Amount (द्रव्यराशी): mole || Luminous intensity (दीप्तितीव्रता): candela
+Candela sounds less common than newton, but it is on the list of seven.
+Candela अपरिचित वाटते, पण ती सातांपैकी एक.
+Since 2019 the kilogram is fixed by Planck's constant. | 2019 पासून kilogram Planck's constant वरून. || Radian and steradian are for angles. | Radian आणि steradian कोनासाठी. || CSIR-NPL in New Delhi keeps India's standards. | भारतातील प्रमाणे CSIR-NPL, नवी दिल्ली.
+#P1-13|1|3
+A stone tied to a string is whirled in a circle at constant speed. If the string breaks, the stone goes:
+दोरीला बांधलेला दगड स्थिर वेगाने वर्तुळात फिरवला. दोरी तुटल्यास दगड कुठे जातो?
+towards the centre|away from the centre along the radius|along the tangent|keeps moving in the circle
+केंद्राकडे|त्रिज्येवरून बाहेर|स्पर्शिकेच्या दिशेने|वर्तुळातच फिरतो
+The string gives the centripetal force. When it breaks, no force turns the stone, so it moves straight in the direction it had at that moment, the tangent.
+दोरी केंद्राभिमुख बल देते. तुटल्यावर दगड वळवणारे बल नाही; तो त्या क्षणीच्या दिशेने सरळ, म्हणजे स्पर्शिकेवर जातो.
+Centripetal force (केंद्राभिमुख बल): mv²/r | real | towards centre || Centrifugal force (अपकेंद्री बल): Felt by one who turns | outward || Uniform circular motion (एकसमान वर्तुळाकार गती): Speed same | velocity changes
+"Outward along the radius" is the common mistake, due to the idea of centrifugal force.
+अपकेंद्री बलाच्या कल्पनेमुळे "त्रिज्येवरून बाहेर" ही नेहमीची चूक.
+Sparks from a grinding wheel fly along the tangent. | धार लावताना ठिणग्या स्पर्शिकेवर उडतात. || Roads are banked at turns. | वळणावर रस्ता एका बाजूने उंच. || Cream separator uses centrifuging. | दुधातून साय वेगळी: अपकेंद्रण.
+#P1-14|1|4
+Arrange the units of length from small to large:<br>(a) Astronomical unit (b) Parsec (c) Light year (d) Kilometre
+लांबीची एकके लहानाकडून मोठ्याकडे लावा:<br>(a) Astronomical unit (b) Parsec (c) Light year (d) Kilometre
+d, c, a, b|a, d, c, b|d, a, b, c|d, a, c, b
+=
+1 AU = 1.5 × 10⁸ km, 1 light year = 9.46 × 10¹² km, 1 parsec = 3.26 light years. So kilometre, AU, light year, parsec.
+1 AU = 1.5 × 10⁸ km, 1 प्रकाशवर्ष = 9.46 × 10¹² km, 1 parsec = 3.26 प्रकाशवर्षे. म्हणून kilometre, AU, light year, parsec.
+Fermi (फर्मी): 10⁻¹⁵ m || Angstrom (अँगस्ट्रॉम): 10⁻¹⁰ m || AU (खगोलीय एकक): 1.5 × 10¹¹ m || Light year (प्रकाशवर्ष): 9.46 × 10¹⁵ m || Parsec (पार्सेक): 3.08 × 10¹⁶ m
+Parsec and light year are close (3.26 times), so they get exchanged.
+Parsec आणि light year जवळचे (3.26 पट), म्हणून अदलाबदल होते.
+1 light year is about 63,000 AU. | 1 प्रकाशवर्ष सुमारे 63,000 AU. || Nautical mile = 1.852 km. | सागरी मैल = 1.852 km. || Thickness of ozone is in Dobson units. | ओझोनची जाडी Dobson units मध्ये.
+#P1-15|1|1
+India's Chandrayaan-3 landed near the south pole of the Moon on:
+भारताचे Chandrayaan-3 चंद्राच्या दक्षिण ध्रुवाजवळ कधी उतरले?
+23 August 2023|14 July 2023|2 September 2023|22 July 2019
+23 ऑगस्ट 2023|14 जुलै 2023|2 सप्टेंबर 2023|22 जुलै 2019
+It was launched on 14 July 2023 by LVM3 and landed on 23 August 2023. This day is kept as National Space Day.
+14 जुलै 2023 रोजी LVM3 ने सोडले, 23 ऑगस्ट 2023 रोजी उतरले. हा दिवस राष्ट्रीय अंतराळ दिन.
+Chandrayaan-1 (चांद्रयान-1): 2008 | found water || Chandrayaan-2 (चांद्रयान-2): 22 July 2019 | lander failed || Chandrayaan-3 (चांद्रयान-3): 2023 | Vikram, Pragyan || Aditya-L1 (आदित्य-L1): 2 September 2023 | Sun
+All four dates are of real ISRO launches. The question asks the landing.
+चारही तारखा ISRO च्या खऱ्या. प्रश्न उतरण्याचा.
+Landing place is named Shiv Shakti Point. | उतरण्याचे ठिकाण शिवशक्ती पॉइंट. || India is the fourth country to land softly on the Moon. | चंद्रावर अलगद उतरणारा भारत चौथा देश. || First human on the Moon: Neil Armstrong, 1969. | चंद्रावर पहिला मानव Neil Armstrong, 1969.
+#P1-16|1|3
+The weight of a man in a lift will feel greatest when the lift is:
+लिफ्टमधील माणसाला वजन सर्वात जास्त कधी जाणवते?
+at rest|moving up at constant speed|moving up with acceleration|falling freely
+स्थिर असताना|स्थिर वेगाने वर जाताना|त्वरणाने वर जाताना|मुक्तपणे पडताना
+The floor must hold him and also speed him up: N = m(g + a). So he feels heavier.
+तळाला वजन पेलून त्वरणही द्यावे लागते: N = m(g + a). म्हणून जास्त जड वाटते.
+Rest or constant speed (स्थिर, स्थिर वेग): mg || Up with acceleration (वर त्वरणाने): m(g + a) || Down with acceleration (खाली त्वरणाने): m(g − a) || Free fall (मुक्त पतन): Zero
+Moving up at constant speed does not change the weight. Only acceleration does.
+स्थिर वेगाने वर जाताना वजन बदलत नाही; फक्त त्वरणाने बदलते.
+This is the apparent weight; mass is the same. | हे भासमान वजन; वस्तुमान तेच. || Astronauts float due to free fall. | अंतराळवीर मुक्त पतनामुळे तरंगतात. || Weight unit is newton. | वजनाचे एकक newton.
+#P1-17|1|2
+Which is a scalar quantity?
+अदिश राशी कोणती?
+Velocity|Speed|Force|Displacement
+वेग|चाल|बल|विस्थापन
+Speed has only size. Velocity, force and displacement have direction too, so they are vectors.
+चाल ला फक्त परिमाण. वेग, बल, विस्थापन यांना दिशाही; त्या सदिश.
+Scalar (अदिश): Mass, time, speed, energy, temperature, pressure || Vector (सदिश): Velocity, force, momentum, acceleration, weight || Distance (अंतर): Scalar || Displacement (विस्थापन): Vector | shortest
+Pressure and current look like vectors but are scalars.
+दाब आणि विद्युतधारा सदिश वाटतात, पण अदिश.
+One full round of a circle: displacement is zero. | वर्तुळाची पूर्ण फेरी: विस्थापन शून्य. || Speed can never be negative. | चाल कधीच ऋण नसते. || Work is a scalar. | कार्य अदिश.
+#P1-18|1|4
+Soap cleans clothes well because it:
+साबणाने कपडे स्वच्छ होतात कारण तो:
+raises the surface tension of water|raises the viscosity of water|raises the density of water|lowers the surface tension of water
+पाण्याचा पृष्ठताण वाढवतो|पाण्याची viscosity वाढवतो|पाण्याची घनता वाढवतो|पाण्याचा पृष्ठताण कमी करतो
+With a lower surface tension water spreads and goes into the small gaps of the cloth, and the soap lifts oil and dirt.
+पृष्ठताण कमी झाल्याने पाणी पसरते आणि कापडाच्या सूक्ष्म फटींत जाते; साबण तेल-मळ उचलतो.
+Lowers it (कमी करतो): Soap, heat, oil || Raises it (वाढवतो): Highly soluble salts || Hot water (गरम पाणी): Cleans better || Unit (एकक): N/m
+"Raises" sounds like a gain. A lower tension is what helps washing.
+"वाढवतो" चांगले वाटते; धुण्यासाठी मात्र कमी पृष्ठताण उपयोगी.
+Hot soup tastes better as it spreads on the tongue. | गरम सूप जिभेवर चांगले पसरते. || Raindrops are round due to surface tension. | पावसाचे थेंब पृष्ठताणामुळे गोल. || Needle can float on still water. | सुई शांत पाण्यावर तरंगू शकते.
+#P1-19|1|3
+A bullet of 20 g is fired at 400 m/s from a gun of 4 kg. The gun moves back at:
+20 g ची गोळी 4 kg बंदुकीतून 400 m/s वेगाने सुटते. बंदुकीचा मागे येण्याचा वेग:
+0.2 m/s|20 m/s|2 m/s|4 m/s
+=
+Momentum before firing is zero. So 0.02 × 400 = 4 × V, and V = 8/4 = 2 m/s.
+आधीचा संवेग शून्य. म्हणून 0.02 × 400 = 4 × V, V = 2 m/s.
+Bullet (गोळी): 8 kg m/s forward || Gun (बंदूक): 8 kg m/s backward || Total (एकूण): Zero || Law (नियम): Conservation of momentum
+Grams must be changed into kilograms: 20 g = 0.02 kg.
+Gram चे kilogram करा: 20 g = 0.02 kg.
+Bullet has much more kinetic energy than the gun. | गोळीची गतिज ऊर्जा बंदुकीपेक्षा खूप जास्त. || Heavier gun kicks less. | जड बंदुकीचा धक्का कमी. || A rocket moves by the same law. | रॉकेट याच नियमाने जाते.
+#P1-20|1|1
+Which pair is <b>wrong</b>?
+कोणती जोडी <b>चूक</b> आहे?
+Kepler: law of gravitation|Copernicus: Sun at the centre|Hubble: universe is expanding|Torricelli: barometer
+Kepler: गुरुत्वाकर्षणाचा नियम|Copernicus: सूर्य केंद्रस्थानी|Hubble: विश्व प्रसरण|Torricelli: वायुदाबमापी
+The law of gravitation is by Newton. Kepler gave the three laws of motion of planets.
+गुरुत्वाकर्षणाचा नियम Newton यांचा. Kepler यांनी ग्रहगतीचे तीन नियम दिले.
+Newton (न्यूटन): Gravitation, laws of motion || Kepler (केपलर): Ellipse, equal areas, T² ∝ r³ || Galileo (गॅलिलिओ): Telescope, falling bodies || Einstein (आइन्स्टाइन): Relativity || Archimedes (आर्किमिडीज): Upthrust, lever
+Kepler worked on planets, which move by gravity, so the pair seems right.
+ग्रह गुरुत्वाने फिरतात म्हणून जोडी बरोबर वाटते.
+Newton used Kepler's laws to reach his own. | Newton यांनी Kepler च्या नियमांचा आधार घेतला. || Brahmagupta also wrote about the pull of the Earth. | ब्रह्मगुप्त यांनीही पृथ्वीच्या आकर्षणाचा उल्लेख केला. || National Science Day is 28 February. | राष्ट्रीय विज्ञान दिन 28 फेब्रुवारी.
