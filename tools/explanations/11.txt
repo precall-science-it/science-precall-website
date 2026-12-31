@@ -1,0 +1,462 @@
+#R26-65
+When tiny drops of one liquid are spread in another liquid that does not mix with it, the colloid is an emulsion. Milk is oil in water.
+न मिसळणाऱ्या द्रवात दुसऱ्या द्रवाचे सूक्ष्म थेंब पसरलेले असतील तर ते emulsion (पायस). दूध म्हणजे पाण्यात तेल.
+Emulsion (पायस): Liquid in liquid | milk, butter || Foam (फेस): Gas in liquid | lather || Gel (जेल): Liquid in solid | curd, cheese, jelly || Sol (सोल): Solid in liquid | paint, ink || Aerosol (वायुकलिल): In gas | fog, smoke
+Solution is a uniform mix with much smaller particles; it is not a colloid.
+Solution हे एकजिनसी; कण खूप लहान, कलिल नाही.
+Soap acts as an emulsifier. | साबण emulsifier म्हणून काम करतो. || Casein holds milk as an emulsion. | दुधातील casein पायस टिकवते. || Colloids show the Tyndall effect. | कलिलात Tyndall effect.
+#R25-65
+Geothermal energy is the heat inside the Earth and burns nothing. Wood, coal and biogas (methane) all have carbon.
+भूऔष्णिक ऊर्जा म्हणजे पृथ्वीच्या आतील उष्णता; काही जळत नाही. लाकूड, कोळसा, biogas (methane) यांत carbon.
+Geothermal (भूऔष्णिक): Heat of the Earth || Wood (लाकूड): Cellulose || Biogas (जैववायू): CH₄ about 60% || Coal (कोळसा): Carbon 60 to 95%
+Biogas is called clean energy, but it does have carbon.
+Biogas स्वच्छ इंधन, पण त्यात carbon आहेच.
+Puga valley in Ladakh is a geothermal site. | लडाखमधील पुगा खोरे: भूऔष्णिक स्थळ. || Hydrogen is a fuel without carbon. | Hydrogen हे carbon नसलेले इंधन. || Vajreshwari and Ganeshpuri have hot springs. | वज्रेश्वरी, गणेशपुरी येथे गरम पाण्याचे झरे.
+#R25-67
+Polyacrylonitrile (PAN) gives acrylic fibre, sold as Orlon or Acrilan. It is soft and warm like wool.
+Polyacrylonitrile (PAN) पासून acrylic धागे (Orlon, Acrilan). लोकरीसारखे मऊ, उबदार.
+PAN (पॅन): Artificial wool || Dacron, Terylene (डेक्रॉन, टेरिलीन): Polyester | like cotton || Teflon (टेफ्लॉन): Non-stick pans || Caprolactam (कॅप्रोलॅक्टम): Makes Nylon-6 || Rayon (रेयॉन): Artificial silk
+Dacron is also a fibre and is mixed with wool, but it does not replace it.
+Dacron हाही धागा; लोकरीत मिसळतात, पण पर्याय नाही.
+Carbon fibre is also made from PAN. | Carbon fibre ही PAN पासून. || Monomer is acrylonitrile, CH₂=CHCN. | एकलक acrylonitrile, CH₂=CHCN. || Real wool is the protein keratin. | खरी लोकर म्हणजे keratin प्रथिन.
+#R25-68
+Paracetamol lowers fever (antipyretic) and also pain (analgesic). Veronal gives sleep, Benadryl treats allergy and penicillin kills bacteria.
+Paracetamol ताप (antipyretic) आणि वेदना (analgesic) दोन्ही कमी करते. Veronal झोपेसाठी, Benadryl ॲलर्जीसाठी, penicillin जीवाणूंसाठी.
+Analgesic (वेदनाशामक): Aspirin, paracetamol, morphine || Antipyretic (ज्वरनाशक): Paracetamol, aspirin || Antihistamine (ॲलर्जीरोधक): Benadryl, cetirizine || Antibiotic (प्रतिजैविक): Penicillin || Tranquilliser (शामक): Veronal, diazepam
+Veronal calms and makes one sleep, so it may look like a pain killer.
+Veronal झोप आणते; वेदनाशामक नाही.
+Too much paracetamol harms the liver. | जास्त paracetamol यकृताला घातक. || Aspirin also thins the blood. | Aspirin रक्त पातळ करते. || Aspirin is not given to children with viral fever. | विषाणूजन्य तापात मुलांना aspirin देत नाहीत.
+#MB25-74
+Portland cement has about 60 to 67% lime (calcium oxide), which is the largest part. Silica is about 17 to 25%.
+Portland cement मध्ये सुमारे 60 ते 67% चुना (calcium oxide), सर्वाधिक. Silica सुमारे 17 ते 25%.
+CaO (चुना): 60 to 67% || SiO₂ (सिलिका): 17 to 25% || Al₂O₃ (ॲल्युमिना): 3 to 8% || Fe₂O₃ (लोह ऑक्साइड): Colour | 0.5 to 6% || Gypsum (जिप्सम): 2 to 3% | slows setting
+Limestone (calcium carbonate) is the raw material. In the kiln it changes into calcium oxide.
+चुनखडी (calcium carbonate) कच्चा माल; भट्टीत calcium oxide बनतो.
+Joseph Aspdin made it in 1824. | Joseph Aspdin, 1824. || Clinker is formed at about 1450 °C. | सुमारे 1450 °C ला clinker. || Cement sets by hydration, not by drying. | सिमेंट hydration ने घट्ट होते, सुकून नाही.
+#R24-65
+More reactant means more collisions, so rate rises with concentration (a). Heat gives molecules more energy, so rate rises with temperature (c).
+अभिकारक जास्त तर टकरी जास्त; दर संहतीने वाढतो (a). उष्णतेने रेणूंना ऊर्जा; तापमानाने दर वाढतो (c).
+Raises rate (दर वाढवतात): Concentration, temperature, catalyst, powder form || 10 °C rise (10 °C वाढ): Rate about double || Arrhenius (अऱ्हेनिअस): k = A e<sup>−Ea/RT</sup>
+(b) and (d) are the exact opposites of (a) and (c). They fall together.
+(b), (d) ही (a), (c) च्या उलट; एकत्र बाद.
+Food keeps longer in a refrigerator for this reason. | म्हणून फ्रिजमध्ये अन्न टिकते. || Powdered lime reacts faster than lumps. | चुन्याची पूड खड्यापेक्षा वेगाने. || Zero order: rate does not depend on concentration. | शून्य क्रम: दर संहतीवर अवलंबून नाही.
+#R24-68
+One substance, KClO₃, breaks into two, KCl and O₂, on heating. This is thermal decomposition.
+KClO₃ तापवल्यावर KCl आणि O₂ मध्ये तुटते: विघटन (thermal decomposition).
+Decomposition (विघटन): One gives many || Combination (संयोग): Many give one || Displacement (विस्थापन): Fe + CuSO₄ || Double displacement (दुहेरी विस्थापन): Precipitate forms || Photochemical (प्रकाशरासायनिक): Light | AgBr
+Heat is supplied (Δ), so "exothermic" does not suit it. Photochemical needs light.
+उष्णता दिली आहे (Δ), म्हणून exothermic नाही; प्रकाशही नाही.
+MnO₂ is the catalyst for this. | यासाठी MnO₂ उत्प्रेरक. || It is a laboratory way to make oxygen. | प्रयोगशाळेत oxygen बनवण्याची पद्धत. || KClO₃ is used in matches and crackers. | KClO₃ काडेपेटी, फटाक्यांत.
+#R24-70
+Iodine adds to the double bonds of oil. More iodine used means more unsaturation. This is the iodine value.
+Iodine तेलातील दुहेरी बंधांशी जोडला जातो. जास्त iodine लागल्यास असंपृक्तता जास्त: iodine value.
+Iodine value (आयोडीन मूल्य): Double bonds || Saponification value (साबणीकरण मूल्य): Size of fatty acids | KOH || Acid value (आम्ल मूल्य): Free acids | rancid oil
+Saponification value also belongs to oils, but it is about soap making.
+Saponification value ही तेलाचीच, पण साबणाशी संबंधित.
+It is grams of iodine for 100 g of oil. | 100 g तेलासाठी लागणारे iodine (g). || Linseed oil has a high iodine value and dries, so it is used in paint. | जवस तेलाचे iodine मूल्य जास्त; रंगांत वापर. || Coconut oil and ghee have low values. | खोबरेल, तुपाचे मूल्य कमी.
+#MC24-74
+Microbes break big organic molecules of waste into simple ones, manure and gases. This is decomposition, so only (d).
+सूक्ष्मजीव कचऱ्यातील मोठ्या सेंद्रिय रेणूंचे साध्या पदार्थांत विघटन करतात; खत आणि वायू. म्हणून फक्त (d).
+Decomposition (विघटन): Waste to manure || Addition (समावेशन): Oil + H₂ || Substitution (प्रतिस्थापन): CH₄ + Cl₂ || Displacement (विस्थापन): Zn + CuSO₄
+Addition and substitution are reactions of organic chemistry, and waste is organic, so they look likely.
+कचरा सेंद्रिय म्हणून addition, substitution योग्य वाटतात.
+Biogas needs no air: anaerobic. | Biogas साठी हवा नको: अनॉक्सी. || Composting needs air. | कंपोस्टला हवा लागते. || GOBARdhan scheme supports biogas. | GOBARdhan योजना biogas साठी.
+#B24-76
+Zeolites are aluminosilicates full of tiny pores. In the chemical industry they act as shape-selective catalysts, as in cracking petroleum.
+Zeolites म्हणजे सूक्ष्म छिद्रांचे aluminosilicates. रासायनिक उद्योगात shape-selective उत्प्रेरक, उदा. petroleum cracking.
+Zeolite (झिओलाइट): Catalyst | also softens hard water || Lubricant (वंगण): Graphite, grease || Mordant (रंगबंधक): Alum | fixes dye || Alloy (संमिश्र): Brass, steel
+Softening of water is the other known use of zeolite. It is not among the options.
+पाणी मृदू करणे हाही उपयोग; पर्यायांत नाही.
+ZSM-5 turns alcohol into petrol. | ZSM-5 अल्कोहोलचे petrol बनवतो. || Permutit is a man-made zeolite. | Permutit हा कृत्रिम zeolite. || Name means "boiling stone". | नावाचा अर्थ "उकळणारा दगड".
+#R23-64
+Ethane, C₂H₆, has mass 24 + 6 = 30. Carbon = 24/30 × 100 = 80%.
+Ethane, C₂H₆: वस्तुमान 30. Carbon = 24/30 × 100 = 80%.
+Methane (मिथेन): 12/16 = 75% || Ethane (इथेन): 24/30 = 80% || Cyclohexane (सायक्लोहेक्झेन): 72/84 = 85.7% || Benzene (बेन्झीन): 72/78 = 92.3%
+Methane is close with 75%. Work out both.
+Methane 75% जवळचा; दोन्ही काढून पाहा.
+More carbon gives a smoky flame, as with benzene. | carbon जास्त तर धुराची ज्योत: benzene. || Alkenes all have 85.7% carbon. | सर्व alkenes मध्ये 85.7% carbon. || Glucose has 40% carbon. | Glucose मध्ये 40% carbon.
+#MB23-46
+Rubber heated with sulphur becomes hard, strong and elastic, as sulphur makes bridges between the chains. Charles Goodyear found this in 1839.
+Sulphur सह तापवल्यास साखळ्यांत sulphur चे पूल बनून रबर मजबूत आणि लवचिक होते. Charles Goodyear, 1839.
+Sulphur 3 to 5% (गंधक 3 ते 5%): Tyres, soft rubber || About 30% (सुमारे 30%): Ebonite, hard || Before (आधी): Sticky in heat, brittle in cold || Catalyst (उत्प्रेरक): Zinc oxide helps
+Phosphorus stands beside sulphur in the table and is a near guess.
+Phosphorus हा sulphur चा शेजारी; जवळचा सापळा.
+Natural rubber is polyisoprene. | नैसर्गिक रबर polyisoprene. || Carbon black makes tyres strong and black. | Carbon black ने टायर मजबूत, काळे. || Kerala leads in rubber. | रबर उत्पादनात केरळ आघाडीवर.
+#MB23-47
+Hydrogen peroxide gives nascent oxygen that removes the colour of paper pulp without harming it much.
+Hydrogen peroxide पासून नवजात oxygen निघतो; कागदाच्या लगद्याचा रंग काढतो, नुकसान कमी.
+H₂O₂ (हायड्रोजन पेरॉक्साइड): Paper, hair, silk, wool || Bleaching powder (विरंजक चूर्ण): Cotton | CaOCl₂ || SO₂ (सल्फर डायऑक्साइड): By reduction | not lasting || Chlorine (क्लोरीन): Strong | harms fibre
+Others are inert gases or a solvent. Only one is an oxidiser.
+इतर उदासीन वायू किंवा द्रावक; oxidiser एकच.
+It is kept in dark bottles. | गडद बाटलीत ठेवतात. || 3% solution cleans wounds. | 3% द्रावण जखमा स्वच्छ करते. || On breaking up it leaves only water and oxygen. | विघटनातून फक्त पाणी आणि oxygen.
+#B23-77
+Opioids bind to opioid receptors in the brain, spinal cord and the gut. They stop pain and slow the bowels.
+Opioids मेंदू, मज्जारज्जू आणि आतड्यातील receptors ला जोडतात; वेदना थांबतात, आतड्याची हालचाल मंदावते.
+Opioids (ओपिऑइड): Opium, morphine, heroin | <i>Papaver somniferum</i> || Cannabinoids (कॅनाबिनॉइड): <i>Cannabis sativa</i> | heart, brain || Coca alkaloids (कोका): Cocaine | <i>Erythroxylum coca</i> | stimulates
+Morphine is one opioid. The question asks for the group.
+Morphine हा एक opioid; प्रश्न गटाचा.
+Heroin is diacetylmorphine, "smack". | Heroin म्हणजे diacetylmorphine, "smack". || Cocaine is "coke" or "crack". | Cocaine: "coke", "crack". || Naloxone reverses opioid poisoning. | Opioid विषबाधेवर naloxone.
+#B23-79
+Aspirin is made by acetylating the OH group of salicylic acid with acetic anhydride. So it is O-acetyl salicylic acid.
+Salicylic acid च्या OH गटाचे acetic anhydride ने acetylation करून aspirin. म्हणून O-acetyl salicylic acid.
+Aspirin (ॲस्पिरिन): Acetyl | pain, fever, clot || Methyl salicylate (मिथिल सॅलिसिलेट): Oil of wintergreen | balm || Phenyl salicylate (फिनाइल सॅलिसिलेट): Salol | antiseptic
+Methyl and acetyl look alike. Methyl salicylate is rubbed on, not eaten.
+Methyl salicylate बाम म्हणून लावतात; खात नाहीत.
+Salicin came from willow bark. | Salicin willow च्या सालीतून. || Bayer sold aspirin from 1899. | Bayer ने 1899 पासून aspirin विकली. || It should not be taken on an empty stomach. | रिकाम्या पोटी घेऊ नये.
+#R22-50
+In diamond each carbon is sp³ and has four carbons at the corners of a tetrahedron, at 109.5°.
+हिऱ्यात प्रत्येक carbon sp³; चार carbon tetrahedron च्या कोपऱ्यांवर, 109.5°.
+Diamond (हिरा): sp³ | 3-D | no free electron || Graphite (ग्रॅफाइट): sp² | layers of hexagons | conducts || Fullerene (फुलरीन): C₆₀ | football || Graphene (ग्राफीन): One layer of graphite
+Tetragonal sounds like tetrahedral. Tetragonal is a crystal system.
+Tetragonal ही स्फटिक प्रणाली; tetrahedral आकार.
+Each C-C bond is 1.54 Å. | C-C बंध 1.54 Å. || Diamond burns to CO₂ at high heat. | तीव्र उष्णतेत हिरा जळून CO₂. || Diamond conducts heat very well. | हिरा उष्णतेचा उत्तम वाहक.
+#R21-67
+Diamond has no free electrons (a). Graphite has flat sheets (b) with free electrons, so it conducts (c). Diamond is the hardest, so it cuts rock (d). All are right.
+हिऱ्यात मुक्त electrons नाहीत (a). Graphite मध्ये सपाट थर (b) आणि मुक्त electrons, म्हणून वाहक (c). हिरा सर्वात कठीण, खडक छेदतो (d). सर्व बरोबर.
+Diamond (हिरा): 3.5 g/cm³ | hardest | insulator || Graphite (ग्रॅफाइट): 2.2 g/cm³ | soft | pencil, lubricant, electrodes || Both (दोन्ही): Pure carbon
+Statement (a) is doubted as diamond conducts heat. It does not conduct electricity.
+हिरा उष्णता वाहतो, वीज नाही.
+Pencil lead is graphite and clay. | पेन्सिलमधील शिसे: graphite + माती. || Graphite is a moderator in reactors. | अणुभट्टीत graphite मंदायक. || Panna in Madhya Pradesh has diamonds. | मध्य प्रदेशातील पन्ना येथे हिरे.
+#R21-69
+At the start there is the most reactant, so the rate is greatest. As it gets used up, the rate falls.
+सुरुवातीला अभिकारक सर्वाधिक, म्हणून दर जास्त. ते संपत जाताना दर घटतो.
+Start (सुरुवात): Fastest || Middle (मध्य): Slower || End (शेवट): Zero or equilibrium || Zero order (शून्य क्रम): Same rate | special case
+Reactions that heat up may speed up for a while, but the general rule is asked.
+काही उष्मादायी अभिक्रिया वेग घेतात; पण सामान्य नियम विचारला आहे.
+Same idea: Rajyaseva 2016. | राज्यसेवा 2016 मध्ये हाच मुद्दा. || Unit of rate is mol L⁻¹ s⁻¹. | दराचे एकक mol L⁻¹ s⁻¹. || Rusting is slow, explosion very fast. | गंजणे मंद, स्फोट अतिजलद.
+#R21-70
+NaBH₄ is mild. It reduces aldehydes and ketones to alcohols and leaves nitro, acid, ester and C=C groups alone.
+NaBH₄ सौम्य. Aldehyde, ketone चे alcohol करते; nitro, acid, ester, C=C तसेच राहतात.
+NaBH₄ (सोडियम बोरोहायड्राइड): Mild | C=O only | works in water or alcohol || LiAlH₄ (लिथियम ॲल्युमिनियम हायड्राइड): Strong | acids, esters also | dry ether || H₂–Ni (हायड्रोजन-निकेल): C=C, nitro || Na–NH₃ (बर्च): Birch reduction
+LiAlH₄ is the most famous reducer, but it is strong, not mild.
+LiAlH₄ प्रसिद्ध पण प्रबळ.
+Reduction is gain of hydrogen or loss of oxygen. | क्षपण: hydrogen मिळणे किंवा oxygen जाणे. || LiAlH₄ catches fire with water. | LiAlH₄ पाण्याशी पेट घेते. || Aldehyde gives primary, ketone secondary alcohol. | Aldehyde पासून primary, ketone पासून secondary alcohol.
+#R20-65
+In each one some atoms lose electrons and others gain. Mg and Na are oxidised, Mn is reduced from +4 to +2, and Br⁻ is oxidised to Br₂. So all are redox.
+प्रत्येकात काही अणू electrons गमावतात, काही घेतात. Mg, Na चे oxidation; Mn +4 ते +2; Br⁻ चे Br₂. सर्व redox.
+(a) Mg (ए): 0 to +2 || (b) Mn (बी): +4 to +2 || (c) Na (सी): 0 to +1 || (d) Br (डी): −1 to 0 || Not redox (redox नाही): NaOH + HCl
+Free elements on either side (O₂, Cl₂, Na, Br₂) are a quick sign of redox.
+मुक्त मूलद्रव्य दिसल्यास redox: O₂, Cl₂, Na, Br₂.
+OIL RIG: Oxidation Is Loss, Reduction Is Gain. | OIL RIG: Oxidation म्हणजे electron जाणे, reduction मिळणे. || Rusting, breathing and burning are redox. | गंजणे, श्वसन, ज्वलन redox. || Bleaching is also redox. | विरंजनही redox.
+#R20-69
+Terpenoids are built from isoprene units (C₅H₈). Menthol has two units (C₁₀) and vitamin A four (C₂₀). Both are terpenoids.
+Terpenoids हे isoprene (C₅H₈) एककांचे. Menthol मध्ये दोन (C₁₀), जीवनसत्त्व A मध्ये चार (C₂₀). दोन्ही terpenoids.
+Mono (मोनो): C₁₀ | menthol, camphor || Sesqui (सेस्क्वी): C₁₅ | farnesol || Di (डाय): C₂₀ | vitamin A, taxol || Tetra (टेट्रा): C₄₀ | carotene || Poly (पॉली): Rubber
+Vitamin A is known as a vitamin, so its chemical class is forgotten.
+Vitamin A जीवनसत्त्व म्हणून आठवते; रासायनिक गट विसरतो.
+Menthol is from mint. | Menthol पुदिन्यातून. || Beta carotene gives vitamin A in the body. | Beta carotene पासून शरीरात जीवनसत्त्व A. || Isoprene rule: Ruzicka. | Isoprene rule: Ruzicka.
+#R19-16
+Green chemistry means making products with safe, non-toxic chemicals and with little waste. Anastas and Warner gave its 12 principles in 1998.
+Green chemistry म्हणजे सुरक्षित, बिनविषारी रसायने वापरून कमी कचऱ्यात उत्पादन. Anastas आणि Warner यांची 12 तत्त्वे (1998).
+Green (हरित): Prevent waste | safe solvents | water, CO₂ | catalysts || Not green (हरित नाही): Benzene, CCl₄ || Atom economy (अणु मितव्यय): Trost
+"Green plants" and "greenhouse" have the same word. Green here means harmless.
+"Green plants", "greenhouse" शब्दांनी फसू नका. येथे green म्हणजे निरुपद्रवी.
+Dry cleaning with liquid CO₂ is green. | द्रव CO₂ ने dry cleaning हरित. || Paper bleaching with H₂O₂ is greener than with chlorine. | कागदासाठी H₂O₂ हा chlorine पेक्षा हरित. || Goal: stop pollution at its source. | ध्येय: प्रदूषण मुळातच रोखणे.
+#R19-18
+Colloidal particles scatter light (Tyndall effect) and move in a zig-zag way as liquid molecules hit them (Brownian motion).
+कलिल कण प्रकाश विखुरतात (Tyndall effect) आणि रेणूंच्या धडकांमुळे नागमोडी हलतात (Brownian motion).
+Tyndall effect (टिंडल परिणाम): Path of light seen || Brownian motion (ब्राऊनियन गती): Zig-zag || Electrophoresis (विद्युतकणसंचलन): Move in electric field || Size (आकार): 1 to 1000 nm || Maxwell distribution (मॅक्सवेल): Speed of gas molecules
+Van der Waals forces exist in all matter. They are not a mark of sols.
+Van der Waals बले सर्वत्र; sol चे वैशिष्ट्य नाही.
+Alum clears muddy water by joining particles. | तुरटी गढूळ पाणी स्वच्छ करते. || Deltas form as sea salt settles colloids. | त्रिभुज प्रदेश: समुद्रातील मिठाने कलिल खाली बसतात. || Robert Brown saw it in pollen, 1827. | Robert Brown, परागकण, 1827.
+#R19-20
+Ammonium salt with lime gives ammonia (a), nitrogen with hydrogen gives it by Haber's process (b), and calcium cyanamide with water also gives it (c).
+Ammonium क्षार + चुना (a), nitrogen + hydrogen (Haber, b), calcium cyanamide + पाणी (c): तिन्हींतून ammonia.
+(a) Laboratory (प्रयोगशाळा): 2NH₄Cl + Ca(OH)₂ || (b) Haber (हेबर): Fe catalyst | 200 atm | about 450 °C || (c) Cyanamide (सायनामाइड): CaCN₂ + 3H₂O → CaCO₃ + 2NH₃
+(c) is less known and is left out by many. Nitrolim is CaCN₂ with carbon.
+(c) अपरिचित म्हणून सोडली जाते. Nitrolim म्हणजे CaCN₂ + carbon.
+Ammonia is used to make urea. | Ammonia पासून युरिया. || It turns red litmus blue. | लाल लिटमस निळा करतो. || Quicklime dries ammonia, not sulphuric acid. | Ammonia कोरडा करण्यासाठी चुनकळी; गंधकाम्ल नाही.
+#C19-75
+A catalyst may be in the same phase (homogeneous) or a different phase (heterogeneous), such as solid iron with gases. So "always the same phase" is not true.
+उत्प्रेरक त्याच अवस्थेत (homogeneous) किंवा वेगळ्या (heterogeneous), उदा. वायूंसोबत स्थायू लोह. म्हणून "always same phase" चूक.
+Lowers (कमी करतो): Activation energy || Does not change (बदलत नाही): Equilibrium, ΔH, amount of product || Homogeneous (समांगी): NO in lead chamber || Heterogeneous (विषमांगी): Fe, Ni, V₂O₅
+"Participates in the reaction" sounds wrong but is right: it takes part and is formed again.
+"Participates" बरोबर: तो भाग घेतो आणि पुन्हा तयार होतो.
+Enzymes are biological catalysts. | एन्झाइम हे जैविक उत्प्रेरक. || Berzelius gave the word catalyst. | Catalyst हा शब्द Berzelius यांचा. || Car exhaust converters have platinum. | वाहनातील converter मध्ये platinum.
+#R18-51
+Methanol was first got by heating wood without air, so it is called wood alcohol or wood spirit.
+Methanol प्रथम हवेशिवाय लाकूड तापवून मिळवले, म्हणून wood alcohol.
+Methanol (मिथेनॉल): Wood | poison | blindness || Ethanol (इथेनॉल): Grain | drinks, petrol blend || Isopropyl (आयसोप्रोपिल): Rubbing alcohol, sanitiser || Glycerol (ग्लिसरॉल): Three OH | from soap making
+The paper joins "wood" and "grain". Grain alcohol by itself is ethanol; wood alcohol is methanol.
+पेपरमध्ये "wood grain"; grain alcohol म्हणजे ethanol, wood alcohol म्हणजे methanol.
+Methanol becomes formic acid in the body. | शरीरात methanol चे formic acid. || Hooch tragedies are due to methanol. | विषारी दारू दुर्घटना methanol मुळे. || Denatured spirit is ethanol made unfit to drink. | Denatured spirit: पिण्यास अयोग्य केलेले ethanol.
+#R18-54
+Natural gas is mostly methane (about 75 to 95%), with a little ethane and propane.
+नैसर्गिक वायूत मुख्यतः methane (सुमारे 75 ते 95%); थोडे ethane, propane.
+CNG, PNG, LNG (सीएनजी, पीएनजी, एलएनजी): Methane || LPG (एलपीजी): Butane + propane || Biogas (जैववायू): Methane + CO₂ || Water gas (जलवायू): CO + H₂
+Butane belongs to LPG. This is the usual mix-up.
+Butane हा LPG मध्ये; नेहमीची गल्लत.
+Methane is called marsh gas. | Methane: marsh gas. || LNG is kept at −162 °C. | LNG −162 °C ला. || Methane is a strong greenhouse gas. | Methane प्रबळ हरितगृह वायू.
+#B18-74
+Alkynes have one triple bond and two hydrogens less than alkenes: CₙH₂ₙ₋₂. Ethyne is C₂H₂.
+Alkynes मध्ये तिहेरी बंध; alkenes पेक्षा दोन hydrogen कमी: CₙH₂ₙ₋₂. Ethyne: C₂H₂.
+Alkane (अल्केन): CₙH₂ₙ₊₂ | single || Alkene (अल्कीन): CₙH₂ₙ | double || Alkyne (अल्काइन): CₙH₂ₙ₋₂ | triple || Alkyl (अल्किल): CₙH₂ₙ₊₁
+Test with n = 2: 2 × 2 − 2 = 2 gives C₂H₂. This is quicker than memory.
+n = 2 ठेवून तपासा: C₂H₂.
+Cycloalkanes are also CₙH₂ₙ. | Cycloalkanes चेही CₙH₂ₙ. || Members of a series differ by CH₂. | श्रेणीतील सदस्यांत CH₂ चा फरक. || Ethyne is used for welding. | वेल्डिंगसाठी ethyne.
+#R17-70
+Four volumes become two, so high pressure helps. Heat is given out, so low temperature helps. Together they push it to ammonia.
+चार आकारमानांचे दोन होतात: उच्च दाब उपयोगी. उष्णता बाहेर पडते: कमी तापमान उपयोगी.
+Pressure up (दाब वाढ): To fewer molecules || Temperature down (तापमान घट): To heat-giving side || Remove NH₃ (NH₃ काढणे): Forward || Catalyst (उत्प्रेरक): No shift | faster only
+Industry uses about 450 °C because at low temperature it is too slow. The principle still says low.
+उद्योगात वेगासाठी सुमारे 450 °C; तत्त्वानुसार मात्र कमी तापमान.
+Haber got the Nobel Prize in 1918. | Haber: Nobel 1918. || Iron is the catalyst, molybdenum the promoter. | लोह उत्प्रेरक, molybdenum प्रवर्धक. || Soda bottles use this rule: CO₂ under pressure. | सोडा बाटलीत दाबाखाली CO₂.
+#R16-63
+The reactants are used up with time, so there are fewer collisions and the rate decreases.
+कालानुसार अभिकारक संपतात, टकरी कमी, म्हणून दर घटतो.
+Rate (दर): Change of concentration / time || Reactant curve (अभिकारक वक्र): Falls || Product curve (उत्पादित वक्र): Rises || Slope (चढ): Less with time
+Products increase with time. It is the amount that grows, not the rate.
+उत्पादितांचे प्रमाण वाढते, दर नाही.
+Asked again in Rajyaseva 2021. | राज्यसेवा 2021 मध्येही. || Half-life of first order is constant. | प्रथम क्रमाचा अर्धायुष्यकाल स्थिर. || Radioactive decay is first order. | किरणोत्सारी क्षय प्रथम क्रमाचा.
+#R16-64
+Natural rubber is cis-1,4-polyisoprene, a long chain of isoprene (C₅H₈) from the latex of <i>Hevea</i>.
+नैसर्गिक रबर म्हणजे cis-1,4-polyisoprene; <i>Hevea</i> च्या चिकातील isoprene (C₅H₈) ची साखळी.
+Isoprene (आयसोप्रीन): Natural rubber || Chloroprene (क्लोरोप्रीन): Neoprene || Propene (प्रोपीन): Polypropylene || Phenol + formaldehyde (फिनॉल + फॉर्माल्डिहाइड): Bakelite || Butadiene + styrene (ब्युटाडाइन + स्टायरीन): Buna-S
+Phenol and formaldehyde make a polymer together, but it is Bakelite.
+Phenol आणि formaldehyde मिळून Bakelite.
+Gutta-percha is trans-polyisoprene. | Gutta-percha: trans-polyisoprene. || Latex is collected by tapping the bark. | सालीला चीर देऊन चीक गोळा. || Vulcanising needs sulphur. | Vulcanisation साठी sulphur.
+#R16-69
+CO₂ and BCF, and also CB and CTC, have all been used to put out fires. They are heavy, do not burn and cut off air. CTC is no longer used as it forms poisonous phosgene.
+CO₂, BCF, CB, CTC सर्व आग विझवण्यासाठी वापरले गेले. जड, न जळणारे, हवा तोडतात. विषारी phosgene मुळे CTC आता वापरत नाहीत.
+Class A (वर्ग A): Wood, paper | water || Class B (वर्ग B): Oil, petrol | foam, CO₂ || Class C (वर्ग C): Gas | dry powder || Electric fire (विजेची आग): CO₂, dry powder | never water
+Options 1 and 2 are both true, so look for "both the above".
+1 आणि 2 दोन्ही बरोबर, म्हणून "both".
+Halons harm the ozone layer. | Halon ओझोन थराला घातक. || Fire needs fuel, heat and oxygen. | आगीसाठी इंधन, उष्णता, oxygen. || Baking soda and acid give CO₂ in old extinguishers. | जुन्या यंत्रात खाण्याचा सोडा + आम्ल: CO₂.
+#I16-75
+This is Friedel-Crafts acylation. AlCl₃ makes the electrophile CH₃CO⁺, which takes the place of one H on benzene. So it is electrophilic substitution.
+ही Friedel-Crafts acylation. AlCl₃ मुळे CH₃CO⁺ electrophile बनतो, तो benzene वरील एका H ची जागा घेतो: electrophilic substitution.
+Electrophilic substitution (इलेक्ट्रोफिलिक प्रतिस्थापन): Benzene | nitration, halogenation || Electrophilic addition (समावेशन): Alkenes || Nucleophilic addition (न्यूक्लिओफिलिक समावेशन): Aldehydes, ketones || Nucleophilic substitution (न्यूक्लिओफिलिक प्रतिस्थापन): Alkyl halides
+Benzene has double bonds, so addition is expected. It prefers substitution to stay stable.
+Benzene मध्ये दुहेरी बंध, पण स्थिरतेसाठी प्रतिस्थापन.
+Product is acetophenone. | उत्पादन acetophenone. || HCl in the products shows that H was replaced. | HCl निघणे म्हणजे H ची जागा घेतली. || Benzene causes cancer. | Benzene कर्करोगकारक.
+#S16-75
+Zymase of yeast changes glucose into ethanol and CO₂. This is alcoholic fermentation.
+Yeast मधील zymase glucose चे ethanol आणि CO₂ मध्ये रूपांतर करतो: अल्कोहोलिक किण्वन.
+Diastase (डायस्टेज): Starch to maltose || Maltase (माल्टेज): Maltose to glucose || Invertase (इन्व्हर्टेज): Sugar to glucose + fructose || Zymase (झायमेज): Glucose to ethanol
+All four take part in making alcohol, in this order. Match the last step.
+चारही अल्कोहोल निर्मितीत; शेवटची पायरी zymase.
+C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂. | C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂. || Buchner found zymase in 1897. | Zymase: Buchner, 1897. || CO₂ of yeast makes bread rise. | Yeast च्या CO₂ ने पाव फुगतो.
+#R15-52
+Polyethylene (polythene) is cheap, light and waterproof, and is the most used film for packing food.
+Polyethylene (polythene) स्वस्त, हलके, जलरोधक; अन्न वेष्टनासाठी सर्वाधिक वापर.
+LDPE (एलडीपीई): Bags, film || HDPE (एचडीपीई): Buckets, bottles, pipes || Polypropylene (पॉलिप्रोपिलीन): Ropes, boxes || Polystyrene (पॉलिस्टायरीन): Thermocol || PVC (पीव्हीसी): Pipes, raincoats
+Polypropylene is also a food film, but costs more.
+Polypropylene हेही वापरतात, पण महाग.
+PET bottles are of polyester. | PET बाटल्या polyester च्या. || Single-use plastic items banned from 1 July 2022. | एकदा वापराच्या प्लास्टिक वस्तूंवर 1 जुलै 2022 पासून बंदी. || Monomer is ethylene. | एकलक ethylene.
+#R15-63
+Glucose C₆H₁₂O₆ = 180. Carbon = 72/180 × 100 = 40%.
+Glucose C₆H₁₂O₆ = 180. Carbon = 72/180 × 100 = 40%.
+Carbon (कार्बन): 72 | 40% || Hydrogen (हायड्रोजन): 12 | 6.67% || Oxygen (ऑक्सिजन): 96 | 53.33%
+53% is the share of oxygen. It is placed to catch a slip.
+53% हा oxygen चा वाटा.
+Empirical formula is CH₂O. | Empirical formula CH₂O. || Acetic acid also has 40% carbon. | Acetic acid मध्येही 40% carbon. || Urea has 46% nitrogen. | युरियात 46% nitrogen.
+#S15-75
+Destructive distillation means strong heating in the absence of air, so that coal breaks up and does not burn. It gives coke, coal tar, ammonia and coal gas.
+Destructive distillation म्हणजे हवेशिवाय तीव्र तापवणे; कोळसा जळत नाही, विघटन होते. Coke, coal tar, ammonia, coal gas मिळतात.
+Coke (कोक): Iron furnace || Coal tar (डांबर): Benzene, naphthalene, dyes || Ammoniacal liquor (अमोनियायुक्त द्रव): Fertiliser || Coal gas (कोल गॅस): H₂, CH₄, CO
+In air the coal would simply burn to CO₂.
+हवेत कोळसा जळून CO₂ झाला असता.
+Wood gives charcoal in the same way. | लाकडापासून लोणारी कोळसा याच पद्धतीने. || Naphthalene balls come from coal tar. | डांबर गोळ्या coal tar पासून. || Anthracite has the most carbon. | Anthracite मध्ये carbon सर्वाधिक.
+#R14-54
+Diamond, fullerenes and graphite are the known allotropes in the key. Carbon halides are compounds. Chaoite has also been reported as a form of carbon, but no option has it with b, c and d alone.
+हिरा, fullerenes, graphite ही सूचीतील अपरूपे. Carbon halides संयुगे. Chaoite हेही carbon चे रूप म्हणून नोंदवले आहे, पण तसा पर्याय नाही.
+Crystalline (स्फटिकी): Diamond, graphite, fullerene || Amorphous (अस्फटिकी): Coal, charcoal, coke, lampblack || New (नवी): Graphene, nanotube || Compound (संयुग): CCl₄
+Option 1 has carbon halides, so it goes at once.
+पर्याय 1 मध्ये carbon halides; लगेच बाद.
+Fullerene: Kroto, Smalley, Curl, 1985. | Fullerene: Kroto, Smalley, Curl, 1985. || Graphene won the 2010 Nobel Prize. | Graphene: 2010 चे Nobel. || C₆₀ has 12 pentagons and 20 hexagons. | C₆₀: 12 पंचकोन, 20 षटकोन.
+#R14-64
+Indigo comes from the plant <i>Indigofera</i> (a). Alizarin was got from madder roots, so by origin it is natural and (b) is taken as false. It is also made in factories since 1868.
+Indigo <i>Indigofera</i> वनस्पतीपासून (a). Alizarin madder च्या मुळांतून, म्हणून मूळतः नैसर्गिक; (b) चूक मानले. 1868 पासून तो कृत्रिमही बनवतात.
+Indigo (नीळ): Blue | <i>Indigofera</i> || Alizarin (ॲलिझरिन): Red | <i>Rubia</i> (madder, manjistha) || Turmeric (हळद): Curcumin | yellow || Mauveine (मॉव्हीन): First synthetic dye | Perkin, 1856
+Both can be made in factories today. The question goes by the source.
+आज दोन्ही कारखान्यात बनतात; प्रश्न मूळ स्रोताचा.
+Champaran movement of 1917 was about indigo. | 1917 चा चंपारण सत्याग्रह नीळीबाबत. || Mordant fixes dye on cloth. | Mordant रंग पक्का करतो. || Jeans are dyed with indigo. | जीन्सला indigo रंग.
+#R14-66
+Cement is mainly lime (CaO), silica (SiO₂) and alumina (Al₂O₃), joined as calcium silicates and aluminates.
+Cement मध्ये मुख्यतः चुना (CaO), silica (SiO₂), alumina (Al₂O₃); calcium silicates आणि aluminates.
+CaO (चुना): Strength | most || SiO₂ (सिलिका): Strength || Al₂O₃ (ॲल्युमिना): Quick setting || Gypsum (जिप्सम): Slows setting || Concrete (काँक्रीट): Cement + sand + stone + water
+AlCl₃ and AlCl₅ are not oxides. AlCl₅ does not even exist.
+AlCl₃ oxide नाही; AlCl₅ अस्तित्वातच नाही.
+Asked again in Group B mains 2025: CaO is the most. | गट ब मुख्य 2025: CaO सर्वाधिक. || RCC has steel bars. | RCC मध्ये पोलादी सळ्या. || Fly ash is mixed in PPC cement. | PPC मध्ये fly ash.
+#A14-75
+Fermentation of sugar gives ethyl alcohol, not methyl alcohol. Methyl alcohol is made from carbon monoxide and hydrogen. So (3) is false.
+साखरेच्या किण्वनातून ethyl alcohol मिळते, methyl नाही. Methyl alcohol हे CO आणि hydrogen पासून. म्हणून (3) चूक.
+Diethyl ether (डायइथिल इथर): Anaesthetic | Morton, 1846 || Ethanol (इथेनॉल): Drinks || Methanol (मिथेनॉल): CO + 2H₂ | poison || Ethylene glycol (इथिलीन ग्लायकॉल): Antifreeze
+Methyl and ethyl are changed. Read the first letters.
+Methyl आणि ethyl ची अदलाबदल.
+Chloroform was first used by Simpson, 1847. | Chloroform: Simpson, 1847. || Petrol with 20% ethanol is E20. | 20% ethanol चे petrol: E20. || Molasses is the main source of ethanol in India. | भारतात ethanol मुख्यतः मळीपासून.
+#I14-72
+Natural gas is a mixture of hydrocarbons (A) and a fossil fuel (C). Methane, CH₄, is the simplest hydrocarbon, so B is false.
+नैसर्गिक वायू hydrocarbon (A) आणि जीवाश्म इंधन (C). Methane, CH₄, सर्वात साधा hydrocarbon; B चूक.
+Hydrocarbon (हायड्रोकार्बन): Only C and H || Methane (मिथेन): CH₄ | natural gas, biogas || Fossil fuels (जीवाश्म इंधने): Coal, petroleum, natural gas
+A and B cannot both be true, since natural gas is mostly methane.
+A आणि B दोन्ही एकत्र खरे असू शकत नाहीत.
+Mumbai High began giving oil in 1976. | Mumbai High मधून 1976 पासून तेल. || Natural gas burns cleaner than coal. | नैसर्गिक वायू कोळशापेक्षा स्वच्छ. || KG basin is rich in gas. | KG खोऱ्यात वायूसाठे.
+#I14-75
+Phenol, C₆H₅OH, has an OH joined to a benzene ring, so it is an aromatic compound.
+Phenol, C₆H₅OH, मध्ये benzene वलयाला OH; म्हणून aromatic संयुग.
+Aromatic (ॲरोमॅटिक): Benzene, phenol, toluene, naphthalene || Aliphatic (ॲलिफॅटिक): Methane, ethanol | open chain || Heterocyclic (हेटरोसायक्लिक): N, O, S in the ring | pyridine
+OH group reminds us of ethanol, which is aliphatic. Look for the ring.
+OH गटामुळे ethanol आठवते; वलय पाहा.
+Phenol is called carbolic acid. | Phenol: carbolic acid. || Lister used it in surgery in 1865. | Lister यांनी 1865 मध्ये शस्त्रक्रियेत वापरले. || Kekulé gave the ring of benzene. | Benzene चे वलय: Kekulé.
+#S14-76
+A catalyst gives another path with less activation energy. So more molecules can react and the reaction is faster.
+उत्प्रेरक कमी सक्रियण ऊर्जेचा मार्ग देतो; जास्त रेणू अभिक्रिया करतात, वेग वाढतो.
+Activation energy (सक्रियण ऊर्जा): Falls || Heat of reaction (अभिक्रिया उष्णता): Same || Catalyst (उत्प्रेरक): Same mass at the end || Inhibitor (मंदक): Slows
+Heat of reaction does not change with a catalyst.
+उत्प्रेरकाने अभिक्रिया उष्णता बदलत नाही.
+Same idea: Group C 2019. | गट क 2019 मध्ये हाच मुद्दा. || Alcohol is added to chloroform to slow its change into phosgene. | Chloroform मध्ये alcohol मंदक. || Arsenic poisons a platinum catalyst. | Arsenic मुळे platinum उत्प्रेरक निकामी.
+#R13-63
+Coal turned into gas (gasification) burns fully, gives more heat for its use and leaves little ash, smoke and sulphur.
+कोळशाचे वायूत रूपांतर (gasification) केल्यास पूर्ण ज्वलन, जास्त कार्यक्षमता; राख, धूर, sulphur कमी.
+Producer gas (प्रोड्युसर गॅस): CO + N₂ || Water gas (जलवायू): CO + H₂ || Syngas (सिनगॅस): CO + H₂ | makes methanol || Coal gas (कोल गॅस): H₂ + CH₄ + CO
+Liquid fuel from coal is also possible, but it takes more energy and is less clean.
+द्रव इंधनही शक्य, पण कमी स्वच्छ.
+Gases mix well with air, so they burn fully. | वायू हवेत चांगला मिसळतो, पूर्ण जळतो. || India aims at 100 million tonnes of coal gasification by 2030. | 2030 पर्यंत 10 कोटी टन gasification चे लक्ष्य. || Sulphur in coal causes acid rain. | कोळशातील sulphur मुळे आम्लवर्षा.
+#R13-64
+Morphine is found in the opium poppy, so it is natural. Ampicillin is semi-synthetic, chloroquine and phencyclidine are synthetic.
+Morphine अफूच्या बोंडात असते: नैसर्गिक. Ampicillin अर्धकृत्रिम; chloroquine, phencyclidine कृत्रिम.
+Natural (नैसर्गिक): Morphine, quinine, penicillin G || Semi-synthetic (अर्धकृत्रिम): Ampicillin, heroin || Synthetic (कृत्रिम): Chloroquine, paracetamol
+Quinine of cinchona is natural; chloroquine is its man-made copy.
+Cinchona चे quinine नैसर्गिक; chloroquine कृत्रिम.
+Morphine: Sertürner, about 1805. | Morphine: Sertürner, सुमारे 1805. || Heroin comes from morphine. | Heroin morphine पासून. || Reserpine is from <i>Rauwolfia</i> (sarpagandha). | Reserpine सर्पगंधातून.
+#R13-66
+Nitrogen does not react easily, so with no oxygen the fat of the chips does not turn rancid. It also saves them from breaking.
+Nitrogen सहज अभिक्रिया करत नाही; oxygen नसल्याने चिप्समधील मेद खवट होत नाही. चिप्स तुटतही नाहीत.
+Rancidity (खवटपणा): Oxidation of fat || Nitrogen (नायट्रोजन): Stops it || Antioxidants (प्रतिऑक्सिडीकारक): BHA, BHT, vitamin E || SO₂ (सल्फर डायऑक्साइड): Dry fruits, jam
+CO₂ also does not burn, but it can make the food taste sour.
+CO₂ ने चव आंबट होऊ शकते.
+Cold and dark also slow rancidity. | थंड, अंधारी जागा खवटपणा कमी करते. || Liquid nitrogen (−196 °C) stores semen of cattle. | द्रव nitrogen (−196 °C) मध्ये पशुवीर्य साठवतात. || Air has 78% nitrogen. | हवेत 78% nitrogen.
+#A13-80
+Natural gas burns without smoke (b) and without ash or poisonous gas when air is enough (c). Its calorific value is high, about 50 kJ/g, so (a) is false.
+नैसर्गिक वायू धूररहित (b); पुरेशा हवेत विषारी वायू नाही (c). त्याचे उष्मांक मूल्य उच्च (सुमारे 50 kJ/g); (a) चूक.
+Hydrogen (हायड्रोजन): 150 kJ/g | highest || Methane, CNG (मिथेन): 50 to 55 || LPG (एलपीजी): 50 to 55 || Petrol (पेट्रोल): 45 || Coal (कोळसा): 25 to 33 || Wood (लाकूड): 17 to 22
+"Low calorific value" would be a fault, not a reason to be good.
+"Low calorific value" हा दोष, गुण नाही.
+In little air it gives poisonous CO. | कमी हवेत विषारी CO. || PNG comes home by pipe. | PNG नळाने घरी. || Unit is kJ/g or kJ/kg. | एकक kJ/g किंवा kJ/kg.
+#A13-82
+Bakelite is made from phenol and formaldehyde. It is hard, does not melt on heating again and stops heat and electricity.
+Bakelite हे phenol आणि formaldehyde पासून. कठीण; पुन्हा तापवल्यास वितळत नाही; उष्णता, वीज अडवते.
+Thermosetting (थर्मोसेटिंग): Bakelite, melamine | set once || Thermoplastic (थर्मोप्लास्टिक): Polythene, PVC, nylon | melt again || Neoprene (निओप्रीन): Oil-proof rubber
+Vinyl chloride makes PVC, used for wire cover. It is also an insulator but softens with heat.
+Vinyl chloride पासून PVC; तारेचे आवरण, पण उष्णतेने मऊ.
+Leo Baekeland made it in 1907. | Leo Baekeland, 1907. || Novolac is its first stage. | Novolac ही पहिली अवस्था. || Melamine is for unbreakable plates. | न फुटणाऱ्या ताटल्या melamine च्या.
+#I13-25
+An ideal fuel gives much heat (A). Its ignition temperature must be moderate: if low, it could catch fire in storage. So (B) is false.
+आदर्श इंधन जास्त उष्णता देते (A). ज्वलनांक मध्यम हवा; कमी असल्यास साठवणीत पेट घेईल. (B) चूक.
+Good fuel (चांगले इंधन): High calorific value | moderate ignition temperature | no smoke, little ash | cheap, safe || White phosphorus (पांढरा फॉस्फरस): Ignites near 35 °C | kept in water
+Low ignition seems good as it lights easily. Safety comes first.
+कमी ज्वलनांक सोयीचा वाटतो; सुरक्षा महत्त्वाची.
+Petrol catches fire easily, so no smoking at pumps. | Petrol सहज पेटते; पंपावर धूम्रपान नको. || Hydrogen has the highest calorific value. | Hydrogen चे उष्मांक मूल्य सर्वाधिक. || Octane number is for petrol, cetane for diesel. | Octane number petrol, cetane number diesel साठी.
+#I13-29
+Natural gas: methane. Petroleum gas: butane. Fossil fuel: coal. Biogas: anaerobic breakdown. So a-iv, b-ii, c-i, d-iii.
+नैसर्गिक वायू: methane. पेट्रोलियम वायू: butane. जीवाश्म इंधन: कोळसा. Biogas: अनॉक्सी विघटन. म्हणून a-iv, b-ii, c-i, d-iii.
+Natural gas (नैसर्गिक वायू): CH₄ || LPG (एलपीजी): C₄H₁₀ || Coal (कोळसा): Peat, lignite, bituminous, anthracite || Biogas (जैववायू): Dung, no air | methanogens
+Methane fits biogas too, but "anaerobic" can go only with biogas.
+Methane biogas मध्येही, पण "anaerobic" फक्त biogas ला.
+Slurry of the biogas plant is good manure. | Biogas ची मळी उत्तम खत. || Methanogens are archaea. | Methanogens हे archaea. || Chandrapur is known for coal. | चंद्रपूर कोळशासाठी प्रसिद्ध.
+#I13-31
+Washing soda, Na₂CO₃·10H₂O, removes acids and sulphur impurities while refining petroleum.
+Washing soda, Na₂CO₃·10H₂O, petroleum शुद्धीकरणात आम्ल आणि sulphur अशुद्धी काढतो.
+Washing soda (धुण्याचा सोडा): Na₂CO₃·10H₂O | glass, soap, paper, hard water || Baking soda (खाण्याचा सोडा): NaHCO₃ | bread, acidity || Bleaching powder (विरंजक चूर्ण): CaOCl₂ | water, cotton || Soap (साबण): Sodium stearate
+Two sodas are given. Washing soda is the stronger base for industry.
+दोन सोडे दिले आहेत; उद्योगात washing soda.
+It is made by the Solvay process. | Solvay पद्धतीने तयार. || It removes permanent hardness. | कायम जडपणा दूर करतो. || Petroleum is separated by fractional distillation. | Petroleum चे घटक: fractional distillation.
+#I13-36
+Hydrogen is added to the double bonds of vegetable oil over finely divided nickel (Raney nickel). The liquid oil becomes solid fat, vanaspati ghee.
+वनस्पती तेलातील दुहेरी बंधांना nickel (Raney nickel) वर hydrogen जोडतात; द्रव तेलाचे स्थायू मेद: वनस्पती तूप.
+Nickel (निकेल): Vanaspati || Iron (लोह): Ammonia, Haber || V₂O₅ (व्हॅनेडियम पेंटॉक्साइड): Sulphuric acid, contact || Platinum (प्लॅटिनम): Nitric acid, Ostwald || MnO₂ (मँगनीज डायऑक्साइड): Oxygen from KClO₃
+Manganese oxide is a catalyst too, but for making oxygen.
+Manganese oxide हाही उत्प्रेरक, पण oxygen साठी.
+Trans fat formed here harms the heart. | यात बनणारे trans fat हृदयाला घातक. || FSSAI limit for trans fat is 2%. | FSSAI ची trans fat मर्यादा 2%. || Reaction is an addition reaction. | ही समावेशन अभिक्रिया.
+#I13-38
+LPG has no smell. Ethyl mercaptan, with a strong bad smell, is added (A) so that a leak is known at once (B). Both are true.
+LPG ला वास नसतो. तीव्र वासाचे ethyl mercaptan मिसळतात (A), म्हणजे गळती लगेच कळते (B). दोन्ही बरोबर.
+LPG (एलपीजी): Butane, propane | heavier than air || Ethyl mercaptan (इथिल मरकॅप्टन): C₂H₅SH | sulphur || Leak (गळती): Open windows | no switch, no flame
+We feel the smell is of the gas itself. It is of the added substance.
+वास गॅसचाच वाटतो; तो मिसळलेल्या पदार्थाचा.
+LPG collects near the floor. | LPG जमिनीलगत साचतो. || CNG is lighter than air and safer. | CNG हवेपेक्षा हलका, सुरक्षित. || A home cylinder has 14.2 kg. | घरगुती सिलिंडर 14.2 kg.
+#S13-77
+Dettol has chloroxylenol (with terpineol), an antiseptic that kills germs on skin.
+Dettol मध्ये chloroxylenol (आणि terpineol); त्वचेवरील जंतू मारणारे antiseptic.
+Chloroxylenol (क्लोरोझायलेनॉल): Dettol || Bithionol (बायथिओनॉल): Medicated soap || Tincture iodine (टिंक्चर आयोडीन): 2 to 3% iodine in alcohol || Boric acid (बोरिक आम्ल): Weak | eyes || Phenol (फिनॉल): 0.2% antiseptic, 1% disinfectant
+All four are antiseptics. Match the brand.
+चारही antiseptic; ब्रँड जुळवा.
+Antiseptic for living tissue, disinfectant for things. | Antiseptic शरीरासाठी, disinfectant वस्तूंसाठी. || It turns milky in water: emulsion. | पाण्यात दुधाळ: पायस. || Lister is father of antiseptic surgery. | Lister: antiseptic शस्त्रक्रियेचे जनक.
+#A12-33
+Petroleum was formed from tiny sea life buried crores of years ago, so it is a fossil fuel. Wood and biodiesel come from living plants of today.
+Petroleum कोट्यवधी वर्षांपूर्वी गाडल्या गेलेल्या सागरी जीवांपासून: जीवाश्म इंधन. लाकूड, biodiesel आजच्या वनस्पतींपासून.
+Fossil (जीवाश्म): Coal, petroleum, natural gas || Biofuel (जैवइंधन): Ethanol, biodiesel, biogas || Wax (मेण): Made from petroleum or by bees | not a natural fossil store
+Wax is got from petroleum, but it is a product and not the fuel itself.
+मेण petroleum मधून, पण ते उत्पादन.
+Petra means rock, oleum oil. | Petra म्हणजे खडक, oleum म्हणजे तेल. || Biodiesel from jatropha and used oil. | Biodiesel: जट्रोफा, वापरलेले तेल. || First oil well in India: Digboi, Assam. | भारतातील पहिली तेलविहीर दिग्बोई, आसाम.
+#I12-27
+Both ammonia (ice factories, cold stores) and freon (old refrigerators) are refrigerants, as they turn into liquid easily and take in heat on evaporating.
+Ammonia (बर्फ कारखाने, शीतगृहे) आणि freon (जुने फ्रिज) दोन्ही शीतक; सहज द्रव होतात आणि बाष्पीभवनात उष्णता घेतात.
+Freon-12 (फ्रिऑन): CCl₂F₂ | harms ozone || Ammonia (अमोनिया): Large plants | smell || HFC-134a (एचएफसी): No chlorine | greenhouse gas || R-600a (आर-६००ए): Isobutane | new refrigerators
+Freon alone is famous. Ammonia is the older one, so take both.
+Freon प्रसिद्ध; ammonia जुना. दोन्ही घ्या.
+Montreal Protocol (1987) stops CFCs. | Montreal Protocol (1987): CFC बंदी. || Kigali Amendment (2016) cuts HFCs. | Kigali दुरुस्ती (2016): HFC घट. || One chlorine atom can destroy about one lakh ozone molecules. | एक chlorine अणू सुमारे एक लाख ozone रेणू नष्ट करू शकतो.
+#S12-25
+A catalyst makes a reaction faster and is left unchanged at the end.
+Catalyst (उत्प्रेरक) अभिक्रिया वेगवान करतो आणि शेवटी स्वतः बदलत नाही.
+Catalyst (उत्प्रेरक): Unchanged || Reactant (अभिकारक): Used up || Product (उत्पादित): Formed || Enzyme (एन्झाइम): Biological catalyst
+"Does not take part" is the old school wording. In fact it takes part and is formed again.
+"भाग घेत नाही" हे जुने वाक्य; प्रत्यक्षात तो भाग घेऊन पुन्हा तयार होतो.
+A small amount is enough. | थोडे प्रमाण पुरेसे. || Autocatalyst is formed in the reaction itself. | Autocatalyst अभिक्रियेतच बनतो. || Mn²⁺ in the KMnO₄ and oxalic acid reaction is an example. | उदा. KMnO₄-oxalic acid मध्ये Mn²⁺.
+#A11-27
+Freon is a chlorofluorocarbon used as a cooling agent in old refrigerators and air-conditioners. It is safe to breathe but harms ozone.
+Freon हा chlorofluorocarbon; जुन्या फ्रिज, AC मध्ये शीतक. श्वसनाला घातक नाही, पण ओझोनला घातक.
+Freon (फ्रिऑन): Cooling || CCl₄ (कार्बन टेट्राक्लोराइड): Solvent, old fire extinguisher || CHCl₃ (क्लोरोफॉर्म): Old anaesthetic || CH₄ (मिथेन): Fuel
+Three of the four are chlorine compounds of methane. Only freon also has fluorine.
+तीन पर्याय methane चे; fluorine फक्त freon मध्ये.
+World Ozone Day: 16 September. | जागतिक ओझोन दिन 16 सप्टेंबर. || Ozone hole is over Antarctica. | ओझोन छिद्र अंटार्क्टिकावर. || R-32 is common in new ACs. | नव्या AC मध्ये R-32.
+#A11-36
+Glucose and fructose are the sugars and yeast changes them into alcohol. All three are used, so the answer is "none of the above".
+Glucose, fructose या शर्करा; yeast त्यांचे alcohol करते. तिन्ही वापरतात, म्हणून "None of the above".
+Yeast (किण्व): <i>Saccharomyces</i> | zymase || Beer (बीअर): Barley || Wine (वाइन): Grapes || Rum (रम): Molasses || Feni (फेणी): Cashew, coconut | Goa
+"Is not added" makes us pick yeast, as it is a fungus. It is the most needed.
+Yeast ही बुरशी म्हणून निवडतात; तीच सर्वात आवश्यक.
+Fermentation takes place without oxygen. | किण्वन oxygen शिवाय. || Yeast dies at about 15% alcohol, so distillation is done. | सुमारे 15% ला yeast मरते; पुढे ऊर्ध्वपातन. || Nashik is India's wine capital. | नाशिक: भारताची wine राजधानी.
+#I11-31
+Vinegar is a dilute solution (about 4 to 8%) of acetic acid in water.
+Vinegar म्हणजे acetic acid चे पाण्यातील सौम्य (सुमारे 4 ते 8%) द्रावण.
+Acetic acid (ॲसिटिक आम्ल): CH₃COOH | vinegar || Glacial (ग्लेशियल): Pure, solid below 16.6 °C || Formic (फॉर्मिक): Ant, bee sting || Citric (सायट्रिक): Lemon || Tartaric (टार्टारिक): Tamarind, grapes || Lactic (लॅक्टिक): Curd
+Ethanol becomes acetic acid by bacteria, but by itself it is not vinegar.
+Ethanol पासून जीवाणूंनी acetic acid बनते; ethanol म्हणजे vinegar नाही.
+Used to keep pickles. | लोणच्यात वापर. || Bacterium is <i>Acetobacter</i>. | जीवाणू <i>Acetobacter</i>. || Asked twice in PSI 2011. | PSI 2011 मध्ये दोनदा.
+#I11-35
+Dilute acetic acid is vinegar. It gives sourness and stops germs in food.
+सौम्य acetic acid म्हणजे vinegar (शिरका). आंबटपणा देतो आणि जंतू रोखतो.
+Vinegar (व्हिनेगर): Acetic acid 4 to 8% || Paraffin (पॅराफिन): Alkane wax || Ethylene (इथिलीन): Ripens fruit || Benzene (बेन्झीन): Solvent | harmful
+The other three are hydrocarbons and have no acid group.
+इतर तीन hydrocarbons; आम्लगट नाही.
+IUPAC name is ethanoic acid. | IUPAC नाव ethanoic acid. || With baking soda it gives CO₂. | खाण्याच्या सोड्यासह CO₂. || It is a weak acid. | हे सौम्य आम्ल.
+#S11-22
+Solid carbon dioxide is dry ice. At normal pressure CO₂ becomes solid at about −78.5 °C; −57 °C is its triple point under about 5 atmospheres. The question uses −57 °C.
+स्थायू carbon dioxide म्हणजे dry ice. सामान्य दाबाला CO₂ सुमारे −78.5 °C ला गोठतो; −57 °C हा सुमारे 5 वातावरण दाबावरील त्रिक बिंदू. प्रश्नात −57 °C दिले आहे.
+Dry ice (शुष्क बर्फ): CO₂ | sublimes | no liquid || Liquid nitrogen (द्रव नायट्रोजन): −196 °C || Liquid helium (द्रव हेलियम): −269 °C || Ammonia (अमोनिया): Boils at −33 °C
+Ammonia is used to make ordinary ice in factories. Dry ice is CO₂.
+साधा बर्फ बनवताना ammonia वापरतात; dry ice CO₂.
+Vaccines and ice cream are carried in it. | लसी, आइस्क्रीम वाहतुकीसाठी. || It makes fog on the stage. | रंगमंचावर धुके. || Cloud seeding uses dry ice or silver iodide. | कृत्रिम पावसासाठी dry ice किंवा silver iodide.
+#S11-27
+Biogas has about 55 to 65% methane and 30 to 40% carbon dioxide, with a little hydrogen sulphide and hydrogen.
+Biogas मध्ये सुमारे 55 ते 65% methane, 30 ते 40% carbon dioxide; थोडे H₂S, hydrogen.
+Methane (मिथेन): 60% | burns || CO₂ (सीओ२): 35 to 40% || H₂S (एचटूएस): Smell | traces || Natural gas (नैसर्गिक वायू): Methane 75 to 95%
+CO₂ is second in amount and does not burn.
+CO₂ दुसऱ्या क्रमांकावर; तो जळत नाही.
+Raw material: dung and water. | कच्चा माल: शेण, पाणी. || KVIC spread biogas plants in India. | KVIC ने भारतात biogas संयंत्रे रुजवली. || Bio-CNG is biogas with CO₂ removed. | Bio-CNG: CO₂ काढलेला biogas.
+#S11-30
+In saturated hydrocarbons (alkanes) carbon atoms are joined only by single bonds.
+संपृक्त hydrocarbons (alkanes) मध्ये carbon अणूंत फक्त एकेरी बंध.
+Saturated (संपृक्त): Single | alkane | clean flame || Unsaturated (असंपृक्त): Double, triple | alkene, alkyne | sooty flame || Test (चाचणी): Bromine water loses colour with unsaturated
+Ionic bond is not found between carbon atoms at all.
+Carbon अणूंमध्ये आयनिक बंध नसतो.
+Alkanes undergo substitution. | Alkanes: प्रतिस्थापन अभिक्रिया. || Alkanes are called paraffins (little affinity). | Alkanes म्हणजे paraffins. || Ghee is mostly saturated fat. | तुपात मुख्यतः संपृक्त मेद.
+#S11-34
+LPG is mainly butane and isobutane with some propane, kept as a liquid under pressure.
+LPG मध्ये मुख्यतः butane, isobutane आणि थोडे propane; दाबाखाली द्रव.
+LPG (एलपीजी): C₄H₁₀, C₃H₈ || CNG (सीएनजी): CH₄ || Water gas (जलवायू): CO + H₂ || Gobar gas (गोबर गॅस): CH₄ + CO₂
+Methane is in options 1, 2 and 4. It cannot be made liquid easily, so it is not in LPG.
+Methane सहज द्रव होत नाही; LPG मध्ये नसतो.
+LPG = Liquefied Petroleum Gas. | LPG = Liquefied Petroleum Gas. || Ujjwala scheme began on 1 May 2016. | उज्ज्वला योजना 1 मे 2016. || Butane and isobutane are isomers. | Butane आणि isobutane समघटक.

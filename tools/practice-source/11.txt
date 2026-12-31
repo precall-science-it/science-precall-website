@@ -1,0 +1,220 @@
+#P11-1|11|2
+Match the polymer with its use:<br>(a) Bakelite (b) Teflon (c) PVC (d) Polystyrene<br>(i) Non-stick pan (ii) Electric switch (iii) Thermocol (iv) Water pipe
+बहुवारिक आणि उपयोग जुळवा:<br>(a) Bakelite (b) Teflon (c) PVC (d) Polystyrene<br>(i) नॉन-स्टिक भांडे (ii) विजेचा स्विच (iii) थर्माकोल (iv) पाण्याचा पाइप
+a-i, b-ii, c-iv, d-iii|a-ii, b-i, c-iv, d-iii|a-ii, b-iv, c-i, d-iii|a-iii, b-i, c-iv, d-ii
+=
+Bakelite is hard and an insulator, Teflon does not stick, PVC is strong and cheap for pipes and foamed polystyrene is thermocol.
+Bakelite कठीण आणि विसंवाहक, Teflon चिकटत नाही, PVC पाइपसाठी मजबूत, फुगवलेले polystyrene म्हणजे थर्माकोल.
+Bakelite (बेकेलाइट): Phenol + formaldehyde || Teflon (टेफ्लॉन): Tetrafluoroethylene || PVC (पीव्हीसी): Vinyl chloride || Nylon-6,6 (नायलॉन): Adipic acid + hexamethylenediamine || Terylene (टेरिलीन): Ethylene glycol + terephthalic acid
+Bakelite is also on pan handles and Teflon on the pan. Look at the exact part.
+भांड्याची मूठ bakelite, आतील थर Teflon.
+Teflon was found by Plunkett in 1938. | Teflon: Plunkett, 1938. || Thermosetting plastics cannot be melted again. | थर्मोसेटिंग प्लास्टिक पुन्हा वितळत नाही. || Plastic below 120 microns is banned for carry bags. | 120 micron पेक्षा पातळ पिशव्यांवर बंदी.
+#P11-2|11|4
+Which allotrope of carbon conducts electricity well?
+कोणते carbon चे अपरूप विजेचे चांगले वाहक?
+Diamond|Lampblack|Fullerene C₆₀|Graphite
+हिरा|काजळी|Fullerene C₆₀|ग्रॅफाइट
+In graphite each carbon uses three electrons in bonds. The fourth is free and moves between the layers.
+Graphite मध्ये प्रत्येक carbon तीन electrons बंधात वापरतो; चौथा मुक्त, थरांत फिरतो.
+Graphite (ग्रॅफाइट): sp² | layers || Diamond (हिरा): sp³ | no free electron || C₆₀ (सी६०): Football shape | poor conductor || Graphene (ग्राफीन): Best | one layer
+Diamond is the best known allotrope, but it is an insulator for electricity.
+हिरा प्रसिद्ध, पण विजेचा विसंवाहक.
+Graphite is in dry cells. | कोरड्या घटात graphite कांडी. || Asked in Rajyaseva 2021. | राज्यसेवा 2021 मध्ये विचारले. || Graphite is slippery as layers slide. | थर सरकतात म्हणून graphite गुळगुळीत.
+#P11-3|11|1
+Assertion (A): Vegetable oil decolourises bromine water.<br>Reason (R): Vegetable oil has unsaturated fatty acids with double bonds.
+विधान (A): वनस्पती तेल bromine water रंगहीन करते.<br>कारण (R): वनस्पती तेलात दुहेरी बंध असलेली असंपृक्त मेदाम्ले असतात.
+Both are true and (R) explains (A)|Both are true but (R) does not explain (A)|(A) is true, (R) is false|(A) is false, (R) is true
+दोन्ही बरोबर आणि (R) हे (A) चे स्पष्टीकरण|दोन्ही बरोबर पण (R) हे (A) चे स्पष्टीकरण नाही|(A) बरोबर, (R) चूक|(A) चूक, (R) बरोबर
+Bromine adds to the double bonds, so its brown colour goes. Saturated fat such as ghee does this very little.
+Bromine दुहेरी बंधांशी जोडला जातो; तपकिरी रंग जातो. तुपासारख्या संपृक्त मेदात हे अत्यल्प.
+Unsaturated (असंपृक्त): Oils | liquid | double bond || Saturated (संपृक्त): Ghee, coconut oil | solid || Iodine value (आयोडीन मूल्य): Measures it || Hydrogenation (हायड्रोजनीकरण): Ni | oil to vanaspati
+Bleaching also removes colour. Here colour goes by addition and not by bleaching.
+येथे रंग समावेशनामुळे जातो, विरंजनाने नाही.
+Alkenes and alkynes also show it. | Alkenes, alkynes हेही दाखवतात. || Iodine value: Rajyaseva 2024. | Iodine value: राज्यसेवा 2024. || Omega-3 fats are polyunsaturated. | Omega-3 मेदाम्ले बहुअसंपृक्त.
+#P11-4|11|3
+Percentage of carbon in methane (CH₄) is: (C = 12, H = 1)
+Methane (CH₄) मध्ये carbon चे प्रमाण: (C = 12, H = 1)
+80%|25%|75%|40%
+=
+Mass of CH₄ = 16. Carbon = 12/16 × 100 = 75%.
+CH₄ चे वस्तुमान 16. Carbon = 12/16 × 100 = 75%.
+Methane (मिथेन): 75% || Ethane (इथेन): 80% || Benzene (बेन्झीन): 92.3% || Glucose (ग्लुकोज): 40% || CO₂ (सीओ२): 27.3%
+25% is the share of hydrogen, 80% that of ethane.
+25% hydrogen चा वाटा; 80% ethane चा.
+Methane has the most hydrogen for its mass among hydrocarbons. | Hydrocarbons मध्ये methane मध्ये hydrogen चे प्रमाण सर्वाधिक. || So it burns with a clean blue flame. | म्हणून निळी स्वच्छ ज्योत. || 1 mole of methane is 16 g. | 1 mole methane = 16 g.
+#P11-5|11|2
+Which gas is formed when fuel burns in too little air and is very poisonous?
+कमी हवेत इंधन जळाल्यास तयार होणारा अतिविषारी वायू:
+CO₂|CO|NO₂|O₃
+=
+Carbon monoxide forms by incomplete burning. It has no smell and joins haemoglobin over 200 times more strongly than oxygen.
+अपूर्ण ज्वलनातून carbon monoxide. त्याला वास नाही; हिमोग्लोबिनशी oxygen पेक्षा 200 पटीहून जास्त घट्ट बांधला जातो.
+Complete burning (पूर्ण ज्वलन): CO₂ | blue flame || Incomplete (अपूर्ण ज्वलन): CO, soot | yellow flame || CO in blood (रक्तात CO): Carboxyhaemoglobin || First aid (प्रथमोपचार): Fresh air, oxygen
+CO₂ also makes one feel stifled, but it is not a poison like CO.
+CO₂ ने गुदमरते, पण ते CO सारखे विष नाही.
+Do not sleep with a coal stove in a closed room. | बंद खोलीत शेगडी लावून झोपू नये. || CO is used in making methanol. | Methanol निर्मितीत CO. || CO reduces iron ore in the furnace. | भट्टीत CO लोहखनिजाचे क्षपण करतो.
+#P11-6|11|4
+Consider the statements about soap:<br>(a) It is a sodium or potassium salt of a long-chain fatty acid.<br>(b) Glycerol is formed along with it.<br>(c) It lathers well in hard water.<br>Which are correct?
+साबणाविषयी विधाने:<br>(a) तो दीर्घ साखळीच्या मेदाम्लाचा sodium किंवा potassium क्षार.<br>(b) त्यासोबत glycerol तयार होते.<br>(c) जड पाण्यात चांगला फेस येतो.<br>कोणती बरोबर?
+(a), (b) and (c)|(b) and (c)|(a) only|(a) and (b)
+(a), (b) आणि (c)|(b) आणि (c)|फक्त (a)|(a) आणि (b)
+Fat and alkali give soap and glycerol (saponification). In hard water calcium and magnesium form scum, so there is little lather.
+मेद + आम्लारी = साबण + glycerol (saponification). जड पाण्यात calcium, magnesium मुळे साका; फेस कमी.
+Soap (साबण): Sodium stearate | breaks down in nature || Detergent (अपमार्जक): Sulphonate | works in hard water || Potassium soap (पोटॅशियम साबण): Soft | shaving || Hard water (जड पाणी): Ca, Mg salts
+Detergent, not soap, works in hard water.
+जड पाण्यात detergent उपयोगी, साबण नाही.
+One end of soap loves water, the other oil. | साबणाचे एक टोक पाण्याकडे, दुसरे तेलाकडे. || They form micelles round the dirt. | मळाभोवती micelle बनते. || Phosphates of detergents cause eutrophication. | Detergent मधील phosphate मुळे eutrophication.
+#P11-7|11|1
+The IUPAC name of the simplest alkyne, C₂H₂, is:
+सर्वात साध्या alkyne, C₂H₂, चे IUPAC नाव:
+ethyne|ethene|ethane|propyne
+=
+C₂H₂ has two carbons (eth-) and a triple bond (-yne). Its common name is acetylene.
+C₂H₂: दोन carbon (eth-) आणि तिहेरी बंध (-yne). सामान्य नाव acetylene.
+Ethane (इथेन): C₂H₆ | single || Ethene (इथीन): C₂H₄ | ethylene || Ethyne (इथाइन): C₂H₂ | acetylene || Propyne (प्रोपाइन): C₃H₄
+Ethylene and acetylene are the common names and get exchanged.
+Ethylene आणि acetylene या सामान्य नावांची अदलाबदल होते.
+Alkyne formula: CₙH₂ₙ₋₂ (Group B 2018). | Alkyne: CₙH₂ₙ₋₂ (गट ब 2018). || Carbide used to ripen mangoes gives it; it is banned. | Carbide ने आंबे पिकवणे बेकायदा; त्यातून हाच वायू. || Ethylene is the natural ripening hormone. | फळे पिकवणारे नैसर्गिक संप्रेरक ethylene.
+#P11-8|11|3
+Which medicine and type pair is <b>wrong</b>?
+औषध आणि प्रकाराची कोणती जोडी <b>चूक</b>?
+Penicillin: antibiotic|Ranitidine: antacid type (reduces stomach acid)|Paracetamol: antibiotic|Cetirizine: antihistamine
+Penicillin: प्रतिजैविक|Ranitidine: जठर आम्ल कमी करणारे|Paracetamol: प्रतिजैविक|Cetirizine: antihistamine
+Paracetamol lowers fever and pain. It does not kill bacteria, so it is not an antibiotic.
+Paracetamol ताप, वेदना कमी करते; जीवाणू मारत नाही, म्हणून प्रतिजैविक नाही.
+Antibiotic (प्रतिजैविक): Penicillin, streptomycin || Antacid (आम्लविरोधी): Mg(OH)₂, NaHCO₃ || Antihistamine (ॲलर्जीरोधक): Cetirizine, Benadryl || Antimalarial (हिवतापरोधक): Chloroquine, artemisinin
+Paracetamol and antibiotics are often given together, which makes this mistake common.
+दोन्ही औषधे एकत्र देतात म्हणून गोंधळ.
+Antibiotics do not work on viruses. | विषाणूंवर प्रतिजैविके चालत नाहीत. || Fleming found penicillin in 1928. | Penicillin: Fleming, 1928. || Artemisinin: Tu Youyou, Nobel 2015. | Artemisinin: Tu Youyou, Nobel 2015.
+#P11-9|11|2
+In the catalyst and process pairs, which is correct?
+उत्प्रेरक आणि प्रक्रिया: बरोबर जोडी कोणती?
+Nickel: Haber process|V₂O₅: contact process|Iron: hydrogenation of oil|Platinum: vulcanisation of rubber
+Nickel: Haber पद्धत|V₂O₅: contact पद्धत|लोह: तेलाचे hydrogenation|Platinum: रबराचे vulcanisation
+In the contact process V₂O₅ changes SO₂ into SO₃, from which sulphuric acid is made.
+Contact पद्धतीत V₂O₅ SO₂ चे SO₃ करतो; त्यापासून गंधकाम्ल.
+Haber (हेबर): Iron | NH₃ || Contact (संपर्क पद्धत): V₂O₅ | H₂SO₄ || Hydrogenation (हायड्रोजनीकरण): Nickel || Ostwald (ऑस्टवाल्ड): Platinum | HNO₃ || Ziegler-Natta (झिग्लर-नट्टा): TiCl₄ + Al(C₂H₅)₃ | polythene
+Iron and nickel are exchanged here. Iron goes with ammonia.
+येथे लोह आणि nickel ची अदलाबदल.
+Vulcanisation uses sulphur. | Vulcanisation मध्ये sulphur. || Zeolite is a catalyst (Group B 2024). | Zeolite: उत्प्रेरक (गट ब 2024). || Sulphuric acid is the king of chemicals. | गंधकाम्ल: रसायनांचा राजा.
+#P11-10|11|4
+Fog is a colloid of:
+धुके कोणत्या प्रकारचे कलिल?
+solid in gas|gas in liquid|liquid in liquid|liquid in gas
+वायूत स्थायू|द्रवात वायू|द्रवात द्रव|वायूत द्रव
+Fog and clouds are tiny drops of water (liquid) spread in air (gas): a liquid aerosol.
+धुके, ढग म्हणजे हवेत (वायू) पसरलेले पाण्याचे (द्रव) सूक्ष्म थेंब.
+Liquid in gas (वायूत द्रव): Fog, cloud, mist || Solid in gas (वायूत स्थायू): Smoke, dust || Gas in liquid (द्रवात वायू): Foam || Liquid in liquid (द्रवात द्रव): Milk || Gas in solid (स्थायूत वायू): Sponge, pumice
+Smoke looks like fog but has solid particles.
+धूर धुक्यासारखा, पण त्यात स्थायू कण.
+Smog = smoke + fog. | Smog = smoke + fog. || Headlight beam is seen in fog: Tyndall effect. | धुक्यात दिव्याची शलाका दिसते: Tyndall effect. || Emulsion was asked in Rajyaseva 2026. | राज्यसेवा 2026: emulsion.
+#P11-11|11|1
+Arrange the types of coal in increasing order of carbon:<br>(a) Bituminous (b) Peat (c) Anthracite (d) Lignite
+कोळशाचे प्रकार carbon च्या वाढत्या क्रमाने लावा:<br>(a) Bituminous (b) Peat (c) Anthracite (d) Lignite
+b, d, a, c|b, a, d, c|c, a, d, b|d, b, a, c
+=
+Peat has below 60%, lignite 60 to 70%, bituminous 70 to 90% and anthracite above 90% carbon.
+Peat 60% पेक्षा कमी, lignite 60 ते 70%, bituminous 70 ते 90%, anthracite 90% पेक्षा जास्त.
+Peat (पीट): First stage | smoky || Lignite (लिग्नाइट): Brown coal | Neyveli || Bituminous (बिट्युमिनस): Most used || Anthracite (अँथ्रासाइट): Hardest | best heat
+Option 3 is the decreasing order. Read "increasing".
+पर्याय 3 उतरता क्रम.
+India's coal is mostly bituminous. | भारतातील कोळसा मुख्यतः bituminous. || Jharkhand, Odisha and Chhattisgarh lead. | झारखंड, ओडिशा, छत्तीसगड आघाडीवर. || Coal is called black gold or black diamond. | कोळसा: काळा हिरा.
+#P11-12|11|3
+Gypsum is added to cement in order to:
+सिमेंटमध्ये जिप्सम का मिसळतात?
+give it a grey colour|make it cheaper|slow down its setting|make it waterproof
+करडा रंग देण्यासाठी|स्वस्त करण्यासाठी|घट्ट होणे मंद करण्यासाठी|जलरोधक करण्यासाठी
+Without gypsum cement would set in a few minutes. Gypsum slows it, so there is time to mix and lay it.
+जिप्समशिवाय सिमेंट काही मिनिटांत घट्ट होईल. जिप्सममुळे मिसळण्यास आणि लावण्यास वेळ मिळतो.
+Gypsum (जिप्सम): CaSO₄·2H₂O | 2 to 3% || Plaster of Paris (प्लास्टर ऑफ पॅरिस): CaSO₄·½H₂O || CaO (चुना): Main part || Fe₂O₃ (लोह ऑक्साइड): Grey colour
+Grey colour comes from iron oxide.
+करडा रंग लोह oxide मुळे.
+Plaster of Paris is made by heating gypsum to about 120 °C. | जिप्सम सुमारे 120 °C ला तापवून Plaster of Paris. || Gypsum also corrects alkaline soil. | जिप्सम क्षारपड जमीन सुधारते. || India is second in cement output. | सिमेंट उत्पादनात भारत दुसरा.
+#P11-13|11|2
+Which statement about ethanol is correct?
+Ethanol विषयी कोणते विधान बरोबर?
+It is also called wood spirit|It is made by fermentation of sugar with yeast|It has two carbon atoms and a COOH group|Drinking even a little causes blindness
+त्याला wood spirit म्हणतात|ते yeast ने साखरेच्या किण्वनातून बनते|त्यात दोन carbon आणि COOH गट|थोडे प्यायल्यास अंधत्व येते
+Yeast has zymase, which changes glucose into ethanol and CO₂. Wood spirit and blindness belong to methanol.
+Yeast मधील zymase glucose चे ethanol आणि CO₂ करतो. Wood spirit, अंधत्व हे methanol चे.
+Ethanol (इथेनॉल): C₂H₅OH | OH group || Methanol (मिथेनॉल): CH₃OH | poison || Acetic acid (ॲसिटिक आम्ल): CH₃COOH | two carbons and COOH
+Option 3 describes acetic acid, which is made from ethanol.
+पर्याय 3 acetic acid चे वर्णन.
+Hand sanitiser has 60 to 80% alcohol. | सॅनिटायझरमध्ये 60 ते 80% alcohol. || India reached E20 petrol in 2025. | भारताने 2025 मध्ये E20 गाठले. || Ethanol is also a solvent for tincture iodine. | Tincture iodine मध्ये ethanol द्रावक.
+#P11-14|11|4
+The oil used to detect leakage of LPG, ethyl mercaptan, has its smell because of the element:
+LPG गळती कळण्यासाठी मिसळलेल्या ethyl mercaptan चा वास कोणत्या मूलद्रव्यामुळे?
+chlorine|nitrogen|phosphorus|sulphur
+क्लोरीन|नायट्रोजन|फॉस्फरस|गंधक
+Ethyl mercaptan is C₂H₅SH. The -SH group with sulphur gives the strong bad smell.
+Ethyl mercaptan म्हणजे C₂H₅SH. गंधकाचा -SH गट तीव्र वास देतो.
+Ethyl mercaptan (इथिल मरकॅप्टन): C₂H₅SH || H₂S (हायड्रोजन सल्फाइड): Rotten eggs || Onion, garlic (कांदा, लसूण): Sulphur compounds || LPG (एलपीजी): No smell of its own
+Chlorine also has a sharp smell but is not in this compound.
+Chlorine लाही तीव्र वास, पण तो यात नाही.
+Asked in PSI 2013. | PSI 2013 मध्ये विचारले. || Bad smell of drains is H₂S. | गटाराचा वास H₂S. || Sulphur is needed for two amino acids: cysteine, methionine. | Cysteine, methionine मध्ये गंधक.
+#P11-15|11|1
+Haber's process gives more ammonia with:
+Haber पद्धतीत जास्त ammonia मिळण्यासाठी:
+high pressure and removal of ammonia|low pressure and high temperature|adding more ammonia|removing the nitrogen
+उच्च दाब आणि ammonia काढत राहणे|कमी दाब आणि उच्च तापमान|आणखी ammonia मिसळणे|nitrogen काढून टाकणे
+N₂ + 3H₂ ⇌ 2NH₃ + heat. High pressure favours fewer molecules, and taking away ammonia pulls the reaction forward.
+N₂ + 3H₂ ⇌ 2NH₃ + उष्णता. उच्च दाब कमी रेणूंच्या बाजूला नेतो; ammonia काढल्याने अभिक्रिया पुढे जाते.
+Le Chatelier (ल शातेलिए): System opposes the change || Pressure (दाब): Fewer molecules || Temperature low (कमी तापमान): Heat-giving side || Catalyst (उत्प्रेरक): Speed only
+Adding ammonia pushes it backward.
+Ammonia मिसळल्यास अभिक्रिया मागे जाते.
+Asked in Rajyaseva 2017. | राज्यसेवा 2017 मध्ये विचारले. || Bosch made it work on a large scale. | Bosch यांनी मोठ्या प्रमाणावर राबवली. || Most ammonia goes into fertilisers. | बहुतेक ammonia खतांसाठी.
+#P11-16|11|3
+Which fuel has the highest calorific value (heat per gram)?
+कोणत्या इंधनाचे उष्मांक मूल्य (प्रति gram) सर्वाधिक?
+Petrol|LPG|Hydrogen|Coal
+पेट्रोल|LPG|हायड्रोजन|कोळसा
+Hydrogen gives about 150 kJ/g and forms only water. Others give about 25 to 55 kJ/g.
+Hydrogen सुमारे 150 kJ/g देते आणि फक्त पाणी बनते. इतर सुमारे 25 ते 55 kJ/g.
+Hydrogen (हायड्रोजन): 150 || LPG, CNG (एलपीजी, सीएनजी): 50 to 55 || Petrol, diesel (पेट्रोल, डिझेल): 45 || Coal (कोळसा): 25 to 33 || Wood (लाकूड): 17 to 22 || Cow dung cake (गोवरी): 6 to 8
+LPG is the best of common home fuels, but hydrogen is far ahead.
+घरगुती इंधनांत LPG उत्तम, पण hydrogen खूप पुढे.
+Green hydrogen is made with renewable power. | हरित hydrogen अक्षय ऊर्जेने. || National Green Hydrogen Mission: January 2023. | राष्ट्रीय हरित hydrogen अभियान: जानेवारी 2023. || Hydrogen is hard to store as it explodes easily. | Hydrogen साठवणे कठीण; स्फोटक.
+#P11-17|11|2
+Which pair of compounds are isomers?
+समघटक (isomers) असलेली जोडी:
+Methane and ethane|Butane and isobutane|Ethene and ethyne|Methanol and ethanol
+Methane आणि ethane|Butane आणि isobutane|Ethene आणि ethyne|Methanol आणि ethanol
+Both have the formula C₄H₁₀ but a different arrangement: one straight chain, the other branched.
+दोघांचे सूत्र C₄H₁₀, पण रचना वेगळी: एक सरळ, एक शाखायुक्त.
+Isomers (समघटक): Same formula | different structure || Homologues (समजातीय): Differ by CH₂ | methanol, ethanol || Pentane (पेंटेन): 3 isomers || Hexane (हेक्झेन): 5 isomers
+Methanol and ethanol are members of one family (homologues), not isomers.
+Methanol, ethanol समजातीय श्रेणीतील; समघटक नाहीत.
+Butane is the first alkane with isomers. | समघटक असलेला पहिला alkane butane. || Ethanol and dimethyl ether are also isomers. | Ethanol आणि dimethyl ether हेही समघटक. || Glucose and fructose too: C₆H₁₂O₆. | Glucose आणि fructose: C₆H₁₂O₆.
+#P11-18|11|4
+Dry ice is:
+Dry ice म्हणजे:
+frozen water without air|solid ammonia|solid nitrogen|solid carbon dioxide
+हवेविरहित गोठलेले पाणी|स्थायू ammonia|स्थायू nitrogen|स्थायू carbon dioxide
+CO₂ becomes solid at about −78.5 °C at normal pressure. It changes straight into gas and leaves nothing wet.
+CO₂ सामान्य दाबाला सुमारे −78.5 °C ला स्थायू होतो. तो थेट वायू होतो; ओलावा राहत नाही.
+Dry ice (शुष्क बर्फ): Sublimes || Other sublimers (इतर): Camphor, iodine, naphthalene, ammonium chloride || Use (उपयोग): Vaccine transport, fog on stage || Molecular solid (रेण्वीय स्थायू): Soft
+"Dry" does not mean ice without air. It means no liquid forms.
+"Dry" म्हणजे द्रव तयार होत नाही.
+Do not touch it with bare hands. | उघड्या हातांनी स्पर्श करू नये. || CO₂ puts out fires as it is heavier than air. | CO₂ हवेपेक्षा जड; आग विझवतो. || Asked in STI 2011. | STI 2011 मध्ये विचारले.
+#P11-19|11|1
+A reaction in which heat is given out is called:
+ज्या अभिक्रियेत उष्णता बाहेर पडते ती:
+exothermic|endothermic|photochemical|decomposition
+उष्मादायी (exothermic)|उष्माग्राही (endothermic)|प्रकाशरासायनिक|विघटन
+Exo means out. Burning, respiration and slaking of lime give out heat.
+Exo म्हणजे बाहेर. ज्वलन, श्वसन, चुना भिजवणे यांत उष्णता बाहेर पडते.
+Exothermic (उष्मादायी): Burning, neutralisation, respiration | ΔH negative || Endothermic (उष्माग्राही): Photosynthesis, heating limestone, dissolving NH₄Cl | ΔH positive
+Decomposition mostly takes in heat, so it is on the other side.
+विघटनाला बहुधा उष्णता लागते.
+Glucose in water feels cool on the tongue: heat taken in. | Glucose जिभेवर थंड: उष्णता शोषली जाते. || Compost heaps become warm. | कंपोस्ट खड्डा गरम होतो. || Hand warmers use rusting of iron. | Hand warmer मध्ये लोह गंजण्याची उष्णता.
+#P11-20|11|3
+The process of separating petrol, kerosene and diesel from crude oil is:
+कच्च्या तेलातून पेट्रोल, रॉकेल, डिझेल वेगळे करण्याची पद्धत:
+destructive distillation|filtration|fractional distillation|sublimation
+भंजक ऊर्ध्वपातन|गाळणे|प्रभाजी ऊर्ध्वपातन|संप्लवन
+The parts of crude oil boil at different temperatures. On heating they rise in a tower and turn liquid at different heights.
+कच्च्या तेलातील घटकांचे उत्कलनांक वेगळे. तापवल्यावर ते मनोऱ्यात वेगवेगळ्या उंचीवर द्रव होतात.
+Gas (वायू): Top | below 40 °C || Petrol (पेट्रोल): 40 to 200 °C (about) || Kerosene (रॉकेल): 150 to 270 °C || Diesel (डिझेल): 250 to 350 °C || Bitumen (डांबर): Bottom
+Destructive distillation is done on coal without air.
+भंजक ऊर्ध्वपातन कोळशाचे, हवेशिवाय.
+Gases of liquid air are also separated this way. | द्रव हवेतील वायूही असेच वेगळे. || Trombay has two refineries. | ट्रॉम्बे येथे दोन शुद्धीकरण कारखाने. || Jamnagar has the world's largest refinery complex. | जामनगर येथे जगातील सर्वात मोठे शुद्धीकरण संकुल.
