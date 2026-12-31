@@ -263,13 +263,22 @@ function initPYQ() {
     btn.addEventListener('click', () => {
       document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
       btn.classList.add('active');
-      const filter = btn.dataset.filter;
-      document.querySelectorAll('.pyq-item').forEach(item => {
-        const match = filter === 'all' || item.dataset.topic === filter || item.dataset.year === filter;
-        item.style.display = match ? '' : 'none';
-      });
+      applyFilters();
     });
   });
+
+  const search = document.getElementById('pyqSearch');
+  if (search) search.addEventListener('input', applyFilters);
+
+  function applyFilters() {
+    const filter = document.querySelector('.filter-btn.active')?.dataset.filter || 'all';
+    const text = (search?.value || '').trim().toLowerCase();
+    document.querySelectorAll('.pyq-item').forEach(item => {
+      const match = (filter === 'all' || item.dataset.topic === filter) &&
+        item.textContent.toLowerCase().includes(text);
+      item.style.display = match ? '' : 'none';
+    });
+  }
 
   document.querySelectorAll('.pyq-toggle').forEach(btn => {
     btn.addEventListener('click', () => {
@@ -277,6 +286,7 @@ function initPYQ() {
       if (ans) {
         const showing = ans.classList.contains('show');
         ans.classList.toggle('show');
+        btn.closest('.pyq-item').classList.toggle('revealed', !showing);
         btn.textContent = showing ? '👁 Show Answer' : '🙈 Hide Answer';
       }
     });
