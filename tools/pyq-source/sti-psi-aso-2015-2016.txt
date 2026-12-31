@@ -1,0 +1,360 @@
+#S16-71|2|3
+Ultrasound scanning is useful ______.<br>(a) to examine the defects in a foetus<br>(b) for determining motion of heart valve
+श्राव्यातीत ध्वनीलहरींच्या साहाय्याने बारकाईने केलेली तपासणी ______ साठी उपयोगी आहे.<br>(a) गर्भात असलेला दोष समजण्यासाठी<br>(b) हृदयाच्या झडपांची हालचाल समजण्यासाठी
+(a) is true but (b) is false|(a) is false but (b) is true|Both (a) and (b) are true|Both (a) and (b) are false
+विधान (a) सत्य, परंतु (b) असत्य|विधान (a) असत्य, परंतु (b) सत्य|दोन्ही विधाने (a) आणि (b) सत्य आहेत|दोन्ही विधाने (a) आणि (b) असत्य आहेत
+#S16-72|2|4
+Who of the following use infrasonic waves to communicate with each other?
+खालीलपैकी कोण इन्फ्रासोनीक लहरींचा वापर एकमेकांशी संवाद साधण्यासाठी करतो?
+Whale|Rhinoceros|Elephant|All the above
+व्हेल (Whale)|गेंडा|हत्ती|वरील सर्व
+#S16-73|2|3
+When we change feeble sound to loud sound, we increase its:
+जेव्हा आपण दुर्बल प्रतीचा ध्वनी मोठ्या ध्वनीत बदलतो तेव्हा ध्वनीची/चा ______ वाढवितो.
+Velocity|Frequency|Amplitude|Wavelength
+वेग|वारंवारता|विपुलता|तरंगलांबी
+#S16-74|16|2
+How much air does every individual person inhale approximately daily?
+प्रत्येक मनुष्याला दररोज सरासरी श्वसनाद्वारे किती हवा श्वसन केली जाते?
+1 kg|10-20 kg|15-22 kg|100 litre
+1 किलो|10-20 किलो|15-22 किलो|100 लिटर
+#S16-75|11|4
+The enzyme which can catalyse the conversion of glucose to ethanol is:
+ग्लुकोजचे रूपांतर इथिल अल्कोहोलमध्ये करण्यासाठी कोणते संप्रेरक (enzyme) वापरतात?
+Invertase|Maltase|Diastase|Zymase
+इनव्हर्टेज|माल्टेज|डायस्टेज|झायमेज
+#S16-76|24|1
+Which gas is responsible for the “greenhouse effect”?
+कोणता वायू ‘ग्रीन हाउस इफेक्ट’ ला कारणीभूत असतो?
+CO₂|O₂|N₂|O₃
+कार्बन डायऑक्साईड|ऑक्सीजन|नायट्रोजन|ओझोन
+#S16-77|12|4
+Match the following:<br>(a) Leech (b) Octopus (c) Dogfish (d) Stegosaurus<br>(i) Pisces (ii) Reptilia (iii) Mollusca (iv) Annelida
+खालील जोड्या जुळवा:<br>(a) लिच (b) ऑक्टोपस (c) डॉगफिश (d) स्टेगोसारस<br>(i) पाइसीझ् (ii) रेप्टीलीया (iii) मलूस्का (iv) ॲनिलिडा
+a-ii, b-iii, c-iv, d-i|a-iii, b-iv, c-ii, d-i|a-i, b-iv, c-iii, d-ii|a-iv, b-iii, c-i, d-ii
+=
+#S16-78|12|4
+Presence of a macronucleus and a micronucleus is the characteristic of which of the following classes of protozoa?
+आदिजीवांच्या खालीलपैकी कोणत्या वर्गाचा गुणधर्म बृहद्केंद्रक आणि सूक्ष्मकेंद्रक यांचे अस्तित्व हा आहे?
+Flagellata|Sarcodina|Sporozoa|Ciliata
+कशाभिकी (फ्लाजेलाटा)|छद्मपादी (सारकोडीना)|बीजाणुधारी (स्पोरोझोआ)|रोमकी (सीलिआटा)
+#S16-79|12|2
+Class Gastropoda includes snails with ______ valved shell.
+गॅस्ट्रोपोडा (Gastropoda) वर्गातील गोगलगायीचे कवच ______ व्हॉल्वने (valve) बनलेले असते.
+Double|Single|Quadruple|Triple
+दुहेरी (Double)|एकेरी (Single)|चौपदरी (Quadruple)|तिहेरी (Triple)
+#S16-80|17|1
+Match the following:<br>(a) Holotype (b) Lectotype (c) Neotype (d) Isotype<br>(i) When nomenclatural type is missing (ii) Original nomenclatural type (iii) When holotype is missing (iv) Duplicate of holotype
+जोड्या लावा:<br>(a) होलोटाईप (b) लॅक्टोटाईप (c) निओटाईप (d) आयसोटाईप<br>(i) ज्या वेळी नॉमेनक्लेचरल टाईप हरवतो (ii) मूळ नॉमेनक्लेचरल टाईप (iii) ज्यावेळी होलोटाईप हरवतो (iv) होलोटाईपचा डूप्लीकेट
+a-ii, b-iii, c-i, d-iv|a-iii, b-ii, c-i, d-iv|a-iv, b-iii, c-i, d-ii|a-ii, b-iii, c-iv, d-i
+=
+#S16-81|19|4
+Potassium is a very important nutrient for plant growth, because:
+पालाश हे महत्वाचे पोषकद्रव्य वनस्पतींच्या वाढीसाठी खालीलपैकी कार्य करते:
+the entry of water along minerals is improved|it is involved in organic acid metabolism|it is an activator of many enzymes|all of the above
+पाणी व क्षारांचे शोषण वाढविते|ऑरगॅनिक ॲसीडच्या चयापचय क्रियेत भाग घेते|अनेक संप्रेरकांना कार्यान्वित करते|वरीलपैकी सर्व पर्याय
+#S16-82|19|3
+Root nodules of leguminous plants contain a colour pigment responsible for nitrogen fixation, which is called ______.
+वनस्पतींच्या शेंगाधारी कुळातील मुळांच्या गाठीमध्ये रंगद्रव्ये असतात, ज्यामुळे नत्राचे स्थिरीकरण होते, त्या रंगद्रव्यास काय म्हणावे?
+Anthocyanin|Chlorophyll|Leghaemoglobin|Haemoglobin
+अन्थोसायानीन|क्लोरोफील|लेगहिमोग्लोबीन|हिमोग्लोबीन
+#S16-83|21|2
+Which of the following elements is a component of the Vitamin B12 molecule?
+खालीलपैकी कोणते मूलद्रव्य व्हिटॅमीन बी-12 या जीवनसत्वाचा घटक आहे?
+Molybdenum|Cobalt|Manganese|Copper
+मोलिब्डेनम्|कोबाल्ट|मँगेनीज|कॉपर
+#S16-84|22|1
+Infectious hepatitis is usually transmitted by fecal-oral contamination of food, drink or shellfish that live in contaminated water and contain the virus in their digestive system. Name the causative agent of this disease from the following.
+इन्फेक्शियस हिपॅटाइटीस सामान्यतः विष्ठा-तोंडावाटे अन्न, पेय किंवा शेलमासा, जो प्रदूषित पाण्यात राहतो व ज्याच्या पचनसंस्थेमध्ये विषाणू असतो, यांच्यामुळे प्रसारित होणारा रोग आहे. खालीलपैकी कोणता विषाणू या रोगास कारणीभूत असतो ते लिहा.
+Hepatitis A virus|Hepatitis B virus|Hepatitis G virus|Hepatitis C virus
+हिपॅटाइटीस ए विषाणू|हिपॅटाइटीस बी विषाणू|हिपॅटाइटीस जी विषाणू|हिपॅटाइटीस सी विषाणू
+#S16-85|24|2
+Which of the statements given below is/are correct?<br>(a) Fungi are responsible for deterioration of petrol.<br>(b) Microorganisms can deteriorate metals.<br>(c) Bacteria and fungi are agents for deterioration of plastic.<br>(d) Bacteria are unable to deteriorate cosmetics.
+खालीलपैकी कोणती वाक्ये बरोबर आहेत?<br>(a) बुरशी पेट्रोलचे विघटन करण्यास कारणीभूत असते.<br>(b) सूक्ष्मजीव धातुचे विघटन करू शकतात.<br>(c) जिवाणू व बुरशी प्लास्टीकचे विघटन करणारे घटक आहेत.<br>(d) जिवाणू सौंदर्य प्रसाधनांचे विघटन करू शकत नाहीत.
+(a), (d)|(a), (b), (c)|All|None
+(a), (d)|(a), (b), (c)|सर्व|एकही नाही
+#I16-71|5|3
+Match the following pairs:<br>a. Potential difference b. Current c. Charge d. Conductance<br>I. Ampere II. Volt III. Mho IV. Coulomb
+खालील योग्य जोड्या लावा:<br>अ. विभवांतर ब. विद्युत्प्रवाह क. प्रभार ड. कंडक्टन्स<br>I. ॲम्पीअर II. व्होल्ट III. म्हो (mho) IV. कूलंब
+a-I, b-II, c-III, d-IV|a-IV, b-III, c-II, d-I|a-II, b-I, c-IV, d-III|a-III, b-II, c-I, d-IV
+अ-I, ब-II, क-III, ड-IV|अ-IV, ब-III, क-II, ड-I|अ-II, ब-I, क-IV, ड-III|अ-III, ब-II, क-I, ड-IV
+#I16-72|6|1
+The S.I. unit of radioactivity is
+______ हे किरणोत्साराचे एस.आय. पद्धतीतील एकक आहे.
+Becquerel|Rutherford|Curie|Chadwick
+बेक्वेरेल|रूदरफोर्ड|क्युरी|चॅडविक
+#I16-73|3|1
+The defect when the cornea of the human eye is not in spherical shape is called
+मानवी डोळ्याच्या बाहुलीचा पारदर्शक पडदा व्यवस्थित गोलाकार नसल्यास उद्भवणाऱ्या दोषाला ______ म्हणतात.
+Astigmatism|Hypermetropia|Hypometropia|Presbyopia
+ॲस्टीग्माटीसम्|हायपरमेट्रोपीया|हायपोमेट्रोपीया|प्रेसबायोपीया
+#I16-74|7|1
+Atomic number is defined as
+अणुक्रमांक म्हणजे
+Number of protons|Number of neutrons|Number of protons + Number of neutrons|Number of protons + Number of neutrons + Number of electrons
+प्रोटॉनची संख्या|न्युट्रॉनची संख्या|प्रोटॉनची संख्या + न्युट्रॉनची संख्या|प्रोटॉनची संख्या + न्युट्रॉनची संख्या + इलेक्ट्रॉनची संख्या
+#I16-75|11|2
+What type of chemical reaction is given below?<br>C₆H₆ (benzene) + CH₃COCl → C₆H₅COCH₃ + HCl (catalyst AlCl₃, heat)
+खाली दिलेली रासायनिक अभिक्रिया कोणत्या प्रकारची आहे?<br>C₆H₆ (बेंझीन) + CH₃COCl → C₆H₅COCH₃ + HCl (उत्प्रेरक AlCl₃, उष्णता)
+Nucleophilic substitution|Electrophilic substitution|Nucleophilic addition|Electrophilic addition
+न्युक्लियोफिलीक सबस्टिट्युशन|इलेक्ट्रोफिलीक सबस्टिट्युशन|न्युक्लियोफिलीक ॲडिशन|इलेक्ट्रोफिलीक ॲडिशन
+#I16-76|24|4
+Which of the following factors is <b>not</b> responsible for the greenhouse effect?
+खालीलपैकी कोणता घटक हरित गृह परिणामास कारणीभूत ठरत <b>नाही</b>?
+CO₂|CH₄|N₂O|NH₃
+कार्बन डायऑक्साइड (CO₂)|मिथेन (CH₄)|डायनायट्रोजन ऑक्साइड (N₂O)|अमोनिया (NH₃)
+#I16-77|14|2
+Archaeopteryx was a connecting link between the following two classes of vertebrates:
+आर्किओप्टेरीक्स हा खालीलपैकी दोन वर्गांना जोडणारा पृष्ठवंशीय प्राणी होता:
+Amphibia and Reptilia|Reptilia and Aves|Aves and Mammalia|Pisces and Amphibia
+उभयचर आणि सरीसृप|सरीसृप आणि पक्षी|पक्षी आणि सस्तन|मत्स्य आणि उभयचर
+#I16-78|13|2
+Lizard-like amphibians (Salamander) belong to the order
+सरड्यासारखे दिसणारे उभयचर सॅलॅमॅण्डर (Salamander) ______ गणात मोजतात.
+Gymnophiona|Urodela|Anura|Apoda
+जीम्नोफीओना (Gymnophiona)|युरोडेला (Urodela)|ॲन्युरा (Anura)|अपोडा (Apoda)
+#I16-79|12|4
+Malaria is caused by Plasmodium that is included in phylum ______.
+मलेरियास कारणीभूत ठरणाऱ्या प्लाजमोडियम चा ______ फायलम मध्ये समावेश आहे.
+Arthropoda|Annelida|Platyhelminthes|Protozoa
+आर्थ्रोपोडा|ॲनिलिडा|प्लॅटीहेलमिन्थस|प्रोटोझुआ
+#I16-80|21|2
+Which of the following are sulphur (S) element containing amino acids?
+गंधक (सल्फर) या पोषण मुलद्रव्यापासून बनलेली अमिनो आम्ले कोणती?
+Leucine and Isoleucine|Methionine and Cysteine|Aspartic acid and Glutamine|Valine and Glutamic acid
+ल्यूसिन आणि आयसोल्यूसिन|मिथिओनाइन् आणि सिस्टीन|ॲसपार्टीक ॲसिड आणि ग्लूटामाईन|व्हॅलिन आणि ग्लूटामिक ॲसिड
+#I16-81|17|1
+According to Eichler (1813), division Bryophyta is divided into
+आयक्लर (1813) प्रमाणे ब्रायोफायटा विभाग कुठल्या भागात आहे?
+Class Hepaticeae and Musci|Class Hepaticeae and Anthocerotae|Class Hepaticeae only|Class Anthocerotae and Musci
+क्लास हीपेटीसी आणि मसाय|क्लास हीपेटीसी आणि ॲन्थोसीरोटी|क्लास हीपेटीसी फक्त|क्लास ॲन्थोसीरोटी आणि मसाय
+#I16-82|17|2
+The First International Botanical Congress was held at ______.
+वनस्पतीशास्त्राची पहिली जागतिक परिषद ______ येथे भरली.
+Leningrad – 1837|Paris – 1867|America – 1930|Vienna – 1867
+लेनिनग्राड – 1837|पॅरिस – 1867|अमेरिका – 1930|व्हिएन्ना – 1867
+#I16-83|22|3
+The main ways of controlling the spread of HIV/AIDS are<br>a. Screening of donated blood.<br>b. Promotion of safe sexual practices and treatment of other sexually transmitted infections.<br>c. Avoidance of needle sharing.<br>d. Prevention of mother-to-child transmission with antivirals.
+एच.आय.व्ही./एड्स चा प्रसार खालील पद्धतीने काळजी घेतल्यास थांबविता येतो<br>अ. रक्तदात्यांच्या रक्ताची चाचणी.<br>ब. लैंगिक संबंधादरम्यान काळजी घेणे आणि लैंगिक रोगांचा योग्य उपचार करणे.<br>क. एकमेकांच्या सुया न वापरणे.<br>ड. योग्य औषधोपचाराने आईकडून बाळाकडे रोगाचे संक्रमण टाळणे.
+a and b above|a, b and c above|All of the above|b and d above
+वरीलपैकी अ आणि ब|वरीलपैकी अ, ब आणि क|वरीलपैकी सर्व|वरीलपैकी ब आणि ड
+#I16-84|21|2
+According to WHO, protein-calorie malnutrition is the most important public health problem in developing countries where the rates of infant mortality are very high. Which of the following is a condition in which the infant is virtually starving due to lack of calories and proteins and there is no edema?
+जागतिक आरोग्य संघटनेनुसार, प्रथिने व उर्जा यामुळे होणारे कुपोषण हा प्रगतीशील देशांच्या सार्वजनिक आरोग्याचा सर्वात महत्वाचा प्रश्न आहे कि जिथे नवजात बालकांचा मृत्यूदर खूपच आहे. खालीलपैकी कोणत्या अवस्थेमध्ये नवजात बालकांची उर्जा व प्रथिने यांच्या कुपोषणामुळे अक्षरशः उपासमार होते व त्यांच्या शरीरावर सूज नसते?
+Kwashiorkor|Marasmus|Mumps|Measles
+क्वॉशिओरकोर|मॅरस्मस|गालगुंड|गोवर
+#I16-85|23|1
+B.C.G. vaccine is used for protection against ______.
+______ या रोगावर बी.सी.जी. ही प्रतिबंधक लस म्हणून वापरली जाते.
+Tuberculosis|Typhoid|Cholera|Jaundice
+क्षयरोग|टायफॉईड (विषमज्वर)|कॉलरा|कावीळ
+#A16-71|6|2
+The velocity of radio waves is ______.
+रेडिओ तरंगाचा वेग ______ असतो.
+greater than the velocity of light|as that of the velocity of light|less than the velocity of light|none of the above
+प्रकाशाच्या वेगापेक्षा जास्त|प्रकाशाच्या वेगाएवढाच|प्रकाशाच्या वेगापेक्षा कमी|वरील एकही नाही
+#A16-72|3|3
+A rainbow in the sky is formed due to:
+आकाशातील इंद्रधनुष्य कशामुळे तयार होते?
+Interference of sunlight due to dust particles|Diffraction of sunlight around raindrops|Dispersion of sunlight by raindrops|Scattering of sunlight due to dust particles
+सूर्यप्रकाशाचे धुळीकणामुळे व्यतिकरण|सूर्यप्रकाशाचे पावसाच्या थेंबामुळे विवर्तन|सूर्यप्रकाशाचे पावसाच्या थेंबामुळे अपस्करण|सूर्यप्रकाशाचे धुळीकणामुळे विकिरण
+#A16-73|5|4
+A mixture of chemically inactive gases is filled in the electric bulb, because:<br>(a) it prevents the oxidation of tungsten metal filament.<br>(b) it enhances the melting point of tungsten metal filament.<br>(c) inert gases are available in abundance and cheap.<br>(d) it helps to enhance the intensity of light.
+विद्युत दिव्यामध्ये रासायनिक दृष्ट्या निष्क्रिय वायूंचे मिश्रण भरलेले असते, कारण:<br>(a) टंगस्टन धातूच्या कुंडलाचे ऑक्सिडेशन होऊ देत नाहीत.<br>(b) टंगस्टन धातूच्या कुंडलाचा द्रवणांक वाढवितात.<br>(c) निष्क्रिय वायू विपूल व स्वस्त असतात.<br>(d) प्रकाशाची तीव्रता वाढविण्यास मदत करतात.
+(a), (b) and (d) are true|(b), (c) and (d) are true|Only (b) is true|Only (a) is true
+(a), (b) आणि (d) सत्य आहेत|(b), (c) आणि (d) सत्य आहेत|फक्त (b) सत्य आहे|फक्त (a) सत्य आहे
+#A16-74|24|4
+Chlorofluorocarbon (CFCs) compounds are called Freons. Which statement amongst the following about them is <b>incorrect</b>? Freons are ______
+क्लोरोफ्लोरोकार्बन (CFCs) संयुगांना फ्रिऑन म्हणतात. खालीलपैकी कोणते विधान त्यांच्याबाबत <b>चूक</b> आहे? फ्रिऑन हे ______
+chemically unreactive, non-toxic and odourless|used as a solvent, aerosol propellants and blowing agents for plastic foam|broken down in the upper layer of the atmosphere by the powerful UV radiations emitted by the sun|none of the above
+रासायनिक अक्रियाशील, बिनविषारी आणि गंधहीन असतात|द्रावक म्हणून, सूक्ष्मतुषार प्रणोदनकारी आणि आकार्याच्या फेसासाठी स्पंजनकारक म्हणून वापरले जातात|अवकाशाच्या वरील पट्टयात, सूर्याच्या जंबुलातीत किरणांमुळे विघटन पावतात|वरीलपैकी कोणतेही नाही
+#A16-75|7|1
+In 1808 which English school teacher proposed the atomic theory?
+सन 1808 मध्ये कोणत्या इंग्रजी शाळा शिक्षकाने अणू सिद्धांताचा शोध लावला?
+John Dalton|Sir Isaac Newton|Plato and Aristotle|Leucippus
+जॉन डाल्टन|सर आयझॅक न्यूटन|प्लॅटो आणि अरिस्टोटल|ल्युसीप्पस
+#A16-76|9|3
+The chemical formula of the iron ore Limonite is ______.
+लिमोनाइट ह्या लोखंडाच्या धातुकाचे रासायनिक रेणुसूत्र ______ हे आहे.
+Fe₂O₃|Fe₃O₄|FeO(OH)|FeCO₃
+=
+#A16-77|20|1
+Tikka disease is one of the serious diseases commonly found on:
+‘टीक्का डिसीज्’ हा रोग सामान्यतः कोणत्या पिकावर आढळतो?
+Groundnut|Tomato|Cotton|Lemon
+भुईमूग|टमाटे|कपाशी|लिंबू
+#A16-78|19|4
+Which of the following is a micro element useful in plant growth?
+वनस्पती वाढीसाठी आवश्यक सूक्ष्म अन्नद्रव्य कोणते?
+Sulphur|Potassium|Magnesium|Zinc
+सल्फर|पलाश|मॅग्नेशियम|जस्त
+#A16-79|19|4
+The framework elements of plants are:
+वनस्पतीच्या शरीर बांधणीसाठी (घडन) कोणते घटक आवश्यक आहेत?
+Magnesium, Copper and Iron|Copper, Carbon and Oxygen|Manganese, Calcium and Nitrogen|Carbon, Hydrogen and Oxygen
+मॅग्नेशीयम, तांबे आणि लोह|तांबे, कर्ब (कार्बन) आणि प्राणवायू|मँगनीज, कॅल्सीयम आणि नत्रवायू|कर्ब (कार्बन), हायड्रोजन आणि प्राणवायू
+#A16-80|13|3
+Which one of the following fishes has an asymmetric tail fin?
+खालीलपैकी कोणत्या माशांचा पुच्छ पर असममित असतो?
+Pomfret|Bombay duck|Shark|Eel
+पापलेट|बोंबील|मोरी|वाम
+#A16-82|2|4
+The sequence of ear ossicles in the middle ear, from outer to inner side, is as follows:
+मध्यकर्णात असलेल्या कानातील हाडांचा (ऑसीकल्स) क्रम बाहेरून आत, अशा प्रकारचा आहे:
+Stapes, incus, malleus|Incus, malleus, stapes|Malleus, stapes, incus|Malleus, incus, stapes
+स्टेपस, इन्कस, मॅलेयस|इन्कस, मॅलेयस, स्टेपस|मॅलेयस्, स्टेपस, इन्कस|मॅलेयस, इन्कस, स्टेपस
+#A16-83|22|3
+Which is the X-linked chromosome disorder from amongst the following?
+खालीलपैकी कोणता गुणसूत्रीय आजार X-गुणसूत्रामुळे होतो?
+Goitre|Graves disease|Colour blindness|Hashimoto disease
+गलगंड|ग्रेवस् आजार|रंगआंधत्व|हाशीमोटो आजार
+#A16-84|23|1
+Which are the vaccines earliest given to a newborn child?
+नवजात शिशूला कोणत्या लसी सर्वात प्रथम दिल्या जातात?
+B.C.G. + Oral polio + Hepatitis B|M.M.R. + Typhoid|Typhoid + D.T.P.|D.T.P. + Oral polio + M.M.R.
+बि.सि.जि. + ओरल पोलिओ + हेपॅटायटिस् बी|एम.एम.आर. + टाइफॉइड|टाइफॉइड + डि.टि.पि.|डि.टि.पि. + ओरल पोलिओ + एम.एम.आर.
+#A16-85|23|1
+Match the scientists from Column A with their discoveries from Column B.<br>(a) A. Fleming (b) S.A. Waksman (c) E. Jenner (d) Pasteur<br>(i) smallpox vaccine (ii) anthrax vaccine (iii) enzyme lysozyme (iv) streptomycin
+अ स्तंभातील शास्त्रज्ञांच्या जोड्या ब स्तंभातील त्यांच्या शोधा बरोबर जुळवा:<br>(a) ॲ. फ्लेमिंग (b) एस्.ॲ. वॉक्समन (c) ई. जेन्नर (d) पाश्चर<br>(i) देवी रोगाची लस (ii) ॲन्थ्रक्सची लस (iii) एन्झाइम लायसोझाइम (iv) स्ट्रेप्टोमायसीन
+a-iii, b-iv, c-i, d-ii|a-ii, b-iii, c-iv, d-i|a-iv, b-i, c-iii, d-ii|a-i, b-ii, c-iv, d-iii
+=
+#S15-71|5|1
+The kWh energy corresponding to the value of one unit of electric bill is:
+वीज बिलातील एका युनिटचे kWh ऊर्जा मूल्य किती?
+36 × 10⁵ Joules|38 × 10⁵ Joules|40 × 10⁵ Joules|42 × 10⁵ Joules
+36 × 10⁵ ज्यूल्स|38 × 10⁵ ज्यूल्स|40 × 10⁵ ज्यूल्स|42 × 10⁵ ज्यूल्स
+#S15-72|1|3
+The first Indian space observatory satellite dedicated entirely to astronomy is ______.
+खगोलशास्त्राला समर्पित केलेली भारताची पहिली अंतरीक्ष उपग्रह वेधशाळा ______ होय.
+Astronaut|Mars Orbiter Mission|Astrosat|None of these
+ॲस्ट्रोनॉट|मार्स ऑर्बिटर मिशन|ॲस्ट्रोसॅट|यापैकी नाही
+#S15-73|3|2
+Lenses of spectacles are made of ______.
+चष्म्यांचे भिंग ______ यापासून बनवतात.
+Pyrex glass|Flint glass|Ordinary glass|Cobalt glass
+पायरेक्स काच|फ्लिंट काच|सामान्य काच|कोबाल्ट काच
+#S15-74|9|1
+What does an amalgam must contain?
+अमलगममध्ये नितांत आवश्यक काय असते?
+Mercury|Silver|Iron|Platinum
+पारा|चांदी|लोह|प्लॅटिनम
+#S15-75|11|3
+Destructive distillation of coal gives industrial organic chemicals. Destructive distillation is essentially carried out:
+कोळश्याच्या डिस्ट्रक्टिव्ह डिस्टिलेशनने औद्योगिक रसायने प्राप्त होतात. डिस्ट्रक्टिव्ह डिस्टिलेशन कसे केले जाते?
+with the aid of ice|in the presence of air|in the absence of air|below the earth’s surface
+बर्फाच्या सहाय्याने|हवेच्या सहाय्याने|पोकळीत|जमीनीखाली
+#S15-76|9|4
+What from amongst the following resembles gold in appearance and is hence called “Fool’s gold”?
+पुढीलपैकी काय सोन्यासारखे दिसते म्हणून “फूल्स् गोल्ड”/“मुर्खांचे सोने” असे ओळखले जाते?
+Hematite|Magnetite|Siderite|Pyrite
+हेमॅटाईट|मॅग्नेटाईट|सायडेराईट|पायराईट
+#S15-77|19|3
+Which of the following is an essential element playing an important role in plant growth?
+वनस्पतीवाढीसाठी अत्यावश्यक भूमिका प्रदान करणारे अन्नद्रव्य खालीलपैकी कोणते?
+Molybdenum|Boron|Nitrogen|Copper
+मोलीबडीनम|बोरॉन|नत्र|तांबे
+#S15-78|17|2
+Which of the following groups is well known as ‘Dual plant’?
+खालीलपैकी कोणता ग्रुप ‘ड्युअल प्लान्ट’ म्हणून ओळखला जातो?
+Algae|Lichens|Angiosperms|Fungi
+शैवाळ|लायकेन्स्|ॲन्जीओस्पर्मस्|कवक
+#S15-79|19|1
+______ is commonly used as a green manure and cultivated in rotation with cereals.
+______ ही वनस्पती बहुतांशी हिरवळीचे खत म्हणून वापरली जाते आणि तीची तृणधान्याच्या पीकांबरोबर फेरपालट म्हणुन लागवड करतात.
+<i>Sesbania cannabina</i> (Dhaincha)|<i>Tridax procumbens</i>|<i>Hibiscus rosasinensis</i>|<i>Synedrella nodiflora</i>
+सेसबानिया कॅनाबीना (धैंच्या)|ट्रायडॅक्स प्रोकुंबन्स|हिबीसकस रोझासायनेनसीस|सिनेड्रीला नोडीफ्लोरा
+#S15-80|12|4
+Which of the following animals shows radial symmetry?
+खालीलपैकी कोणता प्राणी अरीय सममित आहे?
+Frog|Pila|Fish|Starfish
+बेडूक|पायला|मासा|तारामासा
+#S15-81|12|1
+Which arthropod has all the features mentioned below?<br>(a) 2 pairs of antennae (b) Compound eyes on stalks (c) Gills for respiration (d) 3 or more pairs of mouth parts
+खाली उल्लेख केलेले सर्व गुणधर्म कोणत्या संधिपादांत असतात?<br>(a) स्पर्शिकांच्या 2 जोड्या (b) वृंतांवरील संयुक्त नेत्र (c) श्वसनासाठी कल्ले (d) मौखिक उपांगांच्या 3 वा अधिक जोड्या
+Crab|Butterfly|Centipede|Scorpion
+खेकडा|फुलपाखरू|गोम|विंचू
+#S15-82|13|3
+In which class does a Salamander fall?
+सॅलमॅन्डर् ह्या प्राण्याचे वर्गीकरण, कोणत्या वर्गात करतात?
+Aves|Mammals|Amphibia|Reptiles
+एव्हज (पक्षीवर्ग)|सस्तन प्राणिवर्ग|उभयचर प्राणिवर्ग|सरीसृप
+#S15-83|6|2
+What radiation is used to prevent sprouting of vegetables like potatoes and onions?
+बटाटे, कांदे यांसारख्या भाज्यांना कोंब येऊ नयेत यासाठी कोणत्या किरणांचा मारा करतात?
+Alpha|Gamma|Microwave|Ultraviolet
+अल्फा|गॅमा|मायक्रोवेव्हस्|अल्ट्राव्हायलेट (अतिनील)
+#S15-84|22|4
+Which of the following bacteria can grow in airtight sealed food containers?
+हवाबंद डब्यातील खाद्यपदार्थांमध्ये कोणता जीवाणू वाढण्याची शक्यता असते?
+Staphylococcus|Bacillus|Streptococcus|Clostridium
+स्टॅफिलोकोकस|बासिलस|स्ट्रेप्टोकोकस|क्लोस्ट्रिडियम
+#S15-85|22|1
+What drug is used for the management and treatment of HIV infection?
+एच.आई.व्ही. लागणच्या व्यवस्थापन आणि उपचारासाठी कोणते औषध वापरतात?
+Ritonavir|Penicillin|Rifampicin|Vancomycin
+रिटोनावीर|पेनिसिलिन|रिफांपिसीन|वान्कोमाइसिन
+#A15-71|2|1
+Sound can be heard distinctly at longer distances in winter or in rainy season rather than in summer because
+उन्हाळ्यापेक्षा हिवाळा किंवा पावसाळ्यात ध्वनी लांब अंतराहून स्पष्टपणे ऐकू येतो, कारण
+humidity in the air is greater in winter or in rainy season|air pressure is greater in winter or in rainy season|air pressure is less in summer|humidity and air pressure are greater in winter or in rainy season
+हिवाळा किंवा पावसाळ्यात हवेतील आर्द्रता जास्त असते|हिवाळा किंवा पावसाळ्यात हवेचा दाब जास्त असतो|उन्हाळ्यात हवेचा दाब कमी असतो|हिवाळा किंवा पावसाळ्यात हवेतील आर्द्रता व हवेचा दाब जास्त असतो
+#A15-73|6|1
+The emission of an alpha (α) particle from an unstable nucleus reduces
+अस्थिर अणु केंद्रकामधून अल्फा (α) कण उत्सर्जित झाल्यानंतर कसे कमी होतात?
+the atomic number by 2 and mass number by 4|the atomic number by 4 and mass number by 2|the atomic number by 4 and mass number by 4|the atomic number by 2 and mass number by 2
+अणु अंक 2 नी व अणु वस्तुमानांक 4 नी|अणु अंक 4 नी व अणु वस्तुमानांक 2 नी|अणु अंक 4 नी व अणु वस्तुमानांक 4 नी|अणु अंक 2 नी व अणु वस्तुमानांक 2 नी
+#A15-74|10|1
+When the pH of a solution increases from 1 to 4, the concentration of H⁺ ions
+जर द्रावणाचा पी.एच. (pH) 1 पासून 4 पर्यंत वाढविल्यास त्यातील हैड्रोजन (H⁺) ची तीव्रता
+Decreases|Increases|Remains same|Cannot be stated
+कमी होते|वाढत जाते|तसेच राहते|सांगता येत नाही
+#A15-75|9|2
+The percentage of Aluminium in the Earth’s crust is
+पृथ्वीच्या भुपृष्ठावर ॲल्युमिनिअम हा धातू शेकडा किती प्रमाणात आढळतो?
+20 to 25%|7 to 8%|70 to 75%|50 to 60%
+20 ते 25%|7 ते 8%|70 ते 75%|50 ते 60%
+#A15-76|8|2
+Which of the following elements is said to be a metalloid?
+खालीलपैकी कोणते मुलद्रव्य धातूसदृश्य आहे?
+Aluminium (Al)|Silicon (Si)|Lead (Pb)|Calcium (Ca)
+ॲल्युमिनिअम (Al)|सिलीकॉन (Si)|लीड (Pb)|कॅल्शिअम (Ca)
+#A15-77|12|4
+The silver fishes commonly live among
+सिलव्हर फिश सर्वसाधारणपणे कशा सोबत आढळतात?
+Rocks|Algae|Other fishes|Old books
+खडक|शेवाळ|इत्तर मत्स्यांसोबत|जुनी पुस्तके
+#A15-78|13|4
+The amphibian with tail and limbs is
+शेपूट आणि पाय असणारा हा उभयचर वर्गातील प्राणी होय
+Caecilian|Toad|Frog|Salamander
+सिसिलियन|भेक|बेडूक|सलॅमँडर
+#A15-79|15|1
+Which hormone is required for natural parturition?
+नैसर्गिक प्रसूतिसाठी लागणारे संप्रेरक कोणते?
+Oxytocin|Vasopressin|Adrenaline|Thyroxine
+ऑक्सीटोसीन|व्हासोप्रिसीन|ॲड्रेनॅलीन|थायरोक्झीन
+#A15-80|20|3
+The most effective fungicide, Bordeaux mixture, is prepared from ______ and ______.
+अतिशय परिणामकारक बुरशीनाशक बोर्डोमिश्रण हे ______ आणि ______ पासून तयार करतात.
+Lime and Sulphur|Lime and Sodium|Copper sulphate and Lime|Copper sulphate and Wettable sulphur
+लाईम आणि सल्फर|लाईम आणि सोडियम|कॉपर सल्फेट आणि लाईम|कॉपर सल्फेट आणि वेटेबल सल्फर
+#A15-82|19|2
+______ and ______ have the power of fixing free nitrogen and hence are used in waterlogged rice fields to increase the soil fertility.
+______ आणि ______ यांना हवेतील नत्र स्थिरीकरणाची शक्ती आहे आणि त्यामुळे त्यांचा दलदलीत भात शेती मध्ये जमिनीची सुपिकता वाढवण्यासाठी उपयोग करतात.
+<i>Chlamydomonas</i> and <i>Chlorella</i>|<i>Nostoc</i> and <i>Anabaena</i>|<i>Pandorina</i> and <i>Eudorina</i>|<i>Ulothrix</i> and <i>Ulva</i>
+क्लॅमॅडोमोनास आणि क्लोरेला|नॉसटॉक आणि ॲनाबीना|पँडोरिना आणि यूडोरिना|युलोथ्रीक्स आणि अुलव्हा
+#A15-83|21|4
+Protein can provide ______ energy per gram.
+एक ग्राम प्रथिनांमधून ______ ऊर्जा मिळते.
+9 kcals|7 kcals|2 kcals|4 kcals
+9 किलोकॅलरी|7 किलोकॅलरी|2 किलोकॅलरी|4 किलोकॅलरी
+#A15-84|21|2
+The transgenic rice, popularly called “Golden Rice”, contains good quantities of
+लिंगपरिवर्तित तांदुळ जो “सोनेरी तांदुळ” म्हणूनहि ओळखला जातो, त्यात मुख्यत्वे काय असते?
+Anthocyanins|β-carotene|Agglutinin|Haemopoietin
+ॲन्थोसायनीन|बिटा-कॅरोटीन|अग्लूटीनीन|हिमोपॉइटिन
+#A15-85|16|1
+The order of different steps involved in renal excretion is as follows:
+मूत्रपिंडाद्वारे होणाऱ्या उत्सर्जन प्रक्रियेतील विविध क्रियांचा क्रम खालीलप्रमाणे असतो
+Filtration, Reabsorption, Secretion and Excretion|Secretion, Filtration, Reabsorption and Excretion|Reabsorption, Filtration, Secretion and Excretion|Filtration, Secretion, Reabsorption and Excretion
+गाळणे, पुनःशोषण, स्रवणे (स्रावहोणे) आणि उत्सर्जन|स्रवणे, गाळणे, पुनःशोषण आणि उत्सर्जन|पुनःशोषण, गाळणे, स्रवणे आणि उत्सर्जन|गाळणे, स्रवणे, पुनःशोषण आणि उत्सर्जन

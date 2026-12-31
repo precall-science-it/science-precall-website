@@ -1,0 +1,400 @@
+#A12-21|14|1
+What is Ornithology?
+ऑर्निथॉलॉजी म्हणजे काय?
+Study of birds|Study of bones|Study of earth|None of the above
+पक्ष्यांचा अभ्यास|हाडांचा अभ्यास|पृथ्वीचा अभ्यास|वरीलपैकी काहीही नाही
+#A12-22|19|2
+From those given below which element is a Micronutrient?
+खालीलपैकी कोणते मूलद्रव्य हे सूक्ष्मपोषद्रव्य आहे?
+Phosphorous|Zinc|Nitrogen|Sulphur
+फॉस्फरस|जस्त|नत्र|गंधक
+#A12-23|4|1
+What does hygrometer measure?
+हायग्रोमीटर काय मोजते?
+Relative humidity|Relative density of liquids|The water flow of a river|None of the above
+सापेक्ष आर्द्रता|द्रवांची सापेक्ष घनता|नदीच्या पात्रातील प्रवाह|वरील काहीही नाही
+#A12-24|4|1
+Why do we use cloth strips dipped in salt water instead of those dipped in normal water when a person has a fever?
+व्यक्तीला ताप आल्यास साध्या पाण्याच्या कापडी घड्याऐवजी मीठाच्या पाण्याच्या कापडी घड्या का वापरतात?
+Salt + water → endothermic reaction|Salt + water → exothermic reaction|Salt and water are easily available|Salt dissolves in water easily
+मीठ + पाणी → उष्माग्राही क्रिया|मीठ + पाणी → उष्मादायी क्रिया|मीठ व पाणी सहज उपलब्ध असते|मीठ पाण्यात सहज विरघळते
+#A12-25|22|1
+To which class does the disease Filariasis belong?
+फायलेरिअसिस हा रोग कोणत्या वर्गामध्ये मोडतो?
+Endemic diseases|Epidemic diseases|Pandemic diseases|Communicable diseases
+प्रदेशनिष्ठ रोग|व्यापक रोग|सार्वदेशिक रोग|संक्रामक रोग
+#A12-26|19|4
+What harms the natural microbial flora?
+नैसर्गिक सूक्ष्मजैविक वनस्पतींचे नुकसान कशामुळे होते?
+organic farming|irrigation|compost|chemical fertilizers
+सेंद्रिय शेतीमुळे|जलसिंचनामुळे|कंपोस्ट खतांमुळे|रासायनिक खतांमुळे
+#A12-27|10|3
+Which of the following statements is a wrong statement?
+खाली दिलेल्या विधानांमध्ये चुकीचे विधान कोणते आहे?
+Copper sulphate is used to determine sugar in the urine of diabetic person.|Ferrous sulphate is used in the preparation of ink.|Calcium carbonate is used in laboratories for sealing air gaps in apparatus.|Bleaching powder is used for disinfecting drinking water.
+मधुमेह झालेल्या व्यक्तिच्या मुत्रातील ग्लुकोजचे प्रमाण ठरविण्यासाठी कॉपर सल्फेट वापरतात.|शाई तयार करण्यासाठी फेरस सल्फेट चा उपयोग करतात.|प्रयोगशाळेत उपकरणे वाताभेद्य करण्यासाठी कॅल्शिअम कार्बोनेट वापरतात.|पाणी निर्जंतुक करण्यासाठी विरंजक चूर्ण वापरतात.
+#A12-28|15|2
+What is the main function of lungs?
+फुफ्फुसाचे मुख्य कार्य कोणते?
+Supply blood|Purify blood|Help in digestion|Store digested food
+रक्त पुरवठा|रक्ताचे शुद्धीकरण|पचनप्रक्रियेस मदत|पचन झालेले अन्न साठवणे
+#A12-29|7|1
+Isotopes of an element have:
+मूलद्रव्यांची समस्थानिके म्हणजे:
+same atomic number but different atomic mass number.|same atomic mass number but different atomic number.|same atomic number and same atomic mass number.|none of the above
+अणुक्रमांक सारखा परंतु अणुवस्तुमानांक भिन्न.|अणुवस्तुमानांक सारखा परंतु अणुक्रमांक भिन्न.|अणुक्रमांक सारखा व अणुवस्तुमानांक सारखा.|वरीलपैकी एकही नाही
+#A12-30|1|2
+When body is thrown in upward direction then:
+एखादा पदार्थ उर्ध्व दिशेने फेकला असतांना त्याची:
+Kinetic energy goes on increasing and simultaneously potential energy decreases.|Kinetic energy goes on decreasing and simultaneously potential energy increases.|Kinetic energy and potential energy both increase.|Kinetic energy and potential energy decrease.
+गतिज ऊर्जा वाढत असते व स्थितिज ऊर्जा कमी होत जाते.|गतिज ऊर्जा कमी होत जाते व स्थितिज ऊर्जा वाढत जाते.|गतिज ऊर्जा व स्थितिज ऊर्जा दोन्ही वाढतात.|गतिज ऊर्जा व स्थितिज ऊर्जा दोन्ही कमी होत जातात.
+#A12-31|9|4
+Which metal prevents the rusting of iron?
+कोणता धातू लोखंडाचे गंजणे रोखतो?
+Copper|Aluminium|Silver|Zinc
+तांबे|ॲल्युमिनिअम|सिल्वर|जस्त
+#A12-32|6|3
+Which radiations are used to prevent sprouting of onions or potatoes?
+कांदे, बटाटे यांना कोंब फुटू नयेत यासाठी कोणत्या किरणांचा मारा करतात?
+Alpha|Beta|Gamma|U.V.
+अल्फा|बीटा|गॅमा|यु.व्ही.
+#A12-33|11|1
+Which of the following is a fossil fuel?
+खालीलपैकी जीवाश्म इंधन कोणते?
+Petroleum|Wax|Biodiesel|Wood
+पेट्रोलिअम|मेण|बायोडिझेल|लाकूड
+#A12-34|22|4
+To which patients is DOTS treatment given?
+DOTS हा उपचार कोणत्या रुग्णांसाठी आहे?
+Polio|AIDS|Hepatitis|Tuberculosis
+पोलिओ|एडस्|हेपॅटिटिस|क्षय
+#A12-35|20|1
+From which botanical species pesticides for the control of pests and diseases be obtained?
+किटकनाशक आणि रोगनाशक द्रव्य खालीलपैकी कोणत्या वनस्पतीपासून मिळविता येते?
+Neem|Jatropha|Ipomoea|All the above
+कडूलिंब|जॅट्रोफा|बेशरम|वरील सर्व
+#A12-36|1|4
+"To every action there is an equal and opposite reaction". Which law is this?
+"प्रत्येक क्रियेकरता तेव्हढीच व विरुद्ध प्रतिक्रिया असते". हा कोणता सिद्धान्त/नियम आहे?
+Boyle's Law|Archimedes' Principle|Newton's II law of motion|None of the above
+बॉइल्सचा नियम|आर्किमिडिजचा सिद्धांत|न्यूटनचा गतीचा दुसरा नियम|यापैकी कोणताही नाही
+#A12-37|4|1
+Why do we feel good after applying eau-de-cologne?
+यू डी कोलोन वापरल्याने आपणास हायसे कां वाटते?
+Evaporation brings in cooling effect|The cut gets healed|It does not allow flies to sit on the surface|None of the above
+बाष्पीभवनाने गारवा मिळतो|ते कापलेला भाग बरा करते|ते माश्यांना त्वचेवर बसू देत नाही|वरीलपैकी काहीही नाही
+#A12-38|21|3
+The following are some examples of food spoilage: (a) Meat becomes unpalatable. (b) Blackening of banana skin. (c) On storage, grapes lose their taste. Which of the following factors is responsible for all these spoilages?
+खाली काही अन्ननाशक प्रक्रिया दिल्या आहेत. (a) मांसाची चव बिघडणे. (b) केळ्याची साल काळी पडणे. (c) साठवण केल्यावर द्राक्षाची चव जाणे. या सर्व अन्ननाशक प्रक्रियांना जवाबदार घटक कोणता आहे?
+Intrinsic|Microbial growth|Enzymatic|Oxidation
+अंतर्घटक|सूक्ष्मजीवांची वाढ|विकारात्मक|ऑक्सिडीकरण
+#A12-39|10|3
+When pH value of a solution is 7 then what is the nature of that solution?
+जेंव्हा द्रावणाचे pH मूल्य 7 असते तेंव्हा द्रावण हे कसे असते?
+Acidic|Alkaline|Neutral|Mixture
+आम्लधर्मीय असते|आम्लारी धर्मीय असते|उदासीन असते|संमिश्र असते
+#A12-40|3|2
+Why does sky appear blue?
+आकाश निळे दिसण्यामागचे कारण कोणते?
+It is actually blue.|The atmosphere scatters blue colour more than the other colours.|All colours interfere to produce blue.|In white light the blue component dominates.
+ते खरोखर निळे आहे.|वातावरण अन्य रंगांपेक्षा निळ्या रंगाचे विकिरण जास्त करते.|सर्व रंगांचे व्यतिकरण होऊन निळा रंग मिळतो.|श्वेत प्रकाशात निळा रंग जास्त प्रभावी वाटतो.
+#S11-21|17|2
+Spirogyra is a _____ algae.
+स्पायरोगायरा _____ शेवाळ आहे.
+Blue green|Green|Red|Colourless
+नील-हरित|हरित|लाल|रंगहिन
+#S11-22|11|4
+_____ gas when cooled to –57°C, freezes and it is called dry ice.
+_____ वायू –57° से. पर्यंत थंड केल्यास तो स्थायुरुपात जातो, तेव्हा त्याला शुष्क (कोरडा) बर्फ म्हणतात.
+Nitrogen|Ammonia|Helium|Carbon dioxide
+नायट्रोजन|अमोनीया|हीलियम|कार्बन डाय-ऑक्साइड
+#S11-23|21|3
+The normal salt intake, to avoid complications like hypertension, should be
+उच्चताणासारखा आजार टाळण्यासाठी क्षारांच्या सामान्य सेवनाचे प्रमाण किती असावे?
+2.5 gm/day|7.8 gm/day|5 gm/day|1.2 gm/day
+2.5 ग्रॅम प्रतिदिन|7.8 ग्रॅम प्रतिदिन|5 ग्रॅम प्रतिदिन|1.2 ग्रॅम प्रतिदिन
+#S11-24|6|2
+The process of splitting of a heavier nucleus into lighter nuclei together with release of energy is called _____.
+जड केंद्रकाचे हलक्या केंद्रकात रूपांतर होत असताना ऊर्जा उत्सर्जित होते या अभिक्रियेस _____ म्हणतात.
+nuclear fusion|nuclear fission|chemical reaction|combination reaction
+केंद्रकीय संमीलन|केंद्रकीय विखंडीकरण|रासायनिक प्रक्रिया|संयोग प्रक्रिया
+#S11-25|15|4
+_____ initiate the process of blood clotting.
+_____ रक्त गोठण्याची क्रिया सुरु करण्याचे कार्य करतात.
+WBCs|Lymphs|RBCs|Blood platelets
+श्वेत रक्तकणिका|लसिका|लोहित रक्तकणिका|रक्तपट्टीका
+#S11-26|17|4
+Reproduction in Spirogyra takes place by _____ method.
+स्पायरोगायराचे प्रजनन खालीलपैकी _____ पद्धतीने होते.
+vegetative|sexual|vegetative and sexual|neither vegetative nor sexual
+शाकीय|लैंगिक|शाकीय आणि लैंगिक|शाकीय ही नाही किंवा लैंगिक ही नाही
+#S11-27|11|3
+Biogas contains 60% of _____ gas.
+जैव वायू मध्ये 60% प्रमाण _____ वायूचे असते.
+hydrogen|oxygen|methane|carbon dioxide
+हायड्रोजन|ऑक्सीजन|मिथेन|कार्बन डाय-ऑक्साईड
+#S11-28|17|4
+Sunflower is a _____ plant.
+सूर्यफूल ही _____ वनस्पती आहे.
+gymnospermae|monocotyledonous|pteridophyta|dicotyledonous
+अनावृत्तबीजी|एकबीजपत्री|नचोद्भिदी|द्विबीजपत्री
+#S11-29|12|1
+Snail belongs to phylum _____.
+गोगल गाय _____ ह्या संघात मोडते.
+Mollusca|Arthropoda|Echinodermata|Nematoda
+मोलुस्का|आर्थ्रोपोडा|इकायनोडर्माटा|नेमॅटोडा
+#S11-30|11|1
+In saturated hydrocarbons, bond between two carbon atoms is of _____ type.
+संतृप्त हायड्रोकार्बन मधील दोन कार्बन अणूंमध्ये _____ असतो.
+single bond|double bond|triple bond|ionic bond
+एकेरी बंध|दुहेरी बंध|तिहेरी बंध|आयनिक बंध
+#S11-31|1|2
+_____ is the smallest planet of our solar system and the one nearest to the Sun.
+_____ हा सूर्याच्या सगळ्यात जवळ आणि आपल्या सूर्यमालेतील सगळ्यात लहान ग्रह आहे.
+Venus|Mercury|Mars|Earth
+शुक्र|बुध|मंगळ|पृथ्वी
+#S11-32|10|2
+Alum is used
+तुरटी _____ वापरतात.
+for electroplating|to stop bleeding|for making statues|for manufacturing of glass and in paint industries
+विद्युत विलेपनासाठी|रक्त प्रवाह थांबविण्यासाठी|शिल्प बनविण्यासाठी|कांच व रंग बनविण्यासाठी
+#S11-33|16|2
+_____ is called powerhouse of a cell.
+पेशी मधील _____ ना पेशीचे ऊर्जा केंद्र म्हणतात.
+Green plastids|Mitochondria|Ribosomes|Lysosomes
+हरितलवक|तंतूकणिका|रायबोझोम्स|लयकारिका
+#S11-34|11|3
+LPG consists of
+एल.पी.जी. मध्ये _____ हे घटक असतात.
+methane and ethane|methane and butane|butane and isobutane|hydrogen and methane
+मिथेन आणि इथेन|मिथेन आणि ब्युटेन|ब्युटेन आणि आयसोब्युटेन|हायड्रोजन आणि मिथेन
+#S11-35|8|3
+The element having complete octet is
+पूर्ण अष्टक असलेले मूलद्रव्य _____ हे आहे.
+Mg|Na|Ne|He
+=
+#S11-36|5|4
+If a current 0.5 A is passed through a wire of resistance 20 ohm, the potential difference across the wire should be
+20 ओहम रोध असलेल्या विद्युत परिपथातून 0.5 ॲम्पियर विद्युत धारा वाहण्यासाठी त्या परिपथातील वाहकाच्या दोन टोकात _____ विभवांतर असावे.
+2 volt|1.5 volt|1 volt|10 volt
+=
+#S11-37|1|4
+If a ball is released from the terrace of a tall building, then what will be its speed after 5 seconds?
+उंच इमारतीच्या गच्चीवरून खाली सोडलेल्या चेंडुचा 5 सेकंदानंतरचा वेग किती होईल?
+98 m/s|122.5 m/s|24.5 m/s|49 m/s
+98 मी./से.|122.5 मी./से.|24.5 मी./से.|49 मी./से.
+#S11-38|4|1
+Anomalous behaviour of water means when temperature of water is raised from 0°C to 4°C it
+पाण्याचे असंगत आचरण म्हणजे पाण्याचे तापमान 0°C पासून 4°C पर्यंत वाढविले असता ते _____.
+contracts|expands|remains unchanged|initially it contracts then expands
+आंकुचन पावते|प्रसरण पावते|काहीच बदल होत नाही|सुरुवातीला आंकुचन पावते व नंतर प्रसरण पावते
+#S11-39|1|3
+MKS unit of pressure is
+MKS पद्धतीत दाबाचे एकक _____ असते.
+Newton|Dyne|Newton/m²|Dyne/cm²
+न्युटन|डाइन|न्युटन/मी²|डाइन/सेमी²
+#S11-40|6|3
+_____ rays have no mass.
+_____ किरणांना वस्तुमान नसते.
+Alpha|Beta|Gamma|X
+अल्फा|बीटा|गॅमा|क्ष
+#I11-21|16|2
+Prokaryotic cells are found in _____
+अस्पष्ट केंद्रकयुक्त पेशी _____ मध्ये आढळतात.
+Amoeba|Bacteria|Hydra|Red cells
+अमिबा|जीवाणु|जलव्याल|लाल पेशी
+#I11-22|21|3
+Alcoholism causes deficiency of _____
+मद्यपानामुळे _____ चा अभाव निर्माण होतो.
+Thiamine|Retinol|Niacin|Ascorbic acid
+थायमिन|रेटिनॉल|नायसिन|ॲस्कॉर्बिक आम्ल
+#I11-23|3|2
+If C is the velocity of light in air and refractive index of glass with respect to air is 1.5 then velocity of light in glass is given by
+C हा प्रकाशाची हवेमधील वेग असून 1.5 हा काचेचा हवासापेक्ष अपवर्तनांक असल्यास प्रकाशाची काचेमधील वेग किती?
+1.5 C|C / 1.5|C|(1.5)² C
+=
+#I11-24|4|1
+Density of water is maximum at _____
+पाण्याची घनता _____ ला उच्चतम असते.
+4° C|25° C|0° C|73° C
+=
+#I11-25|16|1
+Human being is unable to digest cellulose of vegetables because _____ enzyme is not made available in his stomach.
+मानव पालेभाज्यांतील सेल्युलोज पचवु शकत नाही, कारण _____ हे विकर त्याच्या जठरात नसते.
+Cellulase|Pepsin|Celluline|Cellupase
+सेल्युलेज|पेप्सीन|सेल्युलीन|सेल्युपेज
+#I11-26|17|2
+Which of the following is not from the class of Pteridophyta?
+खालीलपैकी कोणती वनस्पती, टेरिडोफायटा या संवहीनी वनस्पती वर्गात येत नाही?
+Filicinae|Musci|Lycopodium|Equisetinae
+फिलीसीनी|मुसी|लायकोपोडियम|इक्विसेटिनी
+#I11-27|16|3
+The most effective method of reproduction in bacteria is _____
+जीवाणुमधील प्रजननाची सर्वात प्रभावी पद्धती _____ आहे.
+Budding|Regeneration|Binary fission|Gametic union
+मुकुलायन|पुनर्जीवन|द्विविखंडन|युग्मकी एकत्रीकरण
+#I11-28|22|1
+Malaria disease is caused by _____
+मलेरिया रोग _____ मुळे होतो.
+Plasmodium|Planaria|Filaria|Aurelia
+प्लाझमोडियम|प्लॅनेरिया|फायलेरिया|ऑरेलिया
+#I11-29|24|1
+The percentage of carbon in biogeochemical cycle is _____
+जीवभूरसायन चक्रात कार्बन प्रमाण _____ आहे.
+0.03%|0.3%|3%|0.003%
+=
+#I11-30|3|1
+Which eye defect arises due to slight elongation of eye ball?
+कोणता नेत्रदोष नेत्र गोल काहीसे लांबट होण्यामुळे उद्भवतो?
+Myopia|Hypermetropia|Colour blindness|Presbyopia
+केवळ निकटदृष्टिता|केवळ दूरदृष्टिता|रंगांधता|वृद्धदृष्टिता
+#I11-31|11|2
+The solution of _____ in water is called Vinegar.
+_____ च्या पाण्यातील द्रावणाला व्हीनेगार म्हणतात.
+Methylated spirit|Acetic acid|Ethanol|Acetaldehyde
+मिथिलेटेड स्पिरीट|ॲसेटिक ॲसिड|इथेनॉल|ॲसिटाल्डिहाइड
+#I11-32|24|1
+Green house gases are _____
+_____ हे हरित गृह वायु आहेत.
+CH₄ and CO₂|CH₄ and C₂H₆|CO₂ and C₂H₆|C₂H₂ and C₂H₆
+CH₄ आणि CO₂|CH₄ आणि C₂H₆|CO₂ आणि C₂H₆|C₂H₂ आणि C₂H₆
+#I11-33|18|2
+In photosynthesis green plants convert solar energy into _____ energy.
+प्रकाश संश्लेषण क्रियेत हरित वनस्पती सौर ऊर्जेचे रूपांतर _____ ऊर्जेत करतात.
+Mechanical|Chemical|Atomic|Electric
+यांत्रिक|रासायनिक|अणु|विद्युत्
+#I11-34|3|2
+If two lenses of focal length 10 cm each are kept at 10 cm distance away from each other then what will be power of the combined lens?
+जर 10 से.मी. नाभीय अंतर असलेली दोन भिंगे एकमेकांपासून 10 से.मी. अंतरावर ठेवली तर त्यांच्या संयोगी भिंगाचा भिंगांक किती असेल?
+1 D|10 D|100 D|0.1 D
+=
+#I11-35|11|4
+The dilute solution of Acetic Acid is called as _____
+ॲसेटिक ॲसिडच्या विरल द्रावणाला _____ म्हणतात.
+Ethylene|Paraffin|Benzene|Vinegar
+इथिलीन|पॅराफिन|बेंझिन|व्हिनेगार
+#I11-36|10|3
+Which of the following is correct and balanced equation?
+खालीलपैकी अचूक व संतुलित रासायनिक समीकरण _____ हे आहे.
+CaCO₃ + 2HCl → CaCl₃ + H₂O + CO₂↑|CaCO₃ + HCl → CaCl₂ + H₂O + CO₂↑|CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂↑|CaCO₃ + 2HCl → CaCl + H₂O + CO₂↑
+=
+#I11-37|6|3
+How much energy can be obtained by converting 1 mg mass into energy?
+1 मिलीग्रॅम वस्तुमानाचे ऊर्जेत रूपांतर केल्यास किती ऊर्जा मिळु शकेल?
+9×10⁷ Joule|3×10¹⁰ Joule|9×10¹⁰ Joule|3×10² Joule
+9×10⁷ ज्यूल|3×10¹⁰ ज्यूल|9×10¹⁰ ज्यूल|3×10² ज्यूल
+#I11-38|21|1
+Which of the following substances gives us the maximum calories? Assuming same volume cup is used in each case.
+खालीलपैकी कोणत्या पदार्थापासून सर्वात जास्त कॅलरीज मिळतात? प्रत्येक वेळी सारख्या आकारमानाचा कप वापरला आहे हे गृहीत धरुन
+A cup of icecream|A cup of sharbat|A cup of milk|A cup of mango juice
+एक कप आइस्क्रीम|एक कप सरबत|एक कप दूध|एक कप आंब्याचा रस
+#I11-39|1|2
+A body of mass 'm' moving with a speed v its kinetic energy is
+'m' वस्तुमान असलेली वस्तू v या चालीने गतिमान असेल तर त्याची गतिज ऊर्जा _____
+mv²|½ mv²|⅓ mv²|½ kx²
+=
+#I11-40|4|2
+If one litre water is cooled from 4° C to 3° C then
+एक लीटर पाणी 4° से. पासून 3° से. पर्यंत थंड केल्यास
+Water's volume decreases and density increases|Water's volume increases and density decreases|Water's volume decreases and density remains constant|Water's volume increases and density remains constant
+पाण्याचे आकारमान कमी होईल व घनता वाढेल|पाण्याचे आकारमान वाढेल व घनता कमी होईल|पाण्याचे आकारमान कमी होईल व घनता स्थिर राहील|पाण्याचे आकारमान वाढेल व घनता स्थिर राहील
+#A11-21|5|3
+If a 60 W electric bulb is lighted for 6 hours, how much electrical energy is consumed?
+60 W शक्तीचा एक बल्ब 6 तास वापरला तर किती विद्युत ऊर्जा वापरली जाईल?
+10 units|360 units|0.36 unit|0.1 unit
+=
+#A11-22|6|2
+A radioactive substance has a half life of 4 hours. What fraction of the original substance will decay after 3 half lives?
+एका किरणोत्सारी पदार्थाचा अर्धआयुष्य काल 4 तास आहे. तर 3 अर्धआयुष्य कालावधीनंतर त्याच्या कितव्या हिस्स्याचा ह्रास होईल?
+1/8|7/8|1/4|3/4
+=
+#A11-23|5|2
+Power bill of solar energy per year at the rate of ₹ 5 per unit will be ₹ _____
+प्रत्येक युनिटला ₹ 5 दराने सौरशक्तीचे एका वर्षाचे बिल ₹ _____ होईल.
+85 × 10¹⁷|35 × 10¹⁷|10¹⁷|12 × 10¹⁷
+=
+#A11-24|5|1
+The electric potential difference (V) between the two points in a conductor is expressed by
+वाहकातील दोन बिंदुमधील विद्युत विभवांतर (V) _____ या द्वारे व्यक्त केला जातो.
+V = Work done (W) / Charge (Q)|V = Work done (W) / Time (t)|V = Charge (Q) / Time (t)|V = Charge (Q) / Work done (W)
+V = कार्य (W) / प्रभार (Q)|V = कार्य (W) / काळ (t)|V = प्रभार (Q) / काळ (t)|V = प्रभार (Q) / कार्य (W)
+#A11-25|1|3
+A rubber ball filled with water is having a small hole at the bottom. If this ball is used as the bob of a simple pendulum, then the time period of such a pendulum will _____ as the ball oscillates.
+एका पाण्याने भरलेल्या रबरी चेडूंच्या तळाशी छोटे छिद्र आहे. जर हा चेंडू साधा दोलक करण्यासाठी वापरला तर चेंडू दोलने घेत असताना दोलकाचा दोलन काल
+decrease|first decrease and then increase|first increase and then decrease|increase
+कमी होतो|प्रथम कमी होतो व नंतर वाढतो|प्रथम वाढतो व नंतर कमी होतो|वाढतो
+#A11-26|3|1
+Two thin lenses of focal length +4 m and –2 m are placed in contact. What is the focal length of the combined lens?
++4 m आणि –2 m नाभीय अंतरे असलेले दोन पातळ भिंगे एकमेकांना स्पर्श करून ठेवली. तर त्यांच्या संयोगी भिंगाचे नाभीय अंतर किती?
+–4 m|+2 m|+4 m|–2 m
+=
+#A11-27|11|4
+Which of the following chemicals is used as a cooling agent in air-conditioners?
+वातानुकूलित यंत्रात प्रशीतक म्हणून खालीलपैकी काय वापरतात?
+Carbon tetrachloride|Methane|Chloroform|Freon
+कार्बन टेट्राक्लोराईड|मिथेन|क्लोरोफॉर्म|फ्रेऑन
+#A11-28|10|4
+If the pH value of a solution is 7, then the solution is
+एखाद्या द्रावणाचा pH जर 7 असल्यास. ते द्रावण _____ असते.
+acidic|basic|alkaline|neutral
+आम्लधर्मी|आम्लारिधर्मी|अल्कलाईन|उदासीन
+#A11-29|6|1
+The order of penetration power of α, β and γ rays through a metal sheet is _____.
+α, β, γ या किरणांच्या धातूच्या पत्र्यातून आरपार जाण्याच्या क्षमतेनुसार क्रमसंबंध ओळखा.
+γ > β > α|α > β > γ|β > α > γ|α > γ > β
+=
+#A11-30|9|2
+On moderate heating, which of the following compounds gives off oxygen?
+मध्यम तापमानावर खालीलपैकी कोणते संयुग तापविले असता ऑक्सिजन बाहेर टाकला जातो?
+Cupric oxide|Mercuric oxide|Zinc oxide|Aluminium oxide
+क्युप्रिक ऑक्साइड|मर्क्युरिक ऑक्साइड|झिंक ऑक्साइड|ॲल्युमिनिअम ऑक्साइड
+#A11-31|4|3
+The temperature at which air becomes saturated with water vapour is called
+ज्या तापमानास हवा बाष्पाने संतृप्त होते, त्या तापमानास _____ म्हणतात.
+freezing point|melting point|dew point|boiling point
+गोठण बिंदू|द्रवणांक|दवबिंदू|उत्कलनांक
+#A11-32|24|2
+From which of the following is methane gas produced?
+खालीलपैकी कोणत्या क्षेत्रामधून मिथेन वायूची निर्मिती होते?
+Wheat field|Paddy field|Cotton field|Groundnut field
+गव्हाचे शेत|भाताचे शेत|कापसाचे शेत|भूईमूगाचे शेत
+#A11-33|15|4
+Human goitre is related to
+मानवी गलगंड _____ याच्याशी संबंधित आहे.
+iodine deficiency in the diet|overactivity of the thyroid|accelerated uptake of I₂ from the blood|All of the above
+अन्नातील आयोडिनची कमतरता|अवटू ग्रंथीचे जास्त वेगाने कार्य होणे|रक्तामधील आयोडिनचे (I₂) अतिवेगाने शोषण होणे|वरील सर्व
+#A11-34|15|1
+Insulin doses are available today at low costs because
+सध्या इन्सुलिन हे औषध कमी किंमतीत मिळते आहे, त्याचे कारण म्हणजे
+GM bacteria produce it|Bacterial food used here is inexpensive|Process of fermentation is very fast|Fermentation vessels can be used for several years
+जनुकीय परिवर्तित जीवाणू ते तयार करतात|येथे जीवाणूंना दिले जाणारे अन्न अतिशय स्वस्त आहे|किण्वनाची प्रक्रिया अतिशय वेगवान असते|किण्वन करण्याची जी संयत्रे वापरली जातात ती वर्षानुवर्ष टिकतात
+#A11-35|23|2
+'Broca Index' is concerned with calibration of general health in humans. It is obtained by subtraction of
+मानवाच्या सर्वसाधारण आरोग्याविषयी संबंधित 'ब्रोका निर्देशक' खालीलपैकी कोणाच्या वजाबाकीने मिळतो?
+weight in kg and height in metres|height in cm and 100|height in metres and weight in kg|weight in kg and height in cm
+कि. ग्रॅम मधील वजन आणि मीटर मधील उंची|सेंमी. मधील उंची आणि 100|मीटर मधील उंची आणि कि. ग्रॅम मधील वजन|कि. ग्रॅम मधील वजन आणि सेंमी. मधील उंची
+#A11-36|11|3
+While preparing liquors, _____ is not added.
+मादक पेये तयार करण्यासाठी _____ वापरले जात नाही.
+glucose|fructose|yeast|None of the above
+ग्लुकोज|फ्रुक्टोज|ईस्ट|यापैकी कोणतेही नाही
+#A11-37|21|1
+Who requires highest amount of proteins in his/her diet?
+पुढीलपैकी कोणास अन्नामधून जास्तीत जास्त प्रथिने घेण्याची गरज असेल?
+An adolescent between 12 to 18 years of age|A pregnant woman|A farm worker|A scientist
+12 ते 18 वर्षे वयोगटातील वयात येणारी व्यक्ती|गरोदर स्त्री|शेतावर काम करणारी व्यक्ती|शास्त्रज्ञ
+#A11-38|21|3
+Fats are shown at the apex of food pyramid because fats
+मेद हे अन्नशंकूच्या टोकास दाखविले जातात कारण
+are easily absorbed in our cell|perform several functions in a cell|are easily oxidised|are never stored in our body
+मेद हा आपल्या पेशींमध्ये सहजरित्या शोषले जातात|मेद आपल्या पेशींमध्ये अनेक प्रकारची कार्ये करतात|मेदांचे ऑक्सिडीकरण सहजरित्या होते|मेद आपल्या पेशींमध्ये कधीही साठविले जात नाहीत
+#A11-39|23|2
+The process of continuous progressive improvement of the health status of a population is called
+मानवी आरोग्याच्या स्थितीमध्ये सतत प्रगतिशील सुधारणा होण्याच्या क्रियेस _____ म्हणतात.
+public health|health development|personal hygiene|community hygiene
+सामाजिक आरोग्य|आरोग्य विकास|वैयक्तिक आरोग्यशास्त्र|सामाजिक आरोग्यशास्त्र
+#A11-40|22|4
+Which of the following is an inherited disease?
+पुढीलपैकी कोणता रोग वंशागत आहे?
+Hypertension|Diabetes|Leprosy|Both (1) and (2) above
+उच्चरक्तदाब|मधुमेह|कुष्ठरोग|वरीलपैकी (1) व (2) दोन्ही

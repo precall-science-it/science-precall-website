@@ -1,0 +1,86 @@
+/* Topic-wise PYQ pages: language switch, tap-to-check, exam filter and search */
+(function () {
+  const body = document.body;
+  const $ = s => document.querySelector(s);
+  const store = {
+    get: k => { try { return localStorage.getItem(k); } catch (e) { return null; } },
+    set: (k, v) => { try { localStorage.setItem(k, v); } catch (e) { /* storage blocked */ } }
+  };
+
+  function setLang(l) {
+    if (!['mr', 'en', 'both'].includes(l)) l = 'mr';
+    body.classList.remove('lang-mr', 'lang-en', 'lang-both');
+    body.classList.add('lang-' + l);
+    document.querySelectorAll('.lang-switch button').forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === l));
+    store.set('sp-pyq-lang', l);
+  }
+  setLang(store.get('sp-pyq-lang') || 'mr');
+  document.querySelectorAll('.lang-switch button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
+
+  let done = 0, right = 0;
+  const reveal = q => { const o = q.querySelector(`.opt[data-i="${q.dataset.a}"]`); if (o) o.classList.add('ok'); };
+  document.addEventListener('click', e => {
+    const opt = e.target.closest('.opt');
+    if (!opt) return;
+    const q = opt.closest('.q');
+    if (q.dataset.done) return;
+    q.dataset.done = 1;
+    const good = opt.dataset.i === q.dataset.a;
+    if (!good) opt.classList.add('no');
+    reveal(q);
+    done++; if (good) right++;
+    const s = $('#score');
+    if (s) s.textContent = `${right} right out of ${done} answered`;
+  });
+  document.addEventListener('toggle', e => {
+    const q = e.target.closest && e.target.closest('.q');
+    if (q && e.target.open) { q.dataset.done = 1; reveal(q); }
+  }, true);
+
+  const filters = $('#filters');
+  if (filters) filters.addEventListener('click', e => {
+    const b = e.target.closest('.filter-btn');
+    if (!b) return;
+    filters.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('active', x === b));
+    document.querySelectorAll('#list .q').forEach(q => { q.hidden = b.dataset.g !== 'all' && q.dataset.g !== b.dataset.g; });
+  });
+
+  const input = $('#search');
+  if (!input) return;
+  const results = $('#results'), topics = $('#topics');
+  const MAX = 40;
+  let data = null, loading = null, timer;
+  const plain = s => s.replace(/<[^>]*>/g, ' ').toLowerCase();
+  const load = () => loading || (loading = fetch(body.dataset.up + 'data/pyqs.json').then(r => {
+    if (!r.ok) throw new Error(r.status);
+    return r.json();
+  }).then(d => {
+    d.q.forEach(q => { q.s = plain([q[4], q[5], q[6].join(' '), q[7] ? q[7].join(' ') : '', q[1]].join(' ')); });
+    data = d;
+  }).catch(err => { loading = null; throw err; }));
+  const both = (en, mr, tag) => en === mr ? en : `<${tag} class="mr" lang="mr">${mr}</${tag}><${tag} class="en">${en}</${tag}>`;
+
+  function show() {
+    const words = input.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+    if (words.join('').length < 2) { results.hidden = true; topics.hidden = false; return; }
+    topics.hidden = true; results.hidden = false;
+    if (!data) {
+      results.innerHTML = '<p class="res-h">Loading questions…</p>';
+      load().then(show, () => { results.innerHTML = '<p class="res-h">The questions could not be loaded. Check your connection and type again.</p>'; });
+      return;
+    }
+    const hit = data.q.filter(q => words.every(w => q.s.includes(w)));
+    const head = !hit.length ? 'No question found. Try another word, in Marathi or English.'
+      : `${hit.length} question${hit.length > 1 ? 's' : ''} found${hit.length > MAX ? `, showing the newest ${MAX}` : ''}`;
+    results.innerHTML = `<p class="res-h">${head}</p>` + hit.slice(0, MAX).map(q => {
+      const om = q[7] || q[6], t = data.t[q[2]];
+      return `<article class="q" data-a="${q[3]}"><div class="q-meta"><span class="badge badge-blue">${q[1].replace('&', '&amp;')}</span><span class="q-src">Q. ${q[0].split('-')[1]} · <a href="pyq/${t[2]}.html#${q[0]}">${t[0]}</a></span></div>
+        <div class="q-text">${both(q[4], q[5], 'div')}</div>
+        <div class="opts">${q[6].map((o, i) => `<button type="button" class="opt" data-i="${i + 1}"><b>${i + 1}</b><span>${both(o, om[i], 'span')}</span></button>`).join('')}</div>
+        <details><summary>उत्तर पहा / Show answer</summary><p class="ans"><strong>(${q[3]})</strong> ${both(q[6][q[3] - 1], om[q[3] - 1], 'span')}</p></details></article>`;
+    }).join('');
+  }
+  input.addEventListener('focus', () => load().catch(() => {}), { once: true });
+  input.addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(show, 200); });
+  if (input.value) show();
+})();

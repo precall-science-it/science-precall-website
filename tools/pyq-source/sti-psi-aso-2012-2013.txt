@@ -1,0 +1,370 @@
+#I13-21|6|2
+What is the energy received from the sun due to?
+सुर्यापासून मिळणारी ऊर्जा ही खालील कोणत्या कारणानी होते?
+Nuclear fission|Nuclear fusion|Chemical reaction|Motion of electrons
+अणूच्या केन्द्राचे विभाजन करून|अणूच्या केन्द्राचे एकत्रीकरण करून|रासायनिक अभिक्रियेमुळे|इलेक्ट्रॉनच्या वहनामुळे
+#I13-22|1|4
+At Hydroelectric power plant _____.
+जलविद्युत प्रकल्पामध्ये _____.
+Electricity is extracted from water|Kinetic energy possessed by stored water is converted into electricity|Water is converted into steam to turn turbines and produce electricity|Potential energy possessed by stored water is converted into electricity
+विद्युत ऊर्जा पाण्यातून काढली जाते|साचलेल्या पाण्यातील गतिज ऊर्जेचे रूपांतर विद्युत ऊर्जेत केले जाते.|पाण्याचे रूपांतर वाफेत करून टरबाईनला फिरवून विद्युत निर्मिती केली जाते.|साचलेल्या पाण्यातील स्थितिज ऊर्जेचे रूपांतर विद्युत ऊर्जेत केले जाते.
+#I13-23|1|1
+Complete the following sentence meaningfully.<br>Winding of a spring in a working clock _____.
+पुढील वाक्य असे पूर्ण करा जेणेकरून त्यास योग्य अर्थ प्राप्त होईल.<br>चालू घड्याळातील गुंडाळलेली स्प्रिंग _____.
+Converts potential energy to kinetic energy|Converts kinetic energy to potential energy|Potential energy remains constant|Kinetic energy remains constant
+स्थितिज ऊर्जेचे गतिज ऊर्जेत रूपांतर करते.|गतिज ऊर्जेचे स्थितिज ऊर्जेत रूपांतर करते.|स्थितिज ऊर्जा स्थिर रहाते.|गतिज ऊर्जा स्थिर रहाते.
+#I13-24|6|2
+Match the following:<br>(I) Radioactive isotopes: (a) Uranium (b) Cobalt (c) Iodine (d) Carbon<br>(II) Applications: (i) Treatment of Cancer (ii) Treatment of Goitre (iii) Age of fossils (iv) Atomic Reactor
+जोड्या जुळवा.<br>(I) किरणोत्सारी समस्थानिके: (a) युरेनियम (b) कोबाल्ट (c) आयोडिन (d) कार्बन<br>(II) उपयोग: (i) कर्करोगावरील उपचार (ii) गॉयटर वरील उपचार (iii) अष्मांचे वय (iv) अणुभट्टी
+a-ii, b-iii, c-i, d-iv|a-iv, b-i, c-ii, d-iii|a-iii, b-iv, c-i, d-ii|a-iv, b-ii, c-iii, d-i
+=
+#I13-25|11|1
+Which of the following statements is/are true?<br>(A) Ideal fuel should have a high calorific value.<br>(B) Ideal fuel should have low ignition temperature.
+खालीलपैकी कोणते वाक्य/कोणती वाक्ये बरोबर आहेत?<br>(A) आदर्श इंधन म्हणजे जास्त उष्मांक<br>(B) आदर्श इंधन कमी तापमानास पेट घेते
+Only statement (A) is true.|Only statement (B) is true.|Both (A) and (B) are true.|Neither (A) nor (B) is true.
+फक्त वाक्य (A) बरोबर आहे.|फक्त वाक्य (B) बरोबर आहे.|दोन्ही वाक्ये (A) व (B) बरोबर आहेत.|दोन्ही वाक्ये (A) व (B) बरोबर नाहीत.
+#I13-26|2|2
+In case of propagation of sound waves:
+ध्वनीलहरींच्या प्रसारणासाठी:
+Vacuum is required.|Medium (physical object/matter) is required.|Particles of the medium travel from the source to the listener.|None of the above.
+निर्वात पोकळी आवश्यक आहे.|माध्यम (भौतिक वस्तू किंवा पदार्थ) आवश्यक आहे.|माध्यमातील कण ध्वनी स्त्रोतापासून ऐकणाऱ्यापर्यंत प्रवास करतात.|वरीलपैकी काहीही नाही.
+#I13-27|5|1
+Which of the following statements is true?<br>(A) Magnetic field lines come closer to one another near the poles of the magnet.<br>(B) Magnetic field lines originate from south pole and end at its north pole.
+खालीलपैकी कोणते वाक्य बरोबर आहे?<br>(A) चुंबकीय क्षेत्र रेषा चुंबकाच्या ध्रुवाजवळ एकत्र येतात.<br>(B) चुंबकीय क्षेत्र रेषा दक्षिण ध्रुवाजवळ तयार होतात व उत्तर ध्रुवाजवळ संपतात.
+Only statement (A) is true|Only statement (B) is true|Both (A) and (B) are true|Neither (A) nor (B) is true
+फक्त वाक्य (A) बरोबर आहे.|फक्त वाक्य (B) बरोबर आहे.|दोन्ही वाक्ये (A) व (B) बरोबर आहेत.|दोन्ही वाक्ये (A) व (B) बरोबर नाहीत.
+#I13-28|3|3
+To an astronaut, at very high altitude the sky appears dark, because:
+खूप उंचावरून प्रवास करणाऱ्या अंतराळवीरास आकाश काळे दिसते, कारण:
+There is no atmosphere at high altitude.|Scattering of light does not take place.|Both (1) and (2) are correct.|None of the above.
+खूप उंचावर वातावरण नाही.|प्रकाशाचे विकिरण होत नाही.|दोन्ही (1) व (2) सत्य आहेत.|वरीलपैकी काहीही नाही.
+#I13-29|11|4
+Match the following:<br>List I: (a) Natural gas (b) Petroleum gas (c) Fossil fuel (d) Biogas<br>List II: (i) Coal (ii) Butane (iii) Anaerobic degradation (iv) Methane
+जोड्या लावा.<br>यादी I: (a) नॅचरल गॅस (b) पेट्रोलियम गॅस (c) फॉसील फ्युअल (d) बायोगॅस<br>यादी II: (i) कोळसा (ii) ब्युटेन (iii) एनारोबिक डिग्रेडेशन (iv) मीथेन
+a-iv, b-i, c-iii, d-ii|a-i, b-ii, c-iv, d-iii|a-iii, b-ii, c-i, d-iv|a-iv, b-ii, c-i, d-iii
+=
+#I13-30|4|4
+What is the process in which, solid, on heating directly goes into gaseous state without going through liquid state known as?
+कोणत्या प्रक्रियेत, स्थायूरूप पदार्थाचे द्रवरूप पदार्थात रूपांतर न होता सरळ वायुरूप पदार्थात रूपांतर होते?
+Solidification|Liquidification|Evaporation|Sublimation
+घनीकरण|द्रवीकरण|वाष्पीभवन|संप्लवन
+#I13-31|11|2
+Which of the following is used to refine petroleum?
+खालीलपैकी कोणत्या एका पदार्थाचा पेट्रोलिअमच्या शुद्धीकरणासाठी वापर केला जातो?
+Soap|Washing soda|Bleaching powder|Baking soda
+साबण|धुण्याचा सोडा|ब्लीचिंग पावडर (विरंजक चूर्ण)|बेकिंग सोडा
+#I13-32|18|4
+In which part of the green plants, the process of photosynthesis takes place?
+प्रकाश संश्लेषणाची क्रिया हिरव्या वनस्पतीमधील कोणत्या भागात होते?
+Leaves|Green stems|Flowers to a lesser extent|All of the above
+पाने|हिरवी खोडे|थोड्या प्रमाणात फुलांमध्ये|वरील सर्व
+#I13-33|5|3
+Which of the following statements is/are true?<br>(A) Flow of electrons is from negative terminal to positive terminal.<br>(B) Direction of flow of electrons is opposite to the direction of current.
+खालीलपैकी कोणते वाक्य/कोणती वाक्ये बरोबर आहेत?<br>(A) इलेक्ट्रॉनस्‌चा प्रवाह ऋण प्रभारीत ध्रुवाकडून धन प्रभारीत ध्रुवाकडे असतो.<br>(B) इलेक्ट्रॉनच्या प्रवाहाची दिशा विद्युत धारेच्या विरुद्ध असते.
+Only statement (A) is true.|Only statement (B) is true.|Both (A) and (B) are true.|Neither (A) nor (B) is true.
+फक्त वाक्य (A) बरोबर आहे.|फक्त वाक्य (B) बरोबर आहे.|दोन्ही वाक्ये (A) व (B) बरोबर आहेत.|दोन्ही वाक्ये (A) व (B) बरोबर नाहीत.
+#I13-34|3|1
+A mirage occurs due to:
+मृगजळ पुढीलपैकी कोणत्या कारणामुळे दिसते?
+total internal reflection of light by atmospheric refraction upward.|total internal reflection of light by atmospheric refraction downward.|reflection of light from the ground.|refraction of light from the ground.
+प्रकाश किरणांचे संपूर्ण आंतरिक परावर्तन व वातावरणाचे वरच्या दिशेने वक्रीकरण/अपवर्तन|प्रकाश किरणांचे संपूर्ण आंतरिक परावर्तन व वातावरणाचे खालच्या दिशेने वक्रीकरण/अपवर्तन|प्रकाश किरणांचे जमीनीवरून परावर्तन|प्रकाश किरणांचे जमीनीवरून वक्रीकरण/अपवर्तन
+#I13-35|5|3
+Match the following:<br>List I (Electrical appliances): (a) Radio set (b) T.V. Set (c) Refrigerator (d) Electric Iron<br>List II (Usual power): (i) 120 W (ii) 750 W (iii) 80 W (iv) 150 W
+जोड्या लावा.<br>यादी I (विद्युत उपकरण): (a) रेडिओ संच (b) टी.व्ही. संच (c) फ्रिज (d) इलेक्ट्रिक प्रेस (इस्त्री)<br>यादी II (सामान्यतः पॉवर): (i) 120 W (ii) 750 W (iii) 80 W (iv) 150 W
+a-i, b-iii, c-ii, d-iv|a-iii, b-ii, c-i, d-iv|a-iii, b-i, c-iv, d-ii|a-ii, b-iv, c-iii, d-i
+=
+#I13-36|11|2
+Hydrogenated Oil (vanaspati ghee) is obtained by reducing vegetable oil. What is used as a catalyst in this reaction?
+वनस्पती तेलाचे क्षपण केले की, त्यापासून वनस्पती तूप मिळते. या अभिक्रियेत कोणते उत्प्रेरक कार्य करते?
+Manganese oxide|Raney nickel|Cobalt|Zinc
+मँगनिज आक्साइड|रेनी निकेल|कोबाल्ट|झिंक
+#I13-37|5|1
+Which of the following statements is true?<br>(A) Short length of a thick wire is used for getting low resistance.<br>(B) Short length of a thin wire is used for getting high resistance.
+खालीलपैकी कोणते वाक्य बरोबर आहे?<br>(A) कमी विद्युतरोधासाठी कमी लांबीची, जाड तार वापरतात.<br>(B) जास्त विद्युतरोधासाठी कमी लांबीची, बारीक (thin) तार वापरतात.
+Only statement (A) is true|Only statement (B) is true|Both (A) and (B) are true|Neither (A) nor (B) is true
+फक्त वाक्य (A) बरोबर आहे.|फक्त वाक्य (B) बरोबर आहे.|दोन्ही वाक्ये (A) व (B) बरोबर आहेत.|दोन्ही वाक्ये (A) व (B) बरोबर नाहीत.
+#I13-38|11|3
+Which of the following statements is/are true?<br>(A) A strong smelling substance Ethyl mercaptan is added to LPG.<br>(B) It helps to detect the gas leakage.
+खालीलपैकी कोणते वाक्य/कोणती वाक्ये बरोबर आहेत?<br>(A) जास्त वास येणारे द्रव इथाईल मेरकाप्टन एल पी जी मध्ये मिसळण्यात येते.<br>(B) तो गॅस गळती शोधतो.
+Only statement (A) is true.|Only statement (B) is true.|Both (A) and (B) are true.|Neither (A) nor (B) are true.
+फक्त वाक्य (A) बरोबर आहे.|फक्त वाक्य (B) बरोबर आहे.|दोन्ही वाक्ये (A) व (B) बरोबर आहेत.|दोन्ही वाक्ये (A) व (B) बरोबर नाहीत.
+#I13-39|2|1
+What results into production of sound?
+पुढीलपैकी कोणत्या कारणामुळे ध्वनी निर्मिती होते?
+Vibrations of the particles of the medium.|Friction of the particles of the medium.|Translational motion of the particles of the medium.|Rotational motion of the particles of the medium.
+माध्यमातील कणांच्या कंपनामुळे.|माध्यमातील कणांच्या घर्षणामुळे.|माध्यमातील कणांच्या सरळ रेषेतील गतीमुळे.|माध्यमातील कणांच्या परिवलन गतीमुळे.
+#I13-40|22|2
+Which of the following viruses enters through the mouth and affects the nervous system?
+कोणता विषाणु तोंडाद्वारे प्रवेश करून चेतासंस्थेवर परिणाम करतो?
+Hepatitis virus|Polio virus|HIV-Virus|Anti virus
+हिपटायटस व्हायरस|पोलीओ व्हायरस|एच आय व्ही व्हायरस|अँन्टीव्हायरस
+#A13-71|4|4
+Which among the following is not a physical change?
+खालिलपैकी कोणता बदल भौतिक स्वरूपाचा नाही?
+Melting of solids to liquids|Vaporization of liquids to gases|Liquefication of gases to liquids|Degradation of matter
+घन पदार्थाचे द्रव पदार्थामध्ये द्रवण होणे.|द्रवरूपाचे वायुरूपात बाष्पीभवन होणे.|वायुरूपाने द्रवरूपात द्रवीकरण होणे.|पदार्थाचे अवक्रमण होणे.
+#A13-72|16|4
+Which is the longest cell of the human body?
+मानवी शरीरातील सर्वात लांब पेशी कोणती?
+Ovum|Fat cell|Sperm|Nerve cell
+अंडपेशी|मेदपेशी|शुक्रपेशी|चेतापेशी
+#A13-73|21|4
+The energy content of food is generally measured in _____.
+अन्न पदार्थाची ऊर्जा _____ या परिमाणात मोजली जाते.
+Ergs|Coulombs|Kilojoules|Calories
+अर्ग|कूलूम्बस|किलोजूल|कॅलरीज
+#A13-74|6|2
+Energy produced in a nuclear reactor is due to:
+अणुभट्टी मध्ये होणारी उर्जा निर्मिती यामुळे होते.
+Neutralisation reaction|Nuclear fission|Chemical reaction|Displacement reaction
+उदासिनीकरण अभिक्रिया|केंद्रकीय विखंडन|रासायनिक प्रक्रिया|विस्थापन प्रक्रिया
+#A13-75|1|4
+At Hydropower Plants:
+हायड्रोपावर प्लॅन्ट मध्ये:
+Kinetic Energy possessed by stored water is converted into Electrical Energy|Electricity is extracted from water|Water is converted into steam to turn turbines to produce electricity|Potential energy possessed by stored water is converted into electricity
+कायनेटीक एनर्जीचे विद्युत उर्जेत रूपांतर होते.|विद्युत उर्जा पाण्यातून काढली जाते.|पाण्याचे वाफेत रूपांतर करून विद्युत उर्जा तयार केली जाते.|पोटेन्शियल उर्जेचे रूपांतर विद्युत उर्जेत केले जाते.
+#A13-76|3|2
+Which part of the human eye controls the amount of light entering the eye?
+मानवी डोळ्याचा कोणता भाग आत येणाऱ्या किरणांना नियंत्रित करतो?
+Cornea|Iris|Pupil|Retina
+कोरनिआ|इरीस|प्युपील|रेटीना
+#A13-77|16|1
+When an egg is placed in water it swells, but when it is placed in a salt solution it shrinks. It is due to which of the following properties?
+अंडे पाण्यामध्ये ठेवले असता फुगते, पण जर ते मीठाच्या पाण्यात ठेवले तर त्याचे आकुंचन होते. हे खालीलपैकी कुठल्या गुणधर्मामुळे होते?
+Osmosis|Surface tension|Refractive index|Viscosity
+परासरण|पृष्ठताण|अपवर्तनांक|प्रवाहिता
+#A13-78|5|3
+What are the solar cells made of?
+सोलर सेल कशापासून बनलेले असतात?
+Conductors|Insulators|Semiconductors|Superconductors
+कन्डक्टर|इनसूलेटर|सेमीकंडक्टर|सूपरकन्डक्टर
+#A13-79|12|3
+To what Phylum does Earthworm belong?
+गांडुळ हा प्राणी कोणत्या संघात येतो?
+Porifera|Coelenterata|Annelida|Mollusca
+पोरिफेरा|सिलेंटेराटा|ॲनिलिडा|मोलुस्का
+#A13-80|11|2
+Natural gas is a good fuel because:<br>(a) It has low calorific value.<br>(b) It burns smokeless.<br>(c) It doesn't produce poisonous gases.<br>Which of the above statements is/are correct?
+नॅचरल गॅस हा उत्तम गॅस आहे कारण<br>(a) त्याची कॅलोरीफीक व्हॅल्यू कमी आहे.<br>(b) तो धूरविरहीत जळतो.<br>(c) तो कोणताही विषारी वायू तयार करीत नाही.<br>वरीलपैकी कोणते विधान/विधाने बरोबर आहेत?
+(a) only|(b) and (c) only|(a) and (b) only|(a), (b) and (c)
+(a) फक्त|(b) आणि (c) फक्त|(a) आणि (b) फक्त|(a), (b) आणि (c)
+#A13-81|23|4
+Health education does not consider _____.<br>(a) Alcoholism in people<br>(b) Open air latrine<br>(c) Addictions and poverty<br>(d) Water pollution<br>(e) Smoking Addiction<br>(f) Provision of primary health services<br>(g) Vaccination of the people<br>(h) To carry out family planning surgeries
+आरोग्य शिक्षण _____ शी संबंधित नाही.<br>(a) लोकांचे दारूचे व्यसन<br>(b) उघड्यावर शौचास बसणे.<br>(c) व्यसने व दारिद्र्य<br>(d) पाण्याचे प्रदूषण<br>(e) धूम्रपानाची सवय<br>(f) प्राथमिक आरोग्य सेवेची सोय<br>(g) लोकांचे लसीकरण<br>(h) कुटूंब नियोजन शस्त्रक्रिया करणे.
+(a), (c)|(d), (e)|(b), (f)|(g), (h)
+=
+#A13-82|11|4
+What is Bakelite Polymer used in making of handles of electrical devices and cooking utensils made of?
+विजेची उपकरणे व स्वयंपाकातील भांड्यांचे हँडल ज्यापासून बनवितात ते बेकालाईट पॉलीमर कशापासून तयार करतात?
+Vinyl chloride and ethylene|Vinyl chloride and propylene|Neoprene and styrene|Phenol and formaldehyde
+व्हिनील क्लोराईड व इथिलीन|व्हिनील क्लोराईड व प्रोपीलीन|निओप्रिन व स्टेटिन|फिनॉल व फार्मलडिहाईड
+#A13-83|18|3
+Plant 'Drosera' belongs to which class of the plants?
+'ड्रॉसेरा' वनस्पती, ही वनस्पतीच्या कुठल्या वर्गामध्ये आहे?
+Autotrophic plants|Parasitic plants|Insectivorous plants|None of the above
+स्वयंपोषित वनस्पती|परजीवी वनस्पती|कीटकभक्षक वनस्पती|यापैकी नाही
+#A13-84|8|3
+In the modern periodic table elements are arranged according to their _____.
+आधुनिक आवर्तसारणीमध्ये मूलद्रव्यांची मांडणी ही त्यांच्या _____ नुसार करतात.
+Mass number|Neutron number|Atomic number|Properties
+अणुवस्तुमान|न्युट्रॉनची संख्या|अणुअंक|गुणधर्म
+#A13-85|5|3
+What are the elements of electrical heating devices usually made of?
+इलेक्ट्रीक हिटींग एलीमेंट साधारणतः कोणत्या धातुपासून बनविलेले असतात?
+Tungsten|Bronze|Nichrome|Argon
+टंगस्टन|ब्रान्झ|नायक्रोम|ऑरगान
+#S12-21|8|3
+The valency of magnesium is 2 and that of chlorine is 1. Then what is the molecular formula of magnesium chloride?
+मॅग्नेशियमची संयुजा 2 आहे व क्लोरिनची संयुजा 1 आहे. तर मॅग्नेशियम क्लोराईडचे रेणुसूत्र काय?
+Mg₂Cl₂|MgCl|MgCl₂|MgCl₃
+=
+#S12-22|5|4
+If a bulb of 60 W is connected across a source of 220 V, then how much current is flowing through it?
+जर 60 वॅटचा विद्युत बल्ब 220 व्होल्ट विभवांतर असलेल्या स्त्रोतास जोडला तर त्यामधून वाहणारी विद्युत धारा किती?
+27.27 A|2.727 A|272.7 A|0.2727 A
+=
+#S12-23|8|2
+What is the modern periodic table based on?
+आधुनिक आवर्तसारणी कशावर आधारित आहे?
+The principle of octaves|The atomic number of elements|The atomic mass of elements|The presence of triads of elements
+अष्टकाचे तत्व|मूलद्रव्यांचे अणुअंक|मूलद्रव्यांचे अणुवस्तुमान|मूलद्रव्यांचे त्रिकाचे अस्तित्व
+#S12-24|2|3
+What is the S.I. unit of frequency?
+वारंवारतेचे S.I. एकक काय आहे?
+Newton|Watt|Hertz|Joule
+न्यूटन|वॅट|हर्टझ्|ज्यूल
+#S12-25|11|1
+A substance which does not take part in a chemical reaction, but by its mere presence speeds up a chemical reaction is known as
+जो पदार्थ रासायनिक अभिक्रियेत प्रत्यक्ष भाग घेत नाही, पण त्याच्या केवळ उपस्थितीमुळे रासायनिक अभिक्रियेचा वेग वाढतो, त्याला _____ म्हणतात.
+Catalyst|Reactant|Product|None of these
+उत्प्रेरक|अभिक्रियाकारक|उत्पादिते|यापैकी नाही
+#S12-26|9|1
+The process of rusting of iron is _____ process.
+लोखंडाचे गंजणे ही _____ अभिक्रिया आहे.
+a slow|a quick|an endothermic|a quick and endothermic
+मंदगती|जलदगती|उष्माग्राही|जलदगती व उष्माग्राही
+#S12-27|22|2
+_____ of the following is not a sexually transmitted disease.
+_____ हा लैंगिकरित्या पारेषित होणारा रोग नाही.
+Gonorrhoea|Chickungunia|Syphilis|Chancroid
+गोनोऱ्हीआ|चिकुनगुनिया|सिफिलिस|कॅंक्राईड
+#S12-28|7|2
+One mole of a substance means how many number of molecules?
+एक मोल पदार्थ म्हणजे किती रेणू?
+6.022 × 10²²|6.022 × 10²³|6.022 × 10²⁴|6.022 × 10²¹
+=
+#S12-29|18|3
+What are radishes, carrots and beetroot?
+मुळा, गाजर, बीट या कोणत्या वनस्पती आहेत?
+Perennials|Annuals|Biennials|Herbs
+बहुवार्षिक|वार्षिक|द्विवार्षीक|रोपटे
+#S12-30|16|3
+Which scientist first used the term 'cell'?
+'पेशी' हे नाव कोणत्या शास्त्रज्ञाने प्रथम वापरात आणले?
+Jagdish Chandra Bose|Camillo Golgi|Robert Hooke|Robert Brown
+जगदीश चंद्र बोस|कॅमिलो गोल्गी|रॉबर्ट हुक|रॉबर्ट ब्राऊन
+#S12-31|18|1
+Which tissues are present in the hard covering of the seeds?
+बीयांच्या कडक कवचामध्ये कोणत्या ऊती आढळतात?
+Sclerenchyma|Surface|Collenchyma|Chlorenchyma
+दृढ|पृष्ठभागीय|स्थूलकोन|हरित
+#S12-32|17|3
+What is the name of the common algae which grows in water, but does not produce flower?
+पाण्यात वाढणाऱ्या, परंतु अपुष्प असणाऱ्या शैवाल या वनस्पतीचे नाव काय?
+Mucor|Penicillium|Spirogyra|Helianthus
+म्यूकर|पेनिसिलियम|स्पायरोगायरा|सुर्यफूल
+#S12-33|15|1
+About how many kilometers of blood vessels are there in the human body?
+मानवी शरीरात जवळपास किती किलोमीटर लांबीच्या रक्त वाहिन्या असतात?
+97,000|9,700|10,000|21,000
+=
+#S12-34|6|4
+The treatment of a disease like cancer by means of X-rays or radioactive substance is called
+क्ष-किरण किंवा किरणोत्सर्जी पदार्थ यांच्या सहाय्याने कर्करोगावर उपचार करण्याच्या पद्धतीला _____ म्हणतात.
+Radiometry|Radiopacity|Radio telegraphy|Radiotherapy
+प्रारणमिति|प्रारणअपार्यता|रेडिओ दूरलेखन|किरणोपचार पद्धती
+#S12-35|1|4
+A person travels a distance of 72 km in 4 hours. Then his average speed is
+एक व्यक्ती 72 किमी अंतराचा प्रवास 4 तासात पूर्ण करतो. तर त्याची सरासरी चाल _____ आहे.
+5 km/s|18 km/s|18 m/s|5 m/s
+=
+#S12-36|16|1
+Which is the largest gland in the body?
+शरीरातील सर्वात मोठी ग्रंथी कोणती?
+Liver|Salivary|Pancreas|Gastric
+यकृत ग्रंथी|लालोत्पादक ग्रंथी|स्वादुपिंड|जठर
+#S12-37|1|2
+An object of mass 10 kg is brought 10 m above ground. If acceleration due to gravity at that place is 9.8 m/s², what is the potential energy gained by the particle?
+10 kg वस्तुमान असलेला पदार्थ जमिनीपासून 10 मी उंच नेला. त्याठिकाणी गुरुत्वीय त्वरण 9.8 m/s² असेल, तर त्या पदार्थाला प्राप्त झालेली स्थितीज ऊर्जा किती?
+9800 J|980 J|98 J|9.8 J
+=
+#S12-38|21|3
+Which vitamin is produced under the skin in the early morning sunlight?
+सकाळी सूर्यप्रकाशामध्ये त्वचेच्या खाली कोणते जीवनसत्व तयार होते?
+A|B|D|C
+=
+#S12-39|5|2
+The electrical resistance of a 100 W, 240 V bulb will be
+100 वॉट व 240 व्होल्ट दिव्याचा विद्युतरोध _____ असेल.
+42 ohm|576 ohm|5760 ohm|5.76 ohm
+42 ओहम|576 ओहम|5760 ओहम|5.76 ओहम
+#S12-40|21|1
+Deficiency of which vitamin causes 'night blindness' in children?
+लहान मुलांमध्ये रातांधळेपणा हा रोग कोणत्या जीवनसत्वाच्या अभावामुळे होतो?
+A|B|C|D
+=
+#I12-21|24|4
+How much of atmosphere is formed of Nitrogen?
+वातावरणाचा किती भाग नत्रवायु व्यापतो?
+1/3|1/2|3/4|4/5
+=
+#I12-22|19|3
+Which of the following is not expected in 'Organic farming'?
+'सेंद्रीय शेती' प्रकारात, खालीलपैकी काय अपेक्षित नाही?
+Use of animal excreta|Use of botanical insecticides|Use of chemical fertilizers and insecticides|None of the above
+जनावरांच्या मल-मूत्रांचा वापर|वनस्पतीजन्य किटकनाशकांचा वापर|रासायनिक खत व किटकनाशकांचा वापर|वरीलपैकी काहीही नाही
+#I12-23|22|1
+Infection by the _____ causes AIDS.
+_____ विषाणूच्या संसर्गाने एड्स होतो.
+Human immuno-deficiency virus|Human initiative deficiency virus|Human immuno-dangerous virus|None of the above
+ह्युमन इम्युनो डेफिसियन्सी व्हायरस|ह्युमन इनिसिएटीव्ह डेफिसियन्सी व्हायरस|ह्युमन इम्युनो डेंजरस व्हायरस|यापैकी नाही
+#I12-24|24|4
+Which factor is responsible for Acid rain?
+आम्ल पर्जन्यासाठी खालीलपैकी कोणता घटक जबाबदार आहे?
+CO₂|CH₄|H₂S|NO₂ and SO₂
+CO₂|CH₄|H₂S|NO₂ आणि SO₂
+#I12-25|24|1
+The variety that we see in the living things that exists on the earth is called _____
+पृथ्वीवर अस्तित्वात असलेल्या सजीवांमधील विविधता म्हणजे _____
+Bio-diversity|Biology|Biotechnology|Biochemistry
+जैवविविधता|जीवशास्त्र|जैव तंत्रज्ञान|जैव रसायनशास्त्र
+#I12-26|7|2
+What is the characteristic property of the hydrogen element?
+हायड्रोजन या मूलद्रव्याचे वैशिष्ट्य कोणते?
+The nucleus of hydrogen contains neutron|The nucleus of hydrogen does not contain neutron|The nucleus of hydrogen does not contain proton|Two electrons are revolving round the nucleus of hydrogen
+हायड्रोजनच्या अणूच्या केंद्रकात न्युट्रॉन असतो|हायड्रोजनच्या अणूच्या केंद्रकात न्युट्रॉन नसतो|हायड्रोजनच्या केंद्रकात एकही प्रोटॉन नसतो|हायड्रोजनच्या केंद्रकाभोवती परिभ्रमण करणारे दोन इलेक्ट्रॉन असतात
+#I12-27|11|3
+What is used as refrigerant?
+गारव्यासाठी रेफ्रीजरंट म्हणून काय वापरतात?
+Freon|Ammonia|Both the above|None of the above
+फ्रेऑन|अमोनिया|वरील दोन्ही|वरीलपैकी काहीच नाही
+#I12-28|5|4
+Four resistances of 16 Ω each are connected in parallel. Four such combinations are connected in series. What is the total resultant resistance?
+प्रत्येकी 16 Ω रोध असणारे चार रोधित्रांची समांतर जोडणी केली. अशा प्रकारच्या चार रोधिकांची एकसरी संयोगी जोडणी केल्यास एकूण परिणामी रोध किती?
+2 Ω|4 Ω|8 Ω|16 Ω
+=
+#I12-29|21|2
+What is the main source of energy in our diet?
+आहारातील ऊर्जेचे प्रमुख स्रोत कोणते?
+Proteins|Carbohydrates|Fats|Vitamins
+प्रथिने|कर्बोदके|मेद|जीवनसत्त्वे
+#I12-30|21|3
+Choose the alternative giving Vitamins with their correct deficiency diseases.
+जीवनसत्त्वे अ, ब, क, के आणि त्यांच्या अभावामुळे होणारे रोग, याबाबत योग्य जोड्या निवडा.
+A – nightblindness, B – beriberi, C – haemorrhage, K – scurvy|A – nightblindness, B – scurvy, C – beriberi, K – haemorrhage|A – nightblindness, B – beriberi, C – scurvy, K – haemorrhage|A – nightblindness, B – scurvy, C – haemorrhage, K – beriberi
+अ – रातआंधळेपणा, ब – बेरीबेरी, क – रक्तस्त्राव, के – स्कर्व्ही|अ – रातआंधळेपणा, ब – स्कर्व्ही, क – बेरीबेरी, के – रक्तस्त्राव|अ – रातआंधळेपणा, ब – बेरीबेरी, क – स्कर्व्ही, के – रक्तस्त्राव|अ – रातआंधळेपणा, ब – स्कर्व्ही, क – रक्तस्त्राव, के – बेरीबेरी
+#I12-31|5|1
+For _____ the graph of current and voltage is not a straight line and value of resistance is not constant.
+_____ या पदार्थाच्या बाबतीत विद्युत धारा व विभवांतर यांचा जर आलेख काढला तर तो सरळरेषीय येत नाही व रोधाचे मूल्य स्थिर राहत नाही.
+Thermistor|Copper|Aluminium|Silver
+थर्मिस्टर|तांबे|ॲल्युमिनिअम|चांदी
+#I12-32|24|2
+Green house gases are
+_____ हरित गृह वायु आहेत.
+CH₄ and C₂H₆|CH₄ and CO₂|CO₂ and C₂H₆|C₂H₆ and N₂O
+CH₄ व C₂H₆|CH₄ व CO₂|CO₂ व C₂H₆|C₂H₆ व N₂O
+#I12-33|4|1
+What will be the final temperature if 1600 cal of heat is given to an ice block of mass 20 grams?
+20 ग्रॅम बर्फास 1600 कॅलरी उष्णता दिल्यास त्याचे अंतिम तापमान किती होईल?
+0°C|10°C|20°C|5°C
+=
+#I12-34|4|4
+The inner surface of the solar cooker box is painted black, because the black surface _____
+सौर कुकर पेटीच्या आतील भागास काळा रंग दिलेला असतो, कारण काळ्या रंगाचे आवरण _____
+emits the incident heat radiation|reflects the incident heat radiation|refuses the incident heat radiation|absorbs the incident heat radiation
+त्यावर पडणाऱ्या उष्मा प्रारणाला बाहेर सोडते|त्यावर पडणाऱ्या उष्मा प्रारणाला परावर्तित करते|त्यावर पडणाऱ्या उष्मा प्रारणाला अमान्य करते|त्यावर पडणाऱ्या उष्मा प्रारणाला शोषून घेते
+#I12-35|1|2
+On Vernier scale of Vernier calliper there are 25 lines and on main scale smallest division is 1 mm then least count of Vernier calliper is
+व्हर्नियर कैवारच्या व्हर्नियर स्केल वर 25 खुणा असून मुख्य मापणपट्टीवरील लघुत्तम अंतर 1 मी. मी. आहे म्हणून व्हर्नियर कैवारचे लघुत्तम माप किती मी. मी. येईल?
+0.25|0.04|2.5|1.25
+=
+#I12-36|10|2
+_____ is used in the preparation of cakes and bread to make them light and spongy.
+केक आणि पाव हलके व सछिद्र बनविण्यासाठी _____ चा उपयोग करतात.
+Sodium carbonate|Sodium bicarbonate|Calcium carbonate|Bleaching powder
+सोडिअम कार्बोनेट|सोडिअम बायकार्बोनेट|कॅल्शीअम कार्बोनेट|ब्लीचिंग पावडर
+#I12-37|7|2
+An atom of element is electrically
+मूलद्रव्याचा अणु हा विद्युतदृष्ट्या कसा असतो?
+Negatively charged|Neutral|Positively charged|Conductor
+ऋणप्रभारित|उदासीन|धनप्रभारित|प्रवाही
+#I12-38|17|4
+Cell wall of fungi is made up of tough and complex sugars called
+कवक पेशीची पेशीभित्तीका कोणत्या जटील शर्करेपासून बनलेली आहे?
+Cellulose|Glucose|Sucrose|Chitin
+सेल्युलोज|ग्लुकोज|सुक्रोज|कायटिन
+#I12-40|14|2
+Which of the following is a flying mammal?
+खालीलपैकी उडणारा सस्तन प्राणी कोणता?
+Parrot|Bat|Owl|Kite
+पोपट|वटवाघूळ|घुबड|घार

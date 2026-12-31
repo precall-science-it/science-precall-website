@@ -1,0 +1,1165 @@
+#B24-78|1|2
+State whether true or false:<br>(i) In solar PV technology, solar radiation is directly converted into electrical energy. (ii) In solar thermal technology, it is converted to heat energy. (iii) Biomass contains nitrogen only.
+विधाने चूक की बरोबर ते सांगा:<br>(i) सोलर पी.व्ही. तंत्रज्ञानात सौर ऊर्जेचे सरळ विद्युत ऊर्जेत रूपांतर होते. (ii) सोलर औष्णिक तंत्रज्ञानात तिचे उष्णता ऊर्जेत रूपांतर होते. (iii) जैविक पदार्थांमध्ये फक्त नायट्रोजन असतो.
+All false|(i), (ii) true; (iii) false|All true|(i), (iii) true; (ii) false
+सर्व चूक|(i), (ii) बरोबर; (iii) चूक|सर्व बरोबर|(i), (iii) बरोबर; (ii) चूक
+#B26-68|2|1
+Sound energy is the ______.
+ध्वनी ऊर्जा म्हणजे ______.
+Mechanical energy of the vibrating source|Electrical energy of the vibrating source|Magnetic energy of the vibrating source|All of the above
+कंपन करणाऱ्या स्रोताची यांत्रिक ऊर्जा|कंपन करणाऱ्या स्रोताची विद्युत ऊर्जा|कंपन करणाऱ्या स्रोताची चुंबकीय ऊर्जा|वरीलपैकी सर्व
+#B24-79|2|1
+What kind of waves are produced in a cylinder containing a liquid by moving its piston back and forth?
+दट्ट्या पुढे मागे हलवून द्रव असलेल्या सिलेंडरमध्ये कोणत्या प्रकारचे तरंग निर्माण होतात?
+Longitudinal|Transverse|Both|Neither
+अनुतरंग|अवतरंग|दोन्ही|दोन्हीपैकी नाही
+#B23-72|2|3
+For each 1 °C rise in temperature, the speed of sound in air increases by ______ cm/s.
+तापमानातील प्रत्येक 1 °C वाढीसाठी हवेतील ध्वनीचा वेग ______ सेमी/सेकंदने वाढतो.
+6.1|0.61|61|16
+=
+#B22-73|2|2
+Echo is heard if the distance between the source of sound and the obstacle is ______.
+प्रतिध्वनी तेव्हाच ऐकू येतो जर ध्वनीचा स्रोत आणि अडथळा यांतील अंतर ______ असेल.
+Less than 17 m|More than or equal to 17 m|Less than 7 m|None of the above
+17 मीटरपेक्षा कमी|17 मीटर किंवा त्यापेक्षा जास्त|7 मीटरपेक्षा कमी|यापैकी नाही
+#B22-72|3|4
+Light enters the eye through a thin membrane called the ______.
+ज्या पातळ पडद्याद्वारे प्रकाश डोळ्यामध्ये प्रवेश करतो त्याला ______ म्हणतात.
+Iris|Pupil|Retina|Cornea
+आयरिस|प्युपिल|रेटिना|कॉर्निया
+#B19-71|3|2
+The rainbow is the result of which phenomena?<br>(a) Refraction (b) Dispersion (c) Internal reflection (d) External reflection
+इंद्रधनुष्य खालीलपैकी कोणत्या घटनांचा परिणाम आहे?<br>(a) अपवर्तन (b) अपस्करण (c) आंतरिक परावर्तन (d) बाह्य परावर्तन
+(a), (b) only|(a), (b), (c) only|(a), (b), (c), (d)|(a), (b), (d) only
+फक्त (a), (b)|फक्त (a), (b), (c)|(a), (b), (c), (d)|फक्त (a), (b), (d)
+#B17-71|3|4
+A person cannot see objects clearly beyond 2.0 m. The power of the lens required to correct the vision is
+एका व्यक्तीला 2.0 मी. पेक्षा दूरच्या वस्तू स्पष्ट दिसत नाहीत. दृष्टिदोष दूर करणाऱ्या भिंगाची शक्ती किती?
++2.0 dioptre|−1.0 dioptre|+1.0 dioptre|−0.5 dioptre
++2.0 डायॉप्टर|−1.0 डायॉप्टर|+1.0 डायॉप्टर|−0.5 डायॉप्टर
+#B24-80|3|4
+In the electromagnetic spectrum, what is the wavelength range of visible light?
+विद्युतचुंबकीय वर्णपटामध्ये दृश्य प्रकाशाच्या तरंगलांबीची व्याप्ती किती असते?
+1 mm to 700 nm|0.1 m to 1 mm|1 nm to 400 nm|400 nm to 700 nm
+1 मिमी ते 700 nm|0.1 मी ते 1 मिमी|1 nm ते 400 nm|400 nm ते 700 nm
+#B25-68|4|3
+Latent heat of fusion is the heat required to
+विलयनाचा अप्रकट उष्मा म्हणजे ______ लागणारी उष्णता.
+heat unit mass of the substance|raise the temperature of unit mass through 1 °C|convert unit mass from solid to liquid at its melting point without rise of temperature|None of the above
+पदार्थाचे एकक वस्तुमान तापवण्यासाठी|एकक वस्तुमानाचे तापमान 1 °C ने वाढवण्यासाठी|एकक वस्तुमानाचे द्रवणांकावर, तापमान न वाढता, स्थायूतून द्रवात रूपांतर करण्यासाठी|वरीलपैकी काहीही नाही
+#B22-71|4|4
+Which of the following substances has the highest thermal conductivity?
+खालीलपैकी कोणत्या पदार्थाची औष्णिक वाहकता सर्वात जास्त असते?
+Wood|Aluminium|Glass|Silver
+लाकूड|ॲल्युमिनिअम|काच|चांदी
+#B23-73|4|2
+The unit of specific heat in the CGS system is
+विशिष्ट उष्म्याचे CGS प्रणालीतील एकक ______ आहे.
+Calorie/gram|Calorie/gram °C|Calorie °C/gram|None of the above
+कॅलरी/ग्रॅम|कॅलरी/ग्रॅम °C|कॅलरी °C/ग्रॅम|वरीलपैकी नाही
+#B21-57|4|3
+Transfer of heat from a body at low temperature to a body at higher temperature is
+कमी तापमानाच्या वस्तूतून जास्त तापमानाच्या वस्तूत उष्णतेचे स्थानांतरण
+impossible|possible by keeping both bodies in contact|possible by doing some external work|None of the above
+अशक्य आहे|दोन्ही वस्तू संपर्कात ठेवून शक्य आहे|काही बाह्य कार्य करून शक्य आहे|यापैकी नाही
+#B18-72|5|2
+Find the heat in calories generated if a current of 0.3 A is passed through a coil of resistance 418 Ω for one minute.
+0.3 A ची विद्युतधारा 418 Ω रोधाच्या कुंडलातून एका मिनिटासाठी प्रवाहित केली तर किती कॅलरी उष्णता निर्माण होईल?
+240|540|418|60
+=
+#B18-73|5|2
+Match: (a) C. V. Raman (b) George Ohm (c) Hans Oersted (d) Michael Faraday<br>(i) Magnetism due to current (ii) Electric motor (iii) Scattering of light (iv) Resistance in a circuit
+जोड्या जुळवा: (a) सी. व्ही. रामन (b) जॉर्ज ओहम (c) हॅन्स ओरस्टेड (d) मायकेल फॅरेडे<br>(i) विद्युतधारेमुळे चुंबकत्व (ii) विद्युत मोटर (iii) प्रकाशाचे विकिरण (iv) विद्युत परिपथातील रोध
+a-iii, b-iv, c-ii, d-i|a-iii, b-iv, c-i, d-ii|a-iii, b-i, c-ii, d-iv|a-iii, b-i, c-iv, d-ii
+=
+#B20-47|5|4
+Working of a solar cell is based on the
+सोलर सेलचे (सौर घट) कार्य ______ वर आधारित आहे.
+Stark effect|Coulomb effect|Zeeman effect|Photovoltaic effect
+स्टार्क इफेक्ट|कूलोम इफेक्ट|झीमन इफेक्ट|फोटोव्होल्टाइक इफेक्ट
+#B26-67|6|2
+True or false?<br>(i) In fission, heavy uranium atoms are used. (ii) Fission releases a large amount of energy. (iii) In fission a heavy atom splits. (iv) Neutrons cause a chain reaction in fission.
+सत्य की असत्य?<br>(i) विखंडन अभिक्रियेत जड युरेनिअम अणू वापरतात. (ii) विखंडनात खूप ऊर्जा बाहेर पडते. (iii) विखंडनात जड अणू विभागतात. (iv) विखंडनात न्यूट्रॉनमुळे शृंखला अभिक्रिया घडते.
+Only (iv) is false|All are true|Only (ii) is true|Only (iv) is true
+फक्त (iv) असत्य|सर्व सत्य|फक्त (ii) सत्य|फक्त (iv) सत्य
+#B25-67|6|4
+Match: (a) Alpha particle (b) Beta particle (c) Unit of radioactivity (d) Gamma rays<br>(i) Curie (ii) Electron (iii) Helium nucleus (iv) Photon of high energy
+जोड्या जुळवा: (a) अल्फा कण (b) बीटा कण (c) किरणोत्साराचे एकक (d) गॅमा किरण<br>(i) क्युरी (ii) इलेक्ट्रॉन (iii) हेलिअम केंद्रक (iv) उच्च ऊर्जेचे फोटॉन
+a-i, b-ii, c-iii, d-iv|a-i, b-iv, c-ii, d-iii|a-iii, b-i, c-iv, d-ii|a-iii, b-ii, c-i, d-iv
+=
+#B21-56|6|1
+A neutron having energy of 0.025 eV is a/an
+0.025 eV ऊर्जा असलेला न्यूट्रॉन म्हणजे
+Thermal neutron|Epithermal neutron|Fast neutron|Slow neutron
+औष्णिक न्यूट्रॉन|एपिथर्मल न्यूट्रॉन|वेगवान न्यूट्रॉन|मंद न्यूट्रॉन
+#B26-71|7|1
+How many neutrons are there in an atom of ₉₂U²³⁸?<br>(a) 92 (b) 238 (c) 330 (d) 184
+₉₂U²³⁸ च्या अणूमध्ये किती न्यूट्रॉन असतात?<br>(a) 92 (b) 238 (c) 330 (d) 184
+(b − a)|(c − a)|(a + d)|(b − d)
+=
+#B25-71|7|4
+What is the atomic mass number of the most abundant isotope of carbon?
+कार्बनच्या सर्वाधिक मुबलक समस्थानिकाचा अणुवस्तुमानांक किती आहे?
+6|14|13|12
+=
+#B22-74|7|3
+In ______ model of an atom, the angular momentum (mvr) of an electron is an integral multiple of h/2π.
+______ च्या अणूच्या मॉडेलमध्ये इलेक्ट्रॉनचा कोनीय संवेग हा h/2π या परिमाणाचा पूर्णांक गुणक आहे.
+Rutherford’s|Dalton’s|Bohr’s|Fermi’s
+रदरफोर्ड|डाल्टन|बोहर|फर्मी
+#B19-74|7|2
+The third shell of an atom can have a maximum of ______ electrons.
+अणूच्या तिसऱ्या कक्षेत जास्तीत जास्त ______ इलेक्ट्रॉन असू शकतात.
+3|18|8|32
+=
+#B18-76|7|1
+The discoverer of the electron is
+इलेक्ट्रॉनचा शोध ______ यांनी लावला.
+Sir J. J. Thomson|Goldstein|James Chadwick|Rutherford
+सर जे. जे. थॉमसन|गोल्डस्टाइन|जेम्स चॅडविक|रदरफोर्ड
+#B26-70|8|3
+Which of the following elements belongs to the ‘p’ block of the modern periodic table?
+खालीलपैकी कोणत्या मूलद्रव्याचा आवर्तसारणीमधील ‘पी’ खंडात समावेश आहे?
+Francium (Fr)|Uranium (U)|Indium (In)|Copper (Cu)
+फ्रान्सिअम (Fr)|युरेनिअम (U)|इंडिअम (In)|कॉपर (Cu)
+#B20-51|8|3
+According to Moseley, the basis for the periodic arrangement of elements is
+मोस्लेप्रमाणे, आवर्तसारणीतील मूलद्रव्यांची रचना ______ च्या आधारे आहे.
+Atomic weight|Atomic mass|Atomic number|Atomic volume
+अणुभार|अणुवस्तुमान|अणुक्रमांक|अणूचे आकारमान
+#B21-59|8|2
+Diamond is a
+हिरा ______ आहे.
+Metallic crystal|Covalent crystal|Ionic crystal|Molecular crystal
+धात्विक स्फटिक|सहसंयुज स्फटिक|आयनिक स्फटिक|रेणू स्फटिक
+#B17-75|8|4
+At room temperature H₂O is a liquid but H₂S, H₂Se and H₂Te are gases. This is due to
+सामान्य तापमानाला H₂O द्रव पण H₂S, H₂Se व H₂Te वायू असण्याचे कारण
+higher electronegativity of oxygen|hydrogen bonding|association (polymerisation) of water molecules|all of the above
+ऑक्सिजनची जास्त विद्युतऋणता|हायड्रोजन बंध|पाण्याच्या रेणूंची बहुवारिकता|वरील सर्व
+#B26-69|9|4
+Which metal can be obtained from haematite?
+हेमॅटाइटपासून कोणता धातू मिळवला जातो?
+Aluminium|Zinc|Copper|Iron
+ॲल्युमिनिअम|झिंक|कॉपर|लोखंड
+#B25-70|9|1
+Which is the principal ore of aluminium?
+ॲल्युमिनिअमचे प्रमुख खनिज कोणते?
+Bauxite|Malachite|Galena|Dolomite
+बॉक्साइट|मॅलाकाइट|गॅलेना|डोलोमाइट
+#B23-78|9|2
+German silver is an alloy of
+जर्मन सिल्व्हर हा मिश्रधातू खालील धातूंपासून तयार होतो
+Cu, Zn, Sn|Cu, Ni, Zn|Cu, Zn|Cu, Sn
+तांबे, जस्त, कथिल|तांबे, निकेल, जस्त|तांबे, जस्त|तांबे, कथिल
+#B17-73|9|2
+For metals, electrical conductivity increases in the order
+धातूंमधील विद्युतवाहकता वाढत्या क्रमाने
+Al, Ag, Cu|Al, Cu, Ag|Cu, Al, Ag|Ag, Cu, Al
+=
+#B21-60|9|4
+Because of its high strength-to-weight ratio, ______ alloy is used in aircraft and automobile industries.
+उच्च सामर्थ्य व वजन गुणोत्तरामुळे विमान व वाहन उद्योगात ______ मिश्रधातू वापरतात.
+light steel|light titanium|light copper|light aluminium
+हलके स्टील|हलके टायटॅनिअम|हलके तांबे|हलके ॲल्युमिनिअम
+#B23-80|10|3
+The terms Hard and Soft Acids and Bases were given by
+कठीण आणि मृदू आम्ल व आम्लारी या संज्ञा कोणी दिल्या?
+Brønsted|Lewis|Pearson|Franklin
+ब्रॉन्स्टेड|लेविस|पिअर्सन|फ्रँकलिन
+#B23-79|11|1
+The chemical name of aspirin is
+‘ॲस्पिरिन’ चे रासायनिक नाव
+O-Acetyl salicylic acid|O-Ethyl salicylic acid|O-Methyl salicylic acid|O-Benzoyl salicylic acid
+ओ-ॲसिटिल सॅलिसिलिक ॲसिड|ओ-इथाइल सॅलिसिलिक ॲसिड|ओ-मिथाइल सॅलिसिलिक ॲसिड|ओ-बेंझॉइल सॅलिसिलिक ॲसिड
+#B24-76|11|1
+“Zeolites” are used as ______ in the chemical industry.
+रासायनिक उद्योगांमध्ये ‘झिओलाइट’चा उपयोग ______ म्हणून करतात.
+Catalyst|Lubricant|Mordant|Alloy
+उत्प्रेरक|वंगण|रंगबंधक|मिश्रधातू
+#B18-74|11|3
+The general formula of alkynes is
+अल्काइनचे सर्वसाधारण सूत्र ______ हे आहे.
+CₙH₂ₙ₊₂|CₙH₂ₙ|CₙH₂ₙ₋₂|None of the above
+CₙH₂ₙ₊₂|CₙH₂ₙ|CₙH₂ₙ₋₂|यापैकी नाही
+#B26-72|12|3
+Which of the following does not belong to phylum Coelenterata?
+खालीलपैकी कोणता प्राणी सिलेंटेराटा संघाशी संबंधित नाही?
+Sea pen|Blue coral|Sea cucumber|Sea fan
+सी पेन|ब्लू कोरल|समुद्री काकडी (सी कुकुम्बर)|सी फॅन
+#B25-72|12|1
+Dentalium belongs to phylum
+डेन्टॅलियम हा प्राणी कोणत्या संघामध्ये मोडतो?
+Mollusca|Annelida|Arthropoda|Echinodermata
+मॉलुस्का|ॲनेलिडा|आर्थ्रोपोडा|एकायनोडर्माटा
+#B24-74|12|2
+Name the poison found in the nematoblast of Hydra.
+हायड्राच्या नेमॅटोब्लास्टमध्ये सापडणाऱ्या विषाचे नाव सांगा.
+Glutathione|Hypnotoxin|Malathion|No poison is found
+ग्लुटाथिओन|हिप्नोटॉक्सिन|मॅलेथिऑन|कोणतेही विष सापडत नाही
+#B19-77|12|1
+Platyhelminthes are best described as
+प्लॅटिहेल्मिंथीसचे सर्वोत्तम वर्णन कोणते?
+Flat, triploblastic, acoelomate|Flat, diploblastic, acoelomate|Flat, triploblastic, coelomate|Flat, triploblastic, pseudocoelomate
+चपटे, त्रिस्तरीय, देहगुहाहीन|चपटे, द्विस्तरीय, देहगुहाहीन|चपटे, त्रिस्तरीय, सत्य देहगुहा|चपटे, त्रिस्तरीय, फसवी देहगुहा
+#B26-73|13|3
+Which one of the following amphibians are blind?
+खालीलपैकी कोणते उभयचर प्राणी आंधळे आहेत?
+Frogs|Toads|Caecilians|Salamanders
+बेडूक|टोड्स|सीसीलियन|सॅलॅमँडर्स
+#B25-74|13|3
+Which animal belongs to Agnatha, the most primitive vertebrates?
+कोणता प्राणी सर्वात आदिम पृष्ठवंशीय गट अग्नाथाशी संबंधित आहे?
+Scoliodon (dogfish)|Rattus rattus (black rat)|Petromyzon (lamprey)|Loris
+स्कॉलिओडॉन (डॉगफिश)|रॅटस रॅटस (काळा उंदीर)|पेट्रोमायझॉन (लॅम्प्रे)|लोरिस
+#B24-73|13|3
+Class Pisces includes fishes because<br>(a) they are adapted to aquatic life (b) they have a three-chambered heart (c) they are cold-blooded (d) the body is covered with scales
+मासे पायसेस वर्गात मोडतात कारण<br>(a) ते जलीय जीवनास अनुकूल आहेत (b) त्यांच्या हृदयाचे तीन कप्पे असतात (c) ते शीतरक्ताचे आहेत (d) शरीरावर खवले असतात
+only (a)|only (a) and (b)|(a), (c) and (d)|(a), (b) and (c)
+फक्त (a)|फक्त (a) आणि (b)|(a), (c) आणि (d)|(a), (b) आणि (c)
+#B22-79|13|1
+Which group has only reptiles?<br>(a) Lizard, snake, frog, loris (b) Turtle, gharial, caiman, tuatara (c) Turtle, crocodile, salamander, lizard (d) Salamander, Calotes, turtle, frog
+कोणता गट फक्त सरीसृपांचा आहे?<br>(a) पाल, साप, बेडूक, लोरिस (b) कासव, घडियाल, केमन, तुआतारा (c) कासव, मगर, सॅलॅमँडर, पाल (d) सॅलॅमँडर, सरडा, कासव, बेडूक
+Only (b)|Only (b) and (c)|Only (c) and (d)|All of the above
+फक्त (b)|फक्त (b) आणि (c)|फक्त (c) आणि (d)|वरीलपैकी सर्व
+#B22-77|13|1
+Match: (a) Python molurus (b) Naja naja (c) Vipera russelli (d) Typhlops braminus<br>(i) Haemotoxic (ii) Blind snake (iii) Neurotoxic (iv) Non-poisonous
+जोड्या जुळवा: (a) पायथन मोलुरस (b) नाजा नाजा (c) व्हायपेरा रसेली (d) टायफ्लॉप्स ब्रॅमिनस<br>(i) हिमोटॉक्सिक (ii) अंध साप (iii) न्यूरोटॉक्सिक (iv) बिनविषारी
+a-iv, b-iii, c-i, d-ii|a-iii, b-iv, c-ii, d-i|a-i, b-ii, c-iv, d-iii|a-iii, b-i, c-ii, d-iv
+=
+#B24-72|14|4
+Characteristics of mammals:<br>(a) Hair on the body (b) Three-chambered heart (c) Mammary glands in females (d) Some mammals lay eggs<br>Which are correct?
+सस्तन प्राण्यांची लक्षणे:<br>(a) अंगावर केस (b) हृदयाला तीन कप्पे (c) मादीमध्ये स्तनग्रंथी (d) काही सस्तन प्राणी अंडी घालतात<br>कोणती विधाने बरोबर?
+(a) and (b) only|(b), (c) and (d)|(a) and (c) only|(a), (c) and (d)
+फक्त (a) आणि (b)|(b), (c) आणि (d)|फक्त (a) आणि (c)|(a), (c) आणि (d)
+#B21-63|14|4
+Which pairs of animal and scientific name are correct?<br>(a) Asiatic lion – Panthera leo persica (b) Royal Bengal tiger – Panthera tigris (c) Indian rhinoceros – Rhinoceros unicornis (d) Thamin deer – Cervus eldi
+प्राणी व वैज्ञानिक नाव यांच्या कोणत्या जोड्या बरोबर आहेत?<br>(a) आशियाई सिंह – Panthera leo persica (b) पट्टेरी वाघ – Panthera tigris (c) भारतीय गेंडा – Rhinoceros unicornis (d) थामिन हरिण – Cervus eldi
+Only (b) and (c)|Only (c) and (d)|Only (a) and (c)|All of the above
+फक्त (b) आणि (c)|फक्त (c) आणि (d)|फक्त (a) आणि (c)|वरीलपैकी सर्व
+#B25-79|15|4
+The ABO blood group system was discovered by
+ABO रक्तगटाचा शोध ______ यांनी लावला.
+William Harvey|Decastello|Sturli|Karl Landsteiner
+विल्यम हार्वे|डिकास्टेलो|स्टर्ली|कार्ल लँडस्टेनर
+#B21-68|15|4
+Which cholesterol is considered good cholesterol?
+कोणते कोलेस्टेरॉल चांगले कोलेस्टेरॉल म्हणून ओळखले जाते?
+LDL cholesterol|VLDL cholesterol|LDL and VLDL|HDL cholesterol
+LDL कोलेस्टेरॉल|VLDL कोलेस्टेरॉल|LDL व VLDL|HDL कोलेस्टेरॉल
+#B21-69|15|2
+When reabsorption in the kidney tubules fails, copious urination follows. What is this disorder called?
+मूत्रपिंड नलिकेतील पुनर्शोषण अयशस्वी झाल्यास भरपूर लघवी होते. या विकाराला काय म्हणतात?
+Diabetes mellitus|Diabetes insipidus|Juvenile onset diabetes|Non-insulin dependent diabetes
+मधुमेह मेलिटस|मधुमेह इन्सिपिडस|किशोरवयीन मधुमेह|इन्सुलिन अनावलंबी मधुमेह
+#B26-78|15|3
+Consider these statements about cerebrospinal fluid:<br>(a) It is a medium by which oxygen is supplied to the brain. (b) It carries away waste products. (c) It supplies nourishment to the brain. (d) It acts as a buffer protecting the brain and spinal cord.
+प्रमस्तिष्कमेरू द्रवाबाबत विधाने:<br>(a) मेंदूला ऑक्सिजन पुरवण्याचे ते माध्यम आहे. (b) तो टाकाऊ पदार्थ दूर नेतो. (c) तो मेंदूला पोषण पुरवतो. (d) तो मेंदू व मज्जारज्जूसाठी आघातप्रतिबंधक आहे.
+Only (a) and (b)|Only (d)|(a), (b), (c) and (d)|Only (b) and (c)
+फक्त (a) आणि (b)|फक्त (d)|(a), (b), (c) आणि (d)|फक्त (b) आणि (c)
+#B26-79|16|4
+Regulation of water balance, salts and pH of the blood, and excretion of waste are performed mainly by the
+पाण्याचे संतुलन, रक्तातील क्षार व pH चे नियंत्रण आणि टाकाऊ पदार्थांचे उत्सर्जन ही कार्ये प्रामुख्याने ______ करते.
+Skin|Small intestine|Liver|Kidney
+त्वचा|लहान आतडे|यकृत|मूत्रपिंड
+#B19-79|16|3
+Kupffer cells occur in
+कुफर पेशी ______ यामध्ये आढळतात.
+Brain|Kidney|Liver|Spleen
+मेंदू|मूत्रपिंड|यकृत|प्लीहा
+#B23-69|16|3
+Which is the correct order of the phases of meiosis?
+अर्धसूत्री विभाजनाच्या टप्प्यांचा योग्य क्रम कोणता आहे?
+Leptotene, Pachytene, Zygotene, Diplotene, Diakinesis|Leptotene, Diakinesis, Pachytene, Diplotene, Zygotene|Leptotene, Zygotene, Pachytene, Diplotene, Diakinesis|Diakinesis, Diplotene, Pachytene, Zygotene, Leptotene
+लेप्टोटिन, पॅचिटिन, झायगोटिन, डिप्लोटिन, डायकायनेसिस|लेप्टोटिन, डायकायनेसिस, पॅचिटिन, डिप्लोटिन, झायगोटिन|लेप्टोटिन, झायगोटिन, पॅचिटिन, डिप्लोटिन, डायकायनेसिस|डायकायनेसिस, डिप्लोटिन, पॅचिटिन, झायगोटिन, लेप्टोटिन
+#B25-75|17|3
+Match the plant group with its example:<br>(a) Algae (b) Bryophyte (c) Pteridophyte (d) Gymnosperm<br>(i) Cycas (ii) Lycopodium (iii) Funaria (iv) Chlamydomonas
+वनस्पती गट व उदाहरण यांच्या जोड्या जुळवा:<br>(a) शैवाल (b) ब्रायोफायटा (c) टेरिडोफायटा (d) अनावृत्तबीजी<br>(i) सायकस (ii) लायकोपोडियम (iii) फ्युनारिया (iv) क्लॅमिडोमोनास
+a-i, b-ii, c-iii, d-iv|a-ii, b-iv, c-i, d-iii|a-iv, b-iii, c-ii, d-i|a-iii, b-i, c-iv, d-ii
+=
+#B24-66|17|3
+Match the algae group with its example:<br>(a) Chlorophyceae (b) Phaeophyceae (c) Rhodophyceae (d) Xanthophyceae<br>(i) Sargassum (ii) Botrydium (iii) Spirogyra (iv) Polysiphonia
+शैवाल गट व उदाहरण जुळवा:<br>(a) हिरवे शैवाल (b) तपकिरी शैवाल (c) लाल शैवाल (d) पिवळे शैवाल<br>(i) सरगॅसम (ii) बॉट्रीडियम (iii) स्पायरोगायरा (iv) पॉलिसायफोनिया
+a-i, b-ii, c-iii, d-iv|a-ii, b-iv, c-i, d-iii|a-iii, b-i, c-iv, d-ii|a-iv, b-iii, c-ii, d-i
+=
+#B22-82|17|2
+Plants whose seeds are naked are classified in which group?
+ज्या झाडांची बी उघडी असते ती झाडे कोणत्या गटात मोडतात?
+Angiosperms|Gymnosperms|Tracheophyta|Cryptogams
+अँजिओस्पर्म|जिम्नोस्पर्म|ट्रॅकिओफायटा|क्रिप्टोगॅम्स
+#B18-81|17|2
+Which plant group has a vascular system and produces spores but has no seeds?
+कोणत्या वनस्पती गटात संवहनी संस्था व बीजाणू निर्मिती असते परंतु बिया नसतात?
+Bryophyta|Pteridophyta|Gymnosperms|Angiosperms
+ब्रायोफायटा|टेरिडोफायटा|अनावृत्तबीजी|आवृत्तबीजी
+#B24-67|18|3
+Which of the following is called the fruit ripening hormone?
+खालीलपैकी कोणाला फळ पिकवणारे संप्रेरक असे म्हणतात?
+Auxin|Gibberellin|Ethylene|Cytokinin
+ऑक्सिन|जिबरेलिन|इथिलीन|सायटोकायनिन
+#B21-65|18|2
+Who gave the natural classification system of plants?
+वनस्पतींची नैसर्गिक वर्गीकरण पद्धती कोणी मांडली?
+Theophrastus|Bentham and Hooker|Carl Linnaeus|G. M. Smith
+थिओफ्रास्टस|बेंथम व हुकर|कार्ल लिनीअस|जी. एम. स्मिथ
+#B26-77|19|3
+______ is considered the best soil for vigorous plant growth.
+______ ही वनस्पतीच्या जोमदार वाढीसाठी सर्वोत्तम माती आहे.
+Sandy soil|Clay soil|Loam soil|None of the above
+वालुकामय माती|चिकण माती|लोम माती|वरीलपैकी काहीही नाही
+#B25-76|19|3
+Phosphorus deficiency shows stunted growth, dark green leaves and small areas of dead tissue. These areas are called
+फॉस्फरसच्या कमतरतेमुळे वाढ खुंटते, पाने गडद हिरवी होतात व मृत ऊतींचे लहान भाग दिसतात. या भागांना काय म्हणतात?
+Chlorosis|Wilting|Necrotic spots|Leaf curling
+क्लोरोसिस|विल्टिंग|नेक्रोटिक स्पॉट्स|लीफ कर्लिंग
+#B25-77|19|4
+Which mineral plays an important role in the calcium metabolism of plants?
+वनस्पतींना कॅल्शिअम चयापचयासाठी कोणत्या खनिजाची आवश्यकता असते?
+Manganese|Copper|Zinc|Boron
+मँगनीज|तांबे|झिंक|बोरॉन
+#B20-57|19|4
+Which of the following biofertilisers is added in rice fields?
+खालीलपैकी कोणते जैविक खत भातशेतीसाठी वापरतात?
+Red algae|Brown algae|Rhizobium|Blue-green algae
+लाल शैवाल|तपकिरी शैवाल|रायझोबियम|निळे-हिरवे शैवाल
+#B26-76|20|2
+Citrus canker disease is caused by
+लिंबावरील कँकर रोग ______ या रोगकारकामुळे होतो.
+Ustilago maydis|Xanthomonas citri|Claviceps microcephala|Sphacelotheca sorghi
+उस्टिलॅगो मायडिस|झॅन्थोमोनास सिट्राय|क्लॅव्हिसेप्स मायक्रोसेफेला|स्फॅसेलोथेका सॉर्घी
+#B24-68|20|3
+Match: (a) Loose smut of wheat (b) Black stem rust of wheat (c) Tikka of groundnut (d) Leaf spot of turmeric<br>(i) Taphrina maculans (ii) Cercosporidium personatum (iii) Ustilago segetum (iv) Puccinia graminis
+जोड्या लावा: (a) गव्हाची सुटी काजळी (b) गव्हाचा खोडावरील काळा तांबेरा (c) भुईमुगाचा टिक्का (d) हळदीच्या पानावरील ठिपका<br>(i) टॅफ्रिना मॅक्युलन्स (ii) सर्कोस्पोरिडियम पर्सोनेटम (iii) उस्टिलॅगो सेजेटम (iv) पक्सिनिया ग्रॅमिनिस
+a-i, b-ii, c-iv, d-iii|a-ii, b-i, c-iii, d-iv|a-iii, b-iv, c-ii, d-i|a-iv, b-iii, c-i, d-ii
+=
+#B21-66|20|1
+Which of the following is the causal organism of wheat rust?
+कोणता कारकजीव गव्हावरील तांबेरा रोगासाठी कारणीभूत आहे?
+Puccinia graminis tritici|Xanthomonas citri|Puccinia purpurea|Plasmopara viticola
+पक्सिनिया ग्रॅमिनिस ट्रिटिसी|झॅन्थोमोनास सिट्राय|पक्सिनिया परप्युरिया|प्लाझ्मोपॅरा व्हिटिकोला
+#B18-82|20|1
+“Late blight of potato” is caused by which organism?
+“लेट ब्लाइट ऑफ पोटॅटो” हा रोग कोणत्या रोगकारकामुळे होतो?
+Phytophthora infestans|Pythium species|Albugo candida|Colletotrichum
+फायटोप्थोरा इन्फेस्टन्स|पिथियम प्रजाती|अल्ब्युगो कॅन्डिडा|कोलेटोट्रिकम
+#B26-80|21|3
+Which of the following are water-soluble vitamins?
+खालीलपैकी कोणती जीवनसत्त्वे पाण्यात विद्राव्य आहेत?
+Vitamins A and D|Vitamins E and K|Vitamin B-complex and C|Vitamins A and K
+जीवनसत्त्व A आणि D|जीवनसत्त्व E आणि K|जीवनसत्त्व B समूह आणि C|जीवनसत्त्व A आणि K
+#B25-78|21|1
+______ vitamin helps in blood clotting.
+______ या जीवनसत्त्वामुळे रक्त गोठण्यास मदत होते.
+K|E|D|C
+=
+#B24-71|21|3
+Deficiency of protein in the diet is responsible for which disease?
+आहारातील प्रथिनांची कमतरता कोणत्या आजारास कारणीभूत असते?
+Arthritis|Diabetes|Kwashiorkor|Parkinson’s
+वातरोग|मधुमेह|क्वाशिओरकोर|पार्किन्सन्स
+#B23-76|21|3
+Which of the following vitamins acts as an antioxidant?
+खालीलपैकी कोणते जीवनसत्त्व ऑक्सिडेशन प्रतिबंधित करणारे आहे?
+Vitamin A|Vitamin D|Vitamin E|Vitamin K
+जीवनसत्त्व A|जीवनसत्त्व D|जीवनसत्त्व E|जीवनसत्त्व K
+#B23-75|22|2
+Whooping cough is caused by which bacterium?
+डांग्या खोकला हा आजार कोणत्या जीवाणूमुळे होतो?
+Staphylococcus aureus|Bordetella pertussis|Streptococcus pyogenes|Salmonella species
+स्टॅफिलोकोकस ऑरिअस|बोर्डेटेला पर्ट्युसिस|स्ट्रेप्टोकोकस पायोजेन्स|साल्मोनेला प्रजाती
+#B22-83|22|4
+Which virus passes from one person to another through infected needles or unprotected sex?
+कोणता विषाणू संक्रमित सुई किंवा असुरक्षित लैंगिक संबंधामुळे पसरतो?
+Dengue virus|Rota virus|Hepatitis A|Hepatitis B
+डेंग्यू विषाणू|रोटा व्हायरस|हिपॅटायटिस अ|हिपॅटायटिस ब
+#B20-54|22|1
+“African sleeping sickness” is caused by which parasite?
+“आफ्रिकन स्लीपिंग सिकनेस” हा आजार कोणत्या परजीवीमुळे होतो?
+Trypanosoma|Paramecium|Mosquito|Tapeworm
+ट्रिपॅनोसोमा|पॅरामीशिअम|मच्छर|पट्टकृमी
+#B24-69|23|2
+Which of the following vaccines is given intradermally?
+खालीलपैकी कोणती लस त्वचेच्या थरामध्ये देण्यात येते?
+TT|BCG|Japanese encephalitis|Yellow fever
+टी.टी.|बी.सी.जी.|जपानी एन्सेफलायटिस|पीत ज्वर
+#B24-70|23|2
+Which colour-coded bag is used for human anatomical waste?
+कोणती रंगीत कोडेड पिशवी मानवी शारीरिक कचऱ्यासाठी वापरतात?
+Red bag|Yellow bag|Blue bag|White translucent bag
+लाल पिशवी|पिवळी पिशवी|निळी पिशवी|पांढरी पारदर्शक पिशवी
+#B22-84|23|2
+Which scientist discovered the smallpox vaccine?
+कोणत्या शास्त्रज्ञाने देवी रोगावरील लसीचा शोध लावला?
+Louis Pasteur|Edward Jenner|Alexander Fleming|Selman Waksman
+लुई पाश्चर|एडवर्ड जेन्नर|अलेक्झांडर फ्लेमिंग|सेलमन वॅक्समन
+#B21-70|23|2
+Which of the following vaccines is administered by the oral route?
+खालीलपैकी कोणती लस तोंडावाटे दिली जाते?
+Bacillus Calmette–Guérin|Sabin|Salk|Mumps, measles, rubella
+बॅसिलस कॅल्मेट–गुएरिन|साबिन|साल्क|गालगुंड, गोवर, रुबेला
+#B19-84|23|3
+DOTS is an important component of which national programme?
+DOTS हा कोणत्या राष्ट्रीय कार्यक्रमाचा महत्त्वाचा भाग आहे?
+Tetanus control|Typhoid control|Tuberculosis control|AIDS control
+धनुर्वात नियंत्रण|विषमज्वर नियंत्रण|क्षयरोग नियंत्रण|एड्स नियंत्रण
+#B25-80|23|4
+World Diabetes Day is celebrated on
+जागतिक मधुमेह दिन ______ या दिवशी साजरा केला जातो.
+14 June|29 September|7 April|14 November
+14 जून|29 सप्टेंबर|7 एप्रिल|14 नोव्हेंबर
+#B25-69|24|4
+Which is the correct order of atmospheric layers from the ground upwards?
+जमिनीपासून वरच्या दिशेने वातावरणाच्या थरांचा कोणता क्रम बरोबर आहे?
+Stratosphere → Mesosphere → Thermosphere → Troposphere|Mesosphere → Thermosphere → Troposphere → Stratosphere|Thermosphere → Troposphere → Stratosphere → Mesosphere|Troposphere → Stratosphere → Mesosphere → Thermosphere
+स्थितांबर → मध्यांबर → उष्णांबर → तपांबर|मध्यांबर → उष्णांबर → तपांबर → स्थितांबर|उष्णांबर → तपांबर → स्थितांबर → मध्यांबर|तपांबर → स्थितांबर → मध्यांबर → उष्णांबर
+#B17-74|24|1
+The pollutant that causes Minamata disease is
+मिनामाटा रोगासाठी कारणीभूत असलेला प्रदूषक ______ आहे.
+Methyl mercury|Methyl arsenate|Tetraethyl lead|Methyl isocyanate
+मिथाइल मर्क्युरी|मिथाइल आर्सेनेट|टेट्राइथाइल लेड|मिथाइल आयसोसायनेट
+#B21-61|24|4
+In the lower atmosphere, smog forms when hydrocarbons react with nitrogen oxides. The secondary pollutants formed are
+खालच्या वातावरणात हायड्रोकार्बन व नायट्रोजन ऑक्साइड यांच्या अभिक्रियेतून धुरके होते. त्यातील दुय्यम प्रदूषक कोणते?
+only ozone and aldehydes|only aldehydes and ketones|only aldehydes, ketones, PAN|ozone, aldehydes, ketones, PAN
+फक्त ओझोन व अल्डिहाइड|फक्त अल्डिहाइड व कीटोन|फक्त अल्डिहाइड, कीटोन, PAN|ओझोन, अल्डिहाइड, कीटोन, PAN
+#C19-72|1|2
+Match the quantity with its unit:<br>(a) Gravity (b) Current (c) Velocity (d) Resistance<br>(i) coulomb/sec (ii) ohm (iii) m/sec² (iv) m/sec
+राशी व एकक यांच्या जोड्या जुळवा:<br>(a) गुरुत्वाकर्षण (b) विद्युतधारा (c) वेग (d) विद्युतरोध<br>(i) कूलंब/सेकंद (ii) ओहम (iii) मी/से² (iv) मी/सेकंद
+a-ii, b-i, c-iv, d-iii|a-iii, b-i, c-iv, d-ii|a-iii, b-iv, c-ii, d-i|a-iii, b-iv, c-i, d-ii
+=
+#C19-73|1|1
+Which of the following is <b>not</b> a planet?
+खालीलपैकी कोणता ग्रह <b>नाही</b>?
+Pluto|Saturn|Uranus|Neptune
+प्लूटो|शनि|युरेनस|नेपच्यून
+#C22-73|2|3
+When a source of sound and an observer move relative to each other, the frequency heard appears to change. This is called
+ध्वनीचा स्रोत व निरीक्षक यांच्यात सापेक्ष गती असताना ऐकू येणारी वारंवारता बदललेली भासते. याला काय म्हणतात?
+Huygens’ effect|Joule’s effect|Doppler effect|Raman effect
+हॉयगेन्सचा प्रभाव|ज्यूलचा प्रभाव|डॉप्लरचा प्रभाव|रामनचा प्रभाव
+#C18-47|3|3
+White light passing through a prism separates into its colours. This phenomenon is called
+पांढरा प्रकाश प्रिझममधून जाताना त्यातील रंग वेगळे होतात. या घटनेला काय म्हणतात?
+Reflection of light|Refraction of light|Dispersion of light|Diffraction of light
+प्रकाशाचे परावर्तन|प्रकाशाचे अपवर्तन|प्रकाशाचे अपस्करण|प्रकाशाचे विवर्तन
+#C21-72|3|4
+______ are commonly used as rear view mirrors in vehicles.
+वाहनाचा मागील दृश्य पाहण्यासाठी सामान्यतः ______ वापरतात.
+Planoconvex mirror|Plane mirror|Concave mirror|Convex mirror
+समबहिर्वक्र आरसा|सपाट आरसा|अंतर्वक्र आरसा|बहिर्वक्र आरसा
+#C18-46|5|3
+Two resistances give 45 Ω in series and 10 Ω in parallel. What are their values?
+दोन रोध एकसर जोडणीत 45 Ω आणि समांतर जोडणीत 10 Ω परिणामी रोध देतात. त्यांच्या किमती किती?
+10 Ω, 45 Ω|10 Ω, 30 Ω|15 Ω, 30 Ω|10 Ω, 45 Ω
+=
+#C18-48|5|2
+A current of 0.2 A passes for 1 minute through an electric iron of resistance 100 Ω. How much heat is produced?
+100 Ω रोध असलेल्या विद्युत इस्त्रीतून 0.2 A विद्युतधारा 1 मिनिट प्रवाहित केली, तर किती उष्णता निर्माण होईल?
+24 J|240 J|2400 J|24000 J
+=
+#C19-71|5|4
+The four colours on a carbon resistor are orange, blue, yellow and gold. Its resistance is
+कार्बन रोधकावरील चार रंग केशरी, निळा, पिवळा आणि सोनेरी असल्यास त्याचे मूल्य किती?
+46 × 10³ Ω|46 × 10⁴ Ω|36 × 10³ Ω|36 × 10⁴ Ω
+=
+#C22-71|5|1
+______ are used to know the speed of any vehicle.
+कोणत्याही वाहनाचा वेग जाणून घेण्यासाठी ______ वापरतात.
+Eddy currents|Electric currents|Magnetic induction|None of these
+एडी करंट (चक्राकार प्रवाह)|विद्युत प्रवाह|चुंबकीय प्रेरण|यापैकी नाही
+#C21-71|6|4
+Who discovered radioactivity?
+किरणोत्साराचा शोध कोणी लावला?
+Marie Curie|Rutherford|Einstein|Henri Becquerel
+मारी क्युरी|रुदरफोर्ड|आइनस्टाईन|हेन्री बेक्वेरेल
+#C21-73|6|3
+The energy equivalent of mass 1 u is
+1 u द्रव्यमानाची समतुल्य ऊर्जा किती असते?
+911 MeV|921 MeV|931 MeV|941 MeV
+=
+#C18-50|7|1
+The wavelength of a ball of mass 257 g moving at 257 m/s is about ______ m. (h = 6.626 × 10⁻³⁴ J s)
+257 g वस्तुमानाचा चेंडू 257 m/s वेगाने जात असल्यास त्याची तरंगलांबी सुमारे ______ m असते. (h = 6.626 × 10⁻³⁴ J s)
+10⁻³⁵|10⁻³²|10⁻³⁸|None of the above
+10⁻³⁵|10⁻³²|10⁻³⁸|वरीलपैकी कोणतेही नाही
+#C22-76|7|1
+The valence shell of an element has only one electron, with n = 2, l = 0, m = 0, s = +½. The element is
+एका मूलद्रव्याच्या संयुजा कक्षेत एकच इलेक्ट्रॉन असून n = 2, l = 0, m = 0, s = +½ आहे. ते मूलद्रव्य कोणते?
+Lithium|Beryllium|Boron|Hydrogen
+लिथियम|बेरिलियम|बोरॉन|हायड्रोजन
+#C18-49|8|4
+In the long form of the periodic table, the diagonal relationship is found between
+दीर्घ आवर्तसारणीत कोणत्या मूलद्रव्यांमध्ये विकर्ण संबंध आढळतो?
+B and Si|Li and Mg|Be and Al|All of these
+B आणि Si|Li आणि Mg|Be आणि Al|वरीलपैकी सर्व
+#C18-51|8|2
+The total number of sigma bonds in an ethylene molecule is
+इथिलिनच्या रेणूमध्ये एकूण किती सिग्मा बंध असतात?
+3|5|2|1
+=
+#C19-74|8|3
+Which of these resonating structures is <b>not</b> correct for CO₂?
+CO₂ साठी खालीलपैकी कोणती संस्पंदन संरचना योग्य <b>नाही</b>?
+O=C=O|⁻O–C≡O⁺|⁺O–C≡O⁻|O=C⁺–O⁻
+=
+#C19-76|8|2
+The net dipole moment of carbon tetrachloride is zero because of
+कार्बन टेट्राक्लोराईडचा डायपोल मोमेंट कशामुळे शून्य असतो?
+its planar structure|its regular tetrahedral structure|similar sizes of carbon and chlorine atoms|similar electron affinities of carbon and chlorine
+त्याचा समतल आकार|त्याचा नियमित चतुष्फलकीय आकार|कार्बन व क्लोरिन अणूंचा सारखा आकार|कार्बन व क्लोरिनची सारखी इलेक्ट्रॉन आसक्ती
+#C21-76|8|4
+The set of elements belonging to the s-block is
+कोणत्या मूलद्रव्यांचा संच s-खंडात मोडतो?
+Ca, Ba, Ra, Ta|Ca, Ba, Ra, Pa|Be, Re, Ge, Se|Na, Ca, Ba, Ra
+=
+#C22-75|8|4
+Phosphorus pentachloride is formed by ______ hybridisation.
+फॉस्फरस पेंटाक्लोराईडचा रेणू ______ संकरणाने तयार होतो.
+sp²d|sp²d²|sp³d²|sp³d
+=
+#C21-74|9|1
+Which of the following metals <b>cannot</b> be extracted from an aqueous solution of its salt?
+खालीलपैकी कोणत्या धातूचे निष्कर्षण त्याच्या क्षाराच्या जलीय द्रावणापासून करता येत <b>नाही</b>?
+K|Cu|Ag|Au
+=
+#C21-75|9|2
+______ is an important ore of aluminium.
+______ हे ॲल्युमिनियमचे एक महत्त्वाचे धातुक आहे.
+Halite|Cryolite|Pyrolusite|Chalcocite
+हॅलाइट|क्रायोलाइट|पायरोलुसाइट|चाल्कोसाइट
+#C19-75|11|4
+Which statement about a catalyst is <b>not</b> true?
+उत्प्रेरकाबाबत कोणते विधान योग्य <b>नाही</b>?
+It decreases activation energy|It reduces the time needed to reach equilibrium|It participates in the reaction and speeds it up|It is always in the same phase as the reactants and products
+तो सक्रियण ऊर्जा कमी करतो|समतोल स्थितीत पोहोचण्याचा वेळ कमी करतो|अभिक्रियेत भाग घेतो आणि वेग वाढवतो|अभिकारक, उत्पादिते व उत्प्रेरक नेहमी समान प्रावस्थेत असतात
+#C18-52|12|3
+Organ level of organisation is found in which phylum?
+खालीलपैकी कोणत्या संघात अवयव पातळीचे संघटन आढळते?
+Porifera|Protozoa|Platyhelminthes|Coelenterata
+पोरिफेरा|आदिजीव (प्रोटोझोआ)|चपटे कृमी (प्लॅटिहेल्मिंथिस)|सिलेंटेराटा
+#C18-53|12|4
+The correct number of terga (T) and sterna (S) in the abdomen of a cockroach is
+झुरळाच्या उदरातील टर्गा (T) आणि स्टर्ना (S) यांची योग्य संख्या कोणती?
+T-10, S-10|T-9, S-9|T-9, S-10|T-10, S-9
+=
+#C19-78|12|4
+Cockroach : Malpighian tubules :: Earthworm : ?
+झुरळ : माल्पिघियन नलिका :: गांडूळ : ?
+Typhlosole|Clitellum|Kidney|Nephridium
+आंत्रवलन (टायफ्लोसोल)|प्रमेखला (क्लायटेलम)|मूत्रपिंड|वृक्कक (नेफ्रिडियम)
+#C19-79|12|2
+Consider the statements:<br>(a) All vertebrates are chordates. (b) All birds fly in the air. (c) All insects are parasites. (d) All molluscs bear a shell.<br>Which is/are correct?
+विधाने विचारात घ्या:<br>(a) सर्व पृष्ठवंशीय प्राणी समपृष्ठरज्जू आहेत. (b) सर्व पक्षी हवेत उडतात. (c) सर्व कीटक परपोषी आहेत. (d) सर्व मृदुकाय प्राणी कवचधारी आहेत.<br>कोणती बरोबर?
+Only (b) and (c)|Only (a)|Only (c) and (d)|Only (b)
+फक्त (b) आणि (c)|फक्त (a)|फक्त (c) आणि (d)|फक्त (b)
+#C21-77|12|4
+Which set of terms is best applicable to Obelia?
+कोणता संच ओबेलियाला सर्वात योग्यपणे लागू होतो?
+Polymorphic, colonial, aquatic|Marine, sedentary and colonial|Marine, sedentary, polymorphic|Marine, sedentary, colonial, polymorphic with true alternation of generation
+बहुरूपी, वसाहती, जलचर|सागरी, स्थिर आणि वसाहती|सागरी, स्थिर, बहुरूपी|सागरी, स्थिर, वसाहती, बहुरूपी व खरे पिढ्यांचे एकांतरण
+#C21-78|12|3
+The number of legs found in Peripatus is
+पेरिपॅटसमध्ये पायांच्या किती जोड्या असतात?
+10-15 pairs|10-20 pairs|14-43 pairs|15-40 pairs
+10-15 जोड्या|10-20 जोड्या|14-43 जोड्या|15-40 जोड्या
+#C21-79|12|3
+The generic name of the cockroach, ‘Periplaneta’, was assigned by
+झुरळाचे ‘पेरिप्लॅनेटा’ हे प्रजाती नाव कोणी दिले?
+Linnaeus (1758)|De Beer (1973)|Burmeister (1838)|Bentham (1664)
+लिनिअस (1758)|डी बीर (1973)|बर्मिस्टर (1838)|बेंथम (1664)
+#C22-78|12|1
+In Heteronereis the gonads develop in the posterior part of the body. These gonad-bearing segments are called
+हेटेरोनेरिसमध्ये शरीराच्या मागील भागात जननग्रंथी विकसित होतात. त्या खंडांना काय म्हणतात?
+Epitoke|Atoke|Heterogany|Metaboly
+एपिटोक|एटोक|हेटेरोगॅनी|मेटाबोली
+#C19-77|13|1
+Choose the correct alternative about the shark:<br>(a) Mouth on ventral side (b) Viviparity (c) Cycloid scales (d) Cartilaginous endoskeleton
+शार्कबाबत योग्य पर्याय निवडा:<br>(a) अधर बाजूस मुख (b) जरायुज (c) सायक्लॉइड खवले (d) कास्थिमय अंतःकंकाल
+(a), (b) and (d)|(a) and (c) only|(b) and (d) only|Only (d)
+(a), (b) आणि (d)|फक्त (a) आणि (c)|फक्त (b) आणि (d)|फक्त (d)
+#C22-77|13|2
+Match the following:<br>(a) Salamander (b) Duck-billed platypus (c) Leech (d) Paramecium<br>(i) Poikilothermic (ii) Sanguivorous (iii) Asymmetrical (iv) Egg-laying mammal
+योग्य जोड्या लावा:<br>(a) सॅलॅमँडर (b) बदकचोचा (c) जळू (d) पॅरामेशिअम<br>(i) शीतरक्ती (ii) रक्तभक्षी (iii) असममित (iv) अंडज सस्तन प्राणी
+a-ii, b-i, c-iii, d-iv|a-i, b-iv, c-ii, d-iii|a-i, b-ii, c-iv, d-iii|a-ii, b-iv, c-i, d-iii
+=
+#C22-79|13|3
+Which of the following fish belongs to class Osteichthyes?
+खालीलपैकी कोणता मासा ऑस्टिइक्थिस वर्गातील आहे?
+Shark|Sting ray|Catla|Electric ray
+शार्क|स्टिंग रे|कटला|इलेक्ट्रिक रे
+#C18-54|15|1
+Malleus, incus and stapes are also called
+मॅलिअस, इन्कस आणि स्टेप्स यांना काय म्हणतात?
+Ear ossicles|Auditory vesicles|Bony ear|Auditory bones
+कर्णास्थिका (इअर ऑसिकल्स)|ऑडिटरी वेसिकल|बोनी इअर|ऑडिटरी बोन्स
+#C18-60|15|1
+In clotting, the conversion of fibrinogen to fibrin
+रक्त गोठताना फायब्रिनोजेनचे फायब्रिनमध्ये रूपांतर
+is the final step of a process that involves multiple clotting factors|occurs when fibrinogen is released from broken platelets|is linked to hypertension and may damage artery walls|is likely to occur too often in an individual with haemophilia
+हा शेवटचा टप्पा असून यात अनेक घटकांचा सहभाग असतो|फुटलेल्या रक्तबिंबिकेतून फायब्रिनोजेन बाहेर पडल्यावर होते|उच्च रक्तदाबाशी संबंधित असून रोहिणीच्या भित्तींना इजा करू शकते|हिमोफिलिया असलेल्या व्यक्तीत वारंवार होते
+#C21-85|15|3
+______ hormone is released when the water content of blood is less than normal.
+रक्तातील पाण्याचा अंश सामान्यपेक्षा कमी झाल्यास ______ संप्रेरक स्रवते.
+Creatinine|Renin|Vasopressin|Angiotensin
+क्रिएटिनिन|रेनिन|व्हॅसोप्रेसिन|अँजिओटेन्सिन
+#C22-84|15|4
+Which WBC type has the lowest percentage in the blood of a healthy human?
+निरोगी मनुष्याच्या रक्तात कोणत्या प्रकारच्या पांढऱ्या पेशींची टक्केवारी सर्वात कमी असते?
+Lymphocytes|Monocytes|Eosinophils|Basophils
+लिम्फोसाइट्स|मोनोसाइट्स|इओसिनोफिल्स|बेसोफिल्स
+#C22-85|15|4
+How does insulin reduce blood glucose?<br>(a) Promoting uptake of glucose (b) Glycogen formation (c) Protein synthesis (d) Fat storage
+इन्सुलिन रक्तातील साखरेचे प्रमाण कसे कमी करते?<br>(a) साखर शोषून घेऊन (b) ग्लायकोजन तयार करून (c) प्रथिन संश्लेषण करून (d) चरबीची साठवण करून
+(a) and (b)|(b) and (d)|(a) and (c)|(a), (b), (c) and (d)
+(a) आणि (b)|(b) आणि (d)|(a) आणि (c)|(a), (b), (c) आणि (d)
+#C19-83|16|4
+The basic difference between DNA and RNA is with respect to
+DNA व RNA यातील मूलभूत फरक कशाबाबत आहे?
+the type of sugar and the type of nitrogenous base|the type of sugar and phosphoric acid|the type of nitrogenous base and phosphoric acid|the type of sugar, type of nitrogenous base and number of strands
+शर्करेचा व नायट्रोजन बेसचा प्रकार|शर्करेचा प्रकार व फॉस्फोरिक आम्ल|नायट्रोजन बेसचा प्रकार व फॉस्फोरिक आम्ल|शर्करेचा प्रकार, नायट्रोजन बेसचा प्रकार आणि धाग्यांची संख्या
+#C19-85|16|1
+The first transposons were discovered in Zea mays in 1948 by
+1948 साली झिया मेसमध्ये (मका) प्रथम ट्रान्सपोझॉन कोणी शोधले?
+Barbara McClintock|Kary Mullis|Stanley Cohen|Herbert Boyer
+बार्बरा मॅकक्लिंटॉक|कॅरी म्युलिस|स्टॅन्ले कोहेन|हर्बर्ट बॉयर
+#C18-55|17|4
+Yellow-green algae are known as
+पिवळ्या-हिरव्या शैवालांना काय म्हणतात?
+Chlorophyceae|Cyanophyceae|Phaeophyceae|Xanthophyceae
+क्लोरोफायसी|सायनोफायसी|फिओफायसी|झॅन्थोफायसी
+#C18-56|17|1
+The group of fungi Mucorales is called
+म्युकोरेल्स या कवकांच्या गटाला काय म्हणतात?
+Black moulds|Blue moulds|Green moulds|Yellow moulds
+ब्लॅक मोल्ड्स|ब्लू मोल्ड्स|ग्रीन मोल्ड्स|यलो मोल्ड्स
+#C19-80|17|3
+Bryophytes differ from pteridophytes in being
+ब्रायोफायटा ______ या बाबतीत टेरिडोफायटापेक्षा वेगळे असतात.
+Vascular|Seeded|Non-vascular|Sporophytic
+वाहिनीयुक्त|बीजधारी|बिगर-वाहिनीयुक्त|बीजाणुधारी
+#C21-80|17|2
+Which of the following are known as amphibians of the plant kingdom?
+खालीलपैकी कोणता गट वनस्पतीसृष्टीचे उभयचर म्हणून ओळखला जातो?
+Pteridophytes|Bryophytes|Gymnosperms|Angiosperms
+टेरिडोफायटा|ब्रायोफायटा|अनावृत्तबीजी|आवृत्तबीजी
+#C21-84|17|3
+White button mushrooms are scientifically named
+व्हाइट बटन मशरूमचे वैज्ञानिक नाव काय?
+Pleurotus florida|Volvariella volvacea|Agaricus bisporus|Eremothecium ashbyi
+प्लुरोटस फ्लोरिडा|व्होल्व्हेरिएला व्होल्व्हेसिया|अगॅरिकस बायस्पोरस|एरिमोथेशियम ॲशबी
+#C19-82|18|3
+Who proposed the natural system of classification of plants?
+वनस्पती वर्गीकरणाची नैसर्गिक पद्धत कोणी मांडली?
+Engler and Prantl|Bessey|Bentham and Hooker|Takhtajan
+एंगलर आणि प्रँटल|बेस्सी|बेंथम आणि हूकर|तख्ताजान
+#C22-81|18|1
+A plant that does not produce fruit is called<br>(a) acarpous (b) fertile (c) apocarpous (d) parthenocarpic
+फळ उत्पन्न न करणाऱ्या झाडाला काय म्हणतात?<br>(a) अकार्पस (b) उपजाऊ (c) अपोकार्पस (d) पार्थेनोकार्पिक
+(a) only|(a) and (b) only|(b) and (c) only|(d) only
+फक्त (a)|फक्त (a) आणि (b)|फक्त (b) आणि (c)|फक्त (d)
+#C21-82|19|3
+Which statements about inorganic nutrients in plants are correct?<br>(a) N, S and Fe are macronutrients (b) O, Ca and Mg are micronutrients (c) Cu, Zn and Mn are essential elements (d) B, Mo and Cl are non-essential elements
+वनस्पतींतील अकार्बनी पोषक घटकांबाबत कोणती विधाने सत्य आहेत?<br>(a) N, S आणि Fe मॅक्रोन्यूट्रिअंट्स आहेत (b) O, Ca आणि Mg मायक्रोन्यूट्रिअंट्स आहेत (c) Cu, Zn आणि Mn आवश्यक आहेत (d) B, Mo आणि Cl अनावश्यक आहेत
+(a) only|(a) and (b)|(a) and (c)|Only (c)
+फक्त (a)|(a) आणि (b)|(a) आणि (c)|फक्त (c)
+#C18-57|20|4
+Bunchy top disease is most common in ______ crop.
+बंची टॉप हा रोग विशेषतः कोणत्या पिकात आढळतो?
+Papaya|Citrus|Sugarcane|Banana
+पपई|लिंबू|ऊस|केळी
+#C19-81|20|1
+Which pesticide is used to control powdery mildew?<br>(a) Bordeaux mixture (b) Sulphur (c) Endosulfan (d) Alum
+भुरी रोगाच्या नियंत्रणासाठी काय वापरतात?<br>(a) बोर्डो मिश्रण (b) सल्फर (गंधक) (c) एन्डोसल्फान (d) तुरटी
+(a) and (b) only|(b) only|(c) only|(d) only
+फक्त (a) आणि (b)|फक्त (b)|फक्त (c)|फक्त (d)
+#C21-81|20|2
+Insecticides poison insect pests by affecting their
+कीटकनाशके कीटकांच्या कोणत्या संस्थेवर परिणाम करतात?
+Respiratory system|Nervous system|Muscular system|Circulatory system
+श्वसन संस्था|मज्जासंस्था|स्नायू संस्था|परिवहन संस्था
+#C22-80|20|2
+Which insecticide is present in the neem plant?<br>(a) DDT (b) Azadirachtin (c) Aldrin (d) BHC
+कडुलिंबामध्ये कोणते कीटकनाशक असते?<br>(a) डी.डी.टी. (b) अझाडिरॅक्टिन (c) आल्ड्रिन (d) बी.एच.सी.
+(a) and (b) only|(b) only|(c) only|(c) and (d) only
+फक्त (a) आणि (b)|फक्त (b)|फक्त (c)|फक्त (c) आणि (d)
+#C22-82|20|4
+Statement I: Bacillus thuringiensis (Bt) is a microbial pesticide.<br>Statement II: Beauveria bassiana is a fungus used as a pesticide.
+विधान I: बॅसिलस थुरिंजिएन्सिस (Bt) हे सूक्ष्मजीवी कीटकनाशक आहे.<br>विधान II: बेव्हेरिया बासियाना ही बुरशी कीटकनाशक म्हणून वापरतात.
+I correct, II incorrect|I incorrect, II correct|Both incorrect|Both correct
+I बरोबर, II चूक|I चूक, II बरोबर|दोन्ही चूक|दोन्ही बरोबर
+#C21-83|22|1
+West Nile Encephalitis is inflammation of the ______ caused by West Nile virus. It was first diagnosed in the West Nile region of ______.
+वेस्ट नाईल एन्सेफलायटिस या रोगात ______ सूज येते. हा रोग वेस्ट नाईल विषाणूमुळे होतो. त्याचे प्रथम निदान ______ झाले.
+Brain, Uganda in 1937|Brain, South Africa in 1999|Nervous system, Uganda in 1937|Nervous system, South Africa in 1999
+मेंदूला, युगांडामध्ये 1937 साली|मेंदूला, दक्षिण आफ्रिकेत 1999 साली|चेतासंस्थेला, युगांडामध्ये 1937 साली|चेतासंस्थेला, दक्षिण आफ्रिकेत 1999 साली
+#C22-83|22|4
+The search for an effective malaria vaccine is hampered because
+मलेरियावर प्रभावी लस तयार करण्यात अडथळा येतो कारण
+Plasmodium lives inside cells, hidden from the immune response|Plasmodium changes its surface proteins|Plasmodium requires two hosts to complete its life cycle|Both (1) and (2)
+प्लाझमोडियम पेशींमध्ये रोगप्रतिकारक प्रतिक्रियेपासून लपलेला असतो|प्लाझमोडियम पृष्ठभागावरची प्रथिने बदलतो|प्लाझमोडियमला जीवनचक्रासाठी दोन यजमान लागतात|(1) आणि (2) दोन्ही
+#C18-58|23|1
+UIP was launched in India in 1985 by the Ministry of Health and Family Welfare. UIP stands for
+आरोग्य व कुटुंब कल्याण मंत्रालयाने 1985 पासून UIP राबवण्यास सुरुवात केली. UIP म्हणजे काय?
+Universal Immunization Programme|Unique Identification Programme|United Indian Policy|None of the above
+युनिव्हर्सल इम्युनायझेशन प्रोग्रॅम|युनिक आयडेंटिफिकेशन प्रोग्रॅम|युनायटेड इंडियन पॉलिसी|वरीलपैकी नाही
+#C18-59|23|3
+The 12D treatment on food refers to
+अन्नावरील 12D प्रक्रिया म्हणजे काय?
+Heat treatment sufficient to kill 12 bacteria|The use of 12 different treatments to preserve food|A 10¹² reduction of Clostridium botulinum endospores|Any process that destroys thermophilic bacteria
+12 जिवाणू मारणारी उष्णता प्रक्रिया|अन्न साठवण्याच्या 12 विविध पद्धती|क्लॉस्ट्रिडियम बॉट्युलिनमच्या अंतर्बीजाणूंत 10¹² पट घट|उष्णताप्रेमी जंतूंचा नाश करणारी कोणतीही प्रक्रिया
+#C19-84|24|3
+Coliforms are used as indicator organisms of sewage pollution because
+कोलिफॉर्म जिवाणू सांडपाणी प्रदूषणाचे निर्देशक मानतात कारण
+they are pathogens|they ferment lactose|they are abundant in the human intestine|they grow within 48 hours
+ते रोगकारक आहेत|ते दुग्धशर्करेचे विघटन करतात|ते मनुष्याच्या आतड्यात मोठ्या संख्येने आढळतात|ते 48 तासांत वाढतात
+#C22-74|24|4
+Which element was responsible for the Minamata epidemic in Japan?
+जपानमधील मिनामाटा रोगाच्या साथीसाठी कोणते मूलद्रव्य कारणीभूत होते?
+Au|Pt|Ag|Hg
+=
+#B20-46|1|2
+Which method is used to find the distance of different stars from the Earth?
+पृथ्वीपासून विविध ताऱ्यांची अंतरे निश्चित करण्यासाठी कोणती पद्धत वापरतात?
+Gravitational method|Parallax method|Parallel method|Direct method
+गुरुत्वाकर्षणीय पद्धत|खगोलीय पराशर (parallax) पद्धत|समांतर पद्धत|थेट पद्धत
+#B19-72|2|4
+Which statements are true for sound? (a) Sound waves are transverse. (b) Audible sound has a frequency of 20 kHz and above. (c) Sound needs a medium. (d) Non-periodic sound waves are called noise.
+ध्वनीसाठी कोणती विधाने बरोबर आहेत? (a) ध्वनी तरंग अवतरंग असतात. (b) ऐकू येणाऱ्या ध्वनीची वारंवारता 20 kHz आणि त्यापेक्षा अधिक असते. (c) ध्वनीला माध्यम लागते. (d) अनियतकालिक ध्वनी तरंगांना गोंधळ (noise) म्हणतात.
+(a) and (b)|(a) and (c)|(b) and (c)|(c) and (d)
+(a) आणि (b)|(a) आणि (c)|(b) आणि (c)|(c) आणि (d)
+#B21-58|2|2
+The minimum audible frequency of sound means:
+ध्वनीची कमीत कमी श्रवणीय वारंवारता म्हणजे:
+threshold intensity of audibility|lower pitch limit of audibility|upper pitch limit of audibility|None of the above
+श्रवणक्षमतेची आरंभ तीव्रता|ध्वनी श्रवणक्षमतेची न्यूनतम मर्यादा|ध्वनी श्रवणक्षमतेची उच्चतम मर्यादा|यापैकी नाही
+#B18-71|3|1
+Ray diagrams of a concave mirror: (A) A ray parallel to the principal axis passes through the focus after reflection. (B) A ray passing through the focus becomes parallel to the principal axis after reflection.
+अंतर्वक्र आरशाची किरणाकृती: (A) मुख्य अक्षाला समांतर आपाती किरण परावर्तनानंतर नाभीतून जातो. (B) नाभीतून जाणारा आपाती किरण परावर्तनानंतर मुख्य अक्षाला समांतर जातो.
+Both (A) and (B) are correct|(A) is correct, (B) is wrong|(A) is wrong, (B) is correct|Both are wrong
+(A) आणि (B) दोन्ही सत्य|(A) सत्य, (B) असत्य|(A) असत्य, (B) सत्य|दोन्ही असत्य
+#B18-85|3|4
+The sensory nerve cells called rods and cones are found in:
+दंड व शंकू नावाच्या संवेदी चेतापेशी कोठे आढळतात?
+Cochlea|Dermis|Epidermis|Retina of the eye
+कॉक्लिआ (कानाचा अंतर्गत भाग)|त्वचा (dermis)|बाह्यत्वचा|डोळ्यातील पडदा (दृष्टिपटल)
+#B19-73|3|1
+(a) A light ray changes direction when it passes from one transparent medium to another. (b) The velocity of light is different in different media.
+(a) प्रकाश किरण एका पारदर्शक माध्यमातून दुसऱ्या माध्यमात जाताना त्याचा मार्ग बदलतो. (b) वेगवेगळ्या माध्यमांमध्ये प्रकाशाचा वेग वेगवेगळा असतो.
+Both correct, and (b) explains (a)|Both correct, but (b) does not explain (a)|(a) correct, (b) wrong|Both wrong
+दोन्ही सत्य, (b) हे (a) चे स्पष्टीकरण|दोन्ही सत्य, पण (b) हे स्पष्टीकरण नाही|(a) सत्य, (b) असत्य|दोन्ही असत्य
+#B17-76|5|3
+1 A current is passed through 1 M NaCl, 1 M KCl and 1 M RbCl solutions separately for 1 s. How are the moles (n) of metal deposited related?
+1 A विद्युत प्रवाह 1 M NaCl, 1 M KCl आणि 1 M RbCl च्या द्रावणांतून स्वतंत्रपणे 1 सेकंद पाठवला. निक्षेपित धातूंच्या मोल संख्येचा (n) संबंध कोणता?
+Na > K > Rb|Na < K < Rb|Na = K = Rb|None of the above
+Na > K > Rb|Na < K < Rb|Na = K = Rb|वरीलपैकी कोणताही नाही
+#B19-76|5|2
+A current of 100 A is passed through molten sodium chloride for 965 s (Na = 23, Cl = 35.5). Then:
+वितळलेल्या सोडियम क्लोराइडमधून 100 A विद्युत प्रवाह 965 सेकंद पाठवला (Na = 23, Cl = 35.5), तर:
+23 g sodium at the anode, 35.5 g chlorine at the cathode|23 g sodium at the cathode, 35.5 g chlorine at the anode|23 g sodium at the cathode, 17.5 g chlorine at the anode|23 g sodium at the cathode, 71 g chlorine at the anode
+23 ग्रॅम सोडियम ॲनोडवर, 35.5 ग्रॅम क्लोरीन कॅथोडवर|23 ग्रॅम सोडियम कॅथोडवर, 35.5 ग्रॅम क्लोरीन ॲनोडवर|23 ग्रॅम सोडियम कॅथोडवर, 17.5 ग्रॅम क्लोरीन ॲनोडवर|23 ग्रॅम सोडियम कॅथोडवर, 71 ग्रॅम क्लोरीन ॲनोडवर
+#B25-66|6|1
+State true or false: (a) X-rays are electromagnetic waves. (b) The wavelength of X-rays is very short. (c) X-rays have a negative charge. (d) X-rays are deflected by electric and magnetic fields.
+बरोबर की चूक ते सांगा: (a) क्ष-किरण विद्युत चुंबकीय लहरी आहेत. (b) त्यांची तरंगलांबी खूप कमी असते. (c) त्यांच्यावर ऋण प्रभार असतो. (d) ते विद्युत व चुंबकीय क्षेत्रामुळे विचलित होतात.
+(a), (b) true; (c), (d) false|(a), (b), (d) false; (c) true|(a), (c) true; (b), (d) false|(a), (b), (c) true; (d) false
+(a), (b) बरोबर; (c), (d) चूक|(a), (b), (d) चूक; (c) बरोबर|(a), (c) बरोबर; (b), (d) चूक|(a), (b), (c) बरोबर; (d) चूक
+#B17-72|7|3
+Two atoms are called isobars if:
+दोन अणूंना आयसोबार म्हणतात जर:
+the number of protons is the same|the number of neutrons is the same|the sum of protons and neutrons is the same|the sum of protons and neutrons is different
+प्रोटॉनची संख्या समान असेल|न्यूट्रॉनची संख्या समान असेल|प्रोटॉन व न्यूट्रॉनची बेरीज समान असेल|प्रोटॉन व न्यूट्रॉनची बेरीज असमान असेल
+#B24-77|7|3
+How many grams of hydrogen can be obtained from two moles of formaldehyde (HCHO), with 100% reaction and recovery? (H = 1, C = 12, O = 16)
+100% अभिक्रिया व पुनर्प्राप्ती धरून फॉर्माल्डिहाइडच्या (HCHO) दोन मोलपासून किती ग्रॅम हायड्रोजन मिळेल? (H = 1, C = 12, O = 16)
+1 gram|2 gram|4 gram|30 gram
+1 ग्रॅम|2 ग्रॅम|4 ग्रॅम|30 ग्रॅम
+#B19-75|8|1
+A crystal face cuts the three perpendicular axes at 2a, 3b and 4c. Its Miller indices are:
+एकमेकांशी काटकोनात असलेल्या तीन अक्षांवर स्फटिकाच्या पृष्ठाचे छेद 2a, 3b, 4c आहेत. त्याचे मिलर निर्देशांक किती?
+6, 4, 3|2, 3, 4|4, 6, 8|None of the above
+6, 4, 3|2, 3, 4|4, 6, 8|वरीलपैकी कोणतेही नाही
+#B20-50|8|4
+A crystalline solid has: (a) definite geometry (b) a sharp melting point (c) anisotropic property
+स्फटिकासारख्या स्थायू पदार्थांना: (a) निश्चित भौमितिक रचना असते (b) निश्चित द्रवणांक असतो (c) दिशानुवर्ती (anisotropic) गुणधर्म असतात
+(a) and (b)|(b) and (c)|(a) and (c)|All of the above
+(a) आणि (b)|(b) आणि (c)|(a) आणि (c)|वरील सर्व
+#B22-75|8|2
+Choose the incorrect statement:
+खालीलपैकी चुकीचे विधान निवडा:
+Bonding molecular orbitals form by adding atomic orbitals|In a bonding orbital, electron density between the nuclei is very low|An antibonding orbital has higher energy than the combining atomic orbitals|Antibonding orbitals are shown as σ*, π*, δ*
+बाँडिंग रेणू कक्षा अणू कक्षांच्या बेरजेने तयार होतात|बाँडिंग कक्षेत दोन केंद्रकांमधील इलेक्ट्रॉन घनता फार कमी असते|अँटिबाँडिंग कक्षेची ऊर्जा एकत्र येणाऱ्या अणू कक्षांपेक्षा जास्त असते|अँटिबाँडिंग कक्षा σ*, π*, δ* अशा दर्शवतात
+#B18-75|9|2
+Match: (a) Cryolite (b) Magnetite (c) Malachite (d) Sphalerite<br>(i) CuCO₃·Cu(OH)₂ (ii) Al₂O₃·xH₂O (iii) ZnCO₃ (iv) Fe₃O₄ (v) Fe₂O₃ (vi) CuFeS₂ (vii) Na₃AlF₆ (viii) ZnS
+जोड्या लावा: (a) क्रायोलाइट (b) मॅग्नेटाइट (c) मॅलॅकाइट (d) स्फॅलेराइट<br>(i) CuCO₃·Cu(OH)₂ (ii) Al₂O₃·xH₂O (iii) ZnCO₃ (iv) Fe₃O₄ (v) Fe₂O₃ (vi) CuFeS₂ (vii) Na₃AlF₆ (viii) ZnS
+a-ii, b-v, c-vi, d-viii|a-vii, b-iv, c-i, d-viii|a-vii, b-v, c-i, d-iii|a-vii, b-vi, c-viii, d-i
+=
+#B20-49|9|2
+The copper alloy German silver contains:
+तांब्याच्या जर्मन सिल्व्हर संमिश्रात काय असते?
+Cu, Zn, Ag|Cu, Zn, Ni|Cu, Ni, Ag|Cu, Zn, Al
+=
+#B24-75|9|1
+Bronze is an alloy of:
+ब्राँझ (कांस्य) हे कोणत्या धातूंचे संमिश्र आहे?
+Cu/Sn|Cu/Zn|Cu/Pb|Cu/Ni
+=
+#B23-77|11|2
+______ are drugs which bind to receptors in the central nervous system and the gastro-intestinal tract.
+______ ही औषधे मध्यवर्ती चेतासंस्था व पचनसंस्थेतील ग्राहींना (receptors) जोडली जातात.
+Cannabinoids|Opioids|Morphine|Coca-alkaloids
+कॅनाबिनॉइड्स|ओपिऑइड्स|मॉर्फिन|कोका-अल्कलॉइड्स
+#B17-79|12|2
+Members of which classes of Annelida are hermaphrodite?
+ॲनेलिडातील कोणत्या वर्गांचे सदस्य उभयलिंगी असतात?
+Polychaeta and Oligochaeta|Oligochaeta and Hirudinea|Hirudinea and Archiannelida|Polychaeta and Hirudinea
+पॉलिकीटा व ऑलिगोकीटा|ऑलिगोकीटा व हिरुडिनिया|हिरुडिनिया व आर्किॲनेलिडा|पॉलिकीटा व हिरुडिनिया
+#B18-78|12|2
+Which are correct? (a) Taenia solium is called hookworm. (b) Fasciola hepatica is called liver fluke. (c) Ancylostoma duodenale is called tapeworm. (d) Nereis chilkaensis is called ragworm.
+कोणती विधाने योग्य आहेत? (a) टीनिया सोलिअमला हुकवर्म म्हणतात. (b) फॅसिओला हेपॅटिकाला लिव्हर फ्लूक म्हणतात. (c) अँकिलोस्टोमा ड्युओडिनेलला टेपवर्म म्हणतात. (d) नेरीस चिल्काएन्सिसला रॅगवर्म म्हणतात.
+Only (c)|(b) and (d) only|Only (a)|(a) and (c) only
+फक्त (c)|फक्त (b) आणि (d)|फक्त (a)|फक्त (a) आणि (c)
+#B19-78|12|3
+How many parents are required during binary fission by Amoeba?
+द्विविभाजनासाठी अमिबाला किती जनक पेशींची आवश्यकता असते?
+Three|Two|One|Zero
+तीन|दोन|एक|शून्य
+#B21-62|12|3
+Amoeba is a protozoan animal because: (a) it is a cellular animal without tissues and organs (b) it is the simplest and most primitive of all animals (c) it has pseudopodia for locomotion (d) it is a pore-bearing animal
+अमिबा हा प्रोटोझोआ प्राणी आहे कारण: (a) तो ऊती व अवयव नसलेला पेशीय प्राणी आहे (b) तो सर्वात साधा व आदिम प्राणी आहे (c) तो हालचालीसाठी छद्मपाद वापरतो (d) तो छिद्रे असलेला प्राणी आहे
+Only (a)|Only (a) and (c)|Only (a), (b) and (c)|Only (c) and (d)
+फक्त (a)|फक्त (a) आणि (c)|फक्त (a), (b) आणि (c)|फक्त (c) आणि (d)
+#B22-78|12|1
+Which is the correct sequence of the larval stages of Aurelia?
+ऑरेलियाच्या लार्व्हा अवस्थांचा योग्य क्रम कोणता?
+Planula, Hydratuba, Scyphistoma, Ephyra|Planula, Ephyra, Scyphistoma, Hydratuba|Scyphistoma, Planula, Hydratuba, Ephyra|Hydratuba, Ephyra, Planula, Scyphistoma
+प्लॅन्युला, हायड्राट्युबा, सायफिस्टोमा, इफायरा|प्लॅन्युला, इफायरा, सायफिस्टोमा, हायड्राट्युबा|सायफिस्टोमा, प्लॅन्युला, हायड्राट्युबा, इफायरा|हायड्राट्युबा, इफायरा, प्लॅन्युला, सायफिस्टोमा
+#B23-71|12|2
+Normally in Porifera the gametes are formed by:
+साधारणपणे पोरिफेरामध्ये युग्मके कशापासून तयार होतात?
+Choanocytes|Archaeocytes|Myocytes|Pinacocytes
+कोयानोसाइट्स|आर्किओसाइट्स|मायोसाइट्स|पिनॅकोसाइट्स
+#B17-77|13|2
+In superorder Teleostei, which animals are commonly called ‘flying fishes’?
+टेलिओस्टी या महागणातील कोणत्या प्राण्यांना ‘उडणारे मासे’ म्हणतात?
+Anguilla|Exocoetus|Hippocampus|Hemirhamphus
+अँग्विला|एक्सोसिटस|हिप्पोकॅम्पस|हेमिरॅम्फस
+#B21-64|13|4
+Which animal groups were the first vertebrates to become adapted to life on land? (a) Reptilians (b) Amphibians (c) Mammals (d) Aves
+कोणत्या पृष्ठवंशीय प्राण्यांनी प्रथमतः जमिनीवरील जीवनाचा अवलंब केला? (a) सरपटणारे प्राणी (b) उभयचर प्राणी (c) सस्तन प्राणी (d) पक्षी
+Only (c) and (d)|Only (b) and (d)|Only (a)|Only (b)
+फक्त (c) आणि (d)|फक्त (b) आणि (d)|फक्त (a)|फक्त (b)
+#B25-73|13|2
+Many species of catfish have taste buds on whisker-like projections, which help in finding food. These are called:
+कॅटफिशच्या अनेक प्रजातींमध्ये मिशांसारख्या प्रक्षेपणांवर रुचिकलिका असतात, ज्या अन्न शोधण्यास मदत करतात. त्यांना काय म्हणतात?
+Interdigitating pharyngeal teeth|Barbels|Molariform teeth|Caniniform teeth
+इंटरडिजिटेटिंग फॅरिंजियल दात|बार्बेल|मोलारिफॉर्म दात|कॅनिनिफॉर्म दात
+#B26-74|13|3
+Diplodocus belongs to which suborder?
+डिप्लोडोकस कोणत्या उपगणाशी (suborder) संबंधित आहे?
+Ornithopoda|Pterodactyloidea|Sauropoda|Amphisbaenia
+ऑर्निथोपोडा|टेरोडॅक्टिलॉइडिया|सॉरोपोडा|ॲम्फिस्बेनिया
+#B19-85|15|3
+Which chemical substances are neurotransmitters? (a) Acetylcholine and gamma aminobutyric acid (b) Dopamine and noradrenalin (c) Lysine and histamine (d) Pyruvic acid and acetyl CoA
+कोणते रासायनिक पदार्थ चेतासंवेदनावाहक आहेत? (a) ॲसिटाइल कोलीन व गॅमा अमायनो ब्युटिरिक ॲसिड (b) डोपामाइन व नॉरॲड्रेनॅलिन (c) लायसिन व हिस्टामाइन (d) पायरुविक ॲसिड व ॲसिटाइल CoA
+Only (a)|Only (c)|(a) and (b)|(c) and (d)
+फक्त (a)|फक्त (c)|(a) आणि (b)|(c) आणि (d)
+#B17-78|16|1
+Which is the correct sequence of events during spermatogenesis?
+शुक्राणुनिर्मितीच्या प्रक्रियेचा योग्य घटनाक्रम कोणता?
+Spermatogonia, Spermatocyte, Spermatid, Sperm|Spermatocyte, Spermatogonia, Spermatid, Sperm|Spermatocyte, Spermatid, Spermatogonia, Sperm|Spermatogonia, Spermatocyte, Sperm, Spermatid
+स्पर्मॅटोगोनिया, स्पर्मॅटोसाइट, स्पर्मॅटिड, स्पर्म|स्पर्मॅटोसाइट, स्पर्मॅटोगोनिया, स्पर्मॅटिड, स्पर्म|स्पर्मॅटोसाइट, स्पर्मॅटिड, स्पर्मॅटोगोनिया, स्पर्म|स्पर्मॅटोगोनिया, स्पर्मॅटोसाइट, स्पर्म, स्पर्मॅटिड
+#B17-85|16|3
+Bile is formed in the:
+पित्त कोणत्या अवयवात तयार होते?
+Kidney|Salivary gland|Liver|Lung
+मूत्रपिंड|लाळग्रंथी|यकृत|फुप्फुस
+#B18-77|16|3
+Peptide chain termination occurs with which codons? (a) UAA, UGA, UGC (b) UAG, CGA, AGC (c) UGA, UAA, UAG (d) CGA, UAA, UGA
+प्रथिनाची साखळी कोणत्या अर्थहीन कोडॉनमुळे थांबते? (a) UAA, UGA, UGC (b) UAG, CGA, AGC (c) UGA, UAA, UAG (d) CGA, UAA, UGA
+(a) and (b)|Only (a)|Only (c)|(d) and (c)
+(a) आणि (b)|फक्त (a)|फक्त (c)|(d) आणि (c)
+#B18-79|16|1
+Brunner’s glands occur in:
+ब्रुनर्स ग्रंथी कोठे आढळतात?
+Submucosa of duodenum|Submucosa of stomach|Mucosa of oesophagus|Mucosa of ileum
+ड्युओडिनमच्या सबम्युकोसात|जठराच्या सबम्युकोसात|अन्ननलिकेच्या म्युकोसात|इलियमच्या म्युकोसात
+#B17-81|17|3
+Ferns are classified in:
+नेचे कोणत्या गटात येतात?
+Bryophyta|Gymnosperms|Pteridophyta|Angiosperms
+ब्रायोफायटा|जिम्नोस्पर्म्स|टेरिडोफायटा|अँजिओस्पर्म्स
+#B20-52|17|2
+The five kingdoms under the recent scheme of classification are: (a) Protista, Fungi, Mammalia, Annelida, Plantae (b) Monera, Protista, Fungi, Plantae, Animalia (c) Protista, Fungi, Plantae, Porifera, Animalia (d) Monera, Fungi, Mammalia, Plantae, Animalia
+आधुनिक योजनेनुसार वर्गीकरणाची पाच सृष्टी कोणती? (a) प्रोटिस्टा, फंजाय, मॅमेलिया, ॲनेलिडा, प्लांटी (b) मोनेरा, प्रोटिस्टा, फंजाय, प्लांटी, ॲनिमेलिया (c) प्रोटिस्टा, फंजाय, प्लांटी, पोरिफेरा, ॲनिमेलिया (d) मोनेरा, फंजाय, मॅमेलिया, प्लांटी, ॲनिमेलिया
+Only (c)|Only (b)|Only (a)|Only (d)
+फक्त (c)|फक्त (b)|फक्त (a)|फक्त (d)
+#B20-55|17|2
+Algae and fungi are classified in which group?
+शैवाल आणि बुरशी यांचा समावेश कोणत्या गटात होतो?
+Gymnosperms|Thallophytes|Angiosperms|Bryophytes
+जिम्नोस्पर्म्स|थॅलोफायटा|अँजिओस्पर्म्स|ब्रायोफायटा
+#B23-66|17|1
+The group ‘Chaetophorales’ belongs to which algal class?
+‘किटोफोरेल्स’ हा गट शैवालांच्या कोणत्या वर्गात येतो?
+Chlorophyta|Charophyta|Cyanophyta|Rhodophyta
+क्लोरोफायटा|कॅरोफायटा|सायनोफायटा|ऱ्होडोफायटा
+#B18-80|18|4
+Which chromosomal characters are important in the classification of plants? (a) Number (b) Morphology (c) Size (d) Aberrations
+वनस्पतींच्या वर्गीकरणात गुणसूत्रांचे कोणते गुणधर्म महत्त्वाचे आहेत? (a) संख्या (b) बाह्यरूप (c) आकार (d) विचलन
+Only (a)|Only (b)|(a), (b) and (c) only|(a), (b), (c), (d)
+फक्त (a)|फक्त (b)|फक्त (a), (b) आणि (c)|(a), (b), (c), (d)
+#B19-81|19|4
+Which element is paired incorrectly with its function in plants?
+वनस्पतींमध्ये कोणते मूलद्रव्य त्याच्या कार्याशी चुकीच्या पद्धतीने जोडले आहे?
+Nitrogen: part of nucleic acids, protein, hormones, co-enzymes|Magnesium: part of chlorophyll|Phosphorus: part of nucleic acids, ATP, some co-enzymes|Sulphur: part of nucleic acids
+नत्र: केंद्रकाम्ले, प्रथिने, संप्रेरके, सहविकरांचा घटक|मॅग्नेशिअम: हरितद्रव्याचा घटक|फॉस्फरस: केंद्रकाम्ले, ATP, काही सहविकरांचा घटक|गंधक: केंद्रकाम्लांचा घटक
+#B19-82|19|1
+Which microorganism is useful for asymbiotic nitrogen fixation in monocot plants?
+एकदल वनस्पतींमध्ये असहजीवी नत्र स्थिरीकरणासाठी कोणता सूक्ष्मजीव उपयुक्त आहे?
+Azotobacter|Rhizobium|Both (1) and (2)|None of the above
+ॲझोटोबॅक्टर|रायझोबिअम|दोन्ही (1) आणि (2)|वरीलपैकी कोणतेही नाही
+#B21-67|19|2
+In agriculture, groundwater is tapped by:
+शेतीमध्ये भूगर्भातील भूजल कशाद्वारे मिळवले जाते?
+canals|sinking wells|ponds|tanks
+कालवे|विहिरी खोदून|तलाव|टाकी
+#B22-76|19|3
+During biological nitrogen fixation, nitrifying bacteria convert:
+जैविक नायट्रोजन स्थिरीकरणादरम्यान नायट्रिफाइंग जिवाणू कोणाचे रूपांतर कशामध्ये करतात?
+NO₃⁻ to NH₄⁺|N₂ to NH₄⁺|NH₄⁺ to NO₃⁻|NO₃⁻ to N₂
+NO₃⁻ चे NH₄⁺ मध्ये|N₂ चे NH₄⁺ मध्ये|NH₄⁺ चे NO₃⁻ मध्ये|NO₃⁻ चे N₂ मध्ये
+#B22-80|19|4
+Irrigation in the fields of a saline tract affects crop productivity because of: (a) degradation of soil structure (b) growth inhibition of plants (c) leaf discolouration (d) salt accumulation in soil
+खारपाण पट्ट्यातील शेतीत सिंचनामुळे उत्पादनावर परिणाम होण्याची कारणे: (a) जमिनीच्या पोताचा निकृष्ट दर्जा (b) पिकांची वाढ खुंटणे (c) पानांचा पिवळेपणा (d) जमिनीत क्षारांचा संचय
+Only (a)|Only (a) and (b)|Only (a), (b) and (c)|Only (a) and (d)
+फक्त (a)|फक्त (a) आणि (b)|फक्त (a), (b) आणि (c)|फक्त (a) आणि (d)
+#B23-67|19|2
+A plant is killed by over-watering because:
+अति पाण्यामुळे वनस्पती मृत होतात कारण:
+Water neutralizes the pH of the soil|The roots are deprived of oxygen|Water supports the growth of root parasites|Water does not have all the minerals needed
+पाण्यामुळे मातीचा सामू उदासीन होतो|मुळे ऑक्सिजनपासून वंचित होतात|पाण्यामुळे मुळांवरील परजीवींची वाढ होते|वाढीसाठी आवश्यक सर्व खनिजे पाण्यात नसतात
+#B23-68|19|2
+Which group of algae plays a dominant role in nitrogen fixation?
+नायट्रोजन स्थिर करण्यासाठी कोणत्या गटातील शैवाले सर्वाधिक उपयोगी आहेत?
+Chlorophyceae|Myxophyceae|Rhodophyceae|Phaeophyceae
+क्लोरोफायसी|मिक्झोफायसी|ऱ्होडोफायसी|फिओफायसी
+#B26-75|19|3
+The loss of the upper fertile layer of soil is known as:
+मातीच्या वरच्या सुपीक थराच्या नुकसानीस काय म्हणतात?
+Pedogenesis|Podsolization|Soil erosion|None of the above
+मृदाजनन|पॉडझोलायझेशन (मातीच्या निर्मितीची प्रक्रिया)|मातीची धूप|वरीलपैकी काहीही नाही
+#B17-80|20|4
+Endosulfan is an example of:
+एन्डोसल्फान हे कशाचे उदाहरण आहे?
+Fungicide|Bactericide|Herbicide|Insecticide
+बुरशीनाशक|जीवाणूनाशक|तणनाशक|कीटकनाशक
+#B17-82|20|3
+2,4-D is used to control:
+2,4-D चा वापर कशाच्या नियंत्रणासाठी करतात?
+Parasitic fungi|Parasitic bacteria|Weeds|Viral diseases
+परजीवी कवके|परजीवी जीवाणू|तण|विषाणूजन्य रोग
+#B19-80|20|3
+Which things are important while using insecticides? (a) Choice of insecticide’s type (b) Efficiency of insecticide (c) Dose of insecticide (d) Colour of insecticide
+कीटकनाशकांचा वापर करताना कोणत्या बाबींचा विचार करावा? (a) योग्य प्रकाराची निवड (b) कार्यक्षमता (c) मात्रा (d) रंग
+Only (a)|Only (a) and (b)|Only (a), (b) and (c)|(a), (b), (c), (d)
+फक्त (a)|फक्त (a) आणि (b)|फक्त (a), (b) आणि (c)|(a), (b), (c), (d)
+#B20-56|20|1
+In which plant disease is the chlorophyll of the leaves destroyed and the leaves shrink?
+कोणत्या रोगामुळे झाडाच्या पानांतील हरितद्रव्य नष्ट होऊन पाने आकुंचन पावतात?
+Mosaic disease of tobacco|Citrus canker|Smut of jowar|Rhizoctonia
+तंबाखूचा मोझॅइक रोग|सायट्रस कँकर|ज्वारीवरील काणी|रायझोक्टोनिया
+#B22-81|20|3
+How is an endemic pest defined?
+स्थानिक (endemic) कीड म्हणजे काय?
+Occurs frequently in months|Occurs in few localities|Occurs in the same area year after year|Occurs in an area in severe form
+एखाद्या महिन्यात वारंवार येणारी|एखाद्या प्रदेशात येणारी|एखाद्या प्रदेशात वर्षानुवर्षे असणारी|एखाद्या प्रदेशात तीव्र स्वरूपात असणारी
+#B19-83|21|2
+Nutrient dense foods provide the body with:
+जास्त पौष्टिक अन्नपदार्थ शरीरास काय प्रदान करतात?
+Calories but relatively few micronutrients|Substantial vitamins and minerals and relatively few calories|Few vitamins and more calories|Only calories
+कॅलरीज, परंतु कमी सूक्ष्म पोषक घटक|भरपूर जीवनसत्त्वे व खनिजे आणि तुलनेने कमी कॅलरीज|काही जीवनसत्त्वे व जास्त कॅलरीज|फक्त कॅलरीज
+#B17-84|22|1
+During World War I around one million people were infected by ‘trench fever’. Which agent causes it?
+पहिल्या महायुद्धाच्या वेळी सुमारे दहा लाख लोक ‘ट्रेंच फीव्हर’ने पीडित होते. या रोगाचा कारक कोणता?
+Bartonella quintana|Staph. aureus|E. coli|Klebsiella pneumoniae
+बार्टोनेला क्विन्टाना|स्टॅफ. ऑरिअस|ई. कोलाय|क्लेबसिएला न्यूमोनिए
+#B18-84|22|1
+Infections which usually develop slowly and are long-lasting are known as ______ infections.
+हळूहळू विकसित होणाऱ्या आणि दीर्घकाळ राहणाऱ्या संसर्गास ______ म्हणतात.
+chronic|acute|systemic|latency
+दीर्घकालीन (chronic)|तीव्र (acute)|सिस्टिमिक|लेटेन्सी
+#B20-53|22|2
+Which toxic substance causes the chills and high fever that recur every three to four days in malaria?
+मलेरियात थंडी वाजून ताप येणे आणि तीन-चार दिवसांनी पुन्हा ताप येणे कोणत्या विषारी पदार्थामुळे होते?
+Interferon|Haemozoin|Hirudin|Colostrum
+इंटरफेरॉन|हिमोझॉइन|हिरुडिन|कोलोस्ट्रम
+#B20-58|22|2
+By which mechanisms do bacteria become resistant to antimicrobial agents? (a) Alteration in surface receptors for drugs (b) MDR pump (c) Secretion of inactivating enzymes
+जीवाणू कोणत्या यंत्रणांद्वारे प्रतिजैविकांना प्रतिरोध करतात? (a) पेशीवरील ग्राहींमध्ये (receptors) बदल (b) एम.डी.आर. पंप (c) प्रतिजैविके निष्क्रिय करणाऱ्या विकरांचा स्राव
+Only (a) and (b)|(a), (b) and (c)|Only (a) and (c)|Only (b) and (c)
+फक्त (a) आणि (b)|(a), (b) आणि (c)|फक्त (a) आणि (c)|फक्त (b) आणि (c)
+#B20-59|22|1
+Staphylococcal food poisoning is caused by:
+स्टॅफिलोकोकल अन्न विषबाधा कशामुळे होते?
+ingestion of preformed enterotoxin|colonisation of mucosal surface, then production of toxin|colonisation of wound or abscess, then local toxin production|All of the above
+आधीच तयार झालेल्या एंटरोटॉक्सिनचे सेवन|श्लेष्मल पृष्ठभागावर वसाहत व नंतर विषनिर्मिती|जखम किंवा गळूमध्ये वसाहत व नंतर स्थानिक विषनिर्मिती|वरील सर्व
+#B23-70|22|3
+Antimony compounds are recommended for the treatment of:
+अँटिमनी संयुगे कोणत्या रोगाच्या उपचारासाठी शिफारस केली जातात?
+Elephantiasis|Fasciolopsiasis|Schistosomiasis|None of the above
+हत्तीरोग|फॅसिओलॉप्सियासिस|शिस्टोसोमियासिस|वरीलपैकी काहीही नाही
+#B17-83|23|3
+Which recombinant vaccine is produced and marketed by the Serum Institute of India?
+सिरम इन्स्टिट्यूट ऑफ इंडिया कोणत्या रिकॉम्बिनंट लसीचे उत्पादन व वितरण करते?
+Measles vaccine|Diphtheria, tetanus, pertussis and hepatitis B vaccine|Hepatitis B vaccine|Repoiten
+मिसल्स लस|डिफ्थेरिया, टिटॅनस, परट्युसिस व हिपॅटायटिस बी लस|हिपॅटायटिस बी लस|रेपॉयटिन
+#B22-85|23|1
+Which of the following is used to disinfect surfaces?
+पृष्ठभागांच्या निर्जंतुकीकरणासाठी कशाचा वापर होतो?
+Ultraviolet light|Autoclave|Infrared light|Sodium carbonate
+अतिनील प्रकाश|ऑटोक्लेव्ह|इन्फ्रारेड किरण|सोडियम कार्बोनेट
+#C24-66|2|4
+Choose the right answer:<br>(a) Human being can listen the sound of frequency 20 to 20000 Hz.<br>(b) Infrasonic waves have frequency more than 20000 Hz.<br>(c) Ultrasonic waves have frequency less than 20 Hz.<br>(d) Sound waves can’t travel through solids.
+योग्य उत्तर निवडा.<br>(a) मानवास आवाजाच्या 20 ते 20000 Hz इतक्याच वारंवारता ऐकू येतात.<br>(b) Infrasonic waves ची वारंवारता 20000 Hz पेक्षा अधिक असते.<br>(c) Ultrasonic waves ची वारंवारता 20 Hz पेक्षा कमी असते.<br>(d) ध्वनीलहरी घन पदार्थातून प्रवास करू शकत नाही.
+Only (d) sentence is correct.|Only (c) and (d) sentence is correct.|All sentences are correct.|Only (a) sentence is correct.
+फक्त (d) वाक्य बरोबर आहे.|फक्त (c), (d) वाक्य बरोबर आहेत.|सर्व वाक्य बरोबर आहेत.|फक्त (a) वाक्य बरोबर आहे.
+#C24-67|5|1
+Which of the following electronic device converts light energy into electric energy?
+खालीलपैकी कोणते इलेक्ट्रॉनिक उपकरण प्रकाश ऊर्जेचे रूपांतरण विद्युत ऊर्जेत करते?
+Photovoltaic diode|Photodiode|L.E.D.|Tunnel Diode
+फोटोव्होल्टाइक डायोड|फोटो डायोड|एल.ई.डी.|टनेल डायोड
+#C24-68|1|3
+Ball bearing are used in machine to reduce ______.
+बॉल बिअरिंग्जचा वापर यंत्रामध्ये कोणते घर्षण कमी करण्यासाठी होतो?
+Static Friction|Rolling Friction|Sliding Friction|Fluid Friction
+स्थितीक घर्षण|लोटण घर्षण|सर्पी घर्षण|द्रायु घर्षण
+#C24-69|9|1
+Bronze alloy is a combination of ______.
+कास्य या मिश्रधातूमध्ये ______ या दोन धातूंचा समावेश असतो.
+Copper and Tin|Copper and Zinc|Copper and Nickel|Copper and Iron
+कॉपर आणि टिन|कॉपर आणि झिंक|कॉपर आणि निकेल|कॉपर आणि आयर्न
+#C24-71|8|2
+The molecule which has the largest dipole moment among the following is ______.
+खालीलपैकी सर्वात मोठा डायपोल मोमेन्ट असलेला रेणू आहे ______.
+C|C|C|C
+H|H|C|H
+#C24-72|13|3
+In Peteromyzon, the anticoagulant is secreted by ______.
+पेट्रोमायझोनमध्ये ______ द्वारे अँटीकोआगुलंट स्त्रवले जातात.
+Goblet gland|Mucous gland|Salivary gland|Zymogen Cells
+गॉब्लेट ग्रंथी|श्लेष्मल ग्रंथी|लाळ ग्रंथी|झायमोजेन पेशी
+#C24-73|14|2
+“Kangaroo” is an animal belongs to Phylum ______.
+“कांगारू” हा प्राणी ______ या फायलम मध्ये समाविष्ठ आहे.
+Reptilia|Mammalia|Amphibia|Aves
+सरीसृप|सस्तन|उभयचर|पक्षी
+#C24-74|12|4
+Match the below mentioned animal with their order:<br>(a) Indian earthworm (b) Indian Cattle leech (c) Honey bee (d) Bedbug<br>(i) Hemiptera (ii) Opisthopora (iii) Gnathobdellida (iv) Hymenoptera
+खाली नमूद केलेले प्राणी आणि त्यांच्या ऑर्डर प्रमाणे जोड्या जुळवा:<br>(a) भारतीय गांडूळ (b) भारतीय गायीचा घृतकर्ण (लिच) (c) मधमाशी (d) पलंगातील कीटक (ढेकूण)<br>(i) हेमिप्टेरा (ii) ओपिस्टोपोरा (iii) गनाथोब्डेलिडा (iv) हायमेनोप्टेरा
+a|a|a|a
+-|-|-|-
+#C24-75|20|2
+Tikka disease of Groundnut is caused by:
+भूईमुगावरील टिका रोग कोणामुळे होतो?
+Fusarium|Cercospora|Colletotrichum|Puccinia
+फ्युसारियम|सर्कोस्पोरा|कोलेटोट्रियम|पक्षिनिया
+#C24-76|19|2
+Biofertilizers bring about:
+जैविक खतांमुळे:
+addition of Mercury to the Soil.|nutrient enrichment to the Soil.|increase in the Acidity of Soil.|decrease in soil fertility.
+मातीमध्ये मर्क्युरी (पारा) पातळीमध्ये वाढ होते.|मातीतील पोषण तत्वाचे समृद्धीकरण होते.|मातीच्या आम्लता गुणधर्मात वाढ होते.|मातीची सुपीकता कमी होते.
+#C24-77|17|4
+Which of the following statement is <b>incorrect</b> about bryophytes?
+खालीलपैकी कोणते विधान ब्रायोफाइट्स बद्दल <b>चुकीचे</b> आहे?
+They are known as amphibians of Plant kingdom.|They require water for reproduction.|They have rhizoids instead of roots.|Rhizopus is example of them.
+ते वनस्पतीसृष्टीचे उभयचर म्हणून ओळखले जातात.|त्यांना पुनरुत्पादनासाठी पाण्याची आवश्यकता असते.|त्यांना मुळा ऐवजी मुलाभ (रायझोइड्स) असतात.|रायझोपस हे त्यांचे उदाहरण आहे.
+#C24-78|24|4
+The interaction in which one species benefits and other is neither harmed nor benefited is termed as ______.
+ज्या परस्पर संबंधांमध्ये एका प्रजातीला फायदा होतो आणि दुसऱ्याला हानी पोहचत नाही किंवा फायदा देखील होत नाही, त्याला ______ असे संबोधतात.
+Mutualism|Parasitism|Amensalism|Commensalism
+परस्परवाद|परजीवी|ॲमेनसालिझम|कॉमेनसालिझम
+#C24-79|21|1
+______ mineral deficiency is most common cause of goiter disease.
+______ या खनिजाच्या अभावामुळे गलगंड हा आजार होतो.
+Iodine|Iron|Calcium|Sodium
+आयोडीन|लोह|कॅल्शीयम|सोडीयम
+#C24-80|23|3
+Oral Polio Vaccine is manufactured in which of the following Laboratories?<br>(a) Hoffkin biopharmaceutical corporation Ltd.<br>(b) Panacea Biotech<br>(c) Biomed, Gaziabad<br>(d) National Institute of Nutrition, Hyderabad
+तोंडावाटे घेतली जाणारी पोलिओ लस ही खालीलपैकी कोणत्या प्रयोगशाळेत तयार केली जाते?<br>(a) हॉफकिन बायोफॉरमॅस्युटीकल्स कारपोरेशन लिमीटेड<br>(b) पॅनाशिया बायोटेक<br>(c) बायोमेड, गाझीयाबाद<br>(d) नॅशनल इंस्टीट्यूट ऑफ न्युट्रीशन, हैदराबाद
+(a) only|(a) and (b) only|(a), (b) and (c) only|(d) only
+(a) फक्त|(a) आणि (b) फक्त|(a), (b) आणि (c) फक्त|(d) फक्त
+#C25-66|1|1
+Which of the following is not the adverse effect of hydroelectric power plant?
+खालीलपैकी कोणता पर्याय जलविद्युत केंद्राचा संभावित दुष्परिणाम नाही?
+Air pollution|Soil erosion|Disruption of natural flow|Disruption of natural habitat of aquatic animals
+वायू प्रदूषण|जमिनीची धूप|नैसर्गिक प्रवाह बाधित होणे|पाण्यातील जलचरांच्या नैसर्गिक जीवनामध्ये बाधा येणे
+#C25-67|5|2
+A house uses 1 fan of 100 W for 10 hours/day, 2 bulbs of 50 W each 5 hours/day. If electricity costs ₹ 5 per unit (kWh), calculate the monthly electricity bill for 30 days.
+एका घरामध्ये एक 100 W क्षमतेचा पंखा दररोज 10 तास चालवला जातो, दोन 50 W क्षमतेचे बल्ब दररोज पाच तास चालवले जातात. जर विजेचा दर प्रति युनिट (kWh) 5 रुपये असेल तर 30 दिवसासाठी महिन्याचे वीजबील किती रुपये येईल?
+₹|₹|₹|₹
+|||
+#C25-68|6|3
+Which of the following rays will not change direction in presence of magnetic field?
+खालीलपैकी कोणते किरण चुंबकाच्या सान्निध्यात दिशा बदलत नाहीत?
+Alpha rays|Beta rays|Gamma rays|Cathodic rays
+अल्फा किरण|बीटा किरण|गॅमा किरण|कॅथोडिक किरण
+#C25-69|9|4
+Brass is an alloy of ______.
+पितळ हा ______ मिश्रधातू आहे.
+Copper and tin|Iron and carbon|Iron and chromium|Copper and zinc
+तांबे आणि कथील|लोह आणि कार्बन|लोह आणि क्रोमियम|तांबे आणि जस्त
+#C25-70|9|1
+Malachite is ore of ______.
+मॅलाकाईट हे ______ धातूचे मूळ (ore) आहे.
+Copper|Iron|Aluminium|Sulphur
+तांबे|लोह|ॲल्युमिनियम|गंधक
+#C25-71|8|2
+Calcium and chlorine combine to form calcium chloride by ______.
+कॅल्शियम आणि क्लोरीन ______ बंधाने एकत्र येऊन कॅल्शियम क्लोराईड तयार होते.
+Covalent bonding|Ionic bonding|Metallic bonding|Hydrogen bonding
+सहसंयुज बंध|आयनिक बंध|धातू बंध|हायड्रोजन बंध
+#C25-72|12|4
+Which one of the following zooids in Cnidarians have protective cover?
+खालीलपैकी कोणत्या झूऑईड निडारियामध्ये संरक्षक आच्छादन असते?
+Dactylozooid|Tentaculozooid|Trophozooid|Phyllozooid
+डॅक्टिलोझॉइड|टेंटाक्युलोझॉइड|ट्रोफोझॉइड|फायलोझॉइड
+#C25-73|14|4
+Kangaroo is a pouched mammal, –<br>a. Found in Australia and Tasmania on grassy plains.<br>b. It is terrestrial and herbivorous.<br>c. Fore limbs are very long and powerful while hind limbs are very short and weak.<br>d. Females have a brood pouch known as Marsupium.<br>Which of the statement/s given above is/are correct?
+कांगारु हा पिशवी असलेला सस्तन प्राणी आहे, –<br>अ. ऑस्ट्रेलीया आणि टास्मानिया च्या गवताळ मैदानात आढळतो.<br>ब. ते स्थलीय आणि शाकाहारी प्राणी आहेत.<br>क. पुढील पाय खूप लांब व शक्तीशाली असतात तर मागील पाय लहान व कमकुवत असतात.<br>ड. मादीला भ्रूणपिशवी असते तीला मार्सुपिअम म्हणतात.<br>वरीलपैकी कोणते विधान/विधाने बरोबर आहे/आहेत?
+Only a|Only a and b|a, b and c|a, b and d
+फक्त अ|फक्त अ आणि ब|अ, ब आणि क|अ, ब आणि ड
+#C25-74|22|2
+Malignant subtertian malaria is caused by ______.
+घातक सबटर्शियन मलेरिया ______ होतो.
+Plasmodium vivax|Plasmodium falciparum|Plasmodium ovale|Plasmodium malariae
+प्लाझमोडियम व्हायवॅक्स|प्लाझमोडियम फाल्सीपेरम|प्लाझमोडियम ओव्हेल|प्लाझमोडियम मलेरिई
+#C25-75|19|1
+With the help of which micro-organism leguminous plants absorb nitrogen from air?<br>a. Rhizobium b. Virus c. Fungus d. Protozoa
+शेंगवर्गीय पिके हवेतील नत्राचा उपयोग खालीलपैकी कोणत्या सूक्ष्म-जीवाणूंच्या मदतीने करू शकतात?<br>अ. रायझोबियम ब. विषाणू क. बुरशी ड. प्रोटोझोआ
+Only a|Only a and b|Only c|Only c and d
+फक्त अ|फक्त अ आणि ब|फक्त क|फक्त क आणि ड
+#C25-76|20|2
+Which is the causal organism of Tikka disease of Groundnut?
+भुईमुगावर टिक्का रोग कोणत्या कारक जीवामुळे होतो?
+Puccinia species|Cercospora personata|Aspergillus species|Ustilago species
+पक्सीनिया प्रजाती|सरकोस्पोरा परसोनेटा|एस्परजिलस प्रजाती|युस्टीलागो प्रजाती
+#C25-77|18|4
+Mirabilis jalapa (four o’clock) plant belongs to ______ family.
+मिराबिलीस जलापा (फोर ओ’क्लॉक) ही वनस्पती ______ कुळातील आहे.
+Acanthaceae|Amaranthaceae|Solanaceae|Nyctaginaceae
+अकॅन्थेसी|अमारेंथेसी|सोलानेसी|निक्टाजिनेसी
+#C25-78|15|1
+Which of the following is natural blood anticoagulant medicine?
+खालीलपैकी रक्त गोठण्यास प्रतिबंध करणारे नैसर्गिक औषध कोणते?
+Heparin|Sodium citrate|Sodium nitrate|Gum
+हिपॅरीन|सोडियम सायट्रेट|सोडियम नायट्रेट|डिंक
+#C25-79|22|3
+Match the viral diseases and causative viruses.<br>a. AIDS b. Chickenpox c. Liver damage and cirrhosis d. Hemorrhagic fever<br>I. Dengue virus II. Hepatitis B virus III. Varicella-zoster virus IV. Human Immunodeficiency virus
+विषाणूजन्य रोग व कारणीभूत विषाणू यांच्या जोड्या लावा.<br>a. एड्स् b. कांजिण्या c. लिव्हर डॅमेज व सिरोसिस d. रक्तस्त्रावी ताप<br>I. डेंग्यू विषाणू II. हिपॅटाईटीस बी विषाणू III. व्हेरिसेला झोस्टर विषाणू IV. मानवी इम्यूनोडेफीसीयन्सी विषाणू
+a|a|a|a
+-|-|-|-
+#C25-80|15|2
+How much % of ‘plasma’ is present in human blood?
+मानवी रक्तामध्ये ‘प्लाझ्मा’ किती टक्के असतो?
+4|5|6|2
+5|5|0|0

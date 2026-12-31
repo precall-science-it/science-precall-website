@@ -1,0 +1,355 @@
+#MB23-33|6|4
+Which of the following is the most penetrating?
+खालीलपैकी कोणते सर्वात भेदक आहे?
+An alpha particle|An electron|A positron|A gamma ray
+अल्फा कण|इलेक्ट्रॉन|पॉझिट्रॉन|गॅमा किरण
+#MB23-34|2|2
+Which of the following is an example of a mechanical wave?
+खालीलपैकी कोणते तरंग यांत्रिक तरंगाचे उदाहरण आहे?
+Light wave|Sound wave|Radio wave|Television wave
+प्रकाश तरंग|ध्वनी तरंग|रेडिओ तरंग|दूरचित्रवाणी तरंग
+#MB23-35|1|2
+Interstellar distances are measured in light years. 1 light year =
+आंतरतारकीय अंतरे प्रकाशवर्षात मोजतात. 1 प्रकाशवर्ष =
+1.4 × 10<sup>11</sup> m|9.46 × 10<sup>15</sup> m|37.84 × 10<sup>15</sup> m|150 × 10<sup>8</sup> km
+=
+#MB24-71|6|4
+Radiation from a radioactive sample passes through a magnetic field. Which statement is correct?
+किरणोत्सारी पदार्थाचे उत्सर्जन चुंबकीय क्षेत्रातून जाते. कोणते विधान बरोबर आहे?
+All of it bends in one direction|All of it stays undeflected|It splits into three parts on random paths|It splits into three parts: two bend in opposite directions, the third is undeflected
+सर्व किरण एकाच दिशेने वळतात|कोणताही फरक पडत नाही|तीन भाग होतात व मार्ग यादृच्छिक असतो|तीन भाग होतात: दोन विरुद्ध दिशांना वळतात, तिसरा सरळ राहतो
+#MB24-72|6|3
+Which of the following is a property of gamma rays?
+खालीलपैकी कोणता गॅमा किरणांचा गुणधर्म आहे?
+They carry two units of positive charge|Their ionizing power is 100 times that of beta rays|They are not affected by electric and magnetic fields|They have a negative charge
+त्यांवर दोन एकक धन प्रभार असतो|त्यांची आयनीकरण शक्ती बीटाच्या 100 पट असते|त्यांवर विद्युत व चुंबकीय क्षेत्राचा परिणाम होत नाही|त्यांवर ऋण प्रभार असतो
+#MB24-73|1|4
+Match the quantity with its unit:<br>(i) Length (ii) Mass (iii) Time (iv) Temperature<br>(A) second (B) centimetre (C) gram (D) kelvin
+राशी व एकक यांच्या जोड्या लावा:<br>(i) लांबी (ii) वस्तुमान (iii) वेळ (iv) तापमान<br>(A) सेकंद (B) सेंटिमीटर (C) ग्रॅम (D) केल्विन
+i-A, ii-B, iii-C, iv-D|i-D, ii-C, iii-A, iv-B|i-D, ii-A, iii-C, iv-B|i-B, ii-C, iii-A, iv-D
+=
+#MB25-71|5|2
+(a) Resistivity of metals increases with temperature.<br>(b) Atoms vibrate faster and with higher amplitude, so electrons collide with them more often.
+(a) तापमान वाढल्यास धातूंची प्रतिरोधकता वाढते.<br>(b) अणू अधिक वेगाने व जास्त आयामाने कंपन करतात, म्हणून इलेक्ट्रॉनच्या टकरी वाढतात.
+Both correct, but (b) does not explain (a)|Both correct, and (b) explains (a)|(a) correct, (b) wrong|(b) correct, (a) wrong
+दोन्ही बरोबर, पण (b) हे (a) चे स्पष्टीकरण नाही|दोन्ही बरोबर व (b) हे (a) चे स्पष्टीकरण आहे|(a) बरोबर, (b) चूक|(b) बरोबर, (a) चूक
+#MB25-72|6|2
+Choose the correct answer:<br>(a) Radioactivity is measured in curie (Ci).<br>(b) Half-life is measured in metre.<br>(c) The Sun’s energy comes from fission of hydrogen.<br>(d) Gamma particles have negative charge.
+योग्य उत्तर निवडा:<br>(a) किरणोत्सार क्युरी (Ci) मध्ये मोजतात.<br>(b) अर्धआयुष्य मीटरमध्ये मोजतात.<br>(c) सूर्याची ऊर्जा हायड्रोजनच्या विखंडनातून येते.<br>(d) गॅमा कणांवर ऋण प्रभार असतो.
+Only (d)|Only (a)|(a), (b), (c)|All are true
+फक्त (d)|फक्त (a)|(a), (b), (c)|सर्व सत्य
+#MB25-73|2|4
+Which wave is <b>neither</b> purely transverse <b>nor</b> purely longitudinal?
+कोणता तरंग केवळ अवतरंगही <b>नाही</b> आणि केवळ अनुतरंगही <b>नाही</b>?
+Sound wave|Light wave|Ultrasound wave|Wave on water surface
+ध्वनी तरंग|प्रकाश तरंग|स्वनातीत तरंग|पाण्याच्या पृष्ठभागावरील तरंग
+#MC23-71|1|4
+Match the quantity with its instrument:<br>(a) Air pressure (b) Wind speed (c) Earthquake intensity (d) Sound intensity<br>(i) Decibel meter (ii) Seismometer (iii) Barometer (iv) Anemometer
+राशी व उपकरण यांच्या जोड्या लावा:<br>(a) हवेचा दाब (b) वाऱ्याचा वेग (c) भूकंपाची तीव्रता (d) आवाजाची तीव्रता<br>(i) डेसिबल मीटर (ii) सिस्मोमीटर (iii) बॅरोमीटर (iv) ॲनिमोमीटर
+a-i, b-iii, c-ii, d-iv|a-iii, b-i, c-ii, d-iv|a-iv, b-iii, c-ii, d-i|a-iii, b-iv, c-ii, d-i
+=
+#MC23-72|3|2
+(a) Dispersion of light arises where the refractive index depends on frequency.<br>(b) All material media are dispersive; only vacuum is not. Which is correct?
+(a) अपवर्तनांक वारंवारितेवर अवलंबून असतो तेथे प्रकाशाचे अपस्करण होते.<br>(b) सर्व पदार्थ-माध्यमे अपस्करण करतात; फक्त निर्वात पोकळी करत नाही. बरोबर कोणते?
+Only (a)|Both (a) and (b)|Only (b)|None
+फक्त (a)|(a) व (b) दोन्ही|फक्त (b)|कोणतेही नाही
+#MC23-73|3|1
+Myopia (near-sightedness) is caused because the image is formed:
+मायोपिया (लघुदृष्टिदोष) मध्ये वस्तूची प्रतिमा कोठे तयार होते?
+in front of the retina|behind the retina|exactly on the retina|None of these
+दृष्टिपटलाच्या पुढे|दृष्टिपटलाच्या मागे|दृष्टिपटलावर|यांपैकी नाही
+#MC24-71|5|3
+A bulb runs on a 220 V home supply and carries 0.25 A. Its power is:
+220 V घरगुती पुरवठ्यावर चालणाऱ्या बल्बमधून 0.25 A धारा वाहते. त्याची शक्ती किती?
+25 W|22 W|55 W|100 W
+=
+#MC24-72|6|2
+Which radioactive substance is used as fuel in a nuclear power plant?
+अणुऊर्जा प्रकल्पात कोणता किरणोत्सारी घटक इंधन म्हणून वापरतात?
+Radium|Uranium|Polonium|Helium
+रेडियम|युरेनियम|पोलोनियम|हेलियम
+#MC24-73|2|3
+Choose the correct ones:<br>(i) Sound can travel through vacuum. (ii) Audible sound is 20 Hz to 20,000 Hz. (iii) When a source moves, the observed frequency may differ. (iv) This apparent change is the Doppler effect.
+बरोबर विधाने निवडा:<br>(i) आवाज निर्वात पोकळीतून जातो. (ii) श्राव्य ध्वनी 20 Hz ते 20,000 Hz. (iii) स्रोत गतिमान असल्यास जाणवणारी वारंवारिता वेगळी असू शकते. (iv) हा भासमान बदल म्हणजे डॉप्लर परिणाम.
+Only i|Only i, ii|Only ii, iii, iv|Only i, ii, iii
+फक्त i|फक्त i, ii|फक्त ii, iii, iv|फक्त i, ii, iii
+#MC25-72|6|4
+Which types of radioactive decay occur in nature?
+निसर्गात कोणत्या प्रकारचे किरणोत्सारी क्षय आढळतात?
+α-decay, a helium nucleus is emitted|β-decay, electrons or positrons are emitted|γ-decay, high-energy photons are emitted|All of these
+α-क्षय: हेलियम केंद्रक उत्सर्जित होते|β-क्षय: इलेक्ट्रॉन किंवा पॉझिट्रॉन उत्सर्जित होतात|γ-क्षय: उच्च ऊर्जेचे फोटॉन उत्सर्जित होतात|वरील सर्व
+#MC25-73|3|2
+As the wavelength of light increases, the refractive index of a medium generally ______.
+प्रकाशाची तरंगलांबी वाढल्यास माध्यमाचा अपवर्तनांक सामान्यतः ______.
+increases|decreases|remains constant|becomes zero
+वाढतो|कमी होतो|स्थिर राहतो|शून्य होतो
+#MB23-46|11|4
+In vulcanization, crude rubber is heated with ______ at a particular temperature.
+रबराच्या व्हल्कनीकरणात कच्चे रबर ______ सोबत विशिष्ट तापमानास तापवतात.
+Potassium|Calcium|Phosphorus|Sulphur
+पोटॅशियम|कॅल्शियम|फॉस्फरस|सल्फर (गंधक)
+#MB23-47|11|3
+Which chemical is used for bleaching paper?
+कागदाचे ब्लीचिंग करण्यासाठी कोणते रसायन वापरतात?
+Nitrogen|Argon|Hydrogen peroxide|Alcohol
+नायट्रोजन|अरगॉन|हायड्रोजन पेरॉक्साइड|अल्कोहोल
+#MB23-48|10|2
+Blue vitriol is used in the blood test for diagnosis of which condition?
+मोरचूद कोणत्या आजाराच्या निदानासाठी रक्त तपासणीत वापरतात?
+Pneumonia|Anaemia|Typhoid|Malaria
+फुप्फुसाचा दाह|रक्तक्षय|विषमज्वर|हिवताप
+#MB24-74|10|3
+Alum is used to purify water. Which element has the maximum percentage by weight in it? (O = 16, Al = 27, S = 32, K = 39)
+जलशुद्धीकरणासाठी वापरल्या जाणाऱ्या तुरटीत वजनानुसार कोणते मूलद्रव्य सर्वाधिक असते? (O = 16, Al = 27, S = 32, K = 39)
+Potassium|Aluminium|Oxygen|Sulphur
+पोटॅशियम|ॲल्युमिनियम|ऑक्सिजन|गंधक
+#MB24-75|8|3
+In the second period, from lithium to fluorine, the atomic radius goes on:<br>(a) increasing (b) decreasing (c) first decreasing, then increasing (d) stable
+दुसऱ्या आवर्तात लिथियमपासून फ्लोरिनपर्यंत अणुत्रिज्या:<br>(a) वाढते (b) कमी होते (c) आधी कमी होते मग वाढते (d) स्थिर राहते
+Only d and c are incorrect|Only a is correct|Only b is correct|None of the above
+फक्त d आणि c चुकीचे|फक्त a बरोबर|फक्त b बरोबर|यांपैकी नाही
+#MB24-76|24|2
+What is the major cause of depletion of the ozone layer?
+ओझोन स्तर कमी होण्याचे मुख्य कारण काय?
+Increased methane|CFCs (chlorofluorocarbons)|CO₂ emissions|NO emissions
+मिथेनचे वाढलेले प्रमाण|CFCs (क्लोरोफ्लुरोकार्बन)|CO₂ उत्सर्जन|NO उत्सर्जन
+#MB25-74|11|2
+Which of the following is the major component of cement?
+खालीलपैकी सिमेंटचा प्रमुख घटक कोणता?
+Calcium carbonate|Calcium oxide|Calcium sulphate|Silicon oxide
+कॅल्शियम कार्बोनेट|कॅल्शियम ऑक्साइड|कॅल्शियम सल्फेट|सिलिकॉन ऑक्साइड
+#MB25-75|9|1
+Which is used as a cheaper alternative to copper in electrical appliances?
+विद्युत उपकरणांत तांब्याला स्वस्त पर्याय म्हणून काय वापरतात?
+Aluminium|Iron|Zinc|Silicon
+ॲल्युमिनियम|लोह|जस्त|सिलिकॉन
+#MB25-76|8|2
+What is the primary reason why atomic radius decreases from left to right across a period?
+आवर्तात डावीकडून उजवीकडे जाताना अणुत्रिज्या कमी होण्याचे मुख्य कारण काय?
+More principal energy levels|Increase in effective nuclear charge|More shielding by inner electrons|Fewer protons in the nucleus
+मुख्य ऊर्जा पातळ्यांत वाढ|प्रभावी केंद्रकीय प्रभारात वाढ|आतील इलेक्ट्रॉनच्या परिरक्षणात वाढ|केंद्रकातील प्रोटॉन कमी होणे
+#MC23-74|7|3
+The atomic number of sodium is 11 and its mass number is 23. It has:
+सोडियमचा अणुअंक 11 व वस्तुमानांक 23 आहे. त्यात असतात:
+11 neutrons, 12 protons|12 protons, 11 electrons|11 electrons, 12 neutrons|12 electrons, 11 neutrons
+11 न्यूट्रॉन, 12 प्रोटॉन|12 प्रोटॉन, 11 इलेक्ट्रॉन|11 इलेक्ट्रॉन, 12 न्यूट्रॉन|12 इलेक्ट्रॉन, 11 न्यूट्रॉन
+#MC23-75|24|3
+Which of the following gases does <b>not</b> cause pollution?
+खालीलपैकी कोणत्या वायूमुळे प्रदूषण होत <b>नाही</b>?
+Ammonia|Chlorine|Nitrogen|Hydrogen sulphide
+अमोनिया|क्लोरिन|नायट्रोजन|हायड्रोजन सल्फाइड
+#MC23-76|10|2
+Which salt is used in refining petroleum?
+पेट्रोलियमच्या शुद्धीकरणात कोणता क्षार वापरतात?
+Soap|Washing soda|Bleaching powder|Baking soda
+साबण|धुण्याचा सोडा|विरंजक चूर्ण|खाण्याचा सोडा
+#MC24-74|11|2
+Organic waste turning into manure and biogas is an example of which reaction?<br>(a) Displacement (b) Addition (c) Substitution (d) Decomposition
+सेंद्रिय कचऱ्याचे खत व जैववायूत रूपांतर हे कोणत्या अभिक्रियेचे उदाहरण आहे?<br>(a) विस्थापन (b) समावेशन (c) प्रतियोजन (d) अपघटन
+Only c and b|Only d|Only a|Only b
+फक्त c आणि b|फक्त d|फक्त a|फक्त b
+#MC24-75|24|4
+BOD and COD are used to determine the extent of pollution in:<br>(a) Air (b) Sound (c) Soil (d) Water
+BOD व COD या संज्ञा कशाचे प्रदूषण मोजण्यासाठी वापरतात?<br>(a) हवा (b) ध्वनी (c) माती (d) पाणी
+b and c only|a and b only|c and d only|d only
+फक्त b आणि c|फक्त a आणि b|फक्त c आणि d|फक्त d
+#MC24-76|10|2
+The common name of calcium oxychloride is:<br>(a) Blue vitriol (b) Borax (c) Green vitriol (d) Bleaching powder
+कॅल्शियम ऑक्सिक्लोराइडचे सामान्य नाव:<br>(a) मोरचूद (b) टाकणखार (c) ग्रीन व्हिट्रिऑल (d) विरंजक चूर्ण
+Only a and b are incorrect|Only d is correct|Only c is correct|Only b is correct
+फक्त a आणि b चुकीचे|फक्त d बरोबर|फक्त c बरोबर|फक्त b बरोबर
+#MC25-74|9|4
+The process of isolating metals from their ore is called:
+धातू त्याच्या धातुकापासून वेगळे करण्याच्या प्रक्रियेला काय म्हणतात?
+Crystallization|Sedimentation|Polymerisation|Metallurgy
+स्फटिकीकरण|अवसादन|बहुवारिकीकरण|धातुशास्त्र
+#MC25-75|5|3
+Which is correct for electrolysis?<br>(a) Chemical energy becomes electrical energy. (b) Electrical energy drives a spontaneous reaction. (c) Electrical energy drives a non-spontaneous reaction. (d) It drives both kinds.
+विद्युत अपघटनाबाबत काय बरोबर?<br>(a) रासायनिक ऊर्जेचे विद्युत ऊर्जेत रूपांतर. (b) विद्युत ऊर्जा उत्स्फूर्त अभिक्रियेसाठी वापरतात. (c) ती अनुत्स्फूर्त अभिक्रियेसाठी वापरतात. (d) ती दोन्हींसाठी वापरतात.
+Only a and b|Only a and c|Only c|Only a and d
+फक्त a आणि b|फक्त a आणि c|फक्त c|फक्त a आणि d
+#MC25-76|8|3
+According to the modern periodic law, properties of elements are periodic functions of their:
+आधुनिक आवर्त नियमानुसार मूलद्रव्यांचे गुणधर्म कशाचे आवर्ती फल आहेत?
+Atomic weights|Number of neutrons|Atomic numbers|Nuclear mass
+अणुभार|न्यूट्रॉनची संख्या|अणुअंक|केंद्रकाचे वस्तुमान
+#MB23-53|12|4
+Peculiar characters of phylum Arthropoda:<br>(a) Largest phylum (b) Skeleton covered with chitin (c) Segmented body (d) Bilaterally symmetrical body
+आर्थ्रोपोडा (संधिपाद) संघाची वैशिष्ट्ये:<br>(a) सर्वात मोठा संघ (b) कायटिनचे कवच (c) खंडित शरीर (d) द्विपार्श्व सममित शरीर
+Only a|Only a and b|Only a, b and c|a, b, c and d
+फक्त a|फक्त a आणि b|फक्त a, b आणि c|a, b, c आणि d
+#MB23-54|12|2
+The locomotory organ of the earthworm is:<br>(a) Parapodium (b) Proglottids (c) Setae (d) Pseudopodia
+गांडुळाचे प्रचलनाचे अवयव:<br>(a) पॅरापोडियम (b) प्रोग्लॉटिड्स (c) सीटी (दृढरोम) (d) स्यूडोपोडिया (छद्मपाद)
+Only a and b|Only c|Only a and d|Only b and d
+फक्त a आणि b|फक्त c|फक्त a आणि d|फक्त b आणि d
+#MB23-55|12|3
+Which is the second largest phylum of invertebrates?
+अपृष्ठवंशी प्राण्यांचा दुसरा सर्वात मोठा संघ कोणता?
+Arthropoda|Porifera|Mollusca|Echinodermata
+आर्थ्रोपोडा|पोरिफेरा|मोलुस्का|एकायनोडर्माटा
+#MB24-77|13|4
+Which of these reptiles is a living fossil?
+खालील सरीसृपांपैकी जिवंत जीवाश्म कोणते?
+Hemidactylus|Chameleon|Draco|Sphenodon
+हेमीडॅक्टायलस|चमेलिऑन|ड्रॅको|स्फिनोडॉन
+#MB24-78|12|2
+Which of the following animals belong to the same phylum?
+खालीलपैकी कोणते प्राणी एकाच संघातील आहेत?
+Pila, Octopus, Asterias|Octopus, Pila, Sepia|Pila, Asterias, Holothuria|Holothuria, Octopus, Sepia
+पायला, ऑक्टोपस, ॲस्टेरियस|ऑक्टोपस, पायला, सेपिया|पायला, ॲस्टेरियस, होलोथुरिया|होलोथुरिया, ऑक्टोपस, सेपिया
+#MB24-79|17|3
+Who is called the ‘Father of Taxonomy’?
+‘वर्गीकरणाचे जनक’ कोणास म्हणतात?
+Robert Brown|Lamarck|Carolus Linnaeus|Robert Hooke
+रॉबर्ट ब्राऊन|लॅमार्क|कॅरोलस लिनियस|रॉबर्ट हूक
+#MB25-77|12|2
+Six-rayed triaxon siliceous spicules are the character of which class of Porifera?
+सहा टोकांच्या, त्रिअक्षी, सिलिकामय कंटिकांचा सांगाडा हे रंध्रीय संघाच्या कोणत्या वर्गाचे वैशिष्ट्य आहे?
+Demospongia|Hexactinellida|Calcarea|Myxospongia
+डेमोस्पॉंजिया|हेक्झाक्टिनेलिडा|कॅल्केरिया|मिक्झोस्पॉंजिया
+#MB25-78|13|1
+Match the fish with its common name:<br>(a) Hippocampus (b) Exocoetus (c) Syngnathus (d) Fistularia<br>(i) Pipe fish (ii) Flute fish (iii) Flying fish (iv) Sea horse
+मासा व सामान्य नाव यांच्या जोड्या जुळवा:<br>(a) हिप्पोकॅम्पस (b) एक्सोसीटस (c) सिंग्नॅथस (d) फिस्टुलेरिया<br>(i) पाईप फिश (ii) बासरी मासा (iii) उडणारा मासा (iv) समुद्री घोडा
+a-iv, b-iii, c-i, d-ii|a-iii, b-iv, c-ii, d-i|a-i, b-ii, c-iii, d-iv|a-ii, b-i, c-iv, d-iii
+=
+#MB25-79|12|4
+Match the phylum with its character:<br>(a) Platyhelminthes (b) Coelenterata (c) Echinodermata (d) Mollusca<br>(i) Soft body (ii) Spiny skin (iii) Flatworms (iv) Hollow gut
+संघ व वैशिष्ट्य यांच्या जोड्या लावा:<br>(a) चपटकृमी (b) आंतरदेहगुही (c) कंटकचर्मी (d) मृदुकाय<br>(i) मऊ शरीर (ii) काटेरी त्वचा (iii) पट्टकृमी (iv) पोकळ आतडे
+a-i, b-ii, c-iii, d-iv|a-ii, b-i, c-iv, d-iii|a-iv, b-ii, c-iii, d-i|a-iii, b-iv, c-ii, d-i
+=
+#MC23-77|12|1
+Animals of which group have an open circulatory system?
+कोणत्या गटातील प्राण्यांत खुली रक्ताभिसरण संस्था असते?
+Arthropoda|Annelida|Cyclostomata|Pisces
+आर्थ्रोपोडा|ॲनेलिडा|सायक्लोस्टोमाटा|पायसेस (मत्स्य)
+#MC23-78|14|1
+Match the mammal with its example:<br>(a) Pouched (b) Flying (c) Toothless (d) Ant-eating<br>(i) Bradypus (ii) Macropus (iii) Manis (iv) Pteropus
+सस्तन प्राणी व उदाहरण यांच्या जोड्या जुळवा:<br>(a) पिशवी असलेला (b) उडणारा (c) दात नसलेला (d) मुंग्या खाणारा<br>(i) ब्रॅडिपस (ii) मॅक्रोपस (iii) मॅनिस (iv) टेरोपस
+a-ii, b-iv, c-i, d-iii|a-i, b-iii, c-ii, d-iv|a-iii, b-iv, c-ii, d-i|a-iv, b-iii, c-i, d-ii
+=
+#MC23-79|17|3
+The term ‘Taxonomy’ was coined by:<br>(a) Aristotle (b) Linnaeus (c) A.P. de Candolle (d) Plato
+‘टॅक्सोनॉमी’ ही संज्ञा कोणी तयार केली?<br>(a) ॲरिस्टॉटल (b) लिनियस (c) ए. पी. डी कँडॉल (d) प्लेटो
+Only (a)|Only (a) and (b)|Only (c)|Only (d)
+फक्त (a)|फक्त (a) आणि (b)|फक्त (c)|फक्त (d)
+#MC24-77|13|3
+Which of the following is <b>not</b> a fish?
+खालीलपैकी कोणता मासा <b>नाही</b>?
+Scoliodon|Hippocampus|Ichthyophis|Labeo
+स्कोलिओडॉन|हिप्पोकॅम्पस|इक्थिओफिस|लेबिओ
+#MC24-78|14|4
+Diagnostic features of birds:<br>(a) Feather-clad (b) Air breathing (c) Warm blooded (d) All of the above
+पक्ष्यांची निदान वैशिष्ट्ये:<br>(a) पिसांची चादर (b) हवेतील श्वसन (c) उष्ण रक्त (d) वरील सर्व
+a only|a and b only|a and c only|d only
+फक्त a|फक्त a आणि b|फक्त a आणि c|फक्त d
+#MC24-79|12|2
+Match the phylum with the animal:<br>(a) Protozoa (b) Coelenterata (c) Arthropoda (d) Echinodermata<br>(i) Butterfly (ii) Plasmodium (iii) Starfish (iv) Hydra
+संघ व प्राणी यांच्या जोड्या लावा:<br>(a) प्रोटोझोआ (b) सिलेंटरेटा (c) आर्थ्रोपोडा (d) एकायनोडर्माटा<br>(i) फुलपाखरू (ii) प्लाझमोडियम (iii) तारामासा (iv) हायड्रा
+a-iii, b-iv, c-i, d-ii|a-ii, b-iv, c-i, d-iii|a-i, b-iii, c-ii, d-iv|a-iv, b-iii, c-ii, d-i
+=
+#MC25-77|12|4
+Which coelenterate is commonly known as sea fur?
+कोणत्या आंतरदेहगुही प्राण्याला ‘सी फर’ (समुद्री फर) म्हणतात?
+Pennatula|Physalia|Hydra|Obelia
+पेनॅटुला|फिसालिया|हायड्रा|ओबेलिया
+#MC25-78|13|2
+The study of reptiles is called:
+सरपटणाऱ्या प्राण्यांच्या अभ्यासास काय म्हणतात?
+Ornithology|Herpetology|Osteology|Ichthyology
+ऑर्निथॉलॉजी|हर्पेटॉलॉजी|ऑस्टिऑलॉजी|इक्थिऑलॉजी
+#MC25-79|12|2
+The poisonous fluid in the nematocysts of Hydra is:
+हायड्राच्या नेमॅटोसिस्टमधील विषारी द्रव कोणता?
+Toxin|Hypnotoxin|Venom|Haematin
+टॉक्सिन|हिप्नोटॉक्सिन|विष|हेमॅटिन
+#MB23-36|17|2
+Match the algal group with its pigment:<br>(a) Chlorophyceae (b) Phaeophyceae (c) Rhodophyceae (d) Chrysophyceae<br>(i) Chlorophyll a and b (ii) Phycoerythrin (iii) Fucoxanthin (iv) Phycocyanin
+शैवाल गट व रंगद्रव्य यांच्या जोड्या लावा:<br>(a) क्लोरोफायसी (b) फिओफायसी (c) ऱ्होडोफायसी (d) क्रायसोफायसी<br>(i) क्लोरोफिल a व b (ii) फायकोइरिथ्रिन (iii) फ्युकोझँथिन (iv) फायकोसायनिन
+a-ii, b-i, c-iv, d-iii|a-i, b-iii, c-ii, d-iv|a-iii, b-iv, c-i, d-ii|a-iv, b-ii, c-iii, d-i
+=
+#MB23-37|17|3
+Which are true?<br>(a) Zamia: order Cycadales (b) Pinus: order Coniferales (c) Taxus: order Gnetales (d) Thuja: order Pteridospermales
+कोणती विधाने बरोबर?<br>(a) झामिया: सायकॅडेल्स (b) पायनस: कोनिफेरेल्स (c) टॅक्सस: निटेल्स (d) थुजा: टेरिडोस्पर्मेल्स
+Only d|a and c|a and b|c and d
+फक्त d|a आणि c|a आणि b|c आणि d
+#MB23-38|19|4
+Deficiency of which element causes interveinal chlorosis in leaves?
+कोणत्या घटकाच्या कमतरतेमुळे पानांवर शिरांमधील भाग पिवळा पडतो (इंटरव्हेनल क्लोरोसिस)?
+Nitrogen|Calcium|Boron|Iron
+नायट्रोजन|कॅल्शियम|बोरॉन|आयर्न (लोह)
+#MB24-80|20|1
+______ produces extreme virus resistance in a transgenic plant.
+______ मुळे ट्रान्सजेनिक वनस्पतीत तीव्र विषाणू प्रतिकार निर्माण होतो.
+RNA silencing|Transduction|Hybridization|Plant breeding
+RNA सायलेन्सिंग|ट्रान्सडक्शन|संकरण|वनस्पती प्रजनन
+#MB24-81|18|4
+Which plant hormone closes the stomata during water stress?
+पाण्याची कमतरता असल्यास कोणते संप्रेरक पर्णरंध्रे (स्टोमाटा) बंद करते?
+Auxins and cytokinin|Gibberellin and auxins|Auxins and abscisic acid|Only abscisic acid
+ऑक्सिन व सायटोकायनिन|जिबरेलिन व ऑक्सिन|ऑक्सिन व ॲब्सिसिक आम्ल|फक्त ॲब्सिसिक आम्ल
+#MB24-82|17|3
+Arrange the hierarchy of classification:<br>(a) Order (b) Class (c) Genus (d) Family
+वर्गीकरणाचा पदानुक्रम लावा:<br>(a) गण (b) वर्ग (c) प्रजाती (d) कुल
+a → b → c → d|b → d → a → c|b → a → d → c|c → a → d → b
+=
+#MB25-80|18|3
+What is the scientific name of the mango plant?
+आंबा या वनस्पतीचे शास्त्रीय नाव काय?
+Musa sanctum|Ocimum sanctum|Mangifera indica|Rosa gallica
+मुसा सँक्टम|ऑसिमम सँक्टम|मँजिफेरा इंडिका|रोझा गॅलिका
+#MB25-81|20|1
+Sulphur fungicides are very effective in the control of:
+गंधकयुक्त बुरशीनाशके कोणत्या रोगांवर प्रभावी आहेत?
+Powdery mildew and rusts|Wilts|Anthracnose|Damping off of seedlings
+भुरी आणि तांबेरा|मर रोग|करपा (फळकूज)|रोपमर
+#MB25-82|20|3
+Grain smut of sorghum is caused by:
+ज्वारीवरील दाणे काजळी (स्मट) रोग कशामुळे होतो?
+Exobasidium vexans|Cercospora zingiberi|Sphacelotheca sorghi|Alternaria brassicae
+एक्झोबॅसिडियम व्हेक्झन्स|सर्कोस्पोरा झिंगिबेरी|स्फॅसेलोथेका सॉर्घी|अल्टरनेरिया ब्रासिकी
+#MC23-80|19|3
+Khaira disease of rice is due to deficiency of which micronutrient?
+भातावरील खैरा रोग कोणत्या सूक्ष्म पोषकाच्या कमतरतेमुळे होतो?
+Copper|Sodium|Zinc|Molybdenum
+कॉपर|सोडियम|झिंक (जस्त)|मॉलिब्डेनम
+#MC23-81|17|3
+Match the plant group with its example:<br>(a) Algae (b) Bryophyte (c) Pteridophyte (d) Gymnosperm<br>(i) Cycas (ii) Lycopodium (iii) Funaria (iv) Chlamydomonas
+वनस्पती गट व उदाहरण यांच्या जोड्या जुळवा:<br>(a) शैवाल (b) ब्रायोफायटा (c) टेरिडोफायटा (d) अनावृत्तबीजी<br>(i) सायकस (ii) लायकोपोडियम (iii) फ्युनारिया (iv) क्लॅमिडोमोनास
+a-i, b-ii, c-iii, d-iv|a-ii, b-iv, c-i, d-iii|a-iv, b-iii, c-ii, d-i|a-iii, b-i, c-iv, d-ii
+=
+#MC23-82|20|3
+Identify the <b>wrong</b> pair of disease and causal organism.
+वनस्पती रोग व कारक जीव यांची <b>अयोग्य</b> जोडी ओळखा.
+Citrus canker: Xanthomonas citri|Rust of wheat: Puccinia graminis tritici|Ergot of bajra: Cercospora personata|Red rot of sugarcane: Colletotrichum falcatum
+लिंबूवर्गीय कँकर: झँथोमोनास सिट्री|गव्हावरील तांबेरा: पक्सिनिया ग्रॅमिनिस ट्रिटिसी|बाजरीवरील अरगट: सर्कोस्पोरा पर्सोनॅटा|उसाची लाल कूज: कोलेटोट्रायकम फाल्कॅटम
+#MC24-80|20|3
+Which ways of controlling crop pests are sustainable and environment friendly?<br>(i) Chemical pesticide (ii) Mycorrhizae (iii) Crop rotation (iv) Lichens
+पिकांवरील किडींसाठी टिकाऊ व पर्यावरणपूरक उपाय कोणते?<br>(i) रासायनिक कीटकनाशके (ii) मायकोरायझा (iii) पीक फेरपालट (iv) दगडफूल (लायकेन)
+i, ii, iii and iv|i, ii and iv|ii and iii|i
+i, ii, iii आणि iv|i, ii आणि iv|ii आणि iii|i
+#MC24-81|17|1
+The first system of plant classification based on natural characters was presented in which year and by whom?
+वनस्पतींचे पहिले नैसर्गिक वर्गीकरण कोणत्या वर्षी व कोणी सादर केले?
+1789, Antoine Laurent de Jussieu|1836, Anne Casimir de Candolle|1873, Augustin Pyramus de Candolle|1883, G. Bentham and J. D. Hooker
+1789, अँटोइन लॉरेंट डी जुसियू|1836, ॲनी कॅसिमिर डी कँडॉल|1873, ऑगस्टिन पिरॅमस डी कँडॉल|1883, जी. बेंथम व जे. डी. हुकर
+#MC24-82|18|4
+Which of the following is a plant hormone?
+खालीलपैकी कोणते वनस्पती संप्रेरक आहे?
+Acetylene|Formalin|Streptomycin|Cytokinin
+ॲसिटिलीन|फॉर्मॅलिन|स्ट्रेप्टोमायसिन|सायटोकायनिन
+#MC25-80|18|2
+Plants that synthesize their own organic food are called:
+स्वतःचे सेंद्रिय अन्न तयार करणाऱ्या वनस्पतींना काय म्हणतात?
+Heterotrophic|Autotrophic|Parasitic|Saprophytic
+हेटरोट्रॉफिक (परपोषी)|ऑटोट्रॉफिक (स्वयंपोषी)|पॅरासायटिक (परजीवी)|सॅप्रोफायटिक (मृतोपजीवी)
+#MC25-81|20|3
+______ is <b>not</b> a component of Bordeaux mixture.
+______ हा बोर्डो मिश्रणाचा घटक <b>नाही</b>.
+Copper sulphate|Lime|Sodium sulphate|Water
+कॉपर सल्फेट|चुना|सोडियम सल्फेट|पाणी
+#MC25-82|17|1
+Linnaeus’s ‘Systema Naturae’ was published in:
+लिनियस यांचे ‘सिस्टिमा नॅचुरे’ कोणत्या वर्षी प्रकाशित झाले?
+1735|1737|1753|1783
+=

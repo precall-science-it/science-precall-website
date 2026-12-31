@@ -1,0 +1,290 @@
+#S14-71|3|3
+Construction of an eye is similar to that of a camera. In this respect consider the following statements.<br>(a) Iris functions as lens aperture and shutter<br>(b) Ciliary muscle is the focussing arrangement
+डोळ्याची व कॅमेऱ्याची रचना यात साम्य असते. या संदर्भात पुढील दोन विधाने पहा.<br>(a) बुबुळातील बाहुली भिंगाचे छिद्र व झडपेचे कार्य करते.<br>(b) भिंगाचे स्नायू (सिलीअरी स्नायू) अंतर बदलण्याची व्यवस्था पहाते.
+Only (a) is correct|Only (b) is correct|Both (a) and (b) are correct|Neither (a) nor (b) is correct
+केवळ (a) योग्य|केवळ (b) योग्य|(a) व (b) दोन्ही योग्य|(a) व (b) दोन्ही अयोग्य
+#S14-72|3|4
+Which of the following statements is/are correct?<br>(a) The angle of deviation is maximum for the red light.<br>(b) Wavelength of violet light is maximum.
+पुढीलपैकी कोणते विधान योग्य आहे?<br>(a) लाल रंगाचा विचलन कोन सर्वाधिक असतो.<br>(b) जांभळ्या रंगाच्या प्रकाशाची तरंग लांबी सर्वाधिक असते.
+Only (a) is correct|Only (b) is correct|Both (a) and (b) are correct|Neither (a) nor (b) is correct
+केवळ (a) योग्य आहे|केवळ (b) योग्य आहे|(a) व (b) दोन्ही योग्य आहेत|(a) व (b) दोन्ही नाहीत
+#S14-73|5|1
+The fuse used in electric circuits is:<br>(a) Placed in series with the device.<br>(b) Placed in parallel with the device.<br>(c) Made of an alloy.<br>(d) Made of pure metal.
+विद्युत परिपथातील वितळतार:<br>(a) उपकरणाशी एकसर जोडणीत जोडतात.<br>(b) उपकरणाशी समांतर जोडणीत जोडतात.<br>(c) मिश्रधातू पासून बनवलेली असते.<br>(d) शुद्ध धातूपासून बनवलेली असते.
+(a) and (c)|(b) and (c)|(b) and (d)|(a) and (d)
+(a) आणि (c)|(b) आणि (c)|(b) आणि (d)|(a) आणि (d)
+#S14-74|9|4
+Which of the following statements is/are correct?<br>(a) The ore of Aluminium is Al₂O₃.2SiO₂.2H₂O.<br>(b) Siderite is a mineral of Aluminium.
+पुढील कोणते विधान योग्य आहे?<br>(a) अल्युमिनियम चा धातूपाषाण Al₂O₃.2SiO₂.2H₂O आहे.<br>(b) सायडेराईट हा अल्युमिनियमचा खनिज क्षार आहे.
+Only (a)|Only (b)|Both (a) and (b)|Neither (a) nor (b)
+केवळ (a)|केवळ (b)|(a) व (b) दोन्ही|(a) व (b) दोन्ही नाहीत
+#S14-76|11|3
+A catalyst speeds up a chemical reaction in which condition?
+उत्प्रेरक, रासायनिक अभिक्रियाचा वेग या परिस्थितीत वाढवितो.
+When the composition of the catalyst changes|When the energy of activation of the reaction increases|When the energy of activation of the reaction decreases|When the heat of reaction increases
+जेंव्हा, उत्प्रेरकाची संयोजना बदलते|जेंव्हा, रासायनिक अभिक्रियेची सक्रियन ऊर्जा वाढते|जेंव्हा, रासायनिक अभिक्रियेची सक्रियन ऊर्जा कमी होते|जेंव्हा, रासायनिक अभिक्रियेची उष्णता वाढते
+#S14-77|14|4
+Which of the following two statements is correct?<br>(a) Silver fish is a true fish<br>(b) Maximum life span of a dog is 15 years
+पुढील दोन विधानांपैकी कोणते विधान योग्य आहे?<br>(a) सिल्वर फिश प्राणी मत्स्यवर्गात येतो.<br>(b) कुत्र्याचे जास्तीत जास्त आयुर्मान 15 वर्षे असते.
+Only (a) is correct|Only (b) is correct|Both (a) and (b) are correct|Neither (a) nor (b) is correct
+केवळ (a) योग्य आहे|केवळ (b) योग्य आहे|(a) व (b) दोन्ही योग्य आहेत|(a) व (b) दोन्ही योग्य नाहीत
+#S14-78|13|2
+Which of the following two statements is correct?<br>(a) Fishes have very poor sense organs for light perception.<br>(b) Four chambered heart is not found in snakes.
+पुढील दोन विधानांतील कोणते योग्य आहे?<br>(a) मासे या प्राणीवर्गात प्रकाशाचे ज्ञानेंद्रीय सर्वात कमी विकसित असते.<br>(b) सर्पामध्ये चार कप्पी हृदय नसते.
+Only (a) is correct|Only (b) is correct|Both (a) and (b) are correct|Neither (a) nor (b) is correct
+केवळ (a) योग्य|केवळ (b) योग्य|(a) व (b) दोन्ही योग्य|(a) व (b) दोन्ही अयोग्य
+#S14-79|17|2
+With reference to the rules of binomial nomenclature, which of the following is <b>not true</b>?
+द्विपाद नामपद्धतीच्या नियमावलीप्रमाणे खालील कोणती पद्धती <b>चुकीची</b> आहे?
+Binomial name is written in italics|Both generic name and species name begin with capital letters|Generic name is followed by species name|Binomial name should be universal for species
+द्विपाद नाम तिरके मुद्राक्षरा प्रमाणे लिहतात|जातीवाचकनाम व जातीवर्गनाम ह्या दोन्ही नामांची सुरुवात मोठ्या लिपीच्या अक्षराने करतात|जातीवाचकनामानंतर जातीवर्गनाम येते|द्विपादनाम पद्धतीत जातीवर्गनाम निरपवाद असावे
+#S14-80|18|3
+Which of the following flower characters is considered as the advanced one in Angiosperms?
+खालीलपैकी कोणत्या प्रकारचे फूल हे सपुष्प वनस्पतिमध्ये प्रगतीशिलतेचे प्रतिक मानले जाते?
+Solitary flower|Actinomorphic flower|Zygomorphic flower|Bisexual flower
+एकाटे फूल|नियमित प्रकारचे फूल|अनियमित प्रकारचे फूल|द्विलिंगी प्रकारचे फूल
+#S14-81|17|1
+Which of the following statements is/are correct?<br>(a) Cyanophyta algae are known as blue-green algae.<br>(b) Batrachospermum algae are nitrogen fixing.
+पुढीलपैकी कोणते विधान योग्य आहे?<br>(a) सियानोफायटा शेवाळ वर्गास “निळे-हिरवे” शेवाळ असे संबोधले जाते.<br>(b) बॅक्ट्रोस्परमम् शेवाळ नत्र स्थिरीकरण करते.
+Only (a) is correct|Only (b) is correct|Both (a) and (b) are correct|Neither (a) nor (b) is correct
+केवळ (a) योग्य|केवळ (b) योग्य|(a) व (b) दोन्ही योग्य|(a) व (b) दोन्ही अयोग्य
+#S14-82|20|1
+Which of the following statements is/are correct?<br>(a) Khaira disease of rice is caused by the deficiency of zinc.<br>(b) Powdery mildew in wheat is caused by the deficiency of potassium in the soil.
+पुढीलपैकी कोणते विधान योग्य आहे?<br>(a) तांदळावरील खैऱ्या रोग जस्त खनिजद्रव्याच्या अभावामुळे होतो.<br>(b) पावडरी माइल्ड्यू हा गव्हावरील रोग जमीनीतील पालाशच्या अभावामुळे होतो.
+Only (a) is correct|Only (b) is correct|Both (a) and (b) are correct|Neither (a) nor (b) is correct
+केवळ (a) योग्य|केवळ (b) योग्य|(a) व (b) दोन्ही योग्य|(a) व (b) दोन्ही अयोग्य
+#S14-83|21|1
+Vegetable fats contain ______ and are ______ at room temperatures.
+शाकाहारी मेदामध्ये ______ असते व ते खोलीच्या तापमानाला ______ असते.
+Unsaturated fatty acids; liquid|Saturated fatty acids; liquid|Unsaturated fatty acids; solid|Saturated fatty acids; solid
+असंतृप्त मेद आम्ल; द्रव|संतृप्त मेद आम्ल; द्रव|असंतृप्त मेद आम्ल; घन|संतृप्त मेद आम्ल; घन
+#S14-84|21|4
+Majority of vitamin A in the Indian diets is derived from:
+भारतीय आहारात व्हिटॅमिन-ए (जीवनसत्व-अ) हे मुख्यत्वे ______ पासून मिळते.
+Phytin|Tannin|Oxytocin|Carotene
+फायटीन|टॅनिन|ऑक्सिटोसिन|कॅरोटीन
+#S14-85|15|3
+Which of the following statements is/are correct?<br>(a) W.B.C.s are made in bone marrow.<br>(b) W.B.C.s destroy bacteria.
+पुढील कोणते विधान योग्य आहे?<br>(a) पांढऱ्या रक्तपेशी अस्थिमध्यात बनतात.<br>(b) पांढऱ्या पेशी जिवाणूंना (बॅक्टेरियांना) संपवतात.
+Only (a) is correct|Only (b) is correct|Both (a) and (b) are correct|Neither (a) nor (b) is correct
+केवळ (a) योग्य|केवळ (b) योग्य|(a) व (b) दोन्ही योग्य|(a) व (b) दोन्ही योग्य नाहीत
+#I14-71|3|2
+A. Ultraviolet region is the region of the spectrum of wavelengths shorter than violet colour.<br>B. ‘Infra-red’ region is the region of the spectrum shorter than red colour.<br>C. The refractive index for the material of a prism is different for different colours.<br>Which of the above statements are correct?
+अ. अतीनील किरणांचा भाग हा गर्द जांभळ्या रंगाच्या ‘तरंग लांबी’ पेक्षा लहान ‘तरंग लांबी’ चा वर्णपट भाग आहे.<br>ब. ‘इन्फ्रारेड’ भाग हा लाल रंगापेक्षा कमी ‘तरंग लांबी’ वर्णपटाचा भाग आहे.<br>क. एका त्रिकोणाकृती घनाच्या द्रव्यासाठी, वक्रीभवन-निर्देशांक, वेगवेगळ्या रंगांसाठी वेगवेगळा असतो.<br>वरीलपैकी कोणती विधाने बरोबर आहेत?
+A and B|A and C|B and C|None of these
+अ आणि ब|अ आणि क|ब आणि क|यापैकी नाही
+#I14-72|11|3
+A. Natural gas is a hydrocarbon.<br>B. Methane is not a hydrocarbon.<br>C. Natural gas is a fossil fuel.<br>Which of the above statements are proper?
+अ. नैसर्गिक वायू हा हायड्रोजन व कार्बन यांचे संयुग असतो.<br>ब. मिथेन हे, हायड्रोजन व कार्बनचे संयुग नसते.<br>क. नैसर्गिक वायू हे ‘वनस्पती व प्राणी’ जन्य इंधन आहे.<br>वरीलपैकी कोणती विधाने योग्य आहेत?
+A and B|B and C|A and C|None of these
+अ आणि ब|ब आणि क|अ आणि क|यापैकी नाही
+#I14-73|1|2
+The ‘Big-Bang theory’ is actually the hypothesis of the primeval atom, first proposed by
+‘बिग-बँग थेअरी’ हा प्रत्यक्षात इतिहासपूर्वकालीन अणूचा सिद्धांत प्रथम, ______ नी प्रस्तावित केला.
+Albert Einstein|Georges Lemaitre|Isaac Newton|Stephen Hawking
+अल्बर्ट आईनस्टीन|जॉर्जेस लिमैत्रे|आयझॅक न्यूटन|स्टीफन हॉकींग
+#I14-74|9|2
+What is the composition of Brass alloy?
+ब्रास हा मिश्रधातु खालीलपैकी कोणत्या घटकानी बनलेला असतो?
+Cu 80% + Zn 10% + Sn 10%|Cu 80% + Zn 20%|Cu 80% + Sn 20%|Cu 90% + Sn 10%
+कॉपर 80% + झींक 10% + टीन 10%|कॉपर 80% + झींक 20%|कॉपर 80% + टीन 20%|कॉपर 90% + टीन 10%
+#I14-75|11|1
+Phenol is a/an
+फिनॉल हे ______.
+Aromatic compound|Aliphatic compound|Heterocyclic compound|None of the above
+ॲरोमॅटीक संयूग आहे|ॲलिफॅटीक संयूग आहे|हेटरोसायक्लिक संयूग आहे|वरीलपैकी कोणतेही नाही
+#I14-76|10|1
+In sterilization of water using bleaching powder, the sterilization action is due to<br>A. Cl₂ B. HOCl C. Nascent oxygen D. CO₂
+विरंजक चुर्ण वापरून पाण्याला निर्जन्तुक करताना, निर्जन्तुक प्रक्रिया कशामुळे होते?<br>अ. क्लोरीन वायु ब. हायपोक्लोरस आम्ल क. नवजात ऑक्सीजन ड. कार्बन डायऑक्साईड
+A, B and C|A, B and D|B, C and D|All of the above
+अ, ब आणि क|अ, ब आणि ड|ब, क आणि ड|वरील सर्व
+#I14-77|14|4
+Which primitive man had greater cranial capacity than the modern man?
+आधुनिक मानवापेक्षा कोणत्या मानवाच्या पूर्वजामध्ये कर्पारगुहिकेची क्षमता अधिक होती?
+Neanderthal man|Java man|Peking man|Cro-Magnon man
+निअंडरथल मॅन|जावा मॅन|पेकींग मॅन|क्रो-मॅग्नॉन मॅन
+#I14-78|14|2
+Which of the following is an egg laying mammal?
+खालीलपैकी कोणता सस्तन प्राणी अंडी घालतो?
+Kangaroo|Platypus|Penguin|Whale
+कंगारू|प्लॅटीपस|पेंग्वीन|व्हेल
+#I14-79|13|2
+Four chambered heart is present in
+खालीलपैकी कोणत्या प्राण्याचे हृदय चार कप्प्यांचे असते?
+Frog|Crocodile|Shark|Lizard
+बेडूक|मगर|शार्क|पाल
+#I14-80|20|4
+Leaf chlorosis is caused by the deficiency of ______ mineral element.
+पानांवरील केवडा रोग कोणत्या खनिज द्रव्याच्या अभावा मुळे होतो?
+Boron (B)|Molybdenum (Mo)|Cobalt (Co)|Iron (Fe)
+बोरॉन (B)|मॉलीब्डेनम (Mo)|कोबाल्ट (Co)|लोह (Fe)
+#I14-81|17|1
+Who discovered the best and most popular natural system of plant classification?
+वनस्पति वर्गीकरणाची नैसर्गिक गुणांवर आधारित सर्वात चांगली आणि लोकप्रिय पद्धती खालीलपैकी कोणी शोधुन काढली?
+Bentham and Hooker|Carolus Linnaeus|Adolf Engler|Charles Bessey
+बेनथम आणि हुकर|केरोलस लिनीयस|अ‍ॅडॉल्फ एंजलर|चार्ल्स बेस्सी
+#I14-82|17|4
+Which of the following is a basic unit of plant classification?
+वनस्पती वर्गीकरणातील खालीलपैकी पायाभूत घटक कोणता?
+Genus|Family|Order|Species
+जीनस|कुळ|ऑर्डर|स्पीशीज
+#I14-83|21|2
+______ is important for the absorption of calcium and phosphorus in the body.
+______ हे शरीरातील कॅल्शियम व फॉस्फरसच्या आंतरिक मात्रेसाठी (शोषणासाठी) जबाबदार आहे.
+Vitamin A|Vitamin D|Vitamin E|Vitamin K
+जीवनसत्व अ|जीवनसत्व ड|जीवनसत्व ई|जीवनसत्व के
+#I14-84|21|1
+Egg is a good source of complete food. Which part contains maximum proteins?
+अंड्यातील कोणत्या भागात प्रमुखतः प्रथिने असतात, ज्यामुळे त्याला पूर्णान्न म्हणतात?
+Egg white|Egg yolk|Egg white, yolk together with shell|Egg does not have proteins
+पांढरा बलक|पिवळा बलक|पांढरा व पिवळा बलक आणि कवच|अंड्यात प्रथिनेच नसतात
+#I14-85|20|2
+______ is used as an antifungal agent for fruits.
+______ चा उपयोग फळांसाठी बुरशीरोधक (antifungal) म्हणून केला जातो.
+Carbamethazole|Benomyl|Thiosulphate|Benzoic acid
+कार्बामिथॅझोल|बेनोमिल|थायोसल्फेट|बेंझॉअिक ॲसीड
+#A14-71|1|3
+Chandrasekhar limit is ______.
+चंद्रशेखर मर्यादा ______ आहे.
+1.4 times mass of moon|1.5 times mass of sun|1.4 times mass of sun|1.5 times mass of mars
+चंद्राच्या वस्तुमानाच्या 1.4 पट|सूर्याच्या वस्तुमानाच्या 1.5 पट|सूर्याच्या वस्तुमानाच्या 1.4 पट|मंगळाच्या वस्तुमानाच्या 1.5 पट
+#A14-73|4|3
+The temperature at which the water vapour in a given sample of air becomes saturated is called the ______.
+हवेमधील पाण्याच्या बाष्पाची संपृक्तता ज्या तापमानाला होते, त्याला ______ म्हणतात.
+Melting point|Boiling point|Dew point|Absolute humidity
+द्रवीभवन बिंदू|उत्कलन बिंदू|दवाचा बिंदू|पूर्ण आर्द्रता
+#A14-74|24|3
+In the Bhopal gas disaster the gas given out was:
+भोपाळ वायू दुर्घटनेत कोणता वायू बाहेर पडला?
+Methyl amine|Methyl chloride|Methyl isocyanate|Methyl fluoride
+मिथील अमाईन|मिथील क्लोराईड|मिथील आयसोसायनेट|मिथील फ्लुराईड
+#A14-75|11|3
+Which of the following statements is <b>false</b>?
+खालील वाक्यांपैकी कोणते विधान <b>चुकीचे</b> आहे?
+Diethyl ether has been used as a general anaesthetic.|Ethyl alcohol is present in all alcoholic beverages.|Methyl alcohol is produced by fermentation of sugar.|Ethylene glycol is commonly used as antifreeze for automobiles.
+डायइथिल इथर हे सामान्य बधिरीकरणासाठी वापरतात.|इथिल अल्कोहोल हे सर्व प्रकारच्या दारू पदार्थांमध्ये असते.|मिथील अल्कोहोल हे साखर आंबविण्याच्या प्रक्रियेपासून तयार करतात.|इथिलीन ग्लायकॉल हे साधारणपणे ऑटोमोबाईल इंजिनमध्ये अ‍ॅन्टीफ्रीज म्हणून वापरतात.
+#A14-76|24|2
+Which radiations are absorbed by the carbon dioxide (CO₂) from the atmosphere?
+वातावरणातून कोणत्या प्रकारचे किरण कार्बन डायआक्साईड (CO₂) शोषतात?
+U.V|I.R|Visible|Microwave
+अल्ट्रा व्हायलेट|इन्फ्रारेड|व्हीजीबल|मायक्रोवेव्ह
+#A14-77|14|4
+The largest size of heart is found in:
+कोणत्या प्राण्याचे हृदय सर्वात मोठे असते?
+Crocodile|Elephant|Lion|Giraffe
+मगर|हत्ती|सिंह|जिराफ
+#A14-78|12|3
+Which one of the following is <b>not</b> an insect?
+खालीलपैकी कोणता प्राणी किटक वर्गात येत <b>नाही</b>?
+Mosquito|Housefly|Spider|Bed bug
+मच्छर|माशी|स्पायडर (कोळी)|ढेकूण
+#A14-79|13|3
+What is true in case of cold blooded animals?
+अनियततापी प्राण्यांच्या संदर्भात खालीलपैकी कोणते विधान सत्य आहे?
+Blood freezes|Blood is cold|Body temperature changes with the surroundings|Body temperature remains constant
+रक्त गोठलेले असते|रक्त थंड असते|शरीराचे तापमान बाहेरच्या तापमानानुसार बदलत असते|शरीराचे तापमान स्थिर असते
+#A14-80|19|3
+Which blue-green algae fix atmospheric nitrogen and contribute to the fertility of rice field?
+कोणते निळे-हिरवे शेवाळ वातावरणातील नत्र वायुचे स्थिरीकरण करते व भातशेताची सुपीकता वाढवते?
+<i>Chroococcus</i>|<i>Gleocapsa</i>|<i>Nostoc</i>|<i>Chamaesiphon</i>
+क्रुकॉकस|ग्लीओकॅपसा|नॉसटॉक|केमीओसायफॉन
+#A14-81|17|4
+Who coined the term taxonomy?
+टॅक्सानॉमी हा शब्द कोणी दिला?
+Haeckel|Linnaeus|Aristotle|De Candolle
+हॅकेल|लीनीयस|ॲरिस्टॉटल|डिकॅन्डोल
+#A14-82|19|1
+How many essential elements are required for normal growth of plants?
+वनस्पतिंच्या योग्य वाढीसाठी एकूण किती अन्नद्रव्यांची अत्यंत आवश्यकता असते?
+16|32|15|12
+=
+#A14-83|15|3
+Normal RBCs are ______ shaped.
+सामान्य लाल रक्त पेशींचा आकार कसा असतो?
+Sickle shaped|Biconvex disc|Biconcave disc|None of the above
+कोयता किंवा विळीप्रमाणे (दात्राकार)|द्विबहिर्वक्र (बाय कॉनव्हेक्स)|द्विअंतर्वक्र (बायकॉनकेव्ह)|वरील कोणताही नाही
+#A14-84|21|2
+The energy yield of fat is:
+मेदापासून किती ऊर्जा (ऊष्मांक) मिळते?
+4 kcals/gm|9 kcals/gm|7 kcals/gm|12 kcals/gm
+4 किलो कॅलरी/ग्रॅम|9 किलो कॅलरी/ग्रॅम|7 किलो कॅलरी/ग्रॅम|12 किलो कॅलरी/ग्रॅम
+#A14-85|22|1
+Yellow fever is caused by:
+“पिवळा ताप” हा रोग कशामुळे होतो?
+Arbo-virus|Rhabdo-virus|Rickettsia|Human immunodeficiency virus
+आरबो व्हायरस/विषाणु|राब्डो व्हायरस/विषाणु|रिकेट्सीआ|ह्युमन इमुनो डेफीसीएंसी व्हायरस/विषाणु
+#S13-71|15|2
+For prevention of heart attack, the drug that can be used is
+हृदयविकाराचा झटका येऊ नये म्हणून ______ हे औषध वापरतात.
+Nalidixic acid|Aspirin|Paracetamol|Rantac
+नॅलिडिक्सिक ॲसिड|ॲस्पिरीन|पॅरासिटामॉल|रॅनटॅक
+#S13-72|2|3
+______ is the cause of bad quality of sound in an auditorium or in public audience.
+सार्वजनिक सभागृहात किंवा प्रेक्षागृहात ध्वनी विषयक दर्जा हा निकृष्ट ठरण्याचे कारण ______ असते.
+Internal reflection|Resonance|Reverberation|Pulsation
+आंतर परावर्तन|सस्पंदन|निनाद|स्पंदन
+#S13-73|2|2
+Depth of the sea is determined by ______.
+समुद्राची खोली मोजण्यासाठी ______ वापरतात.
+Chromatography technique|SONAR technique|Extraction technique|Refractometer
+वर्णलेखन तंत्रज्ञान|सोनार तंत्रज्ञान|निष्कर्षण तंत्रज्ञान|अपवर्तनांकमापी
+#S13-74|4|3
+The size of naphthalene balls decreases after some days because of
+डांबराच्या गोळ्यांचा आकार काही दिवसांनी कमी होतो, कारण त्याचे
+Evaporation|Condensation|Sublimation|None of the above
+बाष्पीभवन होते|संघनन होते|संप्लवन होते|यापैकी कोणतेही नाही
+#S13-75|1|1
+The weight of a body is maximum ______.
+______ वस्तूचे वजन सर्वात जास्त असते.
+at the poles of the Earth|at the equator of the Earth|below the surface of the Earth|above the surface of the Earth
+पृथ्वीच्या ध्रुवांवर|पृथ्वीच्या विषुववृत्तावर|पृथ्वीच्या अंतर्भागामध्ये|पृथ्वीच्या पृष्ठभागावर
+#S13-76|9|2
+Stainless steel is an alloy of
+स्टेनलेस स्टील हे कशाचे संमिश्र आहे?
+Iron and Carbon|Iron, Chromium and Nickel|Iron, Chromium and Cobalt|Iron, Tin and Carbon
+लोखंड व कार्बन|लोखंड, क्रोमिअम व निकेल|लोखंड, क्रोमिअम व कोबाल्ट|लोखंड, टिन व कार्बन
+#S13-77|11|4
+Main component of ‘Dettol’ is
+‘डेटॉल’ मधील हा मुख्यघटक असतो
+Bithionol|Tincture iodine|Boric acid|Chloroxylenol
+बायथायनॉल|टिंक्चर आयोडीन|बोरीक ॲसिड|क्लोरोझायलेनॉल
+#S13-78|16|2
+______ is the largest gland in the body which secretes bile juice.
+______ ही शरीरातील सर्वात मोठी ग्रंथी असुन पित्तरस स्त्रवते.
+Salivary glands|Liver|Pancreas|Gastric glands
+लालोत्पादक ग्रंथी|यकृत|स्वादुपिंड|जठरग्रंथी
+#S13-79|15|3
+There are about ______ kilometers of blood vessels in the human body.
+मानवी शरीरात जवळजवळ ______ किलोमीटर लांबीच्या रक्तवाहिन्या असतात.
+10,000|98,000|97,000|98,500
+=
+#S13-80|12|2
+Scorpions are
+विंचू हा ______ प्राणी आहे.
+Oviparous|Viviparous|Both above|None of the above
+अंडी देणारा|पिलाना जन्म देणारा|वरीलपैकी दोन्ही|यापैकी कोणतेही नाही
+#S13-81|1|4
+Which of the following ranks astronomical objects in ascending order of their size correctly?
+खालीलपैकी खगोलशास्त्रीय वस्तुंचा त्यांच्या आकारमानाप्रमाणे योग्य चढता क्रम कोणता?
+Sun, Solar System, Earth, Universe, Galaxy|Universe, Galaxy, Solar System, Earth, Sun|Solar System, Earth, Sun, Universe, Galaxy|None of the above
+सूर्य, सूर्यमाला, पृथ्वी, विश्व, आकाशगंगा|विश्व, आकाशगंगा, सूर्यमाला, पृथ्वी, सूर्य|सूर्यमाला, पृथ्वी, सूर्य, विश्व, आकाशगंगा|वरील एकही नाही
+#S13-82|5|2
+Housing wiring is made with all points in parallel connection
+घरातील वीज परिपथ जोडणी ही समांतर जोडणी असते कारण
+for getting higher voltage|for getting more current|as it is easy to connect|None of the above
+जास्त विद्युतभार मिळवण्यासाठी|जास्त विद्युतधारा मिळवण्यासाठी|ही जोडणी सोपी आहे|वरीलपैकी कोणतेही नाही
+#S13-83|9|2
+Which ore contains Copper and Iron?
+खालीलपैकी कोणत्या धातुके मध्ये तांबे व लोखंड आहेत?
+Malachite|Chalcopyrite|Chalcocite|Azurite
+मॅलचाईट|चालकोपायराईट|चालकोसाईट|अझुराईट
+#S13-84|3|2
+The bending of a beam of light when it passes obliquely from one medium to another is known as
+एका माध्यमाकडून दुसऱ्या माध्यमाकडे प्रकाशाचे वक्र किरण जात असताना, त्याला ______ म्हणुन ओळखले जाते.
+Reflection|Refraction|Dispersion|Deviation
+परावर्तन|अपवर्तन|अपस्करण|अपसरण (विचलन)
+#S13-85|22|1
+The main symptom of Gambian fever is
+गॅंबियन तापाचे प्रमुख लक्षण खालीलपैकी कोणते?
+Headache|Dysentery|Diarrhoea|Insomnia
+डोकेदुखी|हगवण|डायरिया|निद्रानाश
