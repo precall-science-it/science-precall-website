@@ -1,0 +1,231 @@
+#B26-69
+Haematite (Fe₂O₃) is the main ore of iron. It has up to 70% iron and gives a red streak.
+Haematite (Fe₂O₃) हे लोहाचे मुख्य धातुक. त्यात 70% पर्यंत लोह; रेघ लाल.
+Iron (लोह): Haematite Fe₂O₃, magnetite Fe₃O₄, siderite FeCO₃ || Aluminium (ॲल्युमिनियम): Bauxite || Zinc (जस्त): Zinc blende, calamine || Copper (तांबे): Chalcopyrite, malachite
+Magnetite has more iron (72.4%), but haematite is used the most. See which is asked.
+Magnetite मध्ये लोह जास्त (72.4%), पण haematite चा वापर सर्वाधिक.
+Haima means blood: red colour. | Haima म्हणजे रक्त: लाल रंग. || Iron is extracted in a blast furnace. | लोह झोतभट्टीत (blast furnace) काढतात. || Odisha leads India in iron ore. | लोहखनिजात ओडिशा आघाडीवर.
+#MB25-75
+Aluminium conducts well (about 60% of copper), is light and is much cheaper, so it is used for power lines and wiring.
+ॲल्युमिनियम चांगला वाहक (तांब्याच्या सुमारे 60%), हलका आणि स्वस्त; म्हणून वीज वाहिन्या आणि वायरिंगमध्ये वापर.
+Silver (चांदी): Best conductor | costly || Copper (तांबे): Second | wires, motors || Aluminium (ॲल्युमिनियम): Light, cheap | overhead lines || Nichrome (नायक्रोम): High resistance | heater
+Iron is cheaper still, but it conducts poorly and rusts.
+लोखंड आणखी स्वस्त, पण कमी वाहक आणि गंजते.
+Overhead cables have a steel core for strength (ACSR). | उच्चदाब तारांत मजबुतीसाठी पोलादी गाभा (ACSR). || Density: aluminium 2.7, copper 8.9 g/cm³. | घनता: ॲल्युमिनियम 2.7, तांबे 8.9 g/cm³. || Aluminium foil keeps food fresh. | ॲल्युमिनियम फॉइल अन्न टिकवते.
+#MC25-74
+Metallurgy is the science of getting metals from their ores: crushing, concentration, reduction and refining.
+धातुकापासून धातू मिळवण्याचे शास्त्र म्हणजे धातुशास्त्र (metallurgy): दळणे, संहतीकरण, क्षपण, शुद्धीकरण.
+Concentration (संहतीकरण): Froth flotation, magnetic || Roasting, calcination (भाजणे, निस्तापन): Ore to oxide || Reduction (क्षपण): Carbon, electrolysis || Refining (शुद्धीकरण): Electrolytic, zone
+Crystallization separates pure solids from a solution. It is a method of purifying, not of getting metal.
+Crystallization ने द्रावणातून शुद्ध घन मिळतो; धातू मिळवण्याची पद्धत नाही.
+Unwanted matter in ore is gangue. | धातुकातील अशुद्धी म्हणजे gangue (मृदा अशुद्धी). || Flux + gangue form slag. | Flux + gangue = slag. || All ores are minerals, not all minerals are ores. | सर्व धातुके खनिजे, पण सर्व खनिजे धातुके नाहीत.
+#B25-70
+Bauxite (Al₂O₃·2H₂O) is the chief ore of aluminium. Malachite is of copper, galena of lead and dolomite of calcium and magnesium.
+Bauxite (Al₂O₃·2H₂O) ॲल्युमिनियमचे मुख्य धातुक. Malachite तांब्याचे, galena शिशाचे, dolomite कॅल्शियम-मॅग्नेशियमचे.
+Bauxite (बॉक्साइट): Al || Malachite (मॅलाकाइट): CuCO₃·Cu(OH)₂ | green || Galena (गॅलेना): PbS || Dolomite (डोलोमाइट): CaCO₃·MgCO₃ || Cinnabar (सिनाबार): HgS
+Cryolite also has aluminium, but the principal ore is bauxite.
+Cryolite मध्येही ॲल्युमिनियम, पण मुख्य धातुक bauxite.
+Bayer process purifies bauxite, Hall-Héroult gives the metal. | Bayer पद्धतीने bauxite शुद्ध, Hall-Héroult ने धातू. || Kolhapur, Ratnagiri and Raigad have bauxite. | कोल्हापूर, रत्नागिरी, रायगड येथे bauxite. || It is named after Les Baux in France. | फ्रान्समधील Les Baux वरून नाव.
+#C25-69
+Brass is copper with zinc, usually about 70% and 30%. It is used for vessels, taps and musical instruments.
+पितळ म्हणजे तांबे आणि जस्त, सहसा सुमारे 70% आणि 30%. भांडी, नळ, वाद्यांत वापर.
+Brass (पितळ): Cu + Zn || Bronze (कांसे): Cu + Sn || German silver (जर्मन सिल्व्हर): Cu + Zn + Ni || Steel (पोलाद): Fe + C || Stainless steel (स्टेनलेस स्टील): Fe + Cr + Ni + C
+Brass and bronze are always given together. Bra-Zn has the z of zinc.
+पितळ आणि कांसे नेहमी एकत्र. कांसे = कथिल, पितळ = जस्त.
+An alloy with mercury is an amalgam. | पाऱ्याचे संमिश्र म्हणजे amalgam. || Old brass turns green by copper carbonate. | पितळ हिरवे पडते ते copper carbonate मुळे. || Alloys are harder than the pure metal. | संमिश्रे शुद्ध धातूपेक्षा कठीण.
+#C25-70
+Malachite, CuCO₃·Cu(OH)₂, is a green ore of copper.
+Malachite, CuCO₃·Cu(OH)₂ हे तांब्याचे हिरवे धातुक.
+Malachite (मॅलाकाइट): Green | copper || Azurite (अझुराइट): Blue | copper || Chalcopyrite (चाल्कोपायराइट): CuFeS₂ | main ore || Cuprite (क्युप्राइट): Cu₂O
+Magnetite sounds like malachite, but that is of iron.
+Magnetite नाव सारखे, पण ते लोहाचे.
+The green coat on copper vessels has the same make-up. | तांब्याच्या भांड्यावरील हिरवा थर याच रचनेचा. || Khetri (Rajasthan) and Malanjkhand (M.P.) have copper. | खेत्री (राजस्थान), मलाजखंड (म.प्र.) येथे तांबे. || Statue of Liberty is green for this reason. | Statue of Liberty याच कारणाने हिरवा.
+#R24-67
+Gold and silver form soluble cyanide complexes in dilute NaCN with air (leaching). Zinc then pushes them out of the solution. This is the MacArthur-Forrest cyanide process.
+सोने आणि चांदी विरल NaCN मध्ये हवेसह विद्राव्य संयुगे बनवतात (leaching). मग जस्त त्यांना द्रावणातून बाहेर काढते. ही MacArthur-Forrest cyanide पद्धत.
+Au, Ag (सोने, चांदी): Cyanide + zinc || Na (सोडियम): Electrolysis of melted NaCl || Hg (पारा): Heating cinnabar || Cu (तांबे): Self reduction
+Pairs mix one right with one wrong: Cu and Au, Co and Ag. Both of the pair must fit.
+जोडीत एक बरोबर, एक चूक: Cu-Au, Co-Ag. दोन्ही बरोबर हवेत.
+Complexes: [Au(CN)₂]⁻ and [Ag(CN)₂]⁻. | संयुगे: [Au(CN)₂]⁻ आणि [Ag(CN)₂]⁻. || Kolar and Hutti gold mines are in Karnataka. | कोलार, हुट्टी सोन्याच्या खाणी कर्नाटकात. || Cyanide is a deadly poison: it stops cell respiration. | Cyanide घातक विष: पेशी श्वसन थांबवते.
+#B24-75
+Bronze is copper with tin (Sn). It is hard and does not rust, so it is used for statues, coins and medals.
+कांसे म्हणजे तांबे आणि कथिल (Sn). कठीण, गंजत नाही; पुतळे, नाणी, पदकांसाठी.
+Cu/Sn (तांबे/कथिल): Bronze || Cu/Zn (तांबे/जस्त): Brass || Cu/Ni (तांबे/निकेल): Cupronickel | coins || Cu/Al (तांबे/ॲल्युमिनियम): Aluminium bronze
+The options are in symbols. Sn is tin (stannum), not a short form of zinc.
+पर्याय चिन्हांत. Sn म्हणजे कथिल (stannum), जस्त नाही.
+Harappan "Dancing Girl" is bronze. | हडप्पाची "नर्तकी" कांस्याची. || Bell metal has about 20% tin. | घंटेच्या धातूत सुमारे 20% कथिल. || Asked again in Group C 2024. | गट क 2024 मध्येही.
+#C24-69
+Copper and tin make bronze. Usually it has about 88 to 90% copper.
+तांबे आणि कथिल मिळून कांसे. सहसा 88 ते 90% तांबे.
+Bronze (कांसे): Copper + tin || Brass (पितळ): Copper + zinc || Gunmetal (गनमेटल): Copper + tin + zinc || Solder (सोल्डर): Lead + tin
+Copper is in every option. The partner decides: tin for bronze.
+प्रत्येक पर्यायात तांबे. जोडीदार निर्णायक: कांस्यात कथिल.
+Bronze Age came before the Iron Age. | कांस्ययुग लोहयुगाआधी. || Solder melts easily, so it joins wires. | Solder लवकर वितळतो म्हणून तारा जोडतो. || Tin also coats cooking vessels (kalhai). | कथिलाची कल्हई भांड्यांना देतात.
+#B23-78
+German silver has copper, nickel and zinc and no silver at all. The name comes from its silvery look.
+जर्मन सिल्व्हरमध्ये तांबे, निकेल, जस्त; चांदी अजिबात नाही. चमकदार रूपावरून नाव.
+German silver (जर्मन सिल्व्हर): Cu 50% + Ni + Zn || Gunmetal (गनमेटल): Cu + Zn + Sn || Brass (पितळ): Cu + Zn || Bronze (कांसे): Cu + Sn
+Option (1) has tin in place of nickel; that is gunmetal. Nickel gives the white shine.
+पर्याय (1) मध्ये निकेलऐवजी कथिल; ते गनमेटल. पांढरी चमक निकेलची.
+Also called nickel silver. | याला nickel silver ही म्हणतात. || Used for resistance wire, keys, spoons. | रोधक तारा, चाव्या, चमच्यांसाठी. || Asked in 2020 and 2023. | 2020 आणि 2023 मध्ये विचारले.
+#B21-60
+Light alloys of aluminium, such as duralumin and magnalium, are strong for their weight, so aircraft and cars use them.
+Duralumin, magnalium अशी ॲल्युमिनियमची हलकी संमिश्रे वजनाच्या मानाने मजबूत; विमान, वाहनांत वापर.
+Duralumin (ड्युरॅल्युमिन): Al + Cu + Mg + Mn || Magnalium (मॅग्नेलियम): Al + Mg || Alnico (अल्निको): Al + Ni + Co + Fe | magnet || Titanium (टायटॅनियम): Jet engines | costly
+Titanium alloy is also strong and light, but it is costly and used only in special parts. The common one is aluminium.
+टायटॅनियमही हलके-मजबूत, पण महाग; खास भागांतच. सर्वसाधारण म्हणजे ॲल्युमिनियम.
+Aluminium's density is one third of iron. | ॲल्युमिनियमची घनता लोहाच्या एक तृतीयांश. || Its oxide coat stops corrosion. | त्याचा ऑक्साइड थर क्षरण रोखतो. || Carbon fibre is now used more in planes. | आता विमानांत carbon fibre चा वापर वाढला.
+#C21-74
+Potassium is more reactive than hydrogen of water. On electrolysis of its water solution hydrogen comes at the cathode, not potassium. So K is got from its melted salt.
+पोटॅशियम पाण्यातील हायड्रोजनपेक्षा जास्त क्रियाशील. जलीय द्रावणाच्या विद्युत अपघटनात cathode वर हायड्रोजन मिळतो, पोटॅशियम नाही. म्हणून वितळलेल्या क्षारातून K मिळवतात.
+K, Na, Ca, Mg, Al (अतिक्रियाशील): Electrolysis of melted salt || Zn, Fe, Pb (मध्यम): Reduction by carbon || Cu, Ag, Au (कमी क्रियाशील): From water solution also
+Cu, Ag and Au are all below hydrogen in the activity series. The odd one is K.
+Cu, Ag, Au क्रियाशीलता श्रेणीत हायड्रोजनच्या खाली. वेगळा K.
+Sodium is made in Down's cell. | सोडियम Down's cell मध्ये. || K and Na are kept in kerosene. | K, Na केरोसीनमध्ये ठेवतात. || Electrolysis of brine gives NaOH, Cl₂ and H₂. | Brine च्या अपघटनातून NaOH, Cl₂, H₂.
+#C21-75
+Cryolite (Na₃AlF₆) has aluminium. It is also added to melted alumina to lower the melting point from about 2050 °C to 950 °C.
+Cryolite (Na₃AlF₆) मध्ये ॲल्युमिनियम. ते alumina चा द्रवणांक सुमारे 2050 °C वरून 950 °C पर्यंत कमी करण्यासाठीही मिसळतात.
+Cryolite (क्रायोलाइट): Na₃AlF₆ | Al || Halite (हॅलाइट): NaCl || Pyrolusite (पायरोलुसाइट): MnO₂ || Chalcocite (चाल्कोसाइट): Cu₂S
+Bauxite is not in the options, so many are lost. Cryo has fluoride and aluminium.
+Bauxite पर्यायात नाही म्हणून गोंधळ. Cryolite मध्ये Al आहे.
+Cryolite means ice stone. | Cryolite म्हणजे "बर्फाचा दगड". || Hall-Héroult process is of 1886. | Hall-Héroult पद्धत 1886. || Recycling aluminium saves about 95% energy. | पुनर्वापराने सुमारे 95% ऊर्जा वाचते.
+#B20-49
+German silver has copper, zinc and nickel. Silver (Ag) is not in it.
+जर्मन सिल्व्हरमध्ये तांबे, जस्त, निकेल. चांदी (Ag) नाही.
+Copper (तांबे): About 50% || Zinc (जस्त): 20 to 30% || Nickel (निकेल): 20 to 30% || Silver (चांदी): 0%
+Two options have Ag, as the name says silver. That is the trap.
+नावात सिल्व्हर म्हणून दोन पर्यायांत Ag. हाच सापळा.
+Lead pencils also have no lead. | Lead pencil मध्येही शिसे नसते. || Sterling silver has 92.5% silver. | Sterling silver मध्ये 92.5% चांदी. || Asked again in 2023. | 2023 मध्ये पुन्हा.
+#R19-15
+Calcination is heating an ore strongly in little or no air. A carbonate ore loses CO₂, and a hydrated ore loses water. So it depends on the ore.
+निस्तापन म्हणजे धातुक कमी किंवा हवेशिवाय तीव्र तापवणे. कार्बोनेट धातुकातून CO₂, सजल धातुकातून पाणी जाते. म्हणून प्रकारावर अवलंबून.
+Calcination (निस्तापन): No air | carbonate, hydrate | CO₂, H₂O || Roasting (भाजणे): Excess air | sulphide | SO₂ || Smelting (प्रगलन): With carbon | metal melts
+H₂S is not given in either process. Roasting gives SO₂.
+H₂S कोणत्याही प्रक्रियेत नाही. भाजण्यात SO₂ मिळतो.
+ZnCO₃ gives ZnO + CO₂. | ZnCO₃ पासून ZnO + CO₂. || Bauxite loses water to become alumina. | Bauxite पाणी गमावून alumina होते. || Lime is made by calcination of limestone. | चुनखडीच्या निस्तापनाने चुना.
+#R18-53
+Corrosion is a chemical (electrochemical) change: the metal reacts with oxygen, water or acids and a new substance forms, as rust.
+क्षरण हा रासायनिक (विद्युत-रासायनिक) बदल: धातू ऑक्सिजन, पाणी, आम्लांशी क्रिया करून नवीन पदार्थ बनवतो, जसे गंज.
+Iron (लोह): Rust Fe₂O₃·xH₂O | brown || Copper (तांबे): Green carbonate || Silver (चांदी): Black Ag₂S || Aluminium (ॲल्युमिनियम): White oxide | protects
+Wear by rubbing is physical, but that is erosion, not corrosion.
+घासून झिजणे भौतिक, पण ते erosion, क्षरण नाही.
+Rusting needs both water and oxygen. | गंजण्यास पाणी आणि ऑक्सिजन दोन्ही हवेत. || Salt makes it faster, so ships rust quickly. | मिठाने वेग वाढतो, म्हणून जहाजे लवकर गंजतात. || Gold and platinum do not corrode. | सोने, प्लॅटिनम गंजत नाहीत.
+#B18-75
+Cryolite Na₃AlF₆, magnetite Fe₃O₄, malachite CuCO₃·Cu(OH)₂, sphalerite ZnS. So a-vii, b-iv, c-i, d-viii.
+Cryolite Na₃AlF₆, magnetite Fe₃O₄, malachite CuCO₃·Cu(OH)₂, sphalerite ZnS. म्हणून a-vii, b-iv, c-i, d-viii.
+Extra formulas (जादा सूत्रे): Al₂O₃·xH₂O bauxite | ZnCO₃ calamine | Fe₂O₃ haematite | CuFeS₂ chalcopyrite || Fe₃O₄ (मॅग्नेटाइट): Magnetic || ZnS (स्फॅलेराइट): Zinc blende
+Fe₃O₄ and Fe₂O₃ are the trap in b. Magnetite has four oxygens.
+b मध्ये Fe₃O₄ आणि Fe₂O₃ चा सापळा. Magnetite मध्ये चार ऑक्सिजन.
+Fe₃O₄ is a mix of FeO and Fe₂O₃. | Fe₃O₄ म्हणजे FeO + Fe₂O₃. || Sulphide ores are cleaned by froth flotation. | सल्फाइड धातुके froth flotation ने. || Zawar in Rajasthan is known for zinc. | राजस्थानातील जावर जस्तासाठी प्रसिद्ध.
+#B17-73
+In rising order: aluminium, copper, silver. Silver is the best conductor of electricity and heat.
+वाढता क्रम: ॲल्युमिनियम, तांबे, चांदी. चांदी विजेचा आणि उष्णतेचा सर्वोत्तम वाहक.
+Conductivity (वाहकता): Ag > Cu > Au > Al || Best non-metal conductor (अधातू वाहक): Graphite || Poor among metals (धातूंत कमी): Lead, mercury || Unit (एकक): Siemens per metre
+Option (4) is the falling order. Read "increases".
+पर्याय (4) उतरता क्रम. "वाढता" हा शब्द वाचा.
+Gold is on chips because it does not corrode. | सोने गंजत नाही म्हणून chips मध्ये. || Silver is not used in wires due to cost. | खर्चामुळे तारांत चांदी नाही. || Resistance of metals rises with heat. | तापल्यावर धातूंचा रोध वाढतो.
+#A16-76
+Limonite is a hydrated oxide of iron, written FeO(OH)·nH₂O. It is yellow-brown.
+Limonite हे लोहाचे सजल ऑक्साइड, FeO(OH)·nH₂O. रंग पिवळसर तपकिरी.
+Magnetite (मॅग्नेटाइट): Fe₃O₄ | 72% iron || Haematite (हेमाटाइट): Fe₂O₃ | 70% || Limonite (लिमोनाइट): FeO(OH) | 40 to 60% || Siderite (सिडेराइट): FeCO₃ | 48%
+All four options are true ores of iron. Only limonite has OH (water).
+चारही लोहाची धातुके. फक्त limonite मध्ये OH (पाणी).
+Quality falls in the same order as above. | वरील क्रमानेच दर्जा कमी. || Pyrite FeS₂ is not used for iron. | Pyrite FeS₂ लोहासाठी वापरत नाहीत. || Yellow ochre colour is from limonite. | पिवळा गेरू limonite मुळे.
+#A15-75
+Aluminium is about 8% of the Earth's crust. It is the most abundant metal there, after oxygen and silicon among all elements.
+भूकवचात ॲल्युमिनियम सुमारे 8%. सर्वाधिक आढळणारा धातू; सर्व मूलद्रव्यांत ऑक्सिजन आणि सिलिकॉननंतर तिसरा.
+Oxygen (ऑक्सिजन): 46% || Silicon (सिलिकॉन): 28% || Aluminium (ॲल्युमिनियम): 7 to 8% || Iron (लोह): 5% || Calcium (कॅल्शियम): 4%
+"Most abundant metal" makes one expect a big number. Oxygen and silicon take three fourths.
+"सर्वाधिक धातू" म्हणून मोठा आकडा अपेक्षित. पण ऑक्सिजन-सिलिकॉनच तीन चतुर्थांश.
+In the whole Earth, iron is the most. | संपूर्ण पृथ्वीत लोह सर्वाधिक. || In the universe, hydrogen. | विश्वात हायड्रोजन. || Clay is full of aluminium but is not its ore. | चिकणमातीत Al भरपूर, पण ते धातुक नाही.
+#S15-74
+An amalgam is an alloy in which one metal is mercury.
+ज्या संमिश्रात एक धातू पारा असतो ते amalgam (पारदसंमिश्र).
+Silver amalgam (चांदीचे): Tooth filling || Sodium amalgam (सोडियमचे): Reducing agent || Tin amalgam (कथिलाचे): Old mirrors || Iron (लोह): Does not form amalgam
+Silver amalgam is the best known, so silver is marked. The fixed part is mercury.
+चांदीचे amalgam प्रसिद्ध म्हणून चांदी निवडतात. कायमचा घटक पारा.
+Mercury is stored in iron bottles. | पारा लोखंडी बाटल्यांत साठवतात. || Platinum also does not form it easily. | प्लॅटिनमही सहज amalgam बनवत नाही. || Gold miners use mercury to pick gold. | सोने वेचण्यासाठी पारा वापरतात.
+#S15-76
+Pyrite (FeS₂) is yellow and shines like gold, so it is called fool's gold.
+Pyrite (FeS₂) पिवळे आणि सोन्यासारखे चमकते, म्हणून "Fool's gold".
+Pyrite (पायराइट): FeS₂ | sulphuric acid || Hematite (हेमाटाइट): Red || Magnetite (मॅग्नेटाइट): Black, magnetic || Siderite (सिडेराइट): Brown
+All are minerals of iron. Only pyrite has sulphur and a golden look.
+सर्व लोहाची खनिजे. फक्त pyrite मध्ये गंधक आणि सोनेरी रूप.
+Gold is soft and gives a yellow streak, pyrite a black one. | सोने मऊ, रेघ पिवळी; pyrite ची काळी. || Chalcopyrite also looks golden. | Chalcopyrite ही सोनेरी दिसते. || Pyr means fire: it sparks when struck. | Pyr म्हणजे अग्नी: आदळल्यास ठिणग्या.
+#I14-74
+Brass has only copper and zinc, here 80% and 20%. The other options have tin.
+पितळात फक्त तांबे आणि जस्त, येथे 80% आणि 20%. इतर पर्यायांत कथिल.
+Cu 80 Zn 20 (तांबे 80 जस्त 20): Brass || Cu 90 Sn 10 (तांबे 90 कथिल 10): Bronze || Cu 80 Sn 20 (तांबे 80 कथिल 20): Bell metal || Cu 88 Sn 10 Zn 2 (तांबे 88): Gunmetal
+Option (1) has zinc but tin too. Brass proper is only of two metals.
+पर्याय (1) मध्ये जस्तासोबत कथिलही. पितळ फक्त दोन धातूंचे.
+More zinc makes brass more yellow and hard. | जस्त जास्त तर पितळ अधिक पिवळे, कठीण. || Brass is harder than copper. | पितळ तांब्यापेक्षा कठीण. || Alloys conduct less than pure metals. | संमिश्रे शुद्ध धातूंपेक्षा कमी वाहक.
+#S14-74
+Both are wrong. Al₂O₃·2SiO₂·2H₂O is china clay (kaolin): it has aluminium but is not used as its ore. Siderite (FeCO₃) is a mineral of iron.
+दोन्ही चूक. Al₂O₃·2SiO₂·2H₂O म्हणजे चिनी माती (kaolin): त्यात Al आहे, पण धातुक म्हणून वापरत नाहीत. Siderite (FeCO₃) लोहाचे खनिज.
+Bauxite (बॉक्साइट): Al₂O₃·2H₂O | ore || Kaolin (केओलिन): Al₂O₃·2SiO₂·2H₂O | clay || Siderite (सिडेराइट): FeCO₃ || Corundum (कोरंडम): Al₂O₃ | ruby, sapphire
+The formula in (a) looks like bauxite. The part 2SiO₂ shows it is clay.
+(a) मधील सूत्र bauxite सारखे. 2SiO₂ वरून ती माती कळते.
+Mineral: found in nature; ore: metal can be got at profit. | खनिज: निसर्गात आढळते; धातुक: फायदेशीरपणे धातू मिळतो. || China clay is used in pots and paper. | चिनी माती भांडी, कागदात. || Ruby is red due to chromium. | माणिक chromium मुळे लाल.
+#R13-53
+Density in g/cm³: copper 8.9, lead 11.3, gold 19.3, platinum 21.4. So c, d, b, a.
+घनता g/cm³: तांबे 8.9, शिसे 11.3, सोने 19.3, प्लॅटिनम 21.4. म्हणून c, d, b, a.
+Copper (तांबे): 8.9 || Lead (शिसे): 11.3 || Mercury (पारा): 13.6 || Gold (सोने): 19.3 || Platinum (प्लॅटिनम): 21.4 || Osmium (ऑस्मियम): 22.6 | highest
+Gold and platinum are close. Option (4) has them turned.
+सोने आणि प्लॅटिनम जवळ. पर्याय (4) मध्ये उलट.
+Lightest metal is lithium, 0.53. | सर्वात हलका धातू लिथियम, 0.53. || Iron floats on mercury. | लोखंड पाऱ्यावर तरंगते. || Purity of gold is tested by density (Archimedes). | सोन्याची शुद्धता घनतेने (आर्किमिडीज).
+#R13-69
+Iron is an element, so it is pure. Gasoline, milk and sea water are mixtures of many things.
+लोह मूलद्रव्य, म्हणून शुद्ध पदार्थ. गॅसोलिन, दूध, समुद्राचे पाणी मिश्रणे.
+Element (मूलद्रव्य): Iron || Compound (संयुग): Water, salt || Homogeneous mixture (समांगी मिश्रण): Gasoline, sea water || Colloid (कलिल): Milk
+"Pure" cow's milk in daily talk means not adulterated. In chemistry it is a mixture.
+रोजच्या भाषेत "शुद्ध" दूध म्हणजे भेसळविरहित. रसायनशास्त्रात ते मिश्रण.
+Pure substance has a fixed melting point. | शुद्ध पदार्थाचा द्रवणांक निश्चित. || 24 carat gold is pure. | 24 carat सोने शुद्ध. || Air is a mixture too. | हवाही मिश्रण.
+#S13-76
+Stainless steel has iron with about 18% chromium and 8% nickel. Chromium forms a thin oxide layer that stops rust.
+स्टेनलेस स्टीलमध्ये लोह, सुमारे 18% chromium आणि 8% nickel. Chromium चा पातळ ऑक्साइड थर गंज रोखतो.
+Steel (पोलाद): Fe + C 0.1 to 1.5% || Stainless steel (स्टेनलेस): Fe + Cr + Ni || Cast iron (बीड): 2 to 4.5% C || Manganese steel (मँगनीज पोलाद): Rail, rock crusher || Tungsten steel (टंगस्टन पोलाद): Cutting tools
+Iron and carbon is plain steel, which rusts. "Stainless" needs chromium.
+लोह + कार्बन म्हणजे साधे पोलाद; ते गंजते. "स्टेनलेस" साठी chromium.
+Harry Brearley made it in 1913. | Harry Brearley, 1913. || 18/8 on vessels means 18% Cr and 8% Ni. | भांड्यावरील 18/8 म्हणजे 18% Cr, 8% Ni. || Surgical tools are made of it. | शस्त्रक्रियेची उपकरणे त्याची.
+#S13-83
+Chalcopyrite is CuFeS₂: it has both copper and iron. It is the chief ore of copper.
+Chalcopyrite म्हणजे CuFeS₂: तांबे आणि लोह दोन्ही. तांब्याचे मुख्य धातुक.
+Chalcopyrite (चाल्कोपायराइट): CuFeS₂ || Chalcocite (चाल्कोसाइट): Cu₂S || Malachite (मॅलाकाइट): CuCO₃·Cu(OH)₂ || Azurite (अझुराइट): 2CuCO₃·Cu(OH)₂
+All are ores of copper. "Pyrite" at the end tells of iron, as in FeS₂.
+सर्व तांब्याची धातुके. शेवटी "pyrite" म्हणजे लोह, जसे FeS₂.
+Also called copper pyrites. | याला copper pyrites म्हणतात. || Iron is removed as slag FeSiO₃. | लोह FeSiO₃ slag रूपात काढतात. || Blister copper is 98% pure. | Blister copper 98% शुद्ध.
+#R12-55
+Wrought iron has the least carbon, about 0.1 to 0.25%, so it is the purest. It can be beaten into chains and gates.
+घडीव लोखंडात (wrought iron) कार्बन सर्वात कमी, सुमारे 0.1 ते 0.25%; म्हणून सर्वात शुद्ध. साखळ्या, दरवाजे घडवता येतात.
+Wrought iron (घडीव लोखंड): 0.1 to 0.25% C | purest || Steel (पोलाद): 0.25 to 1.5% || Cast iron (बीड): 2 to 4.5% | brittle || Pig iron (कच्चे लोखंड): About 4% | from blast furnace
+Stainless steel looks the cleanest, but it is an alloy with 26% other metals.
+स्टेनलेस स्टील स्वच्छ दिसते, पण त्यात सुमारे 26% इतर धातू.
+More carbon makes iron hard but brittle. | कार्बन जास्त तर लोखंड कठीण पण ठिसूळ. || Eiffel Tower is of wrought iron. | Eiffel Tower घडीव लोखंडाचा. || Delhi's iron pillar has not rusted for 1600 years. | दिल्लीचा लोहस्तंभ 1600 वर्षे गंजलेला नाही.
+#R12-56
+Platinum and gold are least reactive, so they occur free in nature. The other metals are found only as compounds.
+प्लॅटिनम आणि सोने सर्वात कमी क्रियाशील; निसर्गात मुक्त आढळतात. इतर धातू संयुगांत.
+Free (मुक्त): Au, Pt | sometimes Ag, Cu || Medium (मध्यम): Zn, Fe, Ni | oxides, sulphides || Very reactive (अतिक्रियाशील): K, Na, Ca, Mg, Al || Dissolves gold (सोने विरघळवते): Aqua regia
+Iron is rarely found free in meteorites. As a rule it is in ores.
+उल्कांत क्वचित मुक्त लोह. सामान्यतः धातुकांतच.
+Aqua regia: 3 HCl + 1 HNO₃. | Aqua regia: 3 HCl + 1 HNO₃. || These are noble metals. | यांना राजधातू म्हणतात. || Gold is the most malleable. | सोने सर्वाधिक वर्धनीय.
+#A12-31
+Zinc is coated on iron (galvanising). It keeps air and water away, and being more reactive, it corrodes first even if the coat is scratched.
+लोखंडावर जस्ताचा थर देतात (galvanising). तो हवा-पाणी दूर ठेवतो आणि जास्त क्रियाशील असल्याने ओरखडा पडला तरी आधी जस्त झिजते.
+Galvanising (गॅल्व्हनायझिंग): Zinc || Tinning (कल्हई): Tin | food cans || Chrome plating (क्रोम प्लेटिंग): Chromium || Anodising (ॲनोडायझिंग): Aluminium oxide || Painting, oiling (रंग, तेल): Cheap way
+Copper would make iron rust faster when scratched, as iron is more reactive than copper.
+तांब्याचा थर ओरखडल्यास लोखंड जास्त गंजते, कारण लोह तांब्यापेक्षा क्रियाशील.
+This is sacrificial protection. | याला sacrificial protection म्हणतात. || Magnesium blocks protect ships and pipes. | जहाज, पाइपसाठी magnesium चे ठोकळे. || Food cans are tinned as zinc is harmful. | जस्त हानिकारक म्हणून डब्यांना कथिल.
+#S12-26
+Rusting is a slow oxidation of iron. It gives out a little heat, but so slowly that we do not feel it.
+गंजणे हे लोहाचे मंद ऑक्सिडीकरण. थोडी उष्णता निघते, पण इतक्या हळू की जाणवत नाही.
+Slow oxidation (मंद): Rusting, breathing || Fast oxidation (जलद): Burning || Rust (गंज): Fe₂O₃·xH₂O || Heat (उष्णता): Exothermic
+"Endothermic" is wrong, as heat is given out. Oxidation is nearly always exothermic.
+"Endothermic" चूक; उष्णता बाहेर पडते.
+Iron becomes heavier on rusting. | गंजल्याने लोखंडाचे वजन वाढते. || It rusts more in the Konkan than in deserts. | वाळवंटापेक्षा कोकणात जास्त गंजते. || Hand warmers use this heat. | Hand warmer मध्ये हीच उष्णता.
+#A11-30
+Mercuric oxide (HgO) breaks on heating into mercury and oxygen. Oxides of low reactivity metals are not stable to heat.
+Mercuric oxide (HgO) तापवल्यावर पारा आणि ऑक्सिजन होते. कमी क्रियाशील धातूंची ऑक्साइडे उष्णतेने तुटतात.
+HgO (पारा ऑक्साइड): Red | breaks at about 400 to 500 °C || Ag₂O (चांदी ऑक्साइड): Also breaks || CuO, ZnO (तांबे, जस्त ऑक्साइड): Need carbon || Al₂O₃ (ॲल्युमिना): Needs electrolysis
+Cupric oxide is also of a less reactive metal, but it needs much higher heat or carbon.
+Cupric oxide ही कमी क्रियाशील धातूचे, पण जास्त उष्णता किंवा कार्बन लागतो.
+Priestley got oxygen this way in 1774. | Priestley यांनी 1774 मध्ये असेच ऑक्सिजन मिळवले. || ZnO is yellow when hot, white when cold. | ZnO गरम असताना पिवळे, थंड झाल्यावर पांढरे. || KClO₃ also gives oxygen, with MnO₂ as catalyst. | KClO₃ + MnO₂ (उत्प्रेरक) नेही ऑक्सिजन.

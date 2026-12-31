@@ -1,0 +1,220 @@
+#P9-1|9|3
+Match the ore with the metal:<br>(a) Cinnabar (b) Galena (c) Calamine (d) Bauxite<br>(i) Zinc (ii) Mercury (iii) Aluminium (iv) Lead
+धातुक आणि धातू जुळवा:<br>(a) Cinnabar (b) Galena (c) Calamine (d) Bauxite<br>(i) जस्त (ii) पारा (iii) ॲल्युमिनियम (iv) शिसे
+a-iv, b-ii, c-i, d-iii|a-ii, b-i, c-iv, d-iii|a-ii, b-iv, c-i, d-iii|a-ii, b-iv, c-iii, d-i
+=
+Cinnabar HgS is of mercury, galena PbS of lead, calamine ZnCO₃ of zinc and bauxite of aluminium.
+Cinnabar HgS पाऱ्याचे, galena PbS शिशाचे, calamine ZnCO₃ जस्ताचे, bauxite ॲल्युमिनियमचे.
+Cinnabar (सिनाबार): HgS | red || Galena (गॅलेना): PbS || Calamine (कॅलामाइन): ZnCO₃ || Cassiterite (कॅसिटेराइट): SnO₂ | tin || Rutile (रुटाइल): TiO₂ | titanium
+Cinnabar and galena both are sulphides. Galena is heavy like lead.
+Cinnabar आणि galena दोन्ही सल्फाइड. Galena शिशासारखे जड.
+Calamine lotion on skin has zinc. | Calamine lotion मध्ये जस्त. || Pitchblende is the ore of uranium. | Pitchblende युरेनियमचे धातुक. || Chromite is of chromium; Odisha leads. | Chromite क्रोमियमचे; ओडिशा आघाडीवर.
+#P9-2|9|1
+Which metal is liquid at room temperature?
+सामान्य तापमानाला द्रव असणारा धातू कोणता?
+Mercury|Bromine|Sodium|Zinc
+पारा|ब्रोमीन|सोडियम|जस्त
+Mercury melts at –39 °C, so it is liquid at room temperature. It is used in thermometers and barometers.
+पारा –39 °C ला वितळतो, म्हणून सामान्य तापमानाला द्रव. तापमापक, वायुभारमापकात वापर.
+Mercury (पारा): Liquid metal || Bromine (ब्रोमीन): Liquid non-metal || Gallium, caesium (गॅलियम, सिझियम): Melt in the hand || Tungsten (टंगस्टन): Highest melting point, 3422 °C
+Bromine is also liquid, but it is a non-metal. Read "metal".
+ब्रोमीनही द्रव, पण अधातू. "धातू" हा शब्द वाचा.
+Mercury does not wet glass. | पारा काचेला चिकटत नाही. || It is called quicksilver. | त्याला quicksilver म्हणतात. || Graphite is a non-metal that conducts. | Graphite हा वीजवाहक अधातू.
+#P9-3|9|4
+A sulphide ore is usually concentrated by:
+सल्फाइड धातुकाचे संहतीकरण सहसा कसे?
+magnetic separation|calcination|electrolysis|froth flotation
+चुंबकीय विलगीकरण|निस्तापन|विद्युत अपघटन|फेन उत्प्लवन (froth flotation)
+Pine oil wets sulphide particles and water wets the gangue. When air is blown, the ore comes up with the froth.
+पाइन तेलाने सल्फाइडचे कण ओले होतात, पाण्याने अशुद्धी. हवा सोडल्यावर धातुक फेसासोबत वर येते.
+Froth flotation (फेन उत्प्लवन): ZnS, PbS, CuFeS₂ || Magnetic (चुंबकीय): Magnetite, wolframite from tin ore || Leaching (निक्षालन): Bauxite, gold || Gravity (गुरुत्वीय): Heavy oxide ores
+Calcination is for carbonate ores and comes after concentration.
+निस्तापन कार्बोनेट धातुकासाठी आणि संहतीकरणानंतर.
+Sulphide ores are then roasted. | सल्फाइड धातुके नंतर भाजतात. || SO₂ from roasting makes sulphuric acid. | भाजण्यातील SO₂ पासून sulphuric acid. || Cresols keep the froth steady. | Cresol फेस टिकवतात.
+#P9-4|9|2
+Consider the statements:<br>(a) Sodium is stored in kerosene.<br>(b) Gold is the most malleable metal.<br>(c) Lead is the best conductor of heat.<br>Which are correct?
+विधानांचा विचार करा:<br>(a) सोडियम केरोसीनमध्ये ठेवतात.<br>(b) सोने सर्वाधिक वर्धनीय धातू.<br>(c) शिसे उष्णतेचा सर्वोत्तम वाहक.<br>कोणती बरोबर?
+(a) only|(a) and (b)|(b) and (c)|All
+फक्त (a)|(a) आणि (b)|(b) आणि (c)|सर्व
+Sodium catches fire with air and water, so it is kept in kerosene. One gram of gold makes a sheet of about 1 m². The best conductor is silver; lead is poor.
+सोडियम हवा-पाण्याने पेट घेतो, म्हणून केरोसीनमध्ये. 1 g सोन्याचा सुमारे 1 m² पत्रा होतो. सर्वोत्तम वाहक चांदी; शिसे कमी वाहक.
+Malleable (वर्धनीय): Gold, silver | sheets || Ductile (तन्य): Gold, platinum | wires || Poor conductors (कमी वाहक): Lead, mercury || In kerosene (केरोसीनमध्ये): Na, K
+Lead looks heavy and metallic, but it conducts heat badly among metals.
+शिसे जड धातू, पण उष्णतेचा कमी वाहक.
+White phosphorus is kept in water. | पांढरा फॉस्फरस पाण्यात ठेवतात. || Lithium floats on kerosene, so it is kept in paraffin. | लिथियम केरोसीनवर तरंगतो, म्हणून paraffin मध्ये. || Sodium can be cut with a knife. | सोडियम सुरीने कापता येतो.
+#P9-5|9|1
+Assertion (A): Aluminium vessels do not corrode easily.<br>Reason (R): A thin layer of aluminium oxide protects the metal.
+विधान (A): ॲल्युमिनियमची भांडी सहज झिजत नाहीत.<br>कारण (R): ॲल्युमिनियम ऑक्साइडचा पातळ थर धातूचे रक्षण करतो.
+Both are true and (R) explains (A)|Both are true but (R) does not explain (A)|(A) is true, (R) is false|(A) is false, (R) is true
+दोन्ही बरोबर आणि (R) हे (A) चे स्पष्टीकरण|दोन्ही बरोबर पण (R) हे (A) चे स्पष्टीकरण नाही|(A) बरोबर, (R) चूक|(A) चूक, (R) बरोबर
+Aluminium is a reactive metal, but its oxide coat is hard and tight and stops more attack. Anodising makes this layer thicker.
+ॲल्युमिनियम क्रियाशील, पण त्याचा ऑक्साइड थर कठीण आणि घट्ट; पुढील क्रिया थांबते. Anodising ने थर जाड करतात.
+Al₂O₃ (ॲल्युमिना): Tight coat | protects || Rust (गंज): Loose, falls off | no protection || Cr₂O₃ (क्रोमियम ऑक्साइड): Protects stainless steel || Amphoteric (उभयधर्मी): Al₂O₃, ZnO
+Rust is also an oxide, so why does it not protect iron? It is loose and lets air in.
+गंजही ऑक्साइड, पण सैल असल्याने हवा आत जाते.
+Sour food should not be kept in aluminium. | आंबट पदार्थ ॲल्युमिनियममध्ये ठेवू नयेत. || Thermite: Al + Fe₂O₃ joins rails. | Thermite: Al + Fe₂O₃ ने रूळ जोडतात. || Nitric acid is carried in aluminium tanks. | Nitric acid ॲल्युमिनियमच्या टाक्यांतून नेतात.
+#P9-6|9|4
+Which alloy is used to join electrical wires?
+विद्युत तारा जोडण्यासाठी कोणते संमिश्र?
+Brass|Duralumin|Alnico|Solder
+पितळ|Duralumin|Alnico|Solder
+Solder is an alloy of lead and tin with a low melting point (about 183 °C), so it melts easily and joins wires.
+Solder हे शिसे-कथिलाचे संमिश्र; द्रवणांक कमी (सुमारे 183 °C), म्हणून सहज वितळून तारा जोडते.
+Solder (सोल्डर): Pb + Sn || Nichrome (नायक्रोम): Ni + Cr | heater || Alnico (अल्निको): Magnet || Duralumin (ड्युरॅल्युमिन): Aircraft || Invar (इन्व्हार): Fe + Ni | clocks
+Brass is used for plug pins. The question is about joining.
+पितळ प्लगच्या पिनसाठी. प्रश्न जोडण्याचा.
+Fuse wire is also of tin and lead. | Fuse तारही कथिल-शिशाची. || Lead-free solder has tin, silver and copper. | शिसेविरहित solder मध्ये कथिल, चांदी, तांबे. || Alloys melt lower than their parts. | संमिश्रांचा द्रवणांक घटकांपेक्षा कमी.
+#P9-7|9|3
+Which metal will displace copper from copper sulphate solution?
+मोरचूदाच्या द्रावणातून तांब्याला विस्थापित करणारा धातू कोणता?
+Silver|Gold|Iron|Platinum
+चांदी|सोने|लोह|प्लॅटिनम
+Iron is above copper in the activity series, so it takes its place: Fe + CuSO₄ → FeSO₄ + Cu. The blue solution turns pale green and the nail brown.
+लोह क्रियाशीलता श्रेणीत तांब्याच्या वर: Fe + CuSO₄ → FeSO₄ + Cu. निळे द्रावण फिकट हिरवे, खिळा तपकिरी.
+Series (श्रेणी): K > Na > Ca > Mg > Al > Zn > Fe > Pb > H > Cu > Hg > Ag > Au || Above (वरचा): Displaces the lower || Gives H₂ with acid (आम्लातून H₂): Metals above H
+Silver, gold and platinum are all below copper. Only iron is above.
+चांदी, सोने, प्लॅटिनम तांब्याच्या खाली. फक्त लोह वर.
+So copper sulphate is not kept in an iron vessel. | म्हणून मोरचूद लोखंडी भांड्यात ठेवत नाहीत. || Bordeaux mixture is copper sulphate + lime. | Bordeaux मिश्रण = मोरचूद + चुना. || Blue vitriol is CuSO₄·5H₂O. | Blue vitriol म्हणजे CuSO₄·5H₂O.
+#P9-8|9|2
+22 carat gold contains about how much pure gold?
+22 carat सोन्यात शुद्ध सोने सुमारे किती?
+75%|91.6%|99.9%|58.5%
+=
+Purity = 22 ÷ 24 × 100 = 91.6%. So it is stamped 916. The rest is copper or silver for hardness.
+शुद्धता = 22 ÷ 24 × 100 = 91.6%. म्हणून 916 शिक्का. उरलेले तांबे किंवा चांदी, कठीणपणासाठी.
+24 carat (24 कॅरेट): 99.9% || 22 carat (22 कॅरेट): 91.6% | 916 || 18 carat (18 कॅरेट): 75% | 750 || 14 carat (14 कॅरेट): 58.5% | 585
+75% is of 18 carat. Divide the carat by 24.
+75% हे 18 carat चे. Carat ला 24 ने भागा.
+Hallmark is given by BIS. | Hallmark BIS देते. || HUID is a six-digit code on jewellery. | दागिन्यावरील सहा अंकी कोड HUID. || Carat for gems is 200 mg. | रत्नांसाठी 1 carat = 200 mg.
+#P9-9|9|1
+In a blast furnace limestone is added to:
+झोतभट्टीत चुनखडी कशासाठी घालतात?
+remove sand as slag|give heat|give oxygen|make iron hard
+वाळू slag रूपात काढण्यासाठी|उष्णता देण्यासाठी|ऑक्सिजन देण्यासाठी|लोह कठीण करण्यासाठी
+Limestone gives CaO, a flux, which joins with silica (sand) to form calcium silicate slag. It floats on the melted iron and is taken out.
+चुनखडीपासून CaO (flux) मिळतो; तो सिलिकाशी (वाळू) मिळून calcium silicate slag बनवतो. तो वितळलेल्या लोहावर तरंगतो.
+Charge (भरण): Iron ore + coke + limestone || Coke (कोक): Heat and CO | reduces ore || Flux (अभिवाह): CaO || Slag (धातुमळी): CaSiO₃ | cement, roads
+Heat is given by coke and the reduction is by carbon monoxide.
+उष्णता कोक देतो; क्षपण कार्बन मोनॉक्साइड करतो.
+Reaction: Fe₂O₃ + 3CO → 2Fe + 3CO₂. | Fe₂O₃ + 3CO → 2Fe + 3CO₂. || The product is pig iron. | मिळते ते pig iron. || First steel plant: Jamshedpur (TISCO), 1907. | पहिला पोलाद कारखाना: जमशेदपूर (TISCO), 1907.
+#P9-10|9|3
+Which gas is given out when zinc reacts with dilute hydrochloric acid?
+जस्ताची विरल hydrochloric acid शी क्रिया झाल्यास कोणता वायू?
+Oxygen|Chlorine|Hydrogen|Carbon dioxide
+ऑक्सिजन|क्लोरीन|हायड्रोजन|कार्बन डायऑक्साइड
+Zn + 2HCl → ZnCl₂ + H₂. The gas burns with a pop sound.
+Zn + 2HCl → ZnCl₂ + H₂. हा वायू "पॉप" आवाजाने जळतो.
+Metal + acid (धातू + आम्ल): Salt + H₂ || Carbonate + acid (कार्बोनेट + आम्ल): CO₂ || Metal + water (धातू + पाणी): Hydroxide + H₂ || Zinc + NaOH (जस्त + NaOH): H₂ also
+Chlorine is in the acid's name, but it stays in the salt.
+आम्लाच्या नावात क्लोरीन, पण तो क्षारात राहतो.
+Copper gives no hydrogen with dilute HCl. | तांबे विरल HCl मधून हायड्रोजन देत नाही. || Nitric acid rarely gives H₂, as it is an oxidiser. | Nitric acid ऑक्सिडक म्हणून H₂ क्वचित देते. || Hydrogen is the lightest gas. | हायड्रोजन सर्वात हलका वायू.
+#P9-11|9|2
+Silver articles turn black in air because of the formation of:
+चांदीच्या वस्तू हवेत काळ्या पडतात, कारण तयार होते:
+silver oxide|silver sulphide|silver nitrate|silver chloride
+silver oxide|silver sulphide|silver nitrate|silver chloride
+Traces of hydrogen sulphide in air react with silver to form black silver sulphide, Ag₂S.
+हवेतील अल्प hydrogen sulphide ची चांदीशी क्रिया होऊन काळे silver sulphide, Ag₂S बनते.
+Silver (चांदी): Ag₂S | black || Copper (तांबे): Basic copper carbonate | green || Iron (लोह): Hydrated oxide | brown || Aluminium (ॲल्युमिनियम): Oxide | white
+We think of oxygen first, so oxide is marked. Silver hardly joins with oxygen.
+आधी ऑक्सिजन आठवतो म्हणून oxide निवडतात. चांदी ऑक्सिजनशी सहज क्रिया करत नाही.
+Egg and onion also blacken silver spoons. | अंडे, कांद्यानेही चांदीचे चमचे काळे पडतात. || Silver nitrate marks the voter's finger. | मतदाराच्या बोटावरील शाईत silver nitrate. || Silver bromide was used in photo film. | फोटो फिल्ममध्ये silver bromide.
+#P9-12|9|4
+Which property is <b>not</b> typical of metals?
+धातूंचा सामान्य गुणधर्म <b>नसलेला</b> कोणता?
+Shine|Conduct electricity|Can be drawn into wires|Gain electrons to form negative ions
+चमक|वीज वाहणे|तारा काढता येणे|इलेक्ट्रॉन घेऊन ऋण आयन बनवणे
+Metals have 1 to 3 outer electrons and lose them to form positive ions. Non-metals gain electrons.
+धातूंच्या बाह्य कक्षेत 1 ते 3 इलेक्ट्रॉन; ते गमावून धन आयन बनतात. अधातू इलेक्ट्रॉन घेतात.
+Metal (धातू): Loses e⁻ | basic oxide || Non-metal (अधातू): Gains e⁻ | acidic oxide || Metalloid (धातुसदृश): Si, Ge, As, Sb || Free electrons (मुक्त इलेक्ट्रॉन): Reason of conduction
+Free electrons and gained electrons are different ideas. Metals share a sea of free electrons.
+मुक्त इलेक्ट्रॉन आणि घेतलेले इलेक्ट्रॉन वेगळे.
+Metals ring when struck: sonorous. | आघातावर नाद: sonorous. || Iodine and graphite are shining non-metals. | आयोडीन, graphite हे चमकदार अधातू. || Alkali metals are soft. | अल्कधातू मऊ.
+#P9-13|9|1
+In electrolytic refining of copper, the impure copper is made the:
+तांब्याच्या विद्युत शुद्धीकरणात अशुद्ध तांबे कशाच्या जागी?
+anode|cathode|electrolyte|salt bridge
+anode (धनाग्र)|cathode (ऋणाग्र)|electrolyte|salt bridge
+The anode of impure copper dissolves and pure copper settles on the thin cathode. The electrolyte is copper sulphate with acid.
+अशुद्ध तांब्याचा anode विरघळतो आणि शुद्ध तांबे पातळ cathode वर साचते. Electrolyte म्हणजे आम्लयुक्त copper sulphate.
+Anode (धनाग्र): Impure | gets thin || Cathode (ऋणाग्र): Pure | gets thick || Electrolyte (विद्युत अपघटनी): CuSO₄ || Anode mud (धनाग्र गाळ): Gold, silver, platinum
+Pure at the Cathode. The two are exchanged in many papers.
+शुद्ध तांबे cathode वर. दोन्हींची अदलाबदल होते.
+Pure copper is 99.99%. | शुद्ध तांबे 99.99%. || Anode mud pays part of the cost. | Anode mud मधून खर्चाचा काही भाग निघतो. || Electroplating works in the same way. | Electroplating याच तत्त्वावर.
+#P9-14|9|3
+Which pair of alloy and use is <b>wrong</b>?
+संमिश्र आणि उपयोगाची कोणती जोडी <b>चूक</b>?
+Duralumin: aircraft|Nichrome: heater coil|Solder: magnets|Stainless steel: surgical tools
+Duralumin: विमान|Nichrome: हीटर कॉइल|Solder: चुंबक|स्टेनलेस स्टील: शस्त्रक्रियेची उपकरणे
+Solder joins wires. Strong magnets are made of alnico or neodymium-iron-boron.
+Solder तारा जोडते. शक्तिशाली चुंबक alnico किंवा neodymium-iron-boron चे.
+Alnico (अल्निको): Al + Ni + Co || Nichrome (नायक्रोम): Ni + Cr | high resistance || Permalloy (परमॅलॉय): Ni + Fe | transformer || Nitinol (नायटिनॉल): Ni + Ti | shape memory
+Nichrome has "chrome", so students think it is for shine. It is for heat.
+Nichrome मध्ये "chrome" म्हणून चमक आठवते; ते उष्णतेसाठी.
+Neodymium magnet is the strongest. | Neodymium चुंबक सर्वात शक्तिशाली. || It is a rare earth metal. | तो दुर्मीळ मृदा धातू. || Electromagnet core is soft iron. | विद्युतचुंबकाचा गाभा मृदू लोह.
+#P9-15|9|2
+Which metal is found in the largest amount in the Earth's crust?
+भूकवचात सर्वाधिक आढळणारा धातू कोणता?
+Iron|Aluminium|Calcium|Copper
+लोह|ॲल्युमिनियम|कॅल्शियम|तांबे
+Aluminium forms about 8% of the crust, iron about 5%.
+भूकवचात ॲल्युमिनियम सुमारे 8%, लोह सुमारे 5%.
+Crust (भूकवच): O > Si > Al > Fe || Whole Earth (संपूर्ण पृथ्वी): Iron || Human body metal (शरीरातील धातू): Calcium || Universe (विश्व): Hydrogen
+Oxygen and silicon are more, but they are not metals.
+ऑक्सिजन, सिलिकॉन जास्त, पण ते धातू नाहीत.
+Aluminium was once costlier than gold. | एकेकाळी ॲल्युमिनियम सोन्यापेक्षा महाग होते. || Core of the Earth has iron and nickel (NIFE). | पृथ्वीच्या गाभ्यात लोह-निकेल (NIFE). || Al wires are used from pole to pole. | खांबांवरील तारा ॲल्युमिनियमच्या.
+#P9-16|9|4
+Metal which can be got by heating its sulphide in air alone is:
+सल्फाइड फक्त हवेत तापवून मिळणारा धातू कोणता?
+Zinc|Iron|Aluminium|Mercury
+जस्त|लोह|ॲल्युमिनियम|पारा
+Cinnabar HgS becomes HgO on heating in air, and with more heat HgO breaks into mercury and oxygen. No carbon is needed.
+Cinnabar HgS हवेत तापवल्यास HgO, आणखी उष्णतेने HgO चे पारा + ऑक्सिजन. कार्बन लागत नाही.
+Hg, Ag (पारा, चांदी): Heat alone || Cu (तांबे): Self reduction Cu₂S + 2Cu₂O || Zn, Fe (जस्त, लोह): Carbon or CO || Al, Na (ॲल्युमिनियम, सोडियम): Electrolysis
+Zinc blende is also a sulphide, but its oxide needs carbon.
+Zinc blende ही सल्फाइड, पण त्याच्या ऑक्साइडला कार्बन लागतो.
+Low in the series means easy to extract. | श्रेणीत खालचा धातू मिळवणे सोपे. || Mercury boils at 357 °C. | पाऱ्याचा उत्कलनांक 357 °C. || Zinc is purified by distillation. | जस्त ऊर्ध्वपातनाने शुद्ध.
+#P9-17|9|1
+Which acts both as an acid and as a base (amphoteric oxide)?
+आम्ल आणि अल्क दोन्हींप्रमाणे वागणारे (उभयधर्मी) ऑक्साइड कोणते?
+Aluminium oxide|Sodium oxide|Carbon dioxide|Calcium oxide
+Aluminium oxide|Sodium oxide|Carbon dioxide|Calcium oxide
+Al₂O₃ reacts with HCl to give AlCl₃ and with NaOH to give sodium aluminate. So it is amphoteric. ZnO is similar.
+Al₂O₃ ची HCl शी क्रिया होऊन AlCl₃, NaOH शी sodium aluminate. म्हणून उभयधर्मी. ZnO ही असेच.
+Basic (अल्कधर्मी): Na₂O, CaO, MgO || Acidic (आम्लधर्मी): CO₂, SO₂, P₂O₅ || Amphoteric (उभयधर्मी): Al₂O₃, ZnO, PbO, SnO || Neutral (उदासीन): CO, NO, N₂O
+Metal oxides are basic as a rule. Al and Zn are the exceptions asked.
+धातूंची ऑक्साइडे सहसा अल्कधर्मी. Al, Zn हे अपवाद.
+Bayer process uses this nature of alumina. | Bayer पद्धत याच गुणावर. || Water is also amphoteric. | पाणीही उभयधर्मी. || CaO is quicklime. | CaO म्हणजे कळीचा चुना.
+#P9-18|9|3
+Rusting of iron needs:
+लोह गंजण्यासाठी काय आवश्यक?
+only oxygen|only water|both oxygen and water|only carbon dioxide
+फक्त ऑक्सिजन|फक्त पाणी|ऑक्सिजन आणि पाणी दोन्ही|फक्त कार्बन डायऑक्साइड
+A nail in dry air or in boiled water under oil does not rust. With both air and water it rusts, as Fe₂O₃·xH₂O forms.
+कोरड्या हवेत किंवा तेलाखालील उकळलेल्या पाण्यात खिळा गंजत नाही. हवा आणि पाणी दोन्ही असल्यास Fe₂O₃·xH₂O बनते.
+Stops rust (गंज थांबवते): Paint, oil, zinc, alloy || Speeds rust (वेग वाढवते): Salt, acid || Formula (सूत्र): Fe₂O₃·xH₂O || Colour (रंग): Reddish brown
+Water alone seems enough in the rainy season. But oxygen dissolved in it is also working.
+पावसाळ्यात फक्त पाणी पुरेसे वाटते; पण त्यातील विरघळलेला ऑक्सिजनही काम करतो.
+CaCl₂ is used to dry air in this test. | या प्रयोगात हवा कोरडी करण्यास CaCl₂. || Rust can be removed by oxalic acid or vinegar. | Oxalic acid किंवा व्हिनेगरने गंज निघतो. || Weathering steel forms a firm rust coat. | Weathering steel चा गंज थर घट्ट असतो.
+#P9-19|9|2
+Food cans are coated with tin and not zinc because zinc is:
+अन्नाच्या डब्यांना जस्ताऐवजी कथिलाचा थर देतात, कारण जस्त:
+costlier than tin|more reactive than tin|lighter than tin|less reactive than tin
+कथिलापेक्षा महाग|कथिलापेक्षा जास्त क्रियाशील|कथिलापेक्षा हलके|कथिलापेक्षा कमी क्रियाशील
+Zinc reacts with the acids of food and may form harmful salts. Tin reacts much less.
+जस्त अन्नातील आम्लांशी क्रिया करून हानिकारक क्षार बनवू शकते. कथिल फार कमी क्रिया करते.
+Zinc coat (जस्ताचा थर): Buckets, roof sheets || Tin coat (कथिलाचा थर): Food cans, copper vessels || Order (क्रम): Zn > Fe > Sn || If tin coat is scratched (कथिल थर ओरखडल्यास): Iron rusts fast
+Zinc is better for stopping rust. For food, safety is seen first.
+गंज रोखण्यासाठी जस्त चांगले. अन्नासाठी आधी सुरक्षितता.
+Do not buy dented or swollen cans. | चेपलेले, फुगलेले डबे घेऊ नयेत. || Swelling shows gas from bacteria. | फुगणे म्हणजे जीवाणूंचा वायू. || Botulism comes from such food. | अशा अन्नातून botulism.
+#P9-20|9|4
+Arrange in the decreasing order of reactivity:
+क्रियाशीलतेचा उतरता क्रम लावा:
+Cu, Fe, Zn, Na|Na, Fe, Zn, Cu|Zn, Na, Fe, Cu|Na, Zn, Fe, Cu
+=
+In the activity series sodium is high, then zinc, iron and last copper.
+क्रियाशीलता श्रेणीत सोडियम वर, मग जस्त, लोह आणि शेवटी तांबे.
+Na (सोडियम): Cold water | violent || Zn (जस्त): Steam, acid || Fe (लोह): Steam, acid | slower || Cu (तांबे): No reaction with dilute HCl
+Zinc and iron are exchanged in option (2). Zinc protects iron, so zinc is above it.
+पर्याय (2) मध्ये जस्त-लोह उलट. जस्त लोहाचे रक्षण करते, म्हणून ते वर.
+Magnesium burns with a bright white flame. | Magnesium तेजस्वी पांढऱ्या ज्योतीने जळते. || Hydrogen is kept in the series for comparison. | तुलनेसाठी हायड्रोजन श्रेणीत. || Gold is at the bottom. | सोने सर्वात खाली.
