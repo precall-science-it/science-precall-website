@@ -1,0 +1,210 @@
+#R26-63
+HIV attacks helper T-lymphocytes (CD4 cells), which guide the whole immune system. For years the virus multiplies slowly while the body makes new cells. When a large number of these cells are destroyed, infections that a healthy body stops easily appear. This stage is AIDS.
+HIV हा विषाणू helper T-lymphocytes (CD4 पेशी) वर हल्ला करतो; या पेशी संपूर्ण प्रतिकारसंस्थेला दिशा देतात. अनेक वर्षे विषाणू हळू वाढतो आणि शरीर नवीन पेशी तयार करते. मोठ्या संख्येने या पेशी नष्ट झाल्यावर निरोगी शरीर सहज रोखते असे संसर्ग होतात. ही अवस्था म्हणजे AIDS.
+HIV infection (HIV संसर्ग): Virus present | may have no symptoms for years || AIDS (एड्स): Last stage | CD4 below 200 per mm³ || Reverse transcriptase (रिव्हर्स ट्रान्सक्रिप्टेज): Makes DNA from RNA || Window period (विंडो कालावधी): Virus present, antibody test still negative
+Entry of the virus and making of viral DNA are the early steps, within hours or days. They do not give AIDS symptoms.
+विषाणूचा प्रवेश आणि विषाणूचा DNA तयार होणे या सुरुवातीच्या पायऱ्या आहेत. त्यांनी AIDS ची लक्षणे दिसत नाहीत.
+HIV is a retrovirus with RNA as its genetic material. | HIV हा RNA असलेला retrovirus आहे. || ELISA is the common test for HIV; Western blot confirms it. | HIV साठी ELISA ही नेहमीची चाचणी; Western blot ने खात्री. || World AIDS Day is 1 December. | जागतिक एड्स दिन 1 डिसेंबर.
+#C25-74
+<i>Plasmodium falciparum</i> causes malignant tertian (subtertian) malaria. The infected red cells stick to small blood vessels and may block those of the brain (cerebral malaria). So it is the most dangerous type.
+<i>Plasmodium falciparum</i> मुळे घातक (malignant subtertian) मलेरिया होतो. संसर्गित तांबड्या पेशी सूक्ष्म रक्तवाहिन्यांना चिकटतात आणि मेंदूतील वाहिन्या बंद करू शकतात (cerebral malaria). म्हणून हा सर्वात धोकादायक प्रकार.
+<i>P. vivax</i> (व्हायवॅक्स): Benign tertian | fever every 48 h | relapse || <i>P. falciparum</i> (फाल्सिपेरम): Malignant tertian | about 48 h or irregular || <i>P. malariae</i> (मलेरिए): Quartan | every 72 h || <i>P. ovale</i> (ओव्हेल): Mild tertian | mostly Africa
+<i>P. malariae</i> has the name of the disease itself, so it is marked by guess. It gives the mild quartan fever.
+<i>P. malariae</i> च्या नावातच मलेरिया आहे म्हणून अंदाजाने निवडतात. त्यामुळे सौम्य चौथरा ताप (quartan) येतो.
+The female <i>Anopheles</i> mosquito spreads malaria. | मादी <i>Anopheles</i> डास मलेरिया पसरवतो. || Ronald Ross proved this at Secunderabad in 1897. | रोनाल्ड रॉस यांनी 1897 मध्ये सिकंदराबाद येथे हे सिद्ध केले. || World Malaria Day is 25 April. | जागतिक मलेरिया दिन 25 एप्रिल.
+#C25-79
+AIDS is caused by HIV, chickenpox by the varicella-zoster virus, liver damage and cirrhosis by hepatitis B virus and haemorrhagic fever by dengue virus. So a-IV, b-III, c-II, d-I.
+AIDS हा HIV मुळे, कांजिण्या varicella-zoster विषाणूमुळे, यकृताची हानी आणि सिरोसिस हिपॅटायटीस B विषाणूमुळे, आणि रक्तस्रावी ताप डेंग्यू विषाणूमुळे होतो. म्हणून a-IV, b-III, c-II, d-I.
+HIV (एचआयव्ही): Retrovirus, RNA || Varicella-zoster (व्हेरिसेला झोस्टर): DNA | chickenpox, later shingles || Hepatitis B (हिपॅटायटीस B): DNA | blood and body fluids || Dengue (डेंग्यू): RNA | <i>Aedes aegypti</i>
+Chickenpox and smallpox are different. Smallpox was caused by the variola virus and was wiped out by 1980.
+कांजिण्या आणि देवी वेगळ्या. देवी रोग variola विषाणूमुळे होत असे; 1980 पर्यंत त्याचे उच्चाटन झाले.
+Dengue lowers the platelets; it is called break-bone fever. | डेंग्यूत प्लेटलेट्स कमी होतात; त्याला हाडमोडी ताप म्हणतात. || Shingles is the same virus becoming active again. | नागीण (shingles) म्हणजे त्याच विषाणूचे पुन्हा सक्रिय होणे. || Alcohol is another main cause of cirrhosis. | मद्यपान हेही सिरोसिसचे मुख्य कारण.
+#B23-70
+The key takes schistosomiasis. Antimony compounds (such as tartar emetic) were the old medicine for schistosomiasis, the disease of blood flukes. Today praziquantel is used.
+उत्तरसूचीनुसार schistosomiasis. अँटिमनीची संयुगे (उदा. tartar emetic) ही रक्त-चपटकृमींमुळे होणाऱ्या schistosomiasis वरील जुनी औषधे. आज praziquantel वापरतात.
+Schistosomiasis (सिस्टोसोमियासिस): Blood fluke | snail is the carrier | praziquantel || Fasciolopsiasis (फॅसिओलोप्सियासिस): Intestinal fluke | water plants || Elephantiasis (हत्तीरोग): <i>Wuchereria</i> | <i>Culex</i> | DEC || Kala-azar (काळा आजार): <i>Leishmania</i> | antimony compounds too
+Antimony is well known for kala-azar, which is not in the options. This makes students mark "None".
+अँटिमनी काळ्या आजारासाठी प्रसिद्ध आहे; तो पर्यायात नाही. त्यामुळे विद्यार्थी "यापैकी नाही" निवडतात.
+Schistosomiasis is also called bilharzia. | Schistosomiasis ला bilharzia असेही म्हणतात. || The larva (cercaria) enters through the skin in water. | डिंभ (cercaria) पाण्यात त्वचेतून शिरतो. || Symbol of antimony is Sb (stibium). | अँटिमनीची संज्ञा Sb (stibium).
+#B23-75
+Whooping cough (pertussis) is caused by <i>Bordetella pertussis</i>. It gives long fits of coughing that end with a "whoop" sound. It spreads by droplets in the air.
+डांग्या खोकला (pertussis) <i>Bordetella pertussis</i> मुळे होतो. यात खोकल्याची दीर्घ उबळ येऊन शेवटी "हूप" आवाज येतो. तो हवेतील थेंबांद्वारे पसरतो.
+<i>Bordetella pertussis</i> (डांग्या खोकला): Whooping cough || <i>Corynebacterium diphtheriae</i> (घटसर्प): Diphtheria || <i>Clostridium tetani</i> (धनुर्वात): Tetanus || <i>Salmonella typhi</i> (विषमज्वर): Typhoid || <i>Streptococcus pyogenes</i> (घसादुखी): Sore throat
+<i>Streptococcus pyogenes</i> also attacks the throat, but it gives sore throat and rheumatic fever.
+<i>Streptococcus pyogenes</i> ही घशावर हल्ला करतो, पण त्याने घसादुखी आणि संधिवाती ताप होतो.
+DPT vaccine: diphtheria, pertussis, tetanus. | DPT लस: घटसर्प, डांग्या खोकला, धनुर्वात. || The pentavalent vaccine adds hepatitis B and Hib. | पेंटाव्हॅलंट लसीत हिपॅटायटीस B आणि Hib अधिक. || Bordet and Gengou discovered the bacterium in 1906. | 1906 मध्ये बोर्डे आणि गेंगू यांनी हा जीवाणू शोधला.
+#B22-83
+Hepatitis B spreads by blood and body fluids: infected needles, unsafe sex, unsafe blood, and from mother to child. It is the same way as HIV.
+हिपॅटायटीस B रक्त आणि शरीरद्रवांतून पसरतो: दूषित सुया, असुरक्षित लैंगिक संबंध, दूषित रक्त आणि आईकडून बाळाला. HIV सुद्धा याच मार्गाने पसरतो.
+Hepatitis A, E (हिपॅटायटीस A, E): Dirty water and food || Hepatitis B, C, D (हिपॅटायटीस B, C, D): Blood and body fluids || Dengue (डेंग्यू): <i>Aedes</i> mosquito || Rota virus (रोटा): Food and water | diarrhoea of children
+A and B are both hepatitis and look alike. Remember: vowels A and E go through the bowels (food, water); B, C, D through blood.
+A आणि B दोन्ही हिपॅटायटीस. लक्षात ठेवा: A आणि E अन्न-पाण्यातून; B, C, D रक्तातून.
+Hepatitis B can lead to liver cancer; a vaccine is available. | हिपॅटायटीस B मुळे यकृताचा कर्करोग होऊ शकतो; लस उपलब्ध आहे. || There is no vaccine for hepatitis C. | हिपॅटायटीस C वर लस नाही. || World Hepatitis Day is 28 July. | जागतिक हिपॅटायटीस दिन 28 जुलै.
+#C22-83
+A vaccine trains the immune system to know the germ. The malaria parasite hides inside liver cells and red blood cells, and it keeps changing its surface proteins. So antibodies fail to recognise it. Both (1) and (2) are right.
+लस प्रतिकारसंस्थेला रोगजंतू ओळखायला शिकवते. मलेरियाचा परजीवी यकृत आणि तांबड्या रक्तपेशींमध्ये लपतो आणि पृष्ठभागावरील प्रथिने बदलत राहतो. म्हणून प्रतिपिंड त्याला ओळखू शकत नाहीत. (1) आणि (2) दोन्ही बरोबर.
+Human stage (मानवातील अवस्था): Liver, then red cells | asexual || Mosquito stage (डासातील अवस्था): Stomach, salivary gland | sexual || RTS,S (आरटीएस,एस): First malaria vaccine, WHO 2021 || R21 (आर21): Oxford + Serum Institute, WHO 2023
+Two hosts are true for <i>Plasmodium</i>, but that is not the reason why the human body fails to fight it.
+<i>Plasmodium</i> ला दोन पोषिंदे लागतात हे खरे, पण लस तयार होण्यातील अडचणीचे ते कारण नाही.
+R21/Matrix-M is made in Pune by the Serum Institute. | R21/Matrix-M पुण्यात सीरम इन्स्टिट्यूटमध्ये तयार होते. || The infective stage for humans is the sporozoite. | मानवाला संसर्ग करणारी अवस्था sporozoite. || Quinine comes from the bark of the cinchona tree. | क्विनाईन सिंकोना झाडाच्या सालीपासून मिळते.
+#C21-83
+"Encephalon" means brain, so encephalitis is inflammation of the brain. West Nile virus was first found in the West Nile district of Uganda in 1937. It is spread by the <i>Culex</i> mosquito.
+"Encephalon" म्हणजे मेंदू, म्हणून encephalitis म्हणजे मेंदूचा दाह. West Nile विषाणू प्रथम 1937 मध्ये युगांडातील West Nile जिल्ह्यात सापडला. तो <i>Culex</i> डासाद्वारे पसरतो.
+Encephalitis (एन्सेफलायटीस): Brain || Meningitis (मेनिंजायटीस): Coverings of the brain || Hepatitis (हिपॅटायटीस): Liver || Nephritis (नेफ्रायटीस): Kidney || Arthritis (आर्थ्रायटीस): Joints
+1999 is the year it reached New York in the USA. This year is put in two options as a trap.
+1999 मध्ये हा रोग अमेरिकेतील न्यूयॉर्कला पोहोचला. सापळा म्हणून ते वर्ष दोन पर्यायांत दिले आहे.
+Zika virus also was first found in Uganda (1947). | झिका विषाणूही प्रथम युगांडात (1947) सापडला. || Japanese encephalitis: <i>Culex</i> mosquito; pigs and water birds carry the virus. | जपानी मेंदुज्वर: <i>Culex</i> डास; डुक्कर आणि पाणपक्षी विषाणू वाहतात. || The suffix "-itis" means inflammation. | "-itis" प्रत्ययाचा अर्थ दाह.
+#R20-63
+Sleeping sickness is caused by the protozoan <i>Trypanosoma</i> and spread by the bite of the tse-tse fly (<i>Glossina</i>) in Africa.
+निद्रारोग (sleeping sickness) हा <i>Trypanosoma</i> या आदिजीवामुळे होतो आणि आफ्रिकेतील त्से-त्से माशीच्या (<i>Glossina</i>) चाव्याने पसरतो.
+Sleeping sickness (निद्रारोग): Tse-tse fly | <i>Trypanosoma</i> || Kala-azar, Delhi boil (काळा आजार, दिल्ली फोड): Sand fly | <i>Leishmania</i> || Chagas disease (चागास रोग): Kissing bug | <i>Trypanosoma cruzi</i> || Malaria (मलेरिया): <i>Anopheles</i> | <i>Plasmodium</i>
+Chagas disease is also caused by a <i>Trypanosoma</i>, but it is found in South America and is spread by a bug.
+चागास रोगही <i>Trypanosoma</i> मुळेच होतो, पण तो दक्षिण अमेरिकेत आढळतो आणि ढेकणासारख्या कीटकाद्वारे पसरतो.
+Delhi boil: <i>Leishmania tropica</i>; kala-azar: <i>L. donovani</i>. | दिल्ली फोड: <i>Leishmania tropica</i>; काळा आजार: <i>L. donovani</i>. || Plague is spread by the rat flea. | प्लेग उंदरावरील पिसवांद्वारे पसरतो. || Trypanosoma moves with a flagellum. | Trypanosoma कशाभिकेने (flagellum) हालचाल करतो.
+#B20-53
+The parasite multiplies in red blood cells. When the cells burst together, haemozoin, a waste made from haemoglobin, comes into the blood. It causes the chills and high fever.
+परजीवी तांबड्या रक्तपेशींमध्ये वाढतो. पेशी एकाच वेळी फुटतात तेव्हा हिमोग्लोबिनपासून तयार झालेला haemozoin हा टाकाऊ पदार्थ रक्तात येतो. त्यामुळे थंडी वाजून तीव्र ताप येतो.
+Haemozoin (हिमोझॉइन): Malaria | chills and fever || Interferon (इंटरफेरॉन): Made by virus-infected cells | protects others || Hirudin (हिरुडिन): Leech | stops clotting || Colostrum (कोलोस्ट्रम): First milk | rich in IgA
+Interferon also appears during an infection, but it is a defence protein, not a toxin.
+संसर्गात इंटरफेरॉनही तयार होते, पण ते संरक्षक प्रथिन आहे, विष नाही.
+The fever returns with every new burst of red cells. | तांबड्या पेशी फुटल्या की प्रत्येक वेळी ताप पुन्हा येतो. || Malaria makes the spleen large. | मलेरियात प्लीहा मोठी होते. || People with sickle cell trait have some protection from malaria. | सिकल सेल वाहकांना मलेरियापासून काही संरक्षण मिळते.
+#B20-54
+African sleeping sickness is caused by <i>Trypanosoma brucei</i> (<i>gambiense</i> or <i>rhodesiense</i>), a protozoan that lives in the blood and later enters the brain.
+आफ्रिकन निद्रारोग <i>Trypanosoma brucei</i> (<i>gambiense</i> किंवा <i>rhodesiense</i>) मुळे होतो. हा आदिजीव रक्तात राहतो आणि नंतर मेंदूत शिरतो.
+<i>Trypanosoma</i> (ट्रिपॅनोसोमा): Protozoan parasite in blood || <i>Paramecium</i> (पॅरामेशियम): Free living | harmless || Mosquito (डास): Carrier, not a parasite of this disease || Tapeworm (पट्टकृमी): Worm in the intestine
+The carrier of the disease and the parasite are two things. Mosquito is a carrier of other diseases; here the carrier is the tse-tse fly.
+रोगाचा वाहक आणि परजीवी वेगळे. डास इतर रोगांचा वाहक; येथे वाहक त्से-त्से माशी.
+The early stage has fever; the late stage, disturbed sleep. | सुरुवातीला ताप; नंतर झोपेचे बिघडलेले चक्र. || <i>Entamoeba histolytica</i> causes amoebic dysentery. | <i>Entamoeba histolytica</i> मुळे अमीबिक आमांश होतो. || Tapeworm of pork: <i>Taenia solium</i>. | डुकराच्या मांसातील पट्टकृमी: <i>Taenia solium</i>.
+#B20-58
+All three are ways of resistance. Bacteria change the place where the drug joins, throw the drug out with a multi-drug resistance (MDR) pump, or make enzymes that destroy it, such as penicillinase.
+तिन्ही प्रतिरोधाचे मार्ग आहेत. जीवाणू औषध जुळण्याची जागा बदलतात, MDR पंपाने औषध बाहेर फेकतात किंवा ते नष्ट करणारी विकरे (उदा. penicillinase) तयार करतात.
+Changed receptor (बदललेला ग्राही): MRSA | drug cannot join || MDR pump (एमडीआर पंप): Drug thrown out || Inactivating enzyme (निष्क्रिय करणारे विकर): Penicillinase, beta-lactamase || Plasmid (प्लाझ्मिड): Carries resistance genes to other bacteria
+As each statement is true, students doubt "all". Here no statement has a wrong word, so take all three.
+सर्वच विधाने बरोबर असल्यास शंका येते. येथे एकाही विधानात चूक शब्द नाही, म्हणून तिन्ही घ्या.
+Not completing the course of antibiotics increases resistance. | प्रतिजैविकांचा पूर्ण कोर्स न घेतल्याने प्रतिरोध वाढतो. || Antibiotics do not act on viruses. | प्रतिजैविके विषाणूंवर काम करत नाहीत. || MDR-TB resists isoniazid and rifampicin. | MDR-TB हा isoniazid आणि rifampicin ला दाद देत नाही.
+#B20-59
+<i>Staphylococcus aureus</i> grows in food such as milk sweets kept in the open and forms an enterotoxin there. The person eats the ready-made poison, so vomiting starts within 1 to 6 hours.
+<i>Staphylococcus aureus</i> उघड्यावरील दुधाच्या मिठाईसारख्या अन्नात वाढतो आणि तेथेच enterotoxin तयार करतो. माणूस तयार विष खातो, म्हणून 1 ते 6 तासांत उलट्या सुरू होतात.
+<i>Staphylococcus</i> (स्टॅफिलोकोकस): Ready poison | 1 to 6 h | vomiting || <i>Salmonella</i> (साल्मोनेला): Bacteria grow in the body | 12 to 36 h | eggs, meat || <i>Clostridium botulinum</i> (बोट्युलिनम): Tinned food | nerves || Cholera (कॉलरा): Toxin made in the intestine
+Heating the food again kills the bacterium but not this toxin, which resists heat.
+अन्न पुन्हा गरम केल्यास जीवाणू मरतो पण हे विष नष्ट होत नाही; ते उष्णतेला टिकते.
+"Preformed" means already made before eating. | "Preformed" म्हणजे खाण्यापूर्वीच तयार झालेले. || The bacterium comes from the nose or wounds of a cook. | हा जीवाणू स्वयंपाक करणाऱ्याच्या नाकातून किंवा जखमेतून येतो. || Short time to illness points to a ready toxin. | लवकर आजार होणे म्हणजे तयार विषाचे लक्षण.
+#B18-84
+Chronic infections develop slowly and last for months or years, such as tuberculosis and leprosy. Acute infections come suddenly and end soon, such as the common cold and cholera.
+Chronic (दीर्घकालीन) संसर्ग हळूहळू होतो आणि महिने-वर्षे राहतो, उदा. क्षय, कुष्ठरोग. Acute (तीव्र) संसर्ग अचानक येतो आणि लवकर संपतो, उदा. सर्दी, कॉलरा.
+Chronic (दीर्घकालीन): Slow | long | TB, leprosy || Acute (तीव्र): Sudden | short | cold, cholera || Systemic (सर्वांगीण): Spreads in the whole body || Latent (सुप्त): Germ is present without symptoms
+In common talk "chronic" is used for "severe". In medicine it speaks of time, not of severity.
+बोलण्यात "chronic" म्हणजे गंभीर असे समजतात. वैद्यकात तो शब्द कालावधी दाखवतो, तीव्रता नाही.
+Chronos is Greek for time. | ग्रीक chronos म्हणजे काळ. || Opposite of systemic is local infection. | सर्वांगीणच्या उलट स्थानिक (local) संसर्ग. || Diabetes is a chronic but non-communicable disease. | मधुमेह दीर्घकालीन पण असंसर्गजन्य रोग.
+#B17-84
+Trench fever is caused by <i>Bartonella quintana</i> (older name <i>Rochalimaea</i> or <i>Rickettsia quintana</i>). The human body louse spread it among soldiers living in dirty trenches in World War I.
+ट्रेंच फिव्हर <i>Bartonella quintana</i> (जुने नाव <i>Rickettsia quintana</i>) मुळे होतो. पहिल्या महायुद्धात खंदकांत अस्वच्छ राहणाऱ्या सैनिकांत तो शरीरावरील उवांद्वारे पसरला.
+<i>Bartonella quintana</i> (बार्टोनेला): Trench fever | body louse || <i>Staph. aureus</i> (स्टॅफ. ऑरियस): Boils, food poisoning || <i>E. coli</i> (ई. कोलाय): Intestine | diarrhoea || <i>Klebsiella pneumoniae</i> (क्लेब्सिएला): Lungs | pneumonia
+"Quintana" means fifth: the fever returned every fifth day. This hint gives the answer.
+"Quintana" म्हणजे पाचवा: ताप दर पाचव्या दिवशी परत येत असे. हीच उत्तराची खूण.
+Epidemic typhus is also spread by body lice: <i>Rickettsia prowazekii</i>. | उवांद्वारे पसरणारा दुसरा रोग: typhus, <i>Rickettsia prowazekii</i>. || Scrub typhus is spread by mites. | स्क्रब टायफस माइट्समुळे पसरतो. || The Spanish flu of 1918 also spread in World War I. | 1918 चा स्पॅनिश फ्लूही पहिल्या महायुद्धात पसरला.
+#A16-83
+The gene of colour blindness lies on the X chromosome and is recessive. A man has only one X, so one faulty gene is enough. So it is far more common in men.
+रंगांधतेचे जनुक X गुणसूत्रावर असते आणि ते अप्रभावी (recessive) आहे. पुरुषात एकच X असल्याने एक सदोष जनुक पुरेसे. म्हणून हा दोष पुरुषांत जास्त.
+Colour blindness, haemophilia (रंगांधता, हिमोफिलिया): X-linked recessive || Goitre (गलगंड): Lack of iodine || Graves disease (ग्रेव्हज रोग): Thyroid too active | autoimmune || Hashimoto disease (हाशिमोटो रोग): Thyroid too weak | autoimmune
+The other three all belong to the thyroid gland. The odd one is the answer.
+इतर तिन्ही थायरॉइड ग्रंथीचे आजार. वेगळा पर्याय हेच उत्तर.
+A colour-blind father passes the gene to all his daughters, not to sons. | रंगांध वडिलांकडून जनुक सर्व मुलींना जाते, मुलांना नाही. || Red-green is the usual type; tested with Ishihara plates. | लाल-हिरवा हा नेहमीचा प्रकार; Ishihara चार्टने तपासतात. || Colour blindness is also called Daltonism. | रंगांधतेला Daltonism असेही म्हणतात.
+#I16-83
+HIV spreads by blood, by sex and from mother to child. Each of the four steps closes one of these ways, so all are correct.
+HIV रक्त, लैंगिक संबंध आणि आईकडून बाळाला असा पसरतो. चारही उपाय यातील एकेक मार्ग बंद करतात, म्हणून सर्व बरोबर.
+Blood (रक्त): Test donated blood | no shared needles || Sex (लैंगिक संबंध): Safe practices | treat other infections || Mother to child (आई ते बाळ): Antiviral medicine || Does not spread by (यांनी पसरत नाही): Touch, food together, mosquito bite
+The last point has the word "antivirals", and as AIDS has no cure, some reject it. Medicine cannot cure, but it does prevent the passing on.
+शेवटच्या मुद्द्यात "antivirals" आहे आणि AIDS बरा होत नाही म्हणून काही जण तो नाकारतात. औषध बरे करत नाही, पण संक्रमण टाळते.
+ART means anti-retroviral therapy. | ART म्हणजे anti-retroviral therapy. || NACO works against AIDS in India since 1992. | NACO 1992 पासून भारतात एड्सविरुद्ध काम करते. || The red ribbon is the symbol of AIDS awareness. | लाल फीत हे एड्स जागृतीचे चिन्ह.
+#S16-84
+Infectious hepatitis is hepatitis A. The virus leaves the body in the stool and enters another by dirty water, food or shellfish. It usually gets well by itself.
+Infectious hepatitis म्हणजे हिपॅटायटीस A. विषाणू विष्ठेतून बाहेर पडतो आणि दूषित पाणी, अन्न किंवा शिंपल्यांतून दुसऱ्याच्या शरीरात जातो. तो सहसा आपोआप बरा होतो.
+Hepatitis A (हिपॅटायटीस A): Infectious hepatitis | food, water || Hepatitis B (हिपॅटायटीस B): Serum hepatitis | blood | DNA virus || Hepatitis C (हिपॅटायटीस C): Blood | chronic | no vaccine || Hepatitis E (हिपॅटायटीस E): Water | dangerous in pregnancy
+B is the best known name, so it is chosen. The word "fecal-oral" decides: A or E.
+B हे नाव जास्त परिचित म्हणून निवडले जाते. "Fecal-oral" हा शब्द निर्णायक: A किंवा E.
+In jaundice bilirubin rises and the eyes become yellow. | काविळीत bilirubin वाढते आणि डोळे पिवळे होतात. || Other water-borne diseases: cholera, typhoid, polio. | पाण्यातून पसरणारे इतर रोग: कॉलरा, विषमज्वर, पोलिओ. || Of these hepatitis viruses, only B has DNA. | या हिपॅटायटीस विषाणूंपैकी फक्त B मध्ये DNA असतो.
+#S15-84
+<i>Clostridium</i> is an anaerobic bacterium: it lives without oxygen. Its spores survive poor heating, grow in sealed tins and form the poison of botulism.
+<i>Clostridium</i> हा विनॉक्सी (anaerobic) जीवाणू: ऑक्सिजनशिवाय जगतो. त्याचे बीजाणू कमी उष्णतेत टिकतात, हवाबंद डब्यात वाढतात आणि botulism चे विष तयार करतात.
+<i>Clostridium botulinum</i> (बोट्युलिनम): Tinned food | paralysis || <i>Clostridium tetani</i> (टिटॅनी): Wounds | tetanus || <i>Bacillus</i> (बॅसिलस): Needs air | spores || <i>Staphylococcus</i> (स्टॅफिलोकोकस): With or without air | no spores
+<i>Bacillus</i> also makes spores that resist heat, but it grows mainly in air.
+<i>Bacillus</i> चेही बीजाणू उष्णतेला टिकतात, पण तो मुख्यतः हवेत वाढतो.
+A swollen tin is a sign of gas from bacteria; do not eat it. | फुगलेला डबा म्हणजे जीवाणूंचा वायू; ते अन्न खाऊ नये. || Botox is the same poison in a very small dose. | बोटॉक्स हे तेच विष अत्यल्प प्रमाणात. || Louis Pasteur discovered life without air. | हवेशिवाय जीवनाचा शोध लुई पाश्चर यांनी लावला.
+#S15-85
+Ritonavir is a protease inhibitor. HIV needs the enzyme protease to finish its proteins; when it is stopped, new viruses cannot form properly.
+Ritonavir हे protease inhibitor आहे. HIV ला प्रथिने पूर्ण करण्यासाठी protease विकर लागते; ते रोखल्यावर नवीन विषाणू नीट तयार होत नाहीत.
+Ritonavir (रिटोनावीर): HIV | protease || Zidovudine, AZT (झिडोव्हुडीन): HIV | reverse transcriptase || Rifampicin (रिफॅम्पिसिन): TB, leprosy || Penicillin (पेनिसिलिन): Bacteria | syphilis || Vancomycin (व्हॅन्कोमायसिन): MRSA
+Rifampicin is given to AIDS patients who also have TB. It treats TB, not HIV.
+AIDS सोबत क्षय असलेल्यांना rifampicin देतात. ते क्षयावर काम करते, HIV वर नाही.
+Names ending in "-vir" are antiviral medicines. | "-vir" ने संपणारी नावे विषाणूविरोधी औषधांची. || Three or more drugs together: HAART. | तीन किंवा अधिक औषधे एकत्र: HAART. || Lenacapavir, an injection twice a year, helps to prevent HIV. | Lenacapavir हे वर्षातून दोनदा दिले जाणारे इंजेक्शन HIV टाळण्यास मदत करते.
+#R14-59
+A virus has no cell, no cytoplasm and no ribosomes. It is only DNA or RNA in a coat of protein, and it can multiply only inside a living cell. So it is non-cellular.
+विषाणूला पेशी, पेशीद्रव किंवा रायबोझोम नसतात. तो फक्त प्रथिनांच्या आवरणातील DNA किंवा RNA असतो आणि जिवंत पेशीतच वाढतो. म्हणून तो अपेशीय.
+Virus (विषाणू): No cell | DNA or RNA || Bacteria (जीवाणू): One cell | no true nucleus || Mycoplasma (मायकोप्लाझ्मा): One cell without cell wall || Viroid (व्हायरॉइड): Only RNA | plants || Prion (प्रायॉन): Only protein
+"Cellular without cell wall" describes <i>Mycoplasma</i>, the smallest cell.
+"पेशीभित्तिका नसलेली पेशी" हे सर्वात लहान पेशी <i>Mycoplasma</i> चे वर्णन.
+Ivanowsky (1892) and Beijerinck are linked with the discovery of viruses. | विषाणूंच्या शोधाशी Ivanowsky (1892) आणि Beijerinck यांची नावे जोडली आहेत. || W. M. Stanley crystallised the tobacco mosaic virus in 1935. | W. M. Stanley यांनी 1935 मध्ये TMV चे स्फटिक मिळवले. || A virus of bacteria is a bacteriophage. | जीवाणूंवरील विषाणू म्हणजे bacteriophage.
+#A14-85
+Yellow fever virus is an arbovirus, that is, arthropod-borne virus: it is carried by the <i>Aedes aegypti</i> mosquito. It harms the liver, so jaundice makes the skin yellow.
+पीतज्वराचा विषाणू arbovirus आहे, म्हणजे arthropod-borne virus: तो <i>Aedes aegypti</i> डास वाहतो. तो यकृताला इजा करतो, म्हणून कावीळ होऊन त्वचा पिवळी होते.
+Arbovirus (आर्बोव्हायरस): Yellow fever, dengue, chikungunya, Zika || Rhabdovirus (रॅब्डोव्हायरस): Rabies | bullet shape || Rickettsia (रिकेट्सिया): Typhus | a bacterium || HIV (एचआयव्ही): AIDS | retrovirus
+Rickettsia also spreads through insects and ticks, but it is a bacterium, not a virus.
+रिकेट्सियाही कीटक आणि गोचिडांद्वारे पसरतो, पण तो जीवाणू आहे, विषाणू नाही.
+Travellers to India from affected countries need a yellow fever certificate. | बाधित देशांतून भारतात येणाऱ्यांना पीतज्वर लसीचे प्रमाणपत्र लागते. || Yellow fever has not been found in India. | पीतज्वर भारतात आढळलेला नाही. || <i>Aedes</i> bites mostly in the day. | <i>Aedes</i> मुख्यतः दिवसा चावतो.
+#I13-40
+Polio virus enters by the mouth with dirty water or food, grows in the intestine and may reach the spinal cord. It destroys motor nerve cells, so the muscles, mostly of the legs, become weak.
+पोलिओ विषाणू दूषित पाणी किंवा अन्नासोबत तोंडावाटे शिरतो, आतड्यात वाढतो आणि मज्जारज्जूपर्यंत जाऊ शकतो. तो प्रेरक चेतापेशी नष्ट करतो, म्हणून स्नायू, बहुधा पायांचे, कमजोर होतात.
+Polio (पोलिओ): Mouth | nerves || Rabies (रेबीज): Bite | nerves || Hepatitis A (हिपॅटायटीस A): Mouth | liver || HIV (एचआयव्ही): Blood | immunity
+Hepatitis A also enters by the mouth. The second half of the question, nervous system, removes it.
+हिपॅटायटीस A ही तोंडावाटेच शिरतो. प्रश्नाचा दुसरा भाग, चेतासंस्था, त्याला बाद करतो.
+OPV (drops) by Sabin, IPV (injection) by Salk. | OPV (थेंब): सेबिन; IPV (इंजेक्शन): साल्क. || WHO declared India polio-free on 27 March 2014. | WHO ने 27 मार्च 2014 रोजी भारत पोलिओमुक्त जाहीर केला. || World Polio Day is 24 October. | जागतिक पोलिओ दिन 24 ऑक्टोबर.
+#S13-85
+Following the MPSC key, the answer is headache. Gambian fever is the first stage of African sleeping sickness caused by <i>Trypanosoma gambiense</i>. It has fever, headache, joint pain and swollen glands of the neck.
+MPSC उत्तरसूचीनुसार उत्तर डोकेदुखी. Gambian fever म्हणजे <i>Trypanosoma gambiense</i> मुळे होणाऱ्या आफ्रिकन निद्रारोगाची पहिली अवस्था. यात ताप, डोकेदुखी, सांधेदुखी आणि मानेच्या गाठी सुजतात.
+First stage (पहिली अवस्था): Parasite in blood | fever, headache || Second stage (दुसरी अवस्था): Parasite in brain | sleep by day, awake at night || Carrier (वाहक): Tse-tse fly || Winterbottom's sign (विंटरबॉटम चिन्ह): Swollen glands at the back of the neck
+Insomnia at night also occurs, but later, when the brain is affected. The question says fever, so think of the first stage.
+रात्री निद्रानाशही होतो, पण नंतर, मेंदूवर परिणाम झाल्यावर. प्रश्नात ताप आहे, म्हणून पहिली अवस्था घ्या.
+<i>T. gambiense</i>: West and Central Africa, slow disease. | <i>T. gambiense</i>: पश्चिम आणि मध्य आफ्रिका, हळू वाढणारा रोग. || <i>T. rhodesiense</i>: East Africa, fast disease. | <i>T. rhodesiense</i>: पूर्व आफ्रिका, वेगाने वाढणारा रोग. || The Gambia is a country in West Africa. | गांबिया हा पश्चिम आफ्रिकेतील देश.
+#A12-25
+A disease that is always present in one region is endemic. Filariasis stays in warm, damp areas where the <i>Culex</i> mosquito breeds, such as parts of Vidarbha and Bihar.
+एखाद्या प्रदेशात कायम आढळणारा रोग म्हणजे endemic (प्रदेशनिष्ठ). हत्तीरोग <i>Culex</i> डास वाढणाऱ्या उष्ण-दमट भागांत, उदा. विदर्भाचा काही भाग आणि बिहार, कायम आढळतो.
+Endemic (प्रदेशनिष्ठ): Always in one area | filariasis, goitre || Epidemic (साथीचा): Sudden rise in an area | cholera || Pandemic (जागतिक साथ): Many countries | COVID-19 || Sporadic (तुरळक): A few scattered cases
+Filariasis is also communicable, as mosquitoes spread it. The question speaks of classes by area, so endemic is the closest.
+हत्तीरोग डासांद्वारे पसरत असल्याने संसर्गजन्यही आहे. पण प्रश्न प्रसाराच्या क्षेत्रावरील वर्गीकरणाचा, म्हणून endemic सर्वात योग्य.
+Parasite: <i>Wuchereria bancrofti</i>; it blocks lymph vessels. | परजीवी: <i>Wuchereria bancrofti</i>; तो लसीकावाहिन्या बंद करतो. || Blood is tested at night, when microfilariae are in the blood. | रक्त रात्री तपासतात, कारण तेव्हा microfilariae रक्तात असतात. || Medicine: DEC, with albendazole and ivermectin. | औषध: DEC, सोबत albendazole आणि ivermectin.
+#A12-34
+DOTS means Directly Observed Treatment, Short-course. A health worker sees that the tuberculosis patient takes each dose, so that the course is completed and the bacteria do not become resistant.
+DOTS म्हणजे Directly Observed Treatment, Short-course. क्षयरुग्ण प्रत्येक मात्रा घेतो हे आरोग्यसेवक स्वतः पाहतो, म्हणजे उपचार पूर्ण होतो आणि जीवाणू प्रतिरोधी होत नाहीत.
+TB (क्षय): DOTS | <i>Mycobacterium tuberculosis</i> || AIDS (एड्स): ART || Leprosy (कुष्ठरोग): MDT || Polio (पोलिओ): No cure | prevented by vaccine
+ART for AIDS is also taken under the care of a centre. The short name DOTS belongs to TB.
+AIDS साठीची ART औषधेही केंद्राच्या देखरेखीखाली घेतात. DOTS हे नाव क्षयाचेच.
+Robert Koch discovered the TB bacterium on 24 March 1882; it is World TB Day. | रॉबर्ट कॉख यांनी 24 मार्च 1882 रोजी क्षयाचा जीवाणू जाहीर केला; तो जागतिक क्षय दिन. || First line drugs: isoniazid, rifampicin, pyrazinamide, ethambutol. | मुख्य औषधे: isoniazid, rifampicin, pyrazinamide, ethambutol. || Nikshay Poshan Yojana gives TB patients money for food. | निक्षय पोषण योजना क्षयरुग्णांना आहारासाठी पैसे देते.
+#I12-23
+HIV stands for Human Immunodeficiency Virus. "Immunodeficiency" means weakness of the immune system. AIDS stands for Acquired Immuno Deficiency Syndrome.
+HIV म्हणजे Human Immunodeficiency Virus. "Immunodeficiency" म्हणजे प्रतिकारशक्तीची कमतरता. AIDS म्हणजे Acquired Immuno Deficiency Syndrome.
+HIV (एचआयव्ही): The virus || AIDS (एड्स): The disease condition || Acquired (मिळालेला): Not from birth genes || Syndrome (लक्षणसमूह): Group of symptoms
+The wrong options change one word only: initiative or dangerous. Read the full form word by word.
+चुकीच्या पर्यायांत एकच शब्द बदलला आहे: initiative किंवा dangerous. पूर्ण रूप शब्दशः वाचा.
+AIDS was first noticed in the USA in 1981. | AIDS प्रथम 1981 मध्ये अमेरिकेत लक्षात आला. || India's first cases were found in Chennai in 1986. | भारतात पहिले रुग्ण 1986 मध्ये चेन्नईत आढळले. || Montagnier and Barré-Sinoussi discovered HIV (1983). | Montagnier आणि Barré-Sinoussi यांनी HIV शोधला (1983).
+#S12-27
+Chikungunya is a viral fever spread by the <i>Aedes</i> mosquito. Gonorrhoea, syphilis and chancroid are bacterial diseases spread by sexual contact.
+चिकुनगुनिया हा <i>Aedes</i> डासाने पसरणारा विषाणूजन्य ताप. गोनोरिया, सिफिलिस आणि chancroid हे लैंगिक संबंधातून पसरणारे जीवाणूजन्य रोग.
+Gonorrhoea (गोनोरिया): <i>Neisseria gonorrhoeae</i> || Syphilis (सिफिलिस): <i>Treponema pallidum</i> || Chancroid (शँक्रॉइड): <i>Haemophilus ducreyi</i> || Chikungunya (चिकुनगुनिया): Virus | <i>Aedes</i> | severe joint pain
+The word "not" changes the answer. The unknown name chancroid is marked in fear, though chikungunya is clear.
+"नाही" हा शब्द उत्तर बदलतो. Chancroid हे अपरिचित नाव भीतीने निवडले जाते, पण चिकुनगुनिया स्पष्ट आहे.
+Chikungunya means "that which bends up" in the Makonde language of Africa. | आफ्रिकेतील Makonde भाषेत चिकुनगुनिया म्हणजे "वाकवणारा". || Syphilis is treated with penicillin. | सिफिलिसवर पेनिसिलिन वापरतात. || Viral STDs: HIV, genital herpes, hepatitis B, HPV. | विषाणूजन्य लैंगिक रोग: HIV, herpes, हिपॅटायटीस B, HPV.
+#A11-40
+High blood pressure and diabetes run in families: genes raise the risk, and food and habits add to it. Leprosy is an infection by a bacterium, so it is not inherited. So both (1) and (2).
+उच्च रक्तदाब आणि मधुमेह कुटुंबात आढळतात: जनुकांमुळे धोका वाढतो, आहार आणि सवयी भर घालतात. कुष्ठरोग जीवाणूचा संसर्ग आहे, आनुवंशिक नाही. म्हणून (1) आणि (2) दोन्ही.
+Diabetes (मधुमेह): Insulin | genes + habits || Hypertension (उच्च रक्तदाब): Above 140/90 | genes + habits || Leprosy (कुष्ठरोग): <i>Mycobacterium leprae</i> | infection || Haemophilia (हिमोफिलिया): Purely genetic | X-linked
+For a long time people thought that leprosy was inherited, as many in one house had it. Close contact is the reason.
+एकाच घरात अनेकांना होत असल्याने पूर्वी कुष्ठरोग आनुवंशिक समजत. खरे कारण जवळचा संपर्क.
+Leprosy is also called Hansen's disease. | कुष्ठरोगाला हॅन्सनचा आजार असेही म्हणतात. || Diabetes and hypertension are lifestyle diseases. | मधुमेह आणि उच्च रक्तदाब हे जीवनशैलीचे आजार. || Baba Amte worked for leprosy patients at Anandwan, Warora. | बाबा आमटे यांनी वरोरा येथील आनंदवनात कुष्ठरुग्णांसाठी काम केले.
+#I11-28
+Malaria is caused by <i>Plasmodium</i>, a single-celled protozoan, and is spread by the female <i>Anopheles</i> mosquito.
+मलेरिया <i>Plasmodium</i> या एकपेशीय आदिजीवामुळे होतो आणि मादी <i>Anopheles</i> डासाद्वारे पसरतो.
+<i>Plasmodium</i> (प्लास्मोडियम): Protozoan | malaria || <i>Planaria</i> (प्लॅनेरिया): Free-living flatworm | regeneration || Filaria (फायलेरिया): Roundworm | elephantiasis || <i>Aurelia</i> (ऑरेलिया): Jellyfish
+Filaria is also spread by a mosquito (<i>Culex</i>), but it causes elephantiasis.
+फायलेरियाही डासाने (<i>Culex</i>) पसरतो, पण त्याने हत्तीरोग होतो.
+Laveran saw the malaria parasite first, in 1880. | लॅव्हेरन यांनी 1880 मध्ये मलेरियाचा परजीवी प्रथम पाहिला. || Mal aria means bad air in Italian. | इटालियन भाषेत mal aria म्हणजे दूषित हवा. || Male mosquitoes live on plant juice, not blood. | नर डास वनस्पतींच्या रसावर जगतात, रक्तावर नाही.

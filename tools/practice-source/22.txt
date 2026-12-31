@@ -1,0 +1,220 @@
+#P22-1|22|2
+Match the disease with its carrier:<br>(a) Dengue (b) Plague (c) Kala-azar (d) Filariasis<br>(i) Rat flea (ii) <i>Culex</i> mosquito (iii) <i>Aedes</i> mosquito (iv) Sand fly
+रोग आणि वाहक यांच्या जोड्या लावा:<br>(a) डेंग्यू (b) प्लेग (c) काळा आजार (d) हत्तीरोग<br>(i) उंदरावरील पिसू (ii) <i>Culex</i> डास (iii) <i>Aedes</i> डास (iv) सँड फ्लाय
+a-ii, b-i, c-iv, d-iii|a-iii, b-i, c-iv, d-ii|a-iii, b-iv, c-i, d-ii|a-i, b-iii, c-iv, d-ii
+=
+Dengue is spread by <i>Aedes</i>, plague by the rat flea, kala-azar by the sand fly and filariasis by <i>Culex</i>.
+डेंग्यू <i>Aedes</i>, प्लेग उंदरावरील पिसू, काळा आजार सँड फ्लाय आणि हत्तीरोग <i>Culex</i> द्वारे पसरतो.
+<i>Anopheles</i> (अ‍ॅनोफिलीस): Malaria | clean water | night || <i>Aedes</i> (एडिस): Dengue, chikungunya, Zika, yellow fever | day || <i>Culex</i> (क्युलेक्स): Filariasis, Japanese encephalitis | dirty water || Sand fly (सँड फ्लाय): Kala-azar
+Three mosquitoes, three sets of diseases. Exchange of <i>Aedes</i> and <i>Culex</i> is the usual mistake.
+तीन डास, रोगांचे तीन गट. <i>Aedes</i> आणि <i>Culex</i> यांची अदलाबदल ही नेहमीची चूक.
+<i>Aedes</i> is called the tiger mosquito because of its white stripes. | पांढऱ्या पट्ट्यांमुळे <i>Aedes</i> ला tiger mosquito म्हणतात. || Only female mosquitoes bite. | फक्त मादी डास चावतात. || Plague bacterium: <i>Yersinia pestis</i>. | प्लेगचा जीवाणू: <i>Yersinia pestis</i>.
+#P22-2|22|4
+Which of these diseases is caused by a bacterium?
+पुढीलपैकी कोणता रोग जीवाणूमुळे होतो?
+Measles|Mumps|Influenza|Typhoid
+गोवर|गालगुंड|इन्फ्लुएन्झा|विषमज्वर
+Typhoid is caused by <i>Salmonella typhi</i>, which spreads by dirty water and food. The other three are viral.
+विषमज्वर <i>Salmonella typhi</i> मुळे होतो; तो दूषित पाणी आणि अन्नातून पसरतो. इतर तिन्ही विषाणूजन्य.
+Bacterial (जीवाणूजन्य): TB, typhoid, cholera, leprosy, tetanus, diphtheria, plague || Viral (विषाणूजन्य): Measles, mumps, influenza, polio, rabies, dengue || Protozoan (आदिजीवजन्य): Malaria, kala-azar, amoebic dysentery || Fungal (बुरशीजन्य): Ringworm
+Typhus and typhoid sound alike. Typhus is caused by Rickettsia and spread by lice.
+Typhus आणि typhoid सारखे वाटतात. Typhus हा रिकेट्सियामुळे होतो आणि उवांद्वारे पसरतो.
+Widal test is for typhoid. | विषमज्वरासाठी Widal चाचणी. || Typhoid affects the small intestine. | विषमज्वर लहान आतड्यावर परिणाम करतो. || "Typhoid Mary" was a cook who carried the germ without being ill. | "Typhoid Mary" ही स्वतः आजारी न पडता जंतू वाहणारी स्वयंपाकीण होती.
+#P22-3|22|1
+Consider the statements about ringworm:<br>(a) It is caused by a worm.<br>(b) It spreads by touch and shared towels.<br>(c) It is a disease of the skin.<br>Which are correct?
+गजकर्ण (ringworm) विषयी विधाने:<br>(a) तो कृमीमुळे होतो.<br>(b) तो स्पर्श आणि एकच टॉवेल वापरल्याने पसरतो.<br>(c) तो त्वचेचा रोग आहे.<br>कोणती बरोबर?
+(b) and (c)|(a) and (c)|(a) and (b)|All
+(b) आणि (c)|(a) आणि (c)|(a) आणि (b)|सर्व
+Ringworm is a fungal infection by <i>Trichophyton</i>, <i>Microsporum</i> and others. It makes ring-shaped itching patches on the skin and spreads by contact.
+गजकर्ण हा <i>Trichophyton</i>, <i>Microsporum</i> इत्यादी बुरशींचा संसर्ग. त्वचेवर वलयासारखे खाजणारे चट्टे येतात आणि तो संपर्काने पसरतो.
+Ringworm (गजकर्ण): Fungus || Athlete's foot (पायाच्या चिखल्या): Fungus | between toes || Scabies (खरूज): Itch mite <i>Sarcoptes</i> || Filaria (हत्तीरोग): A real worm
+The name has "worm" but no worm is involved. This is the most asked trap on fungal diseases.
+नावात "worm" आहे पण कृमीचा संबंध नाही. बुरशीजन्य रोगांवरील हा सर्वाधिक विचारला जाणारा सापळा.
+Medical name of ringworm: Tinea. | गजकर्णाचे वैद्यकीय नाव Tinea. || Fungi grow in warm, moist places, so keep the skin dry. | बुरशी उबदार, ओलसर जागी वाढते, म्हणून त्वचा कोरडी ठेवा. || Mucormycosis (black fungus) was seen after COVID-19. | COVID-19 नंतर म्युकरमायकोसिस (काळी बुरशी) आढळली.
+#P22-4|22|3
+The period between the entry of a germ and the first symptoms is called:
+रोगजंतूचा प्रवेश आणि पहिली लक्षणे यांमधील काळाला काय म्हणतात?
+window period|quarantine|incubation period|epidemic period
+विंडो कालावधी|विलगीकरण|अधिशयन काल (incubation period)|साथीचा काळ
+In the incubation period the germ multiplies in the body but the person feels well. It is a few hours for food poisoning and may be years for leprosy.
+अधिशयन काळात रोगजंतू शरीरात वाढतो पण माणसाला बरे वाटते. अन्नविषबाधेत तो काही तास, तर कुष्ठरोगात अनेक वर्षे असू शकतो.
+Incubation period (अधिशयन काल): Entry to first symptom || Window period (विंडो कालावधी): Entry to positive test | HIV || Quarantine (क्वारंटाइन): Keeping apart healthy contacts || Isolation (विलगीकरण): Keeping apart the sick
+The window period also has no symptoms, but it speaks of the test, not of symptoms.
+विंडो कालावधीतही लक्षणे नसतात, पण तो चाचणीशी संबंधित आहे, लक्षणांशी नाही.
+Quarantine comes from the Italian word for forty days. | Quarantine हा शब्द इटालियन "चाळीस दिवस" वरून आला. || Quarantine should be as long as the longest incubation period. | क्वारंटाइनचा काळ जास्तीत जास्त अधिशयन कालाइतका असावा. || Cholera shows itself in a few hours to five days. | कॉलरा काही तास ते पाच दिवसांत दिसतो.
+#P22-5|22|2
+Rabies virus mainly attacks the:
+रेबीजचा विषाणू मुख्यतः कशावर हल्ला करतो?
+liver|nervous system|lungs|kidney
+यकृत|चेतासंस्था|फुप्फुसे|मूत्रपिंड
+Rabies virus comes in the saliva of an infected dog, cat or bat. From the bite it travels along the nerves to the brain and causes swelling. After symptoms appear it is almost always fatal.
+रेबीजचा विषाणू बाधित कुत्रा, मांजर किंवा वटवाघळाच्या लाळेतून येतो. चाव्याच्या जागेपासून तो चेतातंतूंमधून मेंदूकडे जातो आणि दाह होतो. लक्षणे दिसल्यावर तो जवळजवळ नेहमी जीवघेणा ठरतो.
+Rabies (रेबीज): Rhabdovirus | nerves | bite || Polio (पोलिओ): Nerves | mouth || Tetanus (धनुर्वात): Toxin acts on nerves | bacterium | wound || Hepatitis (हिपॅटायटीस): Liver
+Fear of water (hydrophobia) is a symptom due to painful throat muscles, not a disease of the throat.
+पाण्याची भीती (hydrophobia) हे घशाच्या स्नायूंच्या वेदनांमुळे दिसणारे लक्षण; हा घशाचा रोग नाही.
+Wash the bite with soap and running water for 15 minutes at once. | चावा त्वरित साबण आणि वाहत्या पाण्याने 15 मिनिटे धुवा. || Louis Pasteur made the rabies vaccine in 1885. | लुई पाश्चर यांनी 1885 मध्ये रेबीजची लस तयार केली. || World Rabies Day is 28 September. | जागतिक रेबीज दिन 28 सप्टेंबर.
+#P22-6|22|1
+ORS is given in cholera and diarrhoea mainly to:
+कॉलरा आणि अतिसारात ORS मुख्यतः कशासाठी देतात?
+replace water and salts lost|kill the bacteria|stop the fever|give vitamins
+गेलेले पाणी आणि क्षार भरून काढण्यासाठी|जीवाणू मारण्यासाठी|ताप कमी करण्यासाठी|जीवनसत्त्वे देण्यासाठी
+In cholera the body loses many litres of water and salts, and death comes from dehydration. ORS has sodium chloride, potassium chloride, citrate and glucose. Glucose helps the intestine to absorb sodium, and water follows.
+कॉलऱ्यात शरीरातून खूप पाणी आणि क्षार जातात आणि निर्जलीकरणाने मृत्यू येतो. ORS मध्ये सोडियम क्लोराईड, पोटॅशियम क्लोराईड, सायट्रेट आणि ग्लुकोज असते. ग्लुकोजमुळे आतडे सोडियम शोषते आणि त्यामागे पाणी जाते.
+ORS (ओआरएस): Oral Rehydration Solution | prevents dehydration || Cholera germ (कॉलऱ्याचा जंतू): <i>Vibrio cholerae</i> | comma shape || Zinc tablets (झिंक गोळ्या): Shorten diarrhoea in children || Antibiotic (प्रतिजैविक): Kills the bacteria
+ORS does not stop the germ or the diarrhoea at once. It saves life by keeping the water level.
+ORS जंतूला किंवा अतिसाराला लगेच थांबवत नाही. ते पाण्याची पातळी राखून जीव वाचवते.
+Rice-water stools are the sign of cholera. | भाताच्या पाण्यासारखे जुलाब हे कॉलऱ्याचे लक्षण. || Dilip Mahalanabis used ORS widely in 1971. | दिलीप महालनबीस यांनी 1971 मध्ये ORS चा मोठ्या प्रमाणात वापर केला. || John Snow linked cholera with water in London in 1854. | जॉन स्नो यांनी 1854 मध्ये लंडनमध्ये कॉलऱ्याचा पाण्याशी संबंध दाखवला.
+#P22-7|22|3
+Assertion (A): Antibiotics are not useful for the common cold.<br>Reason (R): The common cold is caused by viruses.
+विधान (A): सर्दीवर प्रतिजैविके उपयोगी नाहीत.<br>कारण (R): सर्दी विषाणूंमुळे होते.
+(A) is true, (R) is false|(A) is false, (R) is true|Both are true and (R) explains (A)|Both are true but (R) does not explain (A)
+(A) बरोबर, (R) चूक|(A) चूक, (R) बरोबर|दोन्ही बरोबर आणि (R) हे (A) चे स्पष्टीकरण|दोन्ही बरोबर पण (R) हे (A) चे स्पष्टीकरण नाही
+Antibiotics act on parts found in bacteria, such as the cell wall and their ribosomes. A virus has neither, so antibiotics cannot harm it. The cold is mostly caused by rhinoviruses.
+प्रतिजैविके जीवाणूंच्या पेशीभित्तिका आणि रायबोझोम यांवर काम करतात. विषाणूला दोन्ही नसतात, म्हणून प्रतिजैविकांचा परिणाम होत नाही. सर्दी मुख्यतः rhinovirus मुळे होते.
+Antibiotic (प्रतिजैविक): Bacteria | penicillin || Antiviral (विषाणूविरोधी): Virus | oseltamivir, ritonavir || Antifungal (बुरशीविरोधी): Fungus | fluconazole || Antipyretic (तापनाशक): Lowers fever | paracetamol
+Doctors sometimes give an antibiotic with a cold, for a bacterial infection that follows. It does not cure the cold itself.
+सर्दीनंतर होणाऱ्या जीवाणू संसर्गासाठी डॉक्टर कधी प्रतिजैविक देतात. त्याने सर्दी बरी होत नाही.
+Alexander Fleming discovered penicillin in 1928. | अलेक्झांडर फ्लेमिंग यांनी 1928 मध्ये पेनिसिलिन शोधले. || World AMR Awareness Week is 18 to 24 November. | जागतिक AMR जागरूकता सप्ताह 18 ते 24 नोव्हेंबर. || Oseltamivir (Tamiflu) is used for swine flu H1N1. | स्वाइन फ्लू H1N1 वर oseltamivir (Tamiflu) वापरतात.
+#P22-8|22|4
+Which disease and organ pair is <b>wrong</b>?
+रोग आणि अवयवाची कोणती जोडी <b>चूक</b> आहे?
+Pneumonia: lungs|Hepatitis: liver|Glaucoma: eye|Trachoma: throat
+न्यूमोनिया: फुप्फुसे|हिपॅटायटीस: यकृत|ग्लॉकोमा: डोळा|ट्रॅकोमा: घसा
+Trachoma is a disease of the eye caused by the bacterium <i>Chlamydia trachomatis</i>. It can make a person blind. "Trachea" is the windpipe, so the name misleads.
+ट्रॅकोमा (खुपऱ्या) हा <i>Chlamydia trachomatis</i> या जीवाणूमुळे होणारा डोळ्यांचा रोग. त्याने अंधत्व येऊ शकते. "Trachea" म्हणजे श्वासनलिका, म्हणून नाव फसवते.
+Trachoma, glaucoma, cataract (ट्रॅकोमा, ग्लॉकोमा, मोतीबिंदू): Eye || Pneumonia, TB, asthma (न्यूमोनिया, क्षय, दमा): Lungs || Meningitis (मेनिंजायटीस): Coverings of the brain || Pyorrhoea (पायोरिया): Gums
+Two options are eye diseases. Check each pair, do not stop when you see one eye disease.
+दोन पर्याय डोळ्यांचे रोग आहेत. प्रत्येक जोडी तपासा; एक दिसताच थांबू नका.
+Glaucoma: pressure in the eye rises. | ग्लॉकोमा: डोळ्यातील दाब वाढतो. || WHO declared India free from trachoma as a public health problem in 2024. | WHO ने 2024 मध्ये भारतातून trachoma ही सार्वजनिक आरोग्य समस्या म्हणून संपल्याचे जाहीर केले. || Cataract: the lens becomes cloudy. | मोतीबिंदू: भिंग धूसर होते.
+#P22-9|22|2
+Diabetes mellitus results from lack of:
+मधुमेह कशाच्या कमतरतेमुळे होतो?
+thyroxine|insulin|adrenaline|growth hormone
+थायरॉक्सिन|इन्सुलिन|ॲड्रेनॅलिन|वृद्धी संप्रेरक
+Insulin from the beta cells of the pancreas lets glucose enter the cells. When it is less, or the body does not respond to it, sugar stays in the blood and passes into the urine.
+स्वादुपिंडाच्या beta पेशींतील इन्सुलिनमुळे ग्लुकोज पेशींत जाते. ते कमी पडल्यास किंवा शरीर त्याला प्रतिसाद देत नसल्यास साखर रक्तात राहते आणि मूत्रात येते.
+Type 1 (प्रकार 1): No insulin | young age | injections || Type 2 (प्रकार 2): Body resists insulin | habits, overweight || Diabetes insipidus (डायबेटिस इन्सिपिडस): Lack of ADH | much urine, no sugar || Glucagon (ग्लुकॅगॉन): Raises blood sugar
+Diabetes insipidus has the same first name but nothing to do with sugar or insulin.
+Diabetes insipidus चे पहिले नाव सारखे, पण साखर किंवा इन्सुलिनशी संबंध नाही.
+Banting and Best isolated insulin in 1921. | बँटिंग आणि बेस्ट यांनी 1921 मध्ये इन्सुलिन वेगळे केले. || HbA1c shows the average sugar of about three months. | HbA1c सुमारे तीन महिन्यांची सरासरी साखर दाखवते. || World Diabetes Day is 14 November. | जागतिक मधुमेह दिन 14 नोव्हेंबर.
+#P22-10|22|1
+Pandemic means a disease that:
+Pandemic म्हणजे असा रोग जो:
+spreads over many countries|is always present in one area|has only a few cases|passes from parents to children
+अनेक देशांत पसरतो|एका भागात कायम असतो|फक्त काही रुग्णांत दिसतो|पालकांकडून मुलांना मिळतो
+Pan means all and demos means people. When an epidemic crosses many countries and continents it is a pandemic, such as the Spanish flu of 1918 and COVID-19, declared on 11 March 2020.
+Pan म्हणजे सर्व, demos म्हणजे लोक. साथ अनेक देश-खंडांत पसरल्यास pandemic, उदा. 1918 चा स्पॅनिश फ्लू आणि 11 मार्च 2020 रोजी जाहीर झालेला COVID-19.
+Endemic (प्रदेशनिष्ठ): One area, always || Epidemic (साथ): Sudden rise in one area || Pandemic (जागतिक साथ): Many countries || Epizootic (पशुसाथ): Epidemic among animals
+Pandemic tells how far the disease has spread, not how dangerous it is.
+Pandemic रोग किती दूर पसरला हे सांगते, तो किती घातक आहे हे नाही.
+COVID-19 virus: SARS-CoV-2, an RNA virus. | COVID-19 चा विषाणू: SARS-CoV-2, RNA विषाणू. || HIV/AIDS is also called a pandemic. | HIV/AIDS लाही pandemic म्हणतात. || Study of the spread of diseases is epidemiology. | रोगप्रसाराचा अभ्यास म्हणजे epidemiology.
+#P22-11|22|3
+Which of these is <b>not</b> a communicable disease?
+पुढीलपैकी कोणता संसर्गजन्य रोग <b>नाही</b>?
+Tuberculosis|Measles|Cancer|Cholera
+क्षय|गोवर|कर्करोग|कॉलरा
+Cancer is uncontrolled growth of the body's own cells. It does not pass from one person to another. TB and measles spread through air, cholera through water.
+कर्करोग म्हणजे शरीराच्या स्वतःच्या पेशींची अनियंत्रित वाढ. तो एकाकडून दुसऱ्याला होत नाही. क्षय आणि गोवर हवेतून, कॉलरा पाण्यातून पसरतो.
+Communicable (संसर्गजन्य): Germ | TB, measles, cholera || Non-communicable (असंसर्गजन्य): Cancer, diabetes, heart disease || Deficiency (कमतरतेचे): Scurvy, rickets, goitre || Genetic (आनुवंशिक): Haemophilia, sickle cell
+Some viruses such as HPV can lead to cancer. The virus spreads, the cancer does not.
+HPV सारख्या काही विषाणूंमुळे कर्करोग होऊ शकतो. विषाणू पसरतो, कर्करोग नाही.
+Spread of cancer in the body is metastasis. | कर्करोग शरीरात पसरणे म्हणजे metastasis. || Study of cancer is oncology. | कर्करोगाचा अभ्यास म्हणजे oncology. || World Cancer Day is 4 February. | जागतिक कर्करोग दिन 4 फेब्रुवारी.
+#P22-12|22|4
+The BCG injection, the Mantoux test and the GeneXpert (CBNAAT) test are all linked with:
+BCG इंजेक्शन, Mantoux चाचणी आणि GeneXpert (CBNAAT) चाचणी या सर्व कशाशी संबंधित आहेत?
+leprosy|typhoid|AIDS|tuberculosis
+कुष्ठरोग|विषमज्वर|एड्स|क्षयरोग
+BCG is the vaccine, Mantoux the skin test and GeneXpert a fast gene-based test which also shows resistance to rifampicin. All are for tuberculosis.
+BCG ही लस, Mantoux ही त्वचेवरील चाचणी आणि GeneXpert ही जलद जनुकीय चाचणी, जी rifampicin प्रतिरोधही दाखवते. सर्व क्षयरोगासाठी.
+TB (क्षय): Mantoux, sputum, GeneXpert || Typhoid (विषमज्वर): Widal || AIDS (एड्स): ELISA, Western blot || Syphilis (सिफिलिस): VDRL || Diphtheria (घटसर्प): Schick test
+BCG gives some protection against leprosy too, but the two tests belong only to TB.
+BCG ने कुष्ठरोगापासूनही थोडे संरक्षण मिळते, पण दोन्ही चाचण्या फक्त क्षयाच्या.
+TB mostly affects the lungs but not the hair and nails. | क्षय मुख्यतः फुप्फुसांना होतो; केस आणि नखांना होत नाही. || Ni-kshay is the web portal for TB patients. | Ni-kshay हे क्षयरुग्णांसाठीचे पोर्टल. || TB is a notifiable disease in India since 2012. | 2012 पासून भारतात क्षयरुग्णाची नोंद कळवणे बंधनकारक.
+#P22-13|22|1
+Nipah virus is spread to people mainly by:
+निपाह विषाणू माणसाकडे मुख्यतः कशामुळे येतो?
+fruit bats|mosquitoes|rats|cattle
+फळे खाणारी वटवाघळे|डास|उंदीर|गुरे
+Fruit bats (<i>Pteropus</i>) carry the Nipah virus in saliva and urine. Fruits bitten by bats or raw date-palm sap can give the infection to people. Kerala has seen outbreaks since 2018.
+फळे खाणारी वटवाघळे (<i>Pteropus</i>) लाळ आणि मूत्रात निपाह विषाणू वाहतात. त्यांनी कुरतडलेली फळे किंवा कच्ची ताडी-खजूर रस यांतून माणसाला संसर्ग होतो. केरळमध्ये 2018 पासून उद्रेक दिसले आहेत.
+Nipah (निपाह): Fruit bat, pig || Bird flu H5N1 (बर्ड फ्लू): Poultry || Rabies (रेबीज): Dog || Leptospirosis (लेप्टोस्पायरोसिस): Rat urine in flood water || Kyasanur forest disease (माकडताप): Tick, monkey
+Rats spread leptospirosis and plague. In heavy rain in Mumbai the disease from water is leptospirosis, not Nipah.
+उंदीर leptospirosis आणि प्लेग पसरवतात. मुंबईतील पावसाळ्यात पाण्यातून होणारा रोग leptospirosis, निपाह नाही.
+Diseases passing from animals to humans are zoonoses. | प्राण्यांकडून माणसाला होणारे रोग म्हणजे zoonoses. || Nipah is named after a village in Malaysia. | निपाह हे नाव मलेशियातील गावावरून. || Kyasanur is in Shivamogga district of Karnataka. | क्यासनूर कर्नाटकातील शिवमोग्गा जिल्ह्यात आहे.
+#P22-14|22|2
+Prions, which cause mad cow disease, are made of:
+मॅड काऊ रोग होणारे प्रायॉन (prion) कशाचे बनलेले असतात?
+only RNA|only protein|DNA and protein|fat
+फक्त RNA|फक्त प्रथिन|DNA आणि प्रथिन|मेद
+A prion is a wrongly folded protein without any genetic material. It makes normal brain proteins change into the wrong shape too, and the brain becomes full of holes like a sponge.
+प्रायॉन म्हणजे चुकीची घडी पडलेले प्रथिन; त्यात जनुकीय पदार्थ नसतो. तो मेंदूतील चांगल्या प्रथिनांनाही चुकीचा आकार देतो आणि मेंदू स्पंजासारखा छिद्रयुक्त होतो.
+Prion (प्रायॉन): Protein only || Viroid (व्हायरॉइड): RNA only | potato spindle tuber || Virus (विषाणू): DNA or RNA + protein || Bacteria (जीवाणू): Complete cell
+Viroid and prion are opposite: one has only RNA, the other only protein.
+व्हायरॉइड आणि प्रायॉन उलट: एकात फक्त RNA, दुसऱ्यात फक्त प्रथिन.
+Stanley Prusiner got the Nobel Prize in 1997 for prions. | प्रायॉनसाठी स्टॅन्ले प्रुसिनर यांना 1997 चे नोबेल. || In humans the disease is Creutzfeldt-Jakob disease. | माणसात हा रोग Creutzfeldt-Jakob disease. || Mad cow disease is also called BSE. | मॅड काऊ रोगाला BSE असेही म्हणतात.
+#P22-15|22|3
+Robert Koch is linked with the discovery of the germs of:
+रॉबर्ट कॉख यांचे नाव कोणत्या रोगांच्या जंतूंच्या शोधाशी जोडले आहे?
+malaria and rabies|leprosy and plague|tuberculosis and cholera|polio and smallpox
+मलेरिया आणि रेबीज|कुष्ठरोग आणि प्लेग|क्षय आणि कॉलरा|पोलिओ आणि देवी
+Koch found the germ of tuberculosis in 1882 and that of cholera in 1883. He also showed that <i>Bacillus anthracis</i> causes anthrax. Koch's postulates are the rules to prove that a germ causes a disease.
+कॉख यांनी 1882 मध्ये क्षयाचा आणि 1883 मध्ये कॉलऱ्याचा जंतू शोधला. <i>Bacillus anthracis</i> मुळे अँथ्रॅक्स होतो हेही त्यांनी दाखवले. जंतूमुळेच रोग होतो हे सिद्ध करण्याचे नियम म्हणजे Koch's postulates.
+Koch (कॉख): TB, cholera, anthrax || Hansen (हॅन्सन): Leprosy, 1873 || Laveran (लॅव्हेरन): Malaria parasite || Yersin (यर्सिन): Plague, 1894 || Pasteur (पाश्चर): Germ theory, rabies vaccine
+Pasteur is the best known name in this field. He made vaccines; the TB germ is Koch's.
+या क्षेत्रात पाश्चर हे सर्वात परिचित नाव. त्यांनी लसी तयार केल्या; क्षयाचा जंतू कॉख यांचा.
+Koch got the Nobel Prize in 1905. | कॉख यांना 1905 मध्ये नोबेल मिळाले. || Cholera germ was seen earlier by Pacini in 1854. | कॉलऱ्याचा जंतू 1854 मध्ये पॅचिनी यांनी आधी पाहिला होता. || Antonie van Leeuwenhoek first saw bacteria. | जीवाणू प्रथम लेव्हेनहूक यांनी पाहिले.
+#P22-16|22|1
+Which pair of disease and treatment is correct?
+रोग आणि उपचाराची कोणती जोडी बरोबर आहे?
+Leprosy: MDT|Malaria: DOTS|Tuberculosis: DEC|Filariasis: artemisinin
+कुष्ठरोग: MDT|मलेरिया: DOTS|क्षय: DEC|हत्तीरोग: artemisinin
+Leprosy is treated with multi-drug therapy: rifampicin, dapsone and clofazimine. DOTS is for TB, DEC for filariasis and artemisinin for malaria.
+कुष्ठरोगावर बहुविध औषधोपचार (MDT): rifampicin, dapsone आणि clofazimine. DOTS क्षयासाठी, DEC हत्तीरोगासाठी, artemisinin मलेरियासाठी.
+MDT (एमडीटी): Leprosy || DOTS (डॉट्स): TB || DEC (डीईसी): Filariasis || Artemisinin, chloroquine (आर्टेमिसिनिन): Malaria || Miltefosine (मिल्टेफोसिन): Kala-azar
+Rifampicin is common to leprosy and TB, as both germs are <i>Mycobacterium</i>. So the two names of treatment are mixed.
+Rifampicin कुष्ठरोग आणि क्षय दोन्हीत, कारण दोन्ही जंतू <i>Mycobacterium</i>. म्हणून उपचारांची नावे मिसळतात.
+Tu Youyou won the 2015 Nobel Prize for artemisinin. | Artemisinin साठी Tu Youyou यांना 2015 चे नोबेल. || Early sign of leprosy: a pale patch without feeling. | कुष्ठरोगाचे पहिले लक्षण: संवेदना नसलेला फिकट चट्टा. || World Leprosy Day in India: 30 January. | भारतात कुष्ठरोग दिन 30 जानेवारी.
+#P22-17|22|4
+In which season and condition does the number of dengue cases rise most in Maharashtra, and why?
+महाराष्ट्रात डेंग्यूचे रुग्ण कधी सर्वाधिक वाढतात आणि का?
+Summer, due to heat|Winter, due to cold air|Spring, due to pollen|Monsoon and after, due to stored clean water
+उन्हाळा, उष्णतेमुळे|हिवाळा, थंड हवेमुळे|वसंत, परागकणांमुळे|पावसाळा आणि नंतर, साचलेल्या स्वच्छ पाण्यामुळे
+<i>Aedes aegypti</i> lays eggs in clean still water in coolers, tyres, pots and tanks. In the monsoon such water is everywhere. Keeping one dry day a week breaks its life cycle.
+<i>Aedes aegypti</i> कूलर, टायर, कुंड्या आणि टाक्यांतील स्वच्छ स्थिर पाण्यात अंडी घालते. पावसाळ्यात असे पाणी सर्वत्र असते. आठवड्यातून एक कोरडा दिवस पाळल्यास जीवनचक्र तुटते.
+<i>Aedes</i> (एडिस): Clean stored water | day || <i>Culex</i> (क्युलेक्स): Dirty water, drains | night || <i>Anopheles</i> (अ‍ॅनोफिलीस): Clean slow water, rice fields | night || Dengue test (डेंग्यू चाचणी): NS1 antigen, IgM
+Drains are cleaned to control mosquitoes, but the dengue mosquito mostly breeds inside houses in clean water.
+डासांसाठी गटारे साफ करतात, पण डेंग्यूचा डास बहुतेक घरातील स्वच्छ पाण्यात वाढतो.
+Dengue virus has four types (DENV 1 to 4). | डेंग्यू विषाणूचे चार प्रकार (DENV 1 ते 4). || Aspirin should not be taken in dengue as it increases bleeding. | डेंग्यूत aspirin घेऊ नये; रक्तस्राव वाढतो. || National Dengue Day is 16 May. | राष्ट्रीय डेंग्यू दिन 16 मे.
+#P22-18|22|2
+Which of these conditions is genetic?
+पुढीलपैकी कोणता विकार आनुवंशिक आहे?
+Scurvy|Sickle cell anaemia|Goitre|Typhoid
+स्कर्व्ही|सिकल सेल ॲनिमिया|गलगंड|विषमज्वर
+In sickle cell anaemia a change in one gene makes one amino acid of haemoglobin wrong (glutamic acid becomes valine). The red cells become sickle shaped and block small vessels.
+सिकल सेल ॲनिमियात एका जनुकातील बदलाने हिमोग्लोबिनमधील एक अमिनो आम्ल बदलते (ग्लुटामिक आम्लाऐवजी व्हॅलिन). तांबड्या पेशी विळ्यासारख्या होतात आणि सूक्ष्म वाहिन्या बंद करतात.
+Sickle cell (सिकल सेल): Gene on chromosome 11 | tribal areas || Haemophilia (हिमोफिलिया): X-linked | blood does not clot || Scurvy (स्कर्व्ही): Vitamin C || Goitre (गलगंड): Iodine
+Goitre is common in some families and valleys, but the reason is the lack of iodine in soil and water.
+काही कुटुंबांत आणि खोऱ्यांत गलगंड जास्त दिसतो, पण कारण माती-पाण्यातील आयोडीनची कमतरता.
+India plans to end sickle cell disease by 2047. | भारताचे 2047 पर्यंत सिकल सेल संपवण्याचे उद्दिष्ट. || World Sickle Cell Day is 19 June. | जागतिक सिकल सेल दिन 19 जून. || In Maharashtra it is more common in Nandurbar, Gadchiroli and other tribal districts. | महाराष्ट्रात नंदुरबार, गडचिरोली इत्यादी आदिवासी जिल्ह्यांत जास्त.
+#P22-19|22|3
+Diseases that spread through air are:
+हवेतून पसरणारे रोग कोणते?
+cholera and typhoid|malaria and dengue|tuberculosis and measles|tetanus and rabies
+कॉलरा आणि विषमज्वर|मलेरिया आणि डेंग्यू|क्षय आणि गोवर|धनुर्वात आणि रेबीज
+TB and measles spread when a sick person coughs, sneezes or speaks. Tiny drops with the germ remain in the air and are breathed in.
+रुग्ण खोकतो, शिंकतो किंवा बोलतो तेव्हा क्षय आणि गोवर पसरतात. जंतू असलेले सूक्ष्म थेंब हवेत राहतात आणि श्वासातून जातात.
+Air (हवा): TB, measles, influenza, chickenpox, diphtheria || Water, food (पाणी, अन्न): Cholera, typhoid, hepatitis A, polio || Insects (कीटक): Malaria, dengue, plague || Wound, bite (जखम, चावा): Tetanus, rabies
+Malaria means bad air, but it is spread by a mosquito, not by air.
+मलेरिया शब्दाचा अर्थ दूषित हवा, पण तो डासाने पसरतो, हवेने नाही.
+Measles is one of the most infectious diseases. | गोवर हा सर्वाधिक संसर्गजन्य रोगांपैकी एक. || MR vaccine protects from measles and rubella. | MR लस गोवर आणि रुबेलापासून संरक्षण देते. || Pneumonic plague also spreads through air. | न्यूमोनिक प्लेगही हवेतून पसरतो.
+#P22-20|22|1
+A person has a wound from a rusty nail on a farm road. Which germ is feared and what kind of organism is it?
+शेताच्या रस्त्यावर गंजलेल्या खिळ्याने जखम झाली. कोणत्या जंतूची भीती असते आणि तो कोणत्या प्रकारचा?
+<i>Clostridium tetani</i>, anaerobic bacterium|<i>Salmonella</i>, aerobic bacterium|Rabies virus|<i>Candida</i>, fungus
+<i>Clostridium tetani</i>, विनॉक्सी जीवाणू|<i>Salmonella</i>, ऑक्सी जीवाणू|रेबीज विषाणू|<i>Candida</i>, बुरशी
+Spores of <i>Clostridium tetani</i> live in soil and dung. In a deep wound there is no air, so they grow and give out a toxin which makes the muscles stiff. Lockjaw is the first sign.
+<i>Clostridium tetani</i> चे बीजाणू माती आणि शेणात असतात. खोल जखमेत हवा नसल्याने ते वाढतात आणि स्नायू आखडवणारे विष सोडतात. जबडा आखडणे (lockjaw) हे पहिले लक्षण.
+Tetanus (धनुर्वात): Soil, wound | toxin on nerves || Gas gangrene (गॅस गँगरीन): <i>Clostridium perfringens</i> || Botulism (बोट्युलिझम): <i>Clostridium botulinum</i> | tinned food || Rabies (रेबीज): Bite | virus
+Rust itself does not cause tetanus. The germ on the dirty nail does.
+गंजामुळे धनुर्वात होत नाही. घाणेरड्या खिळ्यावरील जंतूमुळे होतो.
+Td vaccine protects from tetanus and diphtheria. | Td लस धनुर्वात आणि घटसर्पापासून संरक्षण देते. || Tetanus does not pass from person to person. | धनुर्वात एकाकडून दुसऱ्याला होत नाही. || Newborns were at risk when the cord was cut with an unclean blade. | अस्वच्छ पात्याने नाळ कापल्यास नवजात बाळाला धोका असे.
