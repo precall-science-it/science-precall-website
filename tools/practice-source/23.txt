@@ -1,0 +1,220 @@
+#P23-1|23|2
+Which type of immunity does a vaccine give?
+लसीमुळे कोणत्या प्रकारची प्रतिकारशक्ती मिळते?
+Natural passive|Artificial active|Artificial passive|Innate
+नैसर्गिक निष्क्रिय|कृत्रिम सक्रिय|कृत्रिम निष्क्रिय|जन्मजात
+A vaccine is given from outside, so it is artificial. The body itself then makes antibodies and memory cells, so it is active. This protection comes slowly but lasts long.
+लस बाहेरून दिली जाते, म्हणून ती कृत्रिम. त्यानंतर शरीर स्वतः प्रतिपिंडे आणि स्मृतीपेशी तयार करते, म्हणून ती सक्रिय. हे संरक्षण हळू मिळते, पण जास्त काळ टिकते.
+Artificial active (कृत्रिम सक्रिय): Vaccine || Artificial passive (कृत्रिम निष्क्रिय): Ready antibodies | anti-snake venom || Natural active (नैसर्गिक सक्रिय): After a disease || Natural passive (नैसर्गिक निष्क्रिय): Mother to baby | placenta, colostrum
+Both a vaccine and an anti-venom are injections. Ask who makes the antibody: the body itself (active), or an animal or another person (passive).
+लस आणि सर्पदंशावरील प्रतिविष दोन्ही इंजेक्शनने देतात. प्रतिपिंड कोणी तयार केले ते पाहा: स्वतःचे शरीर (सक्रिय) की दुसरा प्राणी किंवा व्यक्ती (निष्क्रिय).
+IgG crosses the placenta; IgA is in colostrum. | IgG वारेतून बाळाला मिळते; IgA चिकात असते. || Memory cells act quickly at the second attack. | दुसऱ्या संसर्गावेळी स्मृतीपेशी लवकर काम करतात. || Antibodies are made by B lymphocytes (plasma cells). | प्रतिपिंडे B लसिकापेशी (प्लाझ्मा पेशी) तयार करतात.
+#P23-2|23|3
+Match the vaccine with its type:<br>(a) BCG (b) Salk (c) Tetanus vaccine (d) Hepatitis B<br>(i) Toxoid (ii) Recombinant (iii) Live attenuated (iv) Killed
+लस आणि तिचा प्रकार यांच्या जोड्या लावा:<br>(a) BCG (b) साल्क (c) धनुर्वात लस (d) हिपॅटायटिस B<br>(i) टॉक्सॉइड (ii) रीकॉम्बिनंट (iii) जिवंत दुर्बल (iv) मृत
+a-iv, b-iii, c-i, d-ii|a-iii, b-iv, c-ii, d-i|a-iii, b-iv, c-i, d-ii|a-i, b-iv, c-iii, d-ii
+=
+BCG has live but weakened bacteria. The Salk polio vaccine has killed virus. The tetanus vaccine has the toxin of the bacterium made harmless (toxoid). Hepatitis B has a protein made by genetic engineering.
+BCG मध्ये जिवंत पण दुर्बल जीवाणू असतात. साल्क पोलिओ लसीत मृत विषाणू असतो. धनुर्वात लसीत जीवाणूचे विष निरुपद्रवी करून वापरतात (टॉक्सॉइड). हिपॅटायटिस B मध्ये जनुकीय अभियांत्रिकीने तयार केलेले प्रथिन असते.
+Live attenuated (जिवंत दुर्बल): BCG, OPV, measles, yellow fever || Killed (मृत): Salk (IPV), rabies, Covaxin || Toxoid (टॉक्सॉइड): Tetanus, diphtheria || Recombinant (रीकॉम्बिनंट): Hepatitis B, HPV
+The two polio vaccines are of different types: Sabin is live, Salk is killed. This one pair removes option 1.
+पोलिओच्या दोन लसी वेगळ्या प्रकारच्या आहेत: सॅबिन जिवंत, साल्क मृत. या एका जोडीने पर्याय 1 बाद होतो.
+Live vaccines are usually not given in pregnancy. | गर्भावस्थेत सहसा जिवंत लसी देत नाहीत. || mRNA vaccines were first used widely for COVID-19. | mRNA लसी प्रथम मोठ्या प्रमाणात COVID-19 साठी वापरल्या. || Toxoid protects from the toxin, not from the entry of the germ. | टॉक्सॉइड विषापासून संरक्षण देते, जंतूच्या प्रवेशापासून नाही.
+#P23-3|23|4
+The pentavalent vaccine does <b>not</b> protect against:
+पेंटाव्हॅलंट लस पुढीलपैकी कशापासून संरक्षण देत <b>नाही</b>?
+Diphtheria|Hepatitis B|Tetanus|Measles
+घटसर्प|हिपॅटायटिस B|धनुर्वात|गोवर
+Penta means five. The five are diphtheria, pertussis (whooping cough), tetanus, hepatitis B and <i>Haemophilus influenzae</i> type b. Measles has a separate vaccine, measles-rubella (MR).
+Penta म्हणजे पाच. ते पाच: घटसर्प, डांग्या खोकला, धनुर्वात, हिपॅटायटिस B आणि <i>Haemophilus influenzae</i> type b. गोवरसाठी वेगळी लस आहे: गोवर-रुबेला (MR).
+Pentavalent (पेंटाव्हॅलंट): DPT + hepatitis B + Hib | 6, 10, 14 weeks || MR (एमआर): Measles + rubella | 9 to 12 months || DPT (डीपीटी): Three diseases, all bacterial | booster doses || Rotavirus (रोटाव्हायरस): Oral | diarrhoea
+Hib is not the common flu. It is a bacterium that causes pneumonia and meningitis in small children; flu is caused by the influenza virus.
+Hib म्हणजे सामान्य फ्लू नाही. तो लहान मुलांत न्यूमोनिया आणि मेंदूज्वर करणारा जीवाणू आहे; फ्लू influenza विषाणूमुळे होतो.
+Diphtheria is caused by <i>Corynebacterium diphtheriae</i>. | घटसर्प <i>Corynebacterium diphtheriae</i> मुळे होतो. || Whooping cough is caused by <i>Bordetella pertussis</i>. | डांग्या खोकला <i>Bordetella pertussis</i> मुळे होतो. || Tetanus is caused by <i>Clostridium tetani</i>. | धनुर्वात <i>Clostridium tetani</i> मुळे होतो.
+#P23-4|23|2
+Consider the following statements:<br>(a) Penicillin was obtained from a fungus.<br>(b) Antibiotics can cure influenza.<br>(c) Stopping an antibiotic course early can produce resistant bacteria.<br>Which are correct?
+पुढील विधानांचा विचार करा:<br>(a) पेनिसिलिन एका बुरशीपासून मिळाले.<br>(b) प्रतिजैविकांनी इन्फ्लुएन्झा बरा होतो.<br>(c) प्रतिजैविकांचा कोर्स मध्येच सोडल्यास प्रतिरोधी जीवाणू निर्माण होऊ शकतात.<br>कोणती विधाने बरोबर?
+(a) and (b)|(a) and (c)|(b) and (c)|(a), (b) and (c)
+(a) आणि (b)|(a) आणि (c)|(b) आणि (c)|(a), (b) आणि (c)
+Penicillin came from the fungus <i>Penicillium notatum</i>, so (a) is true. If the course is stopped early, the stronger bacteria stay alive and multiply, so (c) is true. Influenza is caused by a virus, and antibiotics do not act on viruses, so (b) is false.
+पेनिसिलिन <i>Penicillium notatum</i> या बुरशीपासून मिळाले, म्हणून (a) बरोबर. कोर्स मध्येच सोडल्यास ताकदवान जीवाणू जिवंत राहून वाढतात, म्हणून (c) बरोबर. इन्फ्लुएन्झा विषाणूमुळे होतो आणि प्रतिजैविके विषाणूंवर चालत नाहीत, म्हणून (b) चूक.
+Antibiotic (प्रतिजैविक): Acts on bacteria | penicillin, streptomycin || Antiviral (विषाणूरोधी): Acts on viruses | oseltamivir for flu || Antifungal (बुरशीरोधी): Acts on fungi | fluconazole || Vaccine (लस): Prevents, does not cure
+Many people take antibiotics for a cold, so (b) sounds normal. A common cold and flu are viral.
+सर्दीसाठी अनेक जण प्रतिजैविके घेतात, म्हणून (b) नेहमीचे वाटते. सर्दी आणि फ्लू विषाणूजन्य आहेत.
+Penicillin stops bacteria from building their cell wall. | पेनिसिलिन जीवाणूंना पेशीभित्तिका तयार करू देत नाही. || AMR means antimicrobial resistance. | AMR म्हणजे प्रतिजैविकांना प्रतिरोध. || A red line on the strip marks medicines sold only on prescription. | पाकिटावरील लाल रेषा म्हणजे डॉक्टरांच्या चिठ्ठीशिवाय न घेण्याचे औषध.
+#P23-5|23|1
+Mission Indradhanush, started in December 2014, aims to:
+डिसेंबर 2014 मध्ये सुरू झालेल्या मिशन इंद्रधनुषचे उद्दिष्ट काय?
+vaccinate children and pregnant women who were missed by routine immunisation|give free medicines to TB patients|give insurance for hospital treatment|supply iron tablets to schools
+नियमित लसीकरणातून राहिलेली बालके आणि गर्भवती यांना लस देणे|क्षयरुग्णांना मोफत औषधे देणे|रुग्णालयातील उपचारांसाठी विमा देणे|शाळांना लोहाच्या गोळ्या देणे
+Some children get no vaccine or only a few. Mission Indradhanush finds these children and pregnant women and completes their doses. The seven colours of the rainbow stood for the seven diseases covered at the start.
+काही बालकांना लस मिळतच नाही किंवा अर्धवट मिळते. मिशन इंद्रधनुष अशी बालके आणि गर्भवती शोधून त्यांच्या मात्रा पूर्ण करते. सुरुवातीच्या सात रोगांसाठी इंद्रधनुष्याचे सात रंग हे नाव दिले.
+Mission Indradhanush (मिशन इंद्रधनुष): Missed vaccines | 2014 || Nikshay (निक्षय): TB patients || Ayushman Bharat PM-JAY (आयुष्मान भारत): Hospital cover of ₹5 lakh per family a year | 2018 || Anemia Mukt Bharat (ॲनिमिया मुक्त भारत): Iron and folic acid | 2018
+UIP and Mission Indradhanush are both about vaccines. UIP is the regular programme for all; Indradhanush reaches those left out of it.
+UIP आणि मिशन इंद्रधनुष दोन्ही लसीकरणाचे. UIP सर्वांसाठी नियमित कार्यक्रम; इंद्रधनुष त्यातून राहिलेल्यांसाठी.
+Intensified Mission Indradhanush began in 2017. | तीव्र मिशन इंद्रधनुष 2017 मध्ये सुरू झाले. || The first seven diseases: diphtheria, pertussis, tetanus, polio, TB, measles, hepatitis B. | पहिले सात रोग: घटसर्प, डांग्या खोकला, धनुर्वात, पोलिओ, क्षय, गोवर, हिपॅटायटिस B. || UIP itself began in 1985. | UIP स्वतः 1985 मध्ये सुरू झाला.
+#P23-6|23|3
+A vaccine must be kept cold from the factory to the child. This system is called:
+कारखान्यापासून बालकापर्यंत लस थंड ठेवावी लागते. या व्यवस्थेला काय म्हणतात?
+Herd immunity|Pasteurisation|Cold chain|Quarantine
+समूह प्रतिकारशक्ती|पाश्चरीकरण|शीत साखळी|विलगीकरण (quarantine)
+Heat spoils a vaccine. The chain of cold rooms, refrigerators and ice boxes that keeps it at the right temperature till it is used is called the cold chain. Most vaccines are kept at 2 to 8 °C.
+उष्णतेने लस निकामी होते. वापरेपर्यंत ती योग्य तापमानात ठेवणारी शीतगृहे, शीतकपाटे आणि बर्फाच्या पेट्या यांची साखळी म्हणजे शीत साखळी. बहुतेक लसी 2 ते 8 °C ला ठेवतात.
+Cold chain (शीत साखळी): 2 to 8 °C for most vaccines || Herd immunity (समूह प्रतिकारशक्ती): Most people immune, so others are also safe || Pasteurisation (पाश्चरीकरण): Heating milk to kill germs || Quarantine (विलगीकरण): Healthy people exposed to a disease kept apart
+Some think colder is always better. Vaccines such as DPT, TT and hepatitis B are spoiled if they freeze.
+जितके थंड तितके चांगले असे वाटते. पण DPT, TT, हिपॅटायटिस B अशा लसी गोठल्यास निकामी होतात.
+Oral polio vaccine is the most heat sensitive vaccine in common use. | नेहमीच्या लसींत तोंडावाटे पोलिओ लस उष्णतेला सर्वात संवेदनशील आहे. || The vaccine vial monitor (VVM) changes colour when heated too much. | जास्त उष्णता लागल्यास लसीच्या कुपीवरील VVM चा रंग बदलतो. || eVIN is India's digital system for tracking vaccine stock. | लसींच्या साठ्यावर लक्ष ठेवणारी भारताची डिजिटल प्रणाली eVIN.
+#P23-7|23|4
+Which pair is <b>wrongly</b> matched?
+कोणती जोडी <b>चुकीची</b> आहे?
+World Health Day: 7 April|World TB Day: 24 March|World AIDS Day: 1 December|World Blood Donor Day: 14 November
+जागतिक आरोग्य दिन: 7 एप्रिल|जागतिक क्षयरोग दिन: 24 मार्च|जागतिक एड्स दिन: 1 डिसेंबर|जागतिक रक्तदाता दिन: 14 नोव्हेंबर
+World Blood Donor Day is 14 June, the birthday of Karl Landsteiner, who discovered the ABO blood groups. 14 November is World Diabetes Day.
+जागतिक रक्तदाता दिन 14 जूनला, ABO रक्तगट शोधणाऱ्या कार्ल लँडस्टायनर यांच्या जन्मदिनी असतो. 14 नोव्हेंबर हा जागतिक मधुमेह दिन.
+24 March (24 मार्च): Koch announced the TB germ in 1882 || 7 April (7 एप्रिल): WHO founded in 1948 || 14 June (14 जून): Blood Donor Day | Landsteiner || 14 November (14 नोव्हेंबर): Diabetes Day | Banting
+Both days fall on the 14th, so the months are exchanged. Join the name of the scientist with the date.
+दोन्ही दिवस 14 तारखेला असल्याने महिन्यांची अदलाबदल होते. तारखेला शास्त्रज्ञाचे नाव जोडा.
+World No Tobacco Day is 31 May. | जागतिक तंबाखूविरोधी दिन 31 मे. || World Malaria Day is 25 April. | जागतिक हिवताप दिन 25 एप्रिल. || National Doctors' Day in India is 1 July (Dr B.C. Roy). | भारतात राष्ट्रीय डॉक्टर दिन 1 जुलै (डॉ. बी. सी. रॉय).
+#P23-8|23|1
+In a hospital, used needles should be put into:
+रुग्णालयात वापरलेल्या सुया कोठे टाकाव्यात?
+White translucent puncture-proof container|Yellow bag|Red bag|Blue box
+पांढरा पारभासक, छिद्र न पडणारा डबा|पिवळी पिशवी|लाल पिशवी|निळा डबा
+Needles and blades can pierce a bag and hurt the workers, and can spread HIV and hepatitis B. So they go into a white, translucent container that cannot be pierced.
+सुया आणि पाती पिशवी फाडून कर्मचाऱ्यांना इजा करू शकतात आणि HIV, हिपॅटायटिस B पसरवू शकतात. म्हणून त्या छिद्र न पडणाऱ्या पांढऱ्या पारभासक डब्यात टाकतात.
+White (पांढरा): Needles, scalpels, blades || Yellow (पिवळा): Body parts, soiled dressing, expired medicines || Red (लाल): Tubes, catheters, gloves || Blue (निळा): Broken glass, vials, metal implants
+Glass is also sharp, so students put needles in the blue box. Blue is for glass and metal implants; needles have their own white container.
+काचही धारदार असते, म्हणून सुया निळ्या डब्यात टाकाव्यात असे वाटते. निळा डबा काच आणि धातूच्या रोपणांसाठी; सुयांसाठी वेगळा पांढरा डबा.
+The Bio-Medical Waste Rules in force are of 2016. | लागू असलेले जैववैद्यकीय कचरा नियम 2016 चे आहेत. || A syringe without its needle goes into the red bag. | सुई काढलेली सिरिंज लाल पिशवीत टाकतात. || Chlorinated plastic bags are to be phased out, as burning them makes dioxins. | क्लोरीनयुक्त प्लास्टिक पिशव्या जाळल्याने डायऑक्सिन तयार होतात, म्हणून त्यांचा वापर बंद करायचा आहे.
+#P23-9|23|2
+The working conditions of an autoclave for sterilising instruments are usually:
+उपकरणे निर्जंतुक करण्यासाठी ऑटोक्लेव्हची नेहमीची स्थिती कोणती?
+100 °C, no pressure, 5 minutes|121 °C, 15 lb pressure, 15 minutes|72 °C, no pressure, 15 seconds|160 °C, dry air, 5 minutes
+100 °C, दाब नाही, 5 मिनिटे|121 °C, 15 lb दाब, 15 मिनिटे|72 °C, दाब नाही, 15 सेकंद|160 °C, कोरडी हवा, 5 मिनिटे
+Under pressure water boils above 100 °C. At 15 lb per square inch, steam reaches 121 °C, which kills even bacterial spores in about 15 minutes. A pressure cooker works in the same way.
+दाबाखाली पाणी 100 °C पेक्षा जास्त तापमानाला उकळते. चौरस इंचाला 15 lb दाबाला वाफ 121 °C पर्यंत पोहोचते आणि सुमारे 15 मिनिटांत जीवाणूंचे बीजाणूही मरतात. प्रेशर कुकर याच तत्त्वावर चालतो.
+Autoclave (ऑटोक्लेव्ह): 121 °C, 15 lb, 15 min | moist heat || Hot air oven (उष्ण हवा भट्टी): 160 °C, about 2 hours | glassware || Pasteurisation HTST (पाश्चरीकरण): 72 °C, 15 s | milk || Boiling (उकळणे): 100 °C | does not kill all spores
+Boiling water seems enough, but many spores live through 100 °C. That is why pressure is used.
+उकळणे पुरेसे वाटते, पण अनेक बीजाणू 100 °C ला जिवंत राहतात. म्हणूनच दाब वापरतात.
+Moist heat kills by coagulating proteins; dry heat by oxidising them. | ओली उष्णता प्रथिने साकळवून, तर कोरडी उष्णता त्यांचे ऑक्सिडीकरण करून जंतू मारते. || UHT milk is heated to about 135 °C for a few seconds. | UHT दूध काही सेकंद सुमारे 135 °C ला तापवतात. || Charles Chamberland made the autoclave in 1879. | ऑटोक्लेव्ह चार्ल्स चेंबरलँड यांनी 1879 मध्ये तयार केला.
+#P23-10|23|3
+A person is 1.60 m tall and weighs 64 kg. The body mass index (BMI) is:
+एका व्यक्तीची उंची 1.60 m आणि वजन 64 kg आहे. तिचा BMI किती?
+40|21|25|60
+=
+BMI = weight in kg ÷ (height in m)² = 64 ÷ (1.60 × 1.60) = 64 ÷ 2.56 = 25. By WHO, 25 and above is overweight.
+BMI = वजन (kg) ÷ उंची (m)² = 64 ÷ (1.60 × 1.60) = 64 ÷ 2.56 = 25. WHO नुसार 25 आणि त्यापुढे जादा वजन.
+BMI (बीएमआय): kg ÷ m² | 64 ÷ 2.56 = 25 || Broca index (ब्रोका निर्देशांक): 160 − 100 = 60 kg | ideal weight || Normal BMI (सामान्य BMI): 18.5 to 24.9 || Obesity (लठ्ठपणा): 30 and above by WHO
+40 comes when height is not squared (64 ÷ 1.6), and 60 is the Broca ideal weight. Both wait as options.
+उंचीचा वर्ग न केल्यास 64 ÷ 1.6 = 40 येते, आणि 60 हे ब्रोकाचे आदर्श वजन आहे. दोन्ही पर्यायांत दिले आहेत.
+BMI below 18.5 is underweight. | BMI 18.5 पेक्षा कमी म्हणजे कमी वजन. || BMI does not show how much of the weight is muscle or fat. | वजनातील स्नायू आणि चरबी यांचे प्रमाण BMI दाखवत नाही. || Marasmus and kwashiorkor are diseases of too little energy and protein. | मॅरास्मस आणि क्वाशिओर्कर हे ऊर्जा आणि प्रथिनांच्या कमतरतेचे रोग.
+#P23-11|23|2
+Assertion (A): A new influenza vaccine is needed almost every year.<br>Reason (R): The surface proteins of the influenza virus change quickly.
+विधान (A): इन्फ्लुएन्झाची लस जवळजवळ दरवर्षी नवीन लागते.<br>कारण (R): इन्फ्लुएन्झा विषाणूच्या पृष्ठभागावरील प्रथिने लवकर बदलतात.
+Both are true, but (R) does not explain (A)|Both are true and (R) explains (A)|(A) is true, (R) is false|(A) is false, (R) is true
+दोन्ही बरोबर, पण (R) हे (A) चे स्पष्टीकरण नाही|दोन्ही बरोबर आणि (R) हे (A) चे स्पष्टीकरण|(A) बरोबर, (R) चूक|(A) चूक, (R) बरोबर
+Antibodies recognise the surface proteins H and N of the virus. When these change by mutation, the old antibodies no longer fit. So the vaccine is made afresh to match the new strain.
+प्रतिपिंडे विषाणूच्या पृष्ठभागावरील H आणि N प्रथिने ओळखतात. उत्परिवर्तनाने ती बदलली की जुनी प्रतिपिंडे जुळत नाहीत. म्हणून नवीन प्रकाराशी जुळणारी लस पुन्हा तयार करतात.
+Influenza (इन्फ्लुएन्झा): Changes quickly | yearly vaccine || Measles (गोवर): Hardly changes | two doses protect for life || HIV (एचआयव्ही): Changes very fast | no vaccine yet || Smallpox (देवी): Stable | eradicated in 1980
+The order of the first two options is changed here. Read each option fully; do not mark option 1 out of habit.
+येथे पहिल्या दोन पर्यायांचा क्रम बदलला आहे. सवयीने पर्याय 1 निवडू नका; प्रत्येक पर्याय पूर्ण वाचा.
+In H1N1, H is haemagglutinin and N is neuraminidase. | H1N1 मध्ये H म्हणजे haemagglutinin आणि N म्हणजे neuraminidase. || H1N1 is swine flu; H5N1 is bird flu. | H1N1 स्वाइन फ्लू; H5N1 बर्ड फ्लू. || Influenza virus has RNA as its genetic material. | इन्फ्लुएन्झा विषाणूची जनुकीय सामग्री RNA.
+#P23-12|23|1
+A person bitten by a snake is given anti-venom. This is an example of:
+साप चावलेल्या व्यक्तीला प्रतिविष देतात. हे कशाचे उदाहरण आहे?
+Artificial passive immunity|Artificial active immunity|Natural active immunity|Natural passive immunity
+कृत्रिम निष्क्रिय प्रतिकारशक्ती|कृत्रिम सक्रिय प्रतिकारशक्ती|नैसर्गिक सक्रिय प्रतिकारशक्ती|नैसर्गिक निष्क्रिय प्रतिकारशक्ती
+Anti-venom has ready-made antibodies, usually taken from the blood of horses given small doses of venom. The patient's body does not make them, so it is passive. It works at once but does not last long.
+प्रतिविषात तयार प्रतिपिंडे असतात; सहसा थोडे विष दिलेल्या घोड्यांच्या रक्तातून ती मिळवतात. रुग्णाचे शरीर ती तयार करत नाही, म्हणून ही निष्क्रिय. परिणाम लगेच होतो, पण जास्त काळ टिकत नाही.
+Passive (निष्क्रिय): Ready antibodies | quick | short life || Active (सक्रिय): Body makes antibodies | slow | long life || Anti-venom (प्रतिविष): Made in horses || Tetanus injection after a wound (जखमेनंतरची TT): Active | toxoid
+There is no time for the body to make its own antibodies after a snake bite. That is why a vaccine-like active method cannot be used.
+सर्पदंशानंतर शरीराला स्वतःची प्रतिपिंडे तयार करायला वेळ नसतो. म्हणून लसीसारखी सक्रिय पद्धत वापरता येत नाही.
+The "Big Four" snakes of India: cobra, krait, Russell's viper, saw-scaled viper. | भारतातील चार प्रमुख विषारी साप: नाग, मण्यार, घोणस, फुरसे. || Cobra and krait venom acts on nerves; viper venom on blood. | नाग आणि मण्यारचे विष चेतासंस्थेवर; घोणस आणि फुरसेचे रक्तावर. || Haffkine, Mumbai, is known for making anti-venom. | मुंबईची हाफकिन संस्था प्रतिविष निर्मितीसाठी ओळखली जाते.
+#P23-13|23|4
+Arrange these in the order of time, earliest first:<br>(a) Penicillin discovered (b) Smallpox vaccine (c) Smallpox declared eradicated (d) Germ of TB found
+कालक्रमानुसार मांडा, सर्वात आधीचे प्रथम:<br>(a) पेनिसिलिनचा शोध (b) देवीची लस (c) देवीचे निर्मूलन जाहीर (d) क्षयाच्या जीवाणूचा शोध
+b, a, d, c|d, b, a, c|b, d, c, a|b, d, a, c
+=
+Smallpox vaccine: Jenner, 1796. TB germ: Koch, 1882. Penicillin: Fleming, 1928. Smallpox eradicated: WHO, 1980. So b, d, a, c.
+देवीची लस: जेन्नर, 1796. क्षयाचा जीवाणू: कॉख, 1882. पेनिसिलिन: फ्लेमिंग, 1928. देवीचे निर्मूलन: WHO, 1980. म्हणून b, d, a, c.
+1796 (1796 साल): Jenner | smallpox vaccine || 1882 (1882 साल): Koch | TB germ || 1928 (1928 साल): Fleming | penicillin || 1980 (1980 साल): WHO | smallpox eradicated
+Koch and Fleming are the pair most often exchanged. Germs were found first; medicines to kill them came later.
+कॉख आणि फ्लेमिंग यांचा क्रम अनेकदा बदलतो. आधी जंतू सापडले; त्यांना मारणारी औषधे नंतर आली.
+Pasteur first used the rabies vaccine on a boy, Joseph Meister, in 1885. | पाश्चर यांनी 1885 मध्ये जोसेफ माइस्टर या मुलावर रेबीज लस प्रथम वापरली. || Fleming, Florey and Chain shared the 1945 Nobel Prize for penicillin. | पेनिसिलिनसाठी फ्लेमिंग, फ्लोरे आणि चेन यांना 1945 चे नोबेल मिळाले. || The last natural case of smallpox was in Somalia in 1977. | देवीचा शेवटचा नैसर्गिक रुग्ण 1977 मध्ये सोमालियात आढळला.
+#P23-14|23|3
+HPV vaccine is given mainly to prevent:
+HPV लस मुख्यतः कशाच्या प्रतिबंधासाठी देतात?
+Breast cancer|Lung cancer|Cancer of the cervix|Blood cancer
+स्तनाचा कर्करोग|फुफ्फुसाचा कर्करोग|गर्भाशयमुखाचा कर्करोग|रक्ताचा कर्करोग
+Almost all cancer of the cervix is caused by the human papillomavirus (HPV). The vaccine stops the infection, so it prevents this cancer. It works best when given to girls before they are exposed, at about 9 to 14 years.
+गर्भाशयमुखाचा जवळजवळ सर्व कर्करोग ह्युमन पॅपिलोमा विषाणूमुळे (HPV) होतो. लस हा संसर्ग रोखते, म्हणून कर्करोगही टळतो. संसर्गापूर्वी, सुमारे 9 ते 14 वर्षांच्या मुलींना दिल्यास ती सर्वात प्रभावी ठरते.
+HPV (एचपीव्ही): Cancer of the cervix | vaccine available || Hepatitis B virus (हिपॅटायटिस B विषाणू): Liver cancer | vaccine available || Tobacco (तंबाखू): Mouth and lung cancer || Leukaemia (रक्ताचा कर्करोग): Too many abnormal white blood cells
+Breast cancer is the most common cancer in Indian women, so it attracts attention. But it is not caused by a virus, and there is no vaccine for it.
+भारतीय स्त्रियांत स्तनाचा कर्करोग सर्वाधिक असल्याने तो पर्याय फसवतो. पण तो विषाणूमुळे होत नाही आणि त्यावर लस नाही.
+CERVAVAC is India's own HPV vaccine, by the Serum Institute. | CERVAVAC ही सीरम इन्स्टिट्यूटची भारतीय HPV लस. || The Pap smear test finds cancer of the cervix early. | Pap smear चाचणीने गर्भाशयमुखाचा कर्करोग लवकर कळतो. || Hepatitis B vaccine is also called an anti-cancer vaccine. | हिपॅटायटिस B लसीलाही कर्करोगविरोधी लस म्हणतात.
+#P23-15|23|2
+Which disease has <b>no</b> vaccine in general use so far?
+पुढीलपैकी कोणत्या रोगावर अजून सर्वसाधारण वापरात लस <b>नाही</b>?
+Rabies|AIDS|Yellow fever|Rubella
+रेबीज|एड्स|पीतज्वर|रुबेला
+HIV changes its surface very quickly and hides inside the helper T cells, the very cells that guide immunity. So no vaccine has succeeded yet. Treatment is with antiretroviral medicines (ART).
+HIV आपला पृष्ठभाग फार लवकर बदलतो आणि प्रतिकारशक्ती चालवणाऱ्या सहायक T पेशींतच लपतो. म्हणून अजून कोणतीही लस यशस्वी झालेली नाही. उपचार ART औषधांनी करतात.
+AIDS (एड्स): No vaccine | ART only || Rabies (रेबीज): Killed virus vaccine | also given after a bite || Yellow fever (पीतज्वर): Live vaccine | needed for travel to some countries || Rubella (रुबेला): Live vaccine | part of MR
+Students think rabies cannot be prevented because it is always fatal. It is fatal after symptoms begin, but a vaccine given soon after the bite prevents it.
+रेबीज प्राणघातक असल्याने त्यावर लस नाही असे वाटते. लक्षणे दिसल्यावर तो घातक असतो, पण चावल्यानंतर लगेच दिलेली लस तो टाळते.
+HIV was identified in 1983 by Montagnier and Barré-Sinoussi. | HIV 1983 मध्ये माँटॅग्निए आणि बारे-सिनूसी यांनी ओळखला. || Rubella in early pregnancy can harm the baby's heart, eyes and ears. | गर्भावस्थेच्या सुरुवातीला रुबेला झाल्यास बाळाचे हृदय, डोळे, कान यांना इजा होते. || Yellow fever is spread by the <i>Aedes</i> mosquito. | पीतज्वर <i>Aedes</i> डासामुळे पसरतो.
+#P23-16|23|4
+Consider the following about ORS:<br>(a) It is used in diarrhoea.<br>(b) It contains salts and glucose.<br>(c) Glucose helps the intestine absorb sodium and water.<br>Which are correct?
+ORS विषयी पुढील विधानांचा विचार करा:<br>(a) ते अतिसारात वापरतात.<br>(b) त्यात क्षार आणि ग्लुकोज असतात.<br>(c) ग्लुकोजमुळे आतड्यात सोडियम आणि पाणी शोषले जाते.<br>कोणती विधाने बरोबर?
+Only (a)|(a) and (b)|(b) and (c)|(a), (b) and (c)
+फक्त (a)|(a) आणि (b)|(b) आणि (c)|(a), (b) आणि (c)
+In diarrhoea the body loses water and salts. ORS (Oral Rehydration Solution) puts them back. Sodium and glucose enter the intestinal cells together, and water follows them. So all three statements are true.
+अतिसारात शरीरातील पाणी आणि क्षार कमी होतात. ORS (Oral Rehydration Solution) ते भरून काढते. सोडियम आणि ग्लुकोज एकत्र आतड्याच्या पेशीत जातात आणि त्यांच्याबरोबर पाणी जाते. म्हणून तिन्ही विधाने बरोबर.
+ORS (ओआरएस): Sodium chloride, potassium chloride, sodium citrate, glucose || Zinc tablets (झिंक गोळ्या): Given for 14 days in child diarrhoea || Rotavirus vaccine (रोटाव्हायरस लस): Prevents one major cause of diarrhoea || Antibiotic (प्रतिजैविक): Not needed in most diarrhoea
+Glucose is thought to be only for energy or taste. Its main work in ORS is to carry sodium and water into the body.
+ग्लुकोज केवळ ऊर्जा किंवा चवीसाठी असते असे वाटते. ORS मध्ये त्याचे मुख्य काम सोडियम आणि पाणी शरीरात नेण्याचे आहे.
+One packet of ORS is dissolved in one litre of clean water. | ORS चे एक पाकीट एक लिटर स्वच्छ पाण्यात विरघळवतात. || Dilip Mahalanabis used ORS widely in 1971 in refugee camps. | दिलीप महालनोबिस यांनी 1971 मध्ये निर्वासित छावण्यांत ORS मोठ्या प्रमाणात वापरले. || Total osmolarity of WHO ORS is 245 mOsm per litre. | WHO च्या ORS ची एकूण osmolarity 245 mOsm प्रति लिटर.
+#P23-17|23|1
+Which scientist gave the germ theory proof with the swan-neck flask and also made the rabies vaccine?
+हंसाच्या मानेसारख्या चंचुपात्राने जंतू सिद्धांत सिद्ध करणारे आणि रेबीज लस तयार करणारे शास्त्रज्ञ कोण?
+Louis Pasteur|Robert Koch|Joseph Lister|Edward Jenner
+लुई पाश्चर|रॉबर्ट कॉख|जोसेफ लिस्टर|एडवर्ड जेन्नर
+Pasteur boiled broth in a flask with a long bent neck. Air could enter, but dust and germs stayed in the bend, and the broth did not spoil. This showed that germs come from other germs. Pasteur made the rabies vaccine in 1885.
+पाश्चर यांनी लांब वाकड्या मानेच्या चंचुपात्रात रस्सा उकळला. हवा आत जात होती, पण धूळ आणि जंतू वाकणात अडकले आणि रस्सा खराब झाला नाही. यावरून जंतू जंतूंपासूनच निर्माण होतात हे सिद्ध झाले. 1885 मध्ये त्यांनी रेबीज लस तयार केली.
+Pasteur (पाश्चर): Swan-neck flask, rabies vaccine, pasteurisation || Koch (कॉख): Germs of TB, cholera, anthrax | Koch's postulates || Lister (लिस्टर): Antiseptic surgery | carbolic acid || Jenner (जेन्नर): Smallpox vaccine
+Koch and Pasteur both worked on germs. Koch showed which germ causes which disease; Pasteur showed that germs do not arise by themselves.
+कॉख आणि पाश्चर दोघांनी जंतूंवर काम केले. कोणता जंतू कोणता रोग करतो हे कॉख यांनी, तर जंतू आपोआप निर्माण होत नाहीत हे पाश्चर यांनी दाखवले.
+World Rabies Day is 28 September, the day Pasteur died. | जागतिक रेबीज दिन 28 सप्टेंबर, पाश्चर यांचा स्मृतिदिन. || Lister used carbolic acid (phenol) as an antiseptic. | लिस्टर यांनी कार्बोलिक आम्ल (फिनॉल) जंतुनाशक म्हणून वापरले. || Silkworm disease was also studied by Pasteur. | रेशीम किड्यांच्या रोगाचाही पाश्चर यांनी अभ्यास केला.
+#P23-18|23|3
+Vitamin A solution is given to children under the national programme mainly to prevent:
+राष्ट्रीय कार्यक्रमात बालकांना जीवनसत्त्व A चे द्रावण मुख्यतः कशाच्या प्रतिबंधासाठी देतात?
+Rickets|Scurvy|Night blindness and dryness of the eye|Goitre
+मुडदूस|स्कर्व्ही|रातांधळेपणा आणि डोळ्यांची शुष्कता|गलगंड
+Vitamin A is needed to make rhodopsin, the pigment that helps us see in dim light, and to keep the eye surface healthy. Its lack causes night blindness, then dryness (xerophthalmia), and at last loss of sight.
+अंधुक प्रकाशात पाहण्यास मदत करणारे रोडॉप्सिन तयार करण्यासाठी आणि डोळ्याचा पृष्ठभाग निरोगी ठेवण्यासाठी जीवनसत्त्व A लागते. कमतरतेमुळे रातांधळेपणा, नंतर शुष्कता (xerophthalmia) आणि शेवटी अंधत्व येते.
+Vitamin A (जीवनसत्त्व A): Night blindness, xerophthalmia || Vitamin D (जीवनसत्त्व D): Rickets in children || Vitamin C (जीवनसत्त्व C): Scurvy, bleeding gums || Iodine (आयोडीन): Goitre | iodised salt
+Vitamin A is given with the measles vaccine at 9 months, so some think it is a vaccine. It is a nutrient, not a vaccine.
+9 महिन्यांना गोवरच्या लसीबरोबर जीवनसत्त्व A देतात, म्हणून काहींना ती लस वाटते. ते पोषकद्रव्य आहे, लस नाही.
+The first dose is 1 lakh IU at 9 months; later doses are 2 lakh IU. | पहिली मात्रा 9 महिन्यांना 1 लाख IU; पुढील मात्रा 2 लाख IU. || Doses are repeated every six months up to 5 years of age. | 5 वर्षांपर्यंत दर सहा महिन्यांनी मात्रा देतात. || Golden Rice carries beta-carotene, from which vitamin A is made. | गोल्डन राइसमध्ये बीटा-कॅरोटीन असते, ज्यापासून जीवनसत्त्व A बनते.
+#P23-19|23|2
+Covaxin and Covishield, both used in India for COVID-19, differ because:
+भारतात COVID-19 साठी वापरलेल्या कोव्हॅक्सिन आणि कोव्हिशिल्ड यांत काय फरक आहे?
+both are mRNA vaccines but of different companies|Covaxin has inactivated virus; Covishield uses a viral vector|Covaxin is a toxoid; Covishield is live|Covaxin is oral; Covishield is injected
+दोन्ही mRNA लसी, फक्त कंपन्या वेगळ्या|कोव्हॅक्सिनमध्ये निष्क्रिय विषाणू; कोव्हिशिल्डमध्ये विषाणू वाहक|कोव्हॅक्सिन टॉक्सॉइड; कोव्हिशिल्ड जिवंत|कोव्हॅक्सिन तोंडावाटे; कोव्हिशिल्ड इंजेक्शनने
+Covaxin, by Bharat Biotech with ICMR, has the whole coronavirus killed by chemicals. Covishield, made by the Serum Institute, uses a harmless chimpanzee adenovirus to carry the gene of the spike protein.
+भारत बायोटेक आणि ICMR यांच्या कोव्हॅक्सिनमध्ये रसायनांनी निष्क्रिय केलेला संपूर्ण कोरोना विषाणू असतो. सीरम इन्स्टिट्यूटची कोव्हिशिल्ड चिंपांझीच्या निरुपद्रवी अ‍ॅडिनोविषाणूच्या मदतीने स्पाइक प्रथिनाचे जनुक पेशीत नेते.
+Covaxin (कोव्हॅक्सिन): Inactivated virus | Bharat Biotech + ICMR || Covishield (कोव्हिशिल्ड): Viral vector | Oxford-AstraZeneca, Serum Institute || Sputnik V (स्पुतनिक V): Viral vector | Russia || Pfizer, Moderna (फायझर, मॉडर्ना): mRNA
+mRNA vaccines were most in the news, so students take all COVID vaccines to be mRNA. Neither of the two main Indian vaccines is.
+बातम्यांत mRNA लसी जास्त असल्याने सर्व कोविड लसी mRNA वाटतात. भारतातील दोन्ही प्रमुख लसी तशा नाहीत.
+COVID-19 is caused by the SARS-CoV-2 virus. | COVID-19 हा SARS-CoV-2 विषाणूमुळे होतो. || Karikó and Weissman won the 2023 Nobel Prize for work behind mRNA vaccines. | mRNA लसींमागील संशोधनासाठी कॅरिको आणि वाइसमन यांना 2023 चे नोबेल. || ZyCoV-D is the first DNA vaccine approved for humans, made in India. | ZyCoV-D ही मानवासाठी मान्यता मिळालेली पहिली DNA लस, भारतात तयार झाली.
+#P23-20|23|1
+Isolation differs from quarantine because isolation is for:
+Isolation आणि quarantine यांत फरक असा की isolation कोणासाठी असते?
+persons who are already ill|healthy persons who were exposed to the disease|all travellers|only animals
+आधीच आजारी असलेल्या व्यक्ती|रोगाच्या संपर्कात आलेल्या निरोगी व्यक्ती|सर्व प्रवासी|फक्त प्राणी
+Isolation keeps an ill person away from healthy people while they can spread the disease. Quarantine keeps apart a healthy person who was exposed, until the longest incubation period is over.
+Isolation म्हणजे आजारी व्यक्तीला संसर्ग पसरण्याच्या काळात निरोगी लोकांपासून दूर ठेवणे. Quarantine म्हणजे संपर्कात आलेल्या निरोगी व्यक्तीला रोगाचा कमाल अधिशयन काळ संपेपर्यंत वेगळे ठेवणे.
+Isolation (आजाऱ्याचे विलगीकरण): Ill person || Quarantine (संपर्कातील व्यक्तीचे विलगीकरण): Healthy but exposed || Incubation period (अधिशयन काळ): From entry of the germ to the first symptom || Epidemic, pandemic (साथ, महामारी): One region | many countries
+In daily talk both words are used in one sense. In the exam, look for "ill" or "exposed" in the option.
+रोजच्या बोलण्यात दोन्ही शब्द एकाच अर्थाने वापरतात. परीक्षेत पर्यायात "आजारी" की "संपर्कात आलेली" हे पाहा.
+Quarantine comes from the Italian word for forty days. | Quarantine हा शब्द "चाळीस दिवस" या इटालियन शब्दावरून आला. || Endemic: a disease always present in one area. | Endemic: एखाद्या भागात नेहमी आढळणारा रोग. || WHO declared COVID-19 a pandemic on 11 March 2020. | WHO ने 11 मार्च 2020 रोजी COVID-19 महामारी जाहीर केली.

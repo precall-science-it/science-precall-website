@@ -1,0 +1,133 @@
+#R26-67
+Chloramphenicol acts on many kinds of bacteria, both Gram positive and Gram negative, and also on rickettsia. An antibiotic with such a wide range is called broad spectrum. It stops bacteria from making protein by binding to the 50S part of their ribosome.
+क्लोरॅम्फेनिकॉल ग्रॅम पॉझिटिव्ह आणि ग्रॅम निगेटिव्ह अशा अनेक जीवाणूंवर, तसेच रिकेट्सियावर परिणाम करते. इतक्या मोठ्या व्याप्तीच्या प्रतिजैविकाला broad spectrum (विस्तृत व्याप्ती) म्हणतात. ते जीवाणूच्या रायबोसोमच्या 50S भागाला चिकटून प्रथिननिर्मिती थांबवते.
+Broad spectrum (विस्तृत व्याप्ती): Many kinds of bacteria | chloramphenicol, tetracycline || Narrow spectrum (मर्यादित व्याप्ती): Few kinds | penicillin G || Limited spectrum (एकाच प्रकारावर): One organism or disease | isoniazid, only for TB || Antiseptic (जंतुनाशक): Used on skin | Dettol, iodine
+An antibiotic is taken into the body; an antiseptic is put on living skin. Chloramphenicol is an antibiotic, so any option with (d) is wrong.
+प्रतिजैविक शरीरात घेतात; antiseptic त्वचेवर लावतात. क्लोरॅम्फेनिकॉल प्रतिजैविक आहे, म्हणून (d) असलेला प्रत्येक पर्याय चूक.
+Chloramphenicol was first obtained from <i>Streptomyces venezuelae</i> in 1947. | क्लोरॅम्फेनिकॉल 1947 मध्ये <i>Streptomyces venezuelae</i> पासून प्रथम मिळाले. || It was long used for typhoid; its serious side effect is on bone marrow (aplastic anaemia). | ते दीर्घकाळ विषमज्वरासाठी वापरले; अस्थिमज्जेवर त्याचा गंभीर दुष्परिणाम होतो (aplastic anaemia). || Antibiotics do not act on viruses. | प्रतिजैविके विषाणूंवर परिणाम करत नाहीत.
+#B25-80
+World Diabetes Day is on 14 November, the birthday of Frederick Banting. Banting and Charles Best discovered insulin in 1921. In diabetes the body makes too little insulin or cannot use it well, so blood sugar stays high.
+जागतिक मधुमेह दिन 14 नोव्हेंबरला, फ्रेडरिक बँटिंग यांच्या जन्मदिनी असतो. बँटिंग आणि चार्ल्स बेस्ट यांनी 1921 मध्ये इन्सुलिनचा शोध लावला. मधुमेहात शरीरात इन्सुलिन कमी तयार होते किंवा त्याचा नीट वापर होत नाही, म्हणून रक्तातील साखर जास्त राहते.
+14 June (14 जून): World Blood Donor Day | birthday of Karl Landsteiner || 29 September (29 सप्टेंबर): World Heart Day || 7 April (7 एप्रिल): World Health Day | WHO founded in 1948 || 14 November (14 नोव्हेंबर): World Diabetes Day | also Children's Day in India
+All four dates are real health days, so guessing does not work. Link 14 November with Banting, and 14 June with Landsteiner and blood groups.
+चारही तारखा खऱ्या आरोग्य दिनांच्या आहेत, म्हणून अंदाज चालत नाही. 14 नोव्हेंबर बँटिंगशी, 14 जून लँडस्टायनर आणि रक्तगटांशी जोडा.
+World TB Day is 24 March; World AIDS Day is 1 December. | जागतिक क्षयरोग दिन 24 मार्च; जागतिक एड्स दिन 1 डिसेंबर. || Insulin is made by the beta cells of the pancreas. | इन्सुलिन स्वादुपिंडातील बीटा पेशी तयार करतात. || The symbol of diabetes awareness is a blue circle. | मधुमेह जनजागृतीचे चिन्ह निळे वर्तुळ आहे.
+#B24-69
+BCG is injected into the upper layer of the skin (intradermal) on the left upper arm. The dose is very small, and a small swelling appears, which later leaves a scar. It protects against severe tuberculosis in children.
+BCG लस डाव्या दंडावर त्वचेच्या वरच्या थरात (intradermal) देतात. मात्रा खूप लहान असते; तेथे लहान फुगवटा येतो आणि नंतर व्रण राहतो. ही लस मुलांना गंभीर क्षयरोगापासून संरक्षण देते.
+BCG (बीसीजी): Intradermal | live attenuated | TB || TT (टीटी): Intramuscular | toxoid | tetanus || Japanese encephalitis (जपानी मेंदूज्वर): Under the skin or in the muscle, as per the vaccine || Yellow fever (पीतज्वर): Subcutaneous | live attenuated
+Intradermal means <i>into</i> the skin; subcutaneous means <i>under</i> the skin. The words look alike, so match each vaccine with its route.
+Intradermal म्हणजे त्वचेच्या <i>आत</i>; subcutaneous म्हणजे त्वचेच्या <i>खाली</i>. शब्द सारखे वाटतात, म्हणून लस आणि मार्ग यांची जोडी लक्षात ठेवा.
+BCG = Bacillus Calmette-Guérin, made from <i>Mycobacterium bovis</i>. | BCG = Bacillus Calmette-Guérin; ती <i>Mycobacterium bovis</i> पासून तयार केली. || Measles-rubella vaccine is given subcutaneously. | गोवर-रुबेला लस त्वचेखाली देतात. || Oral polio and rotavirus vaccines are given by mouth. | तोंडावाटे पोलिओ आणि रोटाव्हायरस लस तोंडाने देतात.
+#B24-70
+Under the Bio-Medical Waste Management Rules, 2016, human anatomical waste such as tissues, organs and body parts goes into the yellow bag. This waste is then burnt in an incinerator or buried deep.
+जैववैद्यकीय कचरा व्यवस्थापन नियम, 2016 नुसार ऊती, अवयव, शरीराचे भाग असा मानवी शारीरिक कचरा पिवळ्या पिशवीत टाकतात. हा कचरा नंतर भस्मकात जाळतात किंवा खोल पुरतात.
+Yellow bag (पिवळी पिशवी): Body parts, soiled cotton, expired medicines | incineration || Red bag (लाल पिशवी): Plastic such as tubing, IV sets, gloves | recycled after autoclaving || White translucent (पांढरा पारभासक डबा): Needles, blades | puncture proof || Blue (निळा): Glass, metal implants
+Red reminds students of blood, so they choose the red bag. Red is for plastic waste that can be recycled.
+लाल रंगामुळे रक्त आठवते आणि विद्यार्थी लाल पिशवी निवडतात. लाल पिशवी पुनर्वापर होणाऱ्या प्लास्टिक कचऱ्यासाठी आहे.
+Untreated bio-medical waste must not be stored beyond 48 hours. | प्रक्रिया न केलेला जैववैद्यकीय कचरा 48 तासांपेक्षा जास्त साठवू नये. || Waste is separated at the place where it is produced. | कचरा जेथे निर्माण होतो तेथेच वेगळा करतात. || Blood bags also go into the yellow bag. | रक्ताच्या पिशव्याही पिवळ्या पिशवीत टाकतात.
+#C24-80
+Haffkine Bio-Pharmaceutical Corporation (Mumbai), Panacea Biotec and Biomed (Ghaziabad) have made oral polio vaccine. The National Institute of Nutrition, Hyderabad, does research on food and nutrition; it does not make vaccines. So (a), (b) and (c).
+हाफकिन जीव-औषध निर्माण महामंडळ (मुंबई), पॅनेशिया बायोटेक आणि बायोमेड (गाझियाबाद) यांनी तोंडावाटे देण्याची पोलिओ लस तयार केली आहे. हैदराबादची राष्ट्रीय पोषण संस्था अन्न आणि पोषणावर संशोधन करते; ती लस तयार करत नाही. म्हणून (a), (b) आणि (c).
+Haffkine (हाफकिन): Mumbai | polio vaccine || Panacea Biotec (पॅनेशिया बायोटेक): Private company | polio vaccine || Serum Institute (सीरम इन्स्टिट्यूट): Pune | Covishield, measles || National Institute of Nutrition (राष्ट्रीय पोषण संस्था): Hyderabad | under ICMR | research only
+Hyderabad is known for vaccines because of Bharat Biotech, so (d) looks possible. Read the name of the institute: it is about nutrition.
+भारत बायोटेकमुळे हैदराबाद लसींसाठी प्रसिद्ध आहे, म्हणून (d) शक्य वाटते. संस्थेचे नाव वाचा: ती पोषणासाठी आहे.
+Waldemar Haffkine developed the plague vaccine in Mumbai in 1897. | वाल्डेमार हाफकिन यांनी 1897 मध्ये मुंबईत प्लेगची लस विकसित केली. || WHO declared India and its region polio free on 27 March 2014. | WHO ने 27 मार्च 2014 रोजी भारतासह या विभागाला पोलिओमुक्त घोषित केले. || Oral polio vaccine has a live weakened virus. | तोंडावाटे पोलिओ लसीत जिवंत पण दुर्बल विषाणू असतो.
+#B22-84
+Edward Jenner, an English doctor, saw that milkmaids who had cowpox did not get smallpox. In 1796 Jenner gave cowpox material to a boy, James Phipps, who was then protected from smallpox. This was the first vaccine.
+इंग्लिश डॉक्टर एडवर्ड जेन्नर यांनी पाहिले की गोस्तन देवी झालेल्या गवळणींना देवी रोग होत नाही. 1796 मध्ये त्यांनी जेम्स फिप्स या मुलाला गोस्तन देवीचे द्रव्य टोचले आणि त्याला देवीपासून संरक्षण मिळाले. हीच पहिली लस.
+Edward Jenner (एडवर्ड जेन्नर): Smallpox vaccine | 1796 || Louis Pasteur (लुई पाश्चर): Rabies and anthrax vaccines | pasteurisation || Alexander Fleming (अलेक्झांडर फ्लेमिंग): Penicillin | 1928 || Selman Waksman (सेल्मन वाक्समन): Streptomycin | used for TB
+Pasteur is called a father of microbiology and is linked with vaccines, so many mark Pasteur. The word vaccine itself comes from Jenner's work: <i>vacca</i> means cow.
+पाश्चर यांचे नाव लसींशी जोडलेले असल्याने अनेक जण तो पर्याय घेतात. Vaccine हा शब्दच जेन्नर यांच्या कार्यातून आला: <i>vacca</i> म्हणजे गाय.
+WHO declared smallpox eradicated in 1980. | WHO ने 1980 मध्ये देवी रोगाचे निर्मूलन जाहीर केले. || Smallpox is caused by the Variola virus. | देवी रोग Variola विषाणूमुळे होतो. || Smallpox is the only human disease eradicated so far. | आतापर्यंत निर्मूलन झालेला देवी हा एकमेव मानवी रोग आहे.
+#B22-85
+Ultraviolet light damages the DNA of germs, so they cannot multiply. It does not go deep into objects, so it is used for surfaces, air and operation theatres.
+अतिनील प्रकाश जंतूंच्या DNA ला इजा करतो, म्हणून त्यांची वाढ थांबते. तो वस्तूत खोल जात नाही, म्हणून पृष्ठभाग, हवा आणि शस्त्रक्रिया कक्ष निर्जंतुक करण्यासाठी वापरतात.
+Ultraviolet light (अतिनील प्रकाश): Surfaces and air | damages DNA || Autoclave (ऑटोक्लेव्ह): Instruments, media | steam at 121 °C, 15 lb pressure, 15 min || Infrared (अवरक्त): Heat | dry sterilising of loops and syringes || Sodium carbonate (सोडियम कार्बोनेट): Washing soda | cleaning
+The autoclave is the best-known method, so it is marked quickly. But a table or floor cannot be put into an autoclave; the question asks about surfaces.
+ऑटोक्लेव्ह ही सर्वात परिचित पद्धत असल्याने घाईत ती निवडली जाते. पण टेबल किंवा जमीन ऑटोक्लेव्हमध्ये ठेवता येत नाही; प्रश्न पृष्ठभागांबद्दल आहे.
+The most germ-killing UV wavelength is about 260 nm. | जंतू मारण्यासाठी सर्वात प्रभावी UV तरंगलांबी सुमारे 260 nm. || Disinfectant is for non-living things; antiseptic is for skin. | Disinfectant निर्जीव वस्तूंसाठी; antiseptic त्वचेसाठी. || Gamma rays sterilise syringes and other packed plastic items. | पॅक केलेल्या सिरिंज आणि प्लास्टिक वस्तू गॅमा किरणांनी निर्जंतुक करतात.
+#B21-70
+The Sabin vaccine is the oral polio vaccine (OPV), given as drops in the mouth. It has a live but weakened polio virus, which also builds protection inside the intestine.
+सॅबिन लस म्हणजे तोंडावाटे देण्याची पोलिओ लस (OPV); तिचे थेंब तोंडात देतात. तिच्यात जिवंत पण दुर्बल पोलिओ विषाणू असतो, जो आतड्यातही प्रतिकारशक्ती निर्माण करतो.
+Sabin (सॅबिन): Oral polio | live weakened virus || Salk (साल्क): Injected polio (IPV) | killed virus || BCG (बीसीजी): Intradermal injection | TB || MMR (एमएमआर): Subcutaneous injection | measles, mumps, rubella
+Sabin and Salk are both polio vaccines and are often exchanged. Memory key: Sa<b>b</b>in = <b>b</b>y mouth; Salk = shot.
+सॅबिन आणि साल्क दोन्ही पोलिओ लसी असल्याने अदलाबदल होते. लक्षात ठेवा: Sabin = drops (थेंब); Salk = shot (इंजेक्शन).
+The Salk vaccine came first, in 1955; Sabin's followed. | साल्क लस आधी, 1955 मध्ये आली; सॅबिन नंतर. || Rotavirus vaccine is also given by mouth. | रोटाव्हायरस लसही तोंडावाटे देतात. || Polio virus attacks the nerve cells of the spinal cord. | पोलिओ विषाणू मेरुरज्जूतील चेतापेशींवर हल्ला करतो.
+#B19-84
+DOTS means Directly Observed Treatment, Short-course. A health worker watches the TB patient swallow the medicines, so no dose is missed. A missed course makes TB bacteria resistant to the drugs.
+DOTS म्हणजे Directly Observed Treatment, Short-course. आरोग्य कर्मचारी क्षयरुग्णाला आपल्यासमोर गोळ्या घ्यायला लावतो, म्हणजे एकही मात्रा चुकत नाही. उपचार अर्धवट सोडल्यास क्षयाचे जीवाणू औषधांना दाद देत नाहीत.
+DOTS (डॉट्स): Tuberculosis | medicines taken before a health worker || ART (एआरटी): HIV/AIDS | antiretroviral therapy || TT/Td (टीटी/टीडी): Tetanus | vaccine || Widal test (विडाल चाचणी): Typhoid | blood test
+AIDS and TB often occur together, so the AIDS option attracts students. The treatment for HIV is ART; DOTS is for TB.
+एड्स आणि क्षयरोग अनेकदा एकत्र आढळतात, म्हणून एड्सचा पर्याय फसवतो. HIV चा उपचार ART; DOTS क्षयरोगासाठी.
+TB is caused by <i>Mycobacterium tuberculosis</i>, found by Robert Koch in 1882. | क्षयरोग <i>Mycobacterium tuberculosis</i> मुळे होतो; रॉबर्ट कॉख यांनी 1882 मध्ये तो शोधला. || First-line TB drugs: isoniazid, rifampicin, pyrazinamide, ethambutol. | क्षयरोगाची प्रमुख औषधे: आयसोनियाझिड, रिफाम्पिसिन, पायराझिनामाइड, इथॅम्ब्युटॉल. || The Nikshay portal keeps the record of TB patients in India. | भारतातील क्षयरुग्णांची नोंद निक्षय पोर्टलवर ठेवतात.
+#C18-58
+UIP is the Universal Immunization Programme. It gives free vaccines to all children and pregnant women. It grew out of the Expanded Programme on Immunization (EPI), begun in 1978.
+UIP म्हणजे Universal Immunization Programme (सार्वत्रिक लसीकरण कार्यक्रम). यात सर्व बालके आणि गर्भवती यांना मोफत लसी देतात. 1978 मध्ये सुरू झालेल्या विस्तारित लसीकरण कार्यक्रमातून (EPI) हा विकसित झाला.
+EPI (ईपीआय): 1978 | first national vaccine programme || UIP (यूआयपी): 1985 | all children and pregnant women || Mission Indradhanush (मिशन इंद्रधनुष): December 2014 | reach the missed children || Pulse Polio (पल्स पोलिओ): 1995 | drops to every child on the same day
+"Unique Identification" is familiar because of Aadhaar (UIDAI). The clue is the Ministry of Health, so think of vaccines.
+आधारमुळे (UIDAI) "Unique Identification" ओळखीचे वाटते. आरोग्य मंत्रालय हा संकेत आहे, म्हणून लसीकरण आठवा.
+UIP became part of the National Rural Health Mission in 2005. | UIP 2005 मध्ये राष्ट्रीय ग्रामीण आरोग्य अभियानाचा भाग झाला. || UIP began with six diseases: TB, diphtheria, pertussis, tetanus, polio, measles. | UIP सहा रोगांपासून सुरू झाला: क्षय, घटसर्प, डांग्या खोकला, धनुर्वात, पोलिओ, गोवर. || U-WIN is the digital platform that records these vaccinations. | या लसीकरणाची नोंद U-WIN या डिजिटल मंचावर होते.
+#C18-59
+D is the decimal reduction time: 1D kills 90% of the organisms and leaves one tenth. 12D therefore reduces them by 10 multiplied twelve times, that is 10¹². It is used in canning to destroy the endospores of <i>Clostridium botulinum</i>, which makes a deadly toxin.
+D म्हणजे दशमान घट काल: 1D मध्ये 90% जीव मरतात आणि एक दशांश उरतात. म्हणून 12D मध्ये ते 10¹² पटीने कमी होतात. प्राणघातक विष तयार करणाऱ्या <i>Clostridium botulinum</i> चे अंतर्बीजाणू (endospores) नष्ट करण्यासाठी डबाबंद अन्नात ही प्रक्रिया वापरतात.
+1D (एक दशमान घट): 90% killed | 1/10 left || 12D (बारा दशमान घट): Reduction of 10¹² | canned food, 121 °C for about 2.5 min || Pasteurisation (पाश्चरीकरण): 72 °C for 15 s | milk | does not kill spores || Autoclave (ऑटोक्लेव्ह): 121 °C, 15 min | kills spores also
+The number 12 misleads: it is not 12 bacteria and not 12 treatments. It is twelve decimal reductions.
+12 हा अंक फसवतो: 12 जीवाणू नाहीत आणि 12 प्रक्रियाही नाहीत. ही बारा वेळा दशमान घट आहे.
+Botulism affects the nerves and causes paralysis. | बोट्युलिझम चेतासंस्थेवर परिणाम करून पक्षाघात करतो. || <i>C. botulinum</i> grows without oxygen, so sealed cans are at risk. | <i>C. botulinum</i> ऑक्सिजनशिवाय वाढतो, म्हणून बंद डब्यांत धोका असतो. || Botox is made from the toxin of the same bacterium. | Botox याच जीवाणूच्या विषापासून तयार करतात.
+#B17-83
+Hepatitis B vaccine is a recombinant vaccine. The gene for the surface protein (HBsAg) of the virus is put into yeast, and the yeast makes the protein. There is no live virus in it. The Serum Institute, Pune, sells it.
+हिपॅटायटिस B लस ही रीकॉम्बिनंट लस आहे. विषाणूच्या पृष्ठभागावरील प्रथिनाचे (HBsAg) जनुक यीस्टमध्ये घालतात आणि यीस्ट ते प्रथिन तयार करते. तिच्यात जिवंत विषाणू नसतो. पुण्याची सीरम इन्स्टिट्यूट ती विकते.
+Hepatitis B (हिपॅटायटिस B): Recombinant | protein made in yeast || Measles (गोवर): Live attenuated virus || DTP (डीटीपी): Diphtheria and tetanus toxoids + killed pertussis bacteria || Covishield (कोव्हिशिल्ड): Viral vector | also by Serum Institute
+Option 2 also has hepatitis B in it. But the combined vaccine is mostly toxoids and killed bacteria; the recombinant vaccine asked for is hepatitis B alone.
+पर्याय 2 मध्येही हिपॅटायटिस B आहे. पण त्या एकत्रित लसीत मुख्यतः टॉक्सॉइड आणि मृत जीवाणू असतात; विचारलेली रीकॉम्बिनंट लस म्हणजे केवळ हिपॅटायटिस B.
+Hepatitis B was the first recombinant vaccine for humans, 1986. | हिपॅटायटिस B ही मानवासाठीची पहिली रीकॉम्बिनंट लस, 1986. || Hepatitis B spreads by blood; hepatitis A and E spread by water. | हिपॅटायटिस B रक्तातून; A आणि E पाण्यातून पसरतात. || Serum Institute of India was founded by Cyrus Poonawalla in 1966. | सीरम इन्स्टिट्यूटची स्थापना सायरस पूनावाला यांनी 1966 मध्ये केली.
+#R16-36
+(b) is correct: the main aim of NACP is to prevent new HIV infections and to give care and treatment. (a) is wrong: NACP is a central sector scheme paid for by the Centre, not shared 80 : 20 with the States.
+(b) बरोबर: नवीन HIV संसर्ग रोखणे आणि रुग्णांना काळजी व उपचार देणे हे NACP चे मुख्य उद्दिष्ट. (a) चूक: NACP ही केंद्र सरकारच्या खर्चाने चालणारी योजना आहे; खर्च राज्यांबरोबर 80 : 20 वाटला जात नाही.
+Central sector scheme (केंद्रीय क्षेत्र योजना): 100% money from the Centre | NACP || Centrally sponsored scheme (केंद्र पुरस्कृत योजना): Shared | often 60 : 40 || NACO (नॅको): Runs the programme | under the Ministry of Health
+A cost ratio in a statement looks exact and true. Check such figures with care, because they are the easiest part to change.
+विधानात खर्चाचे प्रमाण दिले की ते अचूक वाटते. असे आकडे काळजीपूर्वक तपासा, कारण तेच सहज बदलले जातात.
+NACP began in 1992; NACO runs it. | NACP 1992 मध्ये सुरू झाला; NACO तो चालवते. || HIV attacks the CD4 helper T cells. | HIV विषाणू CD4 सहायक T पेशींवर हल्ला करतो. || ELISA is the screening test; Western blot confirms it. | ELISA ही प्राथमिक चाचणी; Western blot ने खात्री करतात.
+#A16-84
+At birth, or as early as possible after it, a baby is given BCG, the zero dose of oral polio vaccine and the birth dose of hepatitis B. The other vaccines begin from the age of 6 weeks.
+जन्मावेळी किंवा त्यानंतर लवकरात लवकर बाळाला BCG, तोंडावाटे पोलिओची शून्य मात्रा आणि हिपॅटायटिस B ची जन्ममात्रा देतात. इतर लसी 6 आठवड्यांपासून सुरू होतात.
+At birth (जन्मावेळी): BCG, OPV-0, hepatitis B || 6, 10, 14 weeks (6, 10, 14 आठवडे): Pentavalent, OPV, rotavirus || 9 months (9 महिने): Measles-rubella first dose, vitamin A || 16 to 24 months (16 ते 24 महिने): MR second dose, DPT booster
+DTP is often taken as a birth vaccine. It starts at 6 weeks, now as part of the pentavalent vaccine.
+DTP जन्मावेळी देतात असे अनेकदा वाटते. ती 6 आठवड्यांपासून, आता पेंटाव्हॅलंट लसीत दिली जाते.
+Pentavalent = diphtheria, pertussis, tetanus, hepatitis B, Hib. | पेंटाव्हॅलंट = घटसर्प, डांग्या खोकला, धनुर्वात, हिपॅटायटिस B, Hib. || The birth dose of hepatitis B is best given within 24 hours. | हिपॅटायटिस B ची जन्ममात्रा 24 तासांच्या आत देणे उत्तम. || Colostrum, the first milk, gives the baby IgA antibodies. | पहिल्या चिकातून (colostrum) बाळाला IgA प्रतिपिंडे मिळतात.
+#A16-85
+Fleming found the enzyme lysozyme in 1921 and penicillin in 1928. Waksman discovered streptomycin with Albert Schatz. Jenner made the smallpox vaccine. Pasteur made the anthrax vaccine. So a-iii, b-iv, c-i, d-ii.
+फ्लेमिंग यांनी 1921 मध्ये लायसोझाइम आणि 1928 मध्ये पेनिसिलिन शोधले. वाक्समन यांनी अल्बर्ट शॅट्झ यांच्यासह स्ट्रेप्टोमायसिन शोधले. जेन्नर यांनी देवीची लस, तर पाश्चर यांनी अँथ्रॅक्सची लस तयार केली. म्हणून a-iii, b-iv, c-i, d-ii.
+Fleming (फ्लेमिंग): Lysozyme, penicillin || Waksman (वाक्समन): Streptomycin | gave the word antibiotic || Jenner (जेन्नर): Smallpox vaccine || Pasteur (पाश्चर): Anthrax and rabies vaccines
+Students look for penicillin next to Fleming and get confused when it is missing. Start from the sure pair, Jenner and smallpox: only option 1 has c-i.
+फ्लेमिंगसमोर पेनिसिलिन न दिसल्याने गोंधळ होतो. खात्रीच्या जोडीपासून सुरू करा: जेन्नर आणि देवी; c-i फक्त पर्याय 1 मध्ये आहे.
+Lysozyme is present in tears, saliva and egg white. | लायसोझाइम अश्रू, लाळ आणि अंड्याच्या पांढऱ्या भागात असते. || Streptomycin was the first effective medicine for TB. | स्ट्रेप्टोमायसिन हे क्षयरोगावरील पहिले प्रभावी औषध. || Koch found the germs of anthrax, TB and cholera. | कॉख यांनी अँथ्रॅक्स, क्षय आणि कॉलरा यांचे जीवाणू शोधले.
+#I16-85
+BCG protects against tuberculosis. Calmette and Guérin weakened <i>Mycobacterium bovis</i> by growing it again and again for 13 years. The vaccine was first used in 1921.
+BCG लस क्षयरोगापासून संरक्षण देते. काल्मेट आणि गेरँ यांनी <i>Mycobacterium bovis</i> हा जीवाणू 13 वर्षे पुन्हा पुन्हा वाढवून दुर्बल केला. ही लस प्रथम 1921 मध्ये वापरली.
+Tuberculosis (क्षयरोग): BCG | bacteria | through air || Typhoid (विषमज्वर): Typhoid conjugate vaccine | bacteria | food and water || Cholera (कॉलरा): Oral cholera vaccine | bacteria | water || Jaundice (कावीळ): A symptom of liver trouble | hepatitis A and B vaccines
+Jaundice is a sign, not one disease, so no single vaccine is "for jaundice". This removes option 4 at once.
+कावीळ हे लक्षण आहे, एक रोग नाही, म्हणून "कावीळची लस" अशी एकच लस नसते. यामुळे पर्याय 4 लगेच बाद होतो.
+BCG protects children best from TB of the brain covering and widespread TB. | BCG मुलांना मेंदूच्या आवरणाचा आणि शरीरभर पसरणाऱ्या क्षयापासून सर्वात चांगले संरक्षण देते. || BCG is a live attenuated bacterial vaccine. | BCG ही जिवंत पण दुर्बल जीवाणूंची लस आहे. || The Mantoux test shows TB infection. | मॅन्टू चाचणी क्षयाचा संसर्ग दाखवते.
+#A13-81
+Health education means giving knowledge and changing habits: about alcohol, smoking, open defecation, clean water and where to get health services. Vaccination and family planning operations are medical services done by health staff, not teaching. So (g) and (h).
+आरोग्य शिक्षण म्हणजे ज्ञान देणे आणि सवयी बदलणे: मद्यपान, धूम्रपान, उघड्यावर शौच, स्वच्छ पाणी, आरोग्य सेवा कोठे मिळतात याविषयी. लसीकरण आणि कुटुंब नियोजन शस्त्रक्रिया या आरोग्य कर्मचाऱ्यांनी द्यायच्या वैद्यकीय सेवा आहेत, शिक्षण नाही. म्हणून (g) आणि (h).
+Health education (आरोग्य शिक्षण): Knowledge, attitude, habits || Medical service (वैद्यकीय सेवा): Vaccination, surgery || Sanitation (स्वच्छता): Latrines, clean water || Primary health centre (प्राथमिक आरोग्य केंद्र): 30,000 people in plains | 20,000 in hilly and tribal areas
+Health education does tell people <i>why</i> to vaccinate, so (g) looks like a part of it. But the act of vaccinating is a service.
+लसीकरण <i>का</i> करावे हे आरोग्य शिक्षणात सांगतात, म्हणून (g) त्याचाच भाग वाटतो. पण प्रत्यक्ष लस देणे ही सेवा आहे.
+The Alma-Ata declaration on primary health care was in 1978. | प्राथमिक आरोग्य सेवेचा अल्मा-आटा जाहीरनामा 1978 चा. || A sub-centre serves 5,000 people in plains and 3,000 in hilly areas. | उपकेंद्र सपाट भागात 5,000 आणि डोंगराळ भागात 3,000 लोकांसाठी. || ASHA workers link villagers with the health system. | आशा कार्यकर्त्या गावकरी आणि आरोग्य यंत्रणा यांना जोडतात.
+#A11-35
+Broca index gives the ideal weight in kilograms: height in centimetres minus 100. For example, a person 165 cm tall should weigh about 165 − 100 = 65 kg.
+ब्रोका निर्देशांक किलोग्रॅममध्ये आदर्श वजन सांगतो: सेंटिमीटरमधील उंची वजा 100. उदाहरण: 165 cm उंचीच्या व्यक्तीचे वजन सुमारे 165 − 100 = 65 kg असावे.
+Broca index (ब्रोका निर्देशांक): Height in cm − 100 | ideal weight in kg || BMI (बीएमआय): Weight in kg ÷ (height in m)² | 18.5 to 24.9 is normal || Ponderal index (पाँडरल निर्देशांक): Height in cm ÷ cube root of weight in kg
+Options with weight and height look right because of BMI. BMI uses division; the question says "subtraction".
+BMI मुळे वजन आणि उंची असलेले पर्याय बरोबर वाटतात. BMI मध्ये भागाकार आहे; प्रश्नात "वजाबाकी" म्हटले आहे.
+BMI of 30 or more is obesity as per WHO. | WHO नुसार BMI 30 किंवा जास्त म्हणजे लठ्ठपणा. || BMI was given by Adolphe Quetelet. | BMI ची कल्पना अडॉल्फ क्वेटलेट यांची. || For Asian Indians, BMI of 23 or more is counted as overweight. | भारतीयांसाठी BMI 23 किंवा जास्त म्हणजे जादा वजन मानतात.
+#A11-39
+The key words are "continuous progressive improvement". When the health of a population improves step by step over time, it is called health development. The other terms describe activities, not this process of improvement.
+"सातत्याने होणारी प्रगतीशील सुधारणा" हे मुख्य शब्द आहेत. लोकसंख्येचे आरोग्य टप्प्याटप्प्याने सुधारत जाणे म्हणजे आरोग्य विकास. इतर संज्ञा कामांचे वर्णन करतात, सुधारणेच्या या प्रक्रियेचे नाही.
+Health development (आरोग्य विकास): Continuous improvement of a population's health || Public health (सार्वजनिक आरोग्य): Organised work to prevent disease and prolong life || Personal hygiene (वैयक्तिक स्वच्छता): Cleanliness of one person || Community hygiene (सामुदायिक स्वच्छता): Cleanliness of the surroundings
+"Population" makes students mark public health. Public health is the organised effort; health development is the improvement it brings.
+"लोकसंख्या" वाचून विद्यार्थी सार्वजनिक आरोग्य निवडतात. सार्वजनिक आरोग्य म्हणजे संघटित प्रयत्न; आरोग्य विकास म्हणजे त्यातून होणारी सुधारणा.
+WHO: health is complete physical, mental and social well-being, not only absence of disease. | WHO: आरोग्य म्हणजे केवळ रोगाचा अभाव नाही, तर शारीरिक, मानसिक आणि सामाजिक स्वास्थ्य. || C.E.A. Winslow gave the well-known definition of public health. | सार्वजनिक आरोग्याची प्रसिद्ध व्याख्या विन्स्लो यांनी दिली. || Infant mortality rate is a key sign of a population's health. | बालमृत्यू दर हा लोकसंख्येच्या आरोग्याचा महत्त्वाचा निर्देशक.
