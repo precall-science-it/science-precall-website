@@ -13,8 +13,8 @@ Input:  tools/pyq-source/*.txt, five lines per question:
           exam trap English, exam trap Marathi, three FYQ points (English | Marathi || ...)
         tools/practice-source/NN.txt, our own practice questions: the five question lines (ids PNN-1...)
           followed by the same six explanation lines
-        tools/notes-source/NN.html (optional), the study notes of topic NN as an HTML fragment. Wrap English in
-          class="en" and Marathi in class="mr" lang="mr" so the language switch works. No file = no Notes button.
+        tools/notes-source/NN.html (optional), the study notes of topic NN as an HTML fragment, taken from the
+          book "Science PreCall General Science, Volume 1". Its figures are in notes/img/. No file = no Notes button.
 Output: topics.html, notes/NN-*.html, practice/NN-*.html and pyq/NN-*.html, data/pyqs.json (used by the search box). Do not edit these by hand.
 """
 import glob, html, json, os, re, sys
@@ -338,25 +338,28 @@ def main():
     for t in TOPICS:
         if t[0] not in notes: continue
         s = S[t[1]]
+        near = [T.get(t[0] + d) for d in (-1, 1)]
+        nav = ''.join(f'<a class="btn {c}" href="{slug(n)}.html">{l}{n[2]}{r}</a>' for n, c, l, r in
+                      ((near[0], 'btn-outline-primary', '← ', ''), (near[1], 'btn-primary', '', ' →')) if n and n[0] in notes)
         body = f'''  <div class="page-header">
     <div class="container"><div class="page-header-content">
       <div class="breadcrumb"><a href="../index.html">Home</a><span>›</span><a href="../topics.html">Topics</a><span>›</span><span>{s[1]}</span></div>
       <h1>{t[2]}: notes</h1>
-      <p><span lang="mr">{t[3]}</span> · From the Science PreCall book</p>
+      <p><span lang="mr">{t[3]}</span> · Science PreCall General Science, Volume 1</p>
     </div></div>
   </div>
   <section class="section pyq-page subj-{t[1]}">
     <div class="container pyq-narrow">
       {tabs(t, 'notes')}
-      <div class="pyq-bar">{LANG}</div>
-      <div class="notes">
+      <div class="notes" lang="mr">
 {notes[t[0]]}
       </div>
 {CTA}
+      <div class="pyq-nav">{nav}</div>
     </div>
   </section>'''
         open(f'notes/{slug(t)}.html', 'w', encoding='utf8').write(page(
-            f'{t[2]} notes: MPSC Science | Science PreCall', f'{t[2]} ({t[3]}): MPSC science notes in Marathi and English.', body, '../', False))
+            f'{t[2]} notes: MPSC Science | Science PreCall', f'{t[2]} ({t[3]}): MPSC science notes with tables and figures, from Science PreCall Volume 1.', body, '../', False))
 
     tc = ''
     for sid, en, mr, ic in SUBJECTS:
@@ -373,7 +376,7 @@ def main():
     <div class="container"><div class="page-header-content">
       <div class="breadcrumb"><a href="index.html">Home</a><span>›</span><span>Topics</span></div>
       <h1>📚 Science Topics</h1>
-      <p>MPSC General Science in 24 topics: Physics, Chemistry, Zoology, Botany, Health and environment.</p>
+      <p>MPSC General Science in 24 topics: notes, previous year questions and practice MCQs for each.</p>
     </div></div>
   </div>
   <section class="section pyq-page">
@@ -385,7 +388,7 @@ def main():
     </div>
   </section>'''
     open('topics.html', 'w', encoding='utf8').write(page('24 MPSC Science topics | Science PreCall',
-        'All 24 MPSC General Science topics with previous year questions and practice MCQs, in Marathi and English.', body, '', False))
+        'All 24 MPSC General Science topics with notes, previous year questions and practice MCQs, in Marathi and English.', body, '', False))
 
     pl = ''.join(f'''          <a class="t-card" href="practice/{slug(t)}.html"><span class="t-no">{t[0]}</span><span class="t-name"><strong>{t[2]}</strong><span lang="mr">{t[3]}</span></span><span class="t-n">{len(pby[t[0]])}</span></a>
 ''' for t in TOPICS if pby[t[0]])

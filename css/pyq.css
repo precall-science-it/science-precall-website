@@ -105,10 +105,46 @@
 .t-top { display: flex; gap: .85rem; align-items: baseline; }
 .t-top .t-name span { display: block; font-weight: 400; }
 .t-links { display: flex; gap: .5rem; flex-wrap: wrap; margin-top: .8rem; }
-.notes h2 { margin: 2rem 0 .8rem; color: var(--s); font-size: 1.35rem; }
-.notes h3 { margin: 1.4rem 0 .5rem; font-size: 1.1rem; }
-.notes p, .notes li { line-height: 1.75; color: var(--text); }
-.notes ul, .notes ol { padding-left: 1.3rem; list-style: revert; margin: .5rem 0 1rem; }
-.notes table { width: 100%; border-collapse: collapse; display: block; overflow-x: auto; margin: 1rem 0; }
-.notes th, .notes td { border: 1px solid var(--border); padding: .5rem .7rem; text-align: left; vertical-align: top; }
-.notes svg, .notes img { max-width: 100%; height: auto; }
+/* Notes pages: text from the Volume 1 book */
+.notes { font-size: 1.05rem; line-height: 1.75; color: var(--text); overflow-wrap: anywhere; }
+.notes h2 { margin: 2.75rem 0 1rem; padding-bottom: .5rem; border-bottom: 2px solid var(--s); color: var(--s); font-size: 1.45rem; line-height: 1.35; scroll-margin-top: calc(var(--nav-h) + 1rem); }
+.notes h2 small { display: block; font-size: 1.02rem; font-weight: 500; color: var(--text-muted); }
+.notes h2.n-ch { font-size: 1.8rem; }
+.notes h3 { margin: 1.75rem 0 .6rem; font-size: 1.15rem; color: var(--text); }
+.notes p { margin: 0 0 .9rem; color: var(--text); font-size: inherit; line-height: inherit; }
+.notes .g { color: var(--text-muted); }
+.notes ul, .notes ol { margin: .4rem 0 1rem; padding-left: 1.35rem; list-style: disc; }
+.notes ol { list-style: decimal; }
+.notes li { margin-bottom: .35rem; }
+.notes sup, .notes sub { font-size: .72em; line-height: 0; }
+.notes .n-note, .notes .n-cap, .notes figcaption { font-size: .93rem; color: var(--text-muted); }
+.notes .n-cap { margin: 1.4rem 0 .45rem; } .notes .n-note { margin-top: .5rem; }
+.notes .n-label { margin: 1.25rem 0 .4rem; font-size: .88rem; color: var(--s); }
+.n-toc { margin-bottom: 1.5rem; padding: 1rem 1.25rem; border: 1px solid var(--border); border-radius: var(--radius); background: var(--bg-card); }
+.n-toc summary { cursor: pointer; font-weight: 700; }
+.notes .n-toc ol { margin: .75rem 0 0; columns: 2; column-gap: 2rem; }
+.n-toc li { break-inside: avoid; } .n-toc a { color: var(--s); }
+.n-table { overflow-x: auto; margin: 0 0 1.25rem; border: 1px solid var(--border); border-radius: var(--radius-sm); background: var(--bg-card); }
+.n-table table { width: 100%; border-collapse: collapse; font-size: .97rem; line-height: 1.55; overflow-wrap: normal; }
+.n-table th { background: var(--s); color: #fff; text-align: left; font-weight: 700; }
+[data-theme="dark"] .n-table th { color: #0f172a; }
+.n-table th .g { color: inherit; font-weight: 500; }
+.notes ul.plain { list-style: none; padding-left: 0; columns: 2; column-gap: 1.5rem; }
+.notes ul.plain li { break-inside: avoid; }
+.notes .ans { margin-top: .6rem; padding-top: .6rem; border-top: 1px dashed var(--border); }
+@media (max-width: 560px) { .notes ul.plain { columns: 1; } }
+.n-table th, .n-table td { padding: .55rem .75rem; vertical-align: top; min-width: 5.5rem; }
+.n-table td + td, .n-table th + th { border-left: 1px solid var(--border); }
+.n-table tbody tr + tr td { border-top: 1px solid var(--border); }
+.n-box { margin: 1.1rem 0; padding: 1rem 1.2rem; border: 1px solid var(--border); border-radius: var(--radius-sm); background: var(--bg-card); }
+.n-box > :last-child { margin-bottom: 0; }
+.notes .n-t { margin-bottom: .5rem; font-weight: 700; font-size: .95rem; color: var(--s); }
+.n-alert { background: rgba(245,158,11,.10); border-color: rgba(245,158,11,.45); }
+.n-formula .kv > div:nth-child(odd):not(.full) { font-weight: 600; }
+.kv { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: .45rem 1.1rem; }
+.kv .full { grid-column: 1 / -1; }
+.notes .n-chips { display: flex; flex-wrap: wrap; gap: .5rem; }
+.n-chips span { padding: .25rem .75rem; border: 1px solid var(--border); border-radius: 100px; background: var(--bg-card); font-size: .95rem; }
+.notes figure { margin: 1.25rem 0; }
+.notes figure img { display: block; max-width: 100%; height: auto; margin: 0 auto .5rem; border-radius: var(--radius-sm); background: #fff; }
+@media (max-width: 700px) { .notes .n-toc ol { columns: 1; } .notes h2.n-ch { font-size: 1.5rem; } }
