@@ -1,0 +1,399 @@
+#R26-57
+Unsaturated fatty acids have bends and do not pack closely, so the membrane stays fluid in the cold. A cold-blooded fish of Antarctic water has a body as cold as the sea, so it needs the most of them.
+असंपृक्त मेदाम्लांत वाकण असल्याने ती जवळ बसत नाहीत; म्हणून थंडीतही पेशी आवरण प्रवाही राहते. अंटार्क्टिकातील शीतरक्ती माशाचे शरीर समुद्राइतकेच थंड, म्हणून त्याला ती सर्वाधिक लागतात.
+Unsaturated (असंपृक्त): Fluid in cold | Antarctic fish || Saturated (संपृक्त): Firm in heat | desert snake || Cholesterol (कोलेस्टेरॉल): Keeps membrane steady || Polar bear, human (ध्रुवीय अस्वल, माणूस): Warm-blooded | body near 37 °C
+The polar bear also lives in cold, but its body inside is warm. The body temperature counts, not the place.
+ध्रुवीय अस्वलही थंडीत राहते, पण त्याचे शरीर आतून उष्ण. ठिकाण नाही, शरीराचे तापमान महत्त्वाचे.
+Fluid mosaic model: Singer and Nicolson, 1972. | Fluid mosaic model: Singer आणि Nicolson, 1972. || Antarctic fish also have antifreeze proteins. | अंटार्क्टिक माशांत antifreeze प्रथिनेही असतात. || Membranes are made of phospholipids and proteins. | आवरण phospholipids आणि प्रथिनांचे.
+#R26-58
+Mitochondria have their own circular DNA and 70S ribosomes like bacteria, though they are in eukaryotic cells. This supports the idea that they were once free bacteria (endosymbiosis).
+तंतुकणिकांत (mitochondria) जीवाणूंसारखे स्वतःचे वर्तुळाकार DNA आणि 70S रायबोझोम असतात, जरी त्या दृश्यकेंद्रकी पेशींत असतात. त्या पूर्वी स्वतंत्र जीवाणू होत्या या मताला (endosymbiosis) आधार मिळतो.
+Own DNA (स्वतःचे DNA): Mitochondria, chloroplast || 70S ribosome (70S रायबोझोम): Bacteria, mitochondria, chloroplast || 80S ribosome (80S रायबोझोम): Cytoplasm of eukaryotes || Lysosome, Golgi, ER (लायसोझोम इ.): One membrane | no DNA
+Rough ER has ribosomes too, but they are 80S and only stuck on it from outside.
+खडबडीत ER वर रायबोझोम असतात, पण ते 80S आणि बाहेरून चिकटलेले.
+Mitochondrial DNA comes only from the mother. | Mitochondrial DNA फक्त आईकडून येते. || S is the Svedberg unit of settling. | S म्हणजे Svedberg एकक. || Endosymbiosis was supported by Lynn Margulis. | Endosymbiosis ला Lynn Margulis यांनी पाठबळ दिले.
+#R26-60
+The key accepts all three. Jumping genes or transposons change their place in the DNA, and Barbara McClintock found them in maize. Her main work was reported around 1948 to 1951; the year 1965 in the paper does not match the books.
+उत्तरसूचीत तिन्ही विधाने मान्य. Jumping genes किंवा transposons DNA मधील जागा बदलतात; बार्बरा मॅक्लिंटॉक यांनी मक्यात ते शोधले. त्यांचे मुख्य काम 1948 ते 1951 च्या सुमारास; प्रश्नातील 1965 हे वर्ष पुस्तकांशी जुळत नाही.
+Transposon (ट्रान्सपोझॉन): Jumping gene | maize || McClintock (मॅक्लिंटॉक): Nobel 1983 || Mutation (उत्परिवर्तन): Sudden change in gene || Plasmid (प्लाझ्मिड): Extra ring of DNA in bacteria
+If the year is checked strictly, (a) and (b) would be chosen. Rajyaseva took (c) also as correct. Group C 2019 gave 1948.
+वर्ष काटेकोर तपासल्यास (a) आणि (b) निवडले जाते. राज्यसेवेने (c) ही बरोबर धरले. Group C 2019 मध्ये 1948 दिले होते.
+Spots on maize grains come from jumping genes. | मक्याच्या दाण्यांवरील ठिपके jumping genes मुळे. || About 45% of human DNA has come from such elements. | मानवी DNA चा सुमारे 45% भाग अशा घटकांपासून. || They help spread antibiotic resistance in bacteria. | जीवाणूंत प्रतिजैविक प्रतिरोध पसरण्यास ते मदत करतात.
+#B26-79
+The kidney filters blood, removes urea and extra salts in urine, and keeps water and pH steady. This is called osmoregulation and excretion.
+मूत्रपिंड रक्त गाळते, युरिया आणि जादा क्षार मूत्रातून काढते आणि पाणी व सामू स्थिर ठेवते. यालाच osmoregulation आणि उत्सर्जन म्हणतात.
+Kidney (मूत्रपिंड): Urea, water, salts, pH | nephron || Liver (यकृत): Makes urea, bile || Skin (त्वचा): Sweat | cooling || Lungs (फुप्फुसे): Remove CO₂ || Small intestine (लहान आतडे): Absorbs food
+Urea is made in the liver but removed by the kidney. The two works are mixed.
+युरिया यकृतात तयार होतो, पण मूत्रपिंड बाहेर काढते. दोन्ही कामे मिसळतात.
+Each kidney has about 10 lakh nephrons. | प्रत्येक मूत्रपिंडात सुमारे 10 लाख nephron. || When kidneys fail, dialysis cleans the blood. | मूत्रपिंड निकामी झाल्यास dialysis ने रक्त शुद्ध करतात. || World Kidney Day: second Thursday of March. | जागतिक मूत्रपिंड दिन: मार्चचा दुसरा गुरुवार.
+#R25-63
+The Human Genome Project (1990 to 2003) aimed to find the 20,000 to 25,000 genes of man and to use this knowledge in research and medicine. The number of base pairs is about 3 billion, not 5. Cloning of animals was not an aim. So a and c.
+Human Genome Project (1990 ते 2003) चा उद्देश मानवातील 20,000 ते 25,000 जनुके शोधणे आणि ही माहिती संशोधन व वैद्यकात वापरणे. Base pairs सुमारे 3 अब्ज, 5 नाही. प्राणी cloning हा उद्देश नव्हता. म्हणून a आणि c.
+Genes (जनुके): About 20,000 to 25,000 || Base pairs (बेस जोड्या): About 3 billion || Years (कालावधी): 1990 to 2003 || Chromosomes (गुणसूत्रे): 23 pairs
+The number 5 billion is changed on purpose. Numbers in such statements need care.
+5 अब्ज हा आकडा मुद्दाम बदललेला. अशा विधानांतील आकडे नीट तपासा.
+Genome India Project has read 10,000 Indian genomes. | Genome India प्रकल्पाने 10,000 भारतीयांचे genome वाचले. || Two people differ in only about 0.1% of DNA. | दोन व्यक्तींच्या DNA मध्ये फक्त सुमारे 0.1% फरक. || Chromosome 1 has the most genes, Y the fewest. | गुणसूत्र 1 वर सर्वाधिक, Y वर सर्वात कमी जनुके.
+#R25-64
+AUG is the start codon. In bacteria (prokaryotes) it brings N-formyl methionine, and in eukaryotes methionine.
+AUG हा प्रारंभ codon. जीवाणूंत (आदिकेंद्रकी) तो N-formyl methionine, दृश्यकेंद्रकींत methionine आणतो.
+Start codon (प्रारंभ): AUG || Stop codons (समाप्ती): UAA, UAG, UGA || Codon (कोडॉन): Three bases on mRNA || Total codons (एकूण): 64 | 61 for amino acids
+TTG has T, which is not in RNA. So it can be rejected at once.
+TTG मध्ये T आहे; तो RNA मध्ये नसतो. म्हणून लगेच बाद.
+GUG can also start a chain in some bacteria. | काही जीवाणूंत GUG नेही सुरुवात होते. || The code was solved by Nirenberg, Khorana and Holley (Nobel 1968). | संकेत Nirenberg, खोराना, Holley यांनी उलगडला (नोबेल 1968). || The genetic code is nearly universal. | जनुकीय संकेत जवळजवळ सार्वत्रिक.
+#R24-59
+DNA has two chains of nucleotides wound in a helix (a). Adenine pairs with thymine and cytosine with guanine, so the chains are complementary (c). (b) is wrong as it says nucleoside, and (d) is wrong as uracil is in RNA.
+DNA मध्ये nucleotides च्या दोन साखळ्या सर्पिल गुंडाळलेल्या (a). Adenine-thymine आणि cytosine-guanine जोड्या, म्हणून साखळ्या पूरक (c). (b) मध्ये nucleoside म्हटले, (d) मध्ये uracil जो RNA मध्ये; दोन्ही चूक.
+Nucleoside (न्यूक्लिओसाइड): Base + sugar || Nucleotide (न्यूक्लिओटाइड): Base + sugar + phosphate || DNA (डीएनए): A=T, C≡G || RNA (आरएनए): A=U, C≡G
+Nucleotide and nucleoside differ by one letter. Remember t for the phosphaTe part.
+Nucleotide आणि nucleoside मध्ये एका अक्षराचा फरक. nucleoTide मध्ये phosphaTe असतो.
+Watson and Crick gave the model in 1953. | Watson आणि Crick यांनी 1953 मध्ये मॉडेल दिले. || Rosalind Franklin's X-ray photo helped. | Rosalind Franklin यांचे X-ray छायाचित्र उपयोगी पडले. || One turn is 3.4 nm with about 10 base pairs. | एक वळण 3.4 nm, त्यात सुमारे 10 base pairs.
+#R24-60
+The cell theory in its full modern form has all four points: living things are made of cells, cells come from earlier cells, cells are alike in chemistry, and the work of the body is the joint work of its cells.
+पेशी सिद्धान्ताच्या पूर्ण आधुनिक रूपात चारही मुद्दे: सजीव पेशींचे बनलेले, पेशी आधीच्या पेशींपासून, पेशींचे रसायन सारखे आणि शरीराचे कार्य म्हणजे पेशींचे एकत्रित कार्य.
+Schleiden (श्लायडेन): Plants, 1838 || Schwann (श्वान): Animals, 1839 || Virchow (विर्चो): Cells from cells, 1855 | "Omnis cellula e cellula" || Exception (अपवाद): Virus
+Point (b) was added by Virchow, so many leave it out. The key takes the complete theory.
+मुद्दा (b) विर्चो यांनी जोडला, म्हणून अनेक जण वगळतात. उत्तरसूची पूर्ण सिद्धान्त घेते.
+Robert Hooke saw dead cells of cork in 1665. | रॉबर्ट हुक यांनी 1665 मध्ये बुचातील मृत पेशी पाहिल्या. || Leeuwenhoek first saw living cells. | जिवंत पेशी प्रथम लेव्हेनहूक यांनी पाहिल्या. || Smallest cell: <i>Mycoplasma</i>; largest: ostrich egg. | सर्वात लहान पेशी: <i>Mycoplasma</i>; मोठी: शहामृगाचे अंडे.
+#R23-69
+Zymogens (proenzymes) are the inactive forms from which active enzymes are made. For example, pepsinogen becomes pepsin with the help of HCl.
+Zymogens (proenzymes) म्हणजे क्रियाशील विकरांची निष्क्रिय पूर्वरूपे. उदा. HCl च्या मदतीने pepsinogen चे pepsin होते.
+Pepsinogen (पेप्सिनोजेन): Pepsin | HCl || Trypsinogen (ट्रिप्सिनोजेन): Trypsin | enterokinase || Prothrombin (प्रोथ्रॉम्बिन): Thrombin | clotting || Ribosome (रायबोझोम): Makes protein
+Ribosomes make enzymes and RNA carries the message, so they are tempting. A precursor is what itself turns into the enzyme.
+रायबोझोम विकरे बनवतात आणि RNA संदेश वाहतो, म्हणून ते बरोबर वाटतात. Precursor म्हणजे जो स्वतः विकर बनतो.
+Being inactive saves the gland from digesting itself. | निष्क्रिय असल्याने ग्रंथी स्वतः पचत नाही. || The ending -ogen means "that forms". | -ogen म्हणजे "निर्माण करणारे". || Pancreatitis is the early action of trypsin in the pancreas. | स्वादुपिंडातच trypsin लवकर क्रियाशील झाल्यास pancreatitis.
+#R23-70
+Enzymes are organic catalysts (a), mostly proteins (b), and amylase breaks starch (d). (c) is wrong: enzyme action depends strongly on temperature and pH; most work best near 37 °C in man.
+विकरे सेंद्रिय उत्प्रेरक (a), बहुतेक प्रथिने (b) आणि amylase स्टार्च तोडते (d). (c) चूक: विकरांचे कार्य तापमान आणि सामूवर अवलंबून; माणसात बहुतेक 37 °C जवळ उत्तम.
+Amylase (अमायलेज): Starch || Protease (प्रोटिएज): Protein | pepsin, trypsin || Lipase (लायपेज): Fat || Cellulase (सेल्युलेज): Cellulose || Heat (उष्णता): Destroys enzyme shape
+Option (1), a and b, is true but not complete. Check (d) also.
+पर्याय (1) a आणि b बरोबर पण अपूर्ण. (d) ही तपासा.
+Some RNA also act as enzymes: ribozymes. | काही RNA ही विकरासारखे काम करतात: ribozyme. || Urease was the first enzyme to be crystallised (Sumner, 1926). | स्फटिकरूपात मिळालेले पहिले विकर urease (Sumner, 1926). || Enzymes lower the activation energy. | विकरे activation energy कमी करतात.
+#B23-69
+Prophase I of meiosis has five stages in this order: leptotene, zygotene, pachytene, diplotene, diakinesis.
+अर्धसूत्री विभाजनाच्या prophase I च्या पाच अवस्था: leptotene, zygotene, pachytene, diplotene, diakinesis.
+Leptotene (लेप्टोटीन): Thin threads || Zygotene (झायगोटीन): Pairing || Pachytene (पॅकिटीन): Crossing over || Diplotene (डिप्लोटीन): Chiasmata seen || Diakinesis (डायकायनेसिस): Ready to separate
+Zygotene and pachytene are exchanged in option (1). Pairs must form before they can cross over.
+पर्याय (1) मध्ये zygotene आणि pachytene उलट आहेत. आधी जोडी, मग crossing over.
+Learn: Lazy Zebra Plays Drums Daily. | सूत्र: Lazy Zebra Plays Drums Daily. || Meiosis halves the number of chromosomes. | अर्धसूत्री विभाजनात गुणसूत्रांची संख्या निम्मी. || Crossing over brings variety in children. | Crossing over मुळे संततीत विविधता.
+#R22-43
+Eye colour of <i>Drosophila</i> is on the X chromosome; red is dominant. A daughter gets one X from the red-eyed father, so all daughters are red-eyed. Sons get their only X from the white-eyed mother, so they are white.
+<i>Drosophila</i> च्या डोळ्यांचा रंग X गुणसूत्रावर; लाल प्रभावी. मुलीला एक X लाल डोळ्यांच्या वडिलांकडून, म्हणून सर्व माद्या लाल. नरांना एकमेव X पांढऱ्या डोळ्यांच्या आईकडून, म्हणून ते पांढरे.
+F₁ females (F₁ माद्या): All red || F₁ males (F₁ नर): All white || Criss-cross (तिरकस वारसा): Mother to son, father to daughter || T. H. Morgan (मॉर्गन): Sex linkage, 1910
+The mother is white-eyed, so white is marked for daughters. The father's X has red, which is dominant.
+आई पांढऱ्या डोळ्यांची म्हणून मुलींनाही पांढरे वाटते. वडिलांच्या X वरील लाल प्रभावी.
+Reverse cross (red female × white male) gives all red in F₁. | उलट संकरात (लाल मादी × पांढरा नर) F₁ सर्व लाल. || Human haemophilia passes in the same way. | मानवातील हिमोफिलिया याच पद्धतीने जातो. || Morgan got the Nobel Prize in 1933. | मॉर्गन यांना 1933 मध्ये नोबेल.
+#R22-49
+The MPSC key gives dehydrogenation. Biochemistry says otherwise: fumaric acid takes up a molecule of water with the enzyme fumarase and becomes malic acid, which is hydration. Remember the key for this paper, and hydration as the science.
+MPSC उत्तरसूचीनुसार dehydrogenation. जैवरसायनशास्त्र वेगळे सांगते: fumarase विकराने fumaric acid पाण्याचा रेणू घेऊन malic acid होते, म्हणजे hydration. या प्रश्नासाठी सूची आणि शास्त्र म्हणून hydration लक्षात ठेवा.
+Succinic to fumaric (सक्सिनिक ते फ्युमॅरिक): Dehydrogenation | FADH₂ || Fumaric to malic (फ्युमॅरिक ते मॅलिक): Hydration | water added || Malic to oxaloacetic (मॅलिक ते ऑक्झॅलोॲसेटिक): Dehydrogenation | NADH || Isocitric to ketoglutaric (आयसोसिट्रिक): Decarboxylation
+The step just before and the step just after are dehydrogenations. This is where the mix-up comes from.
+याच्या आधीची आणि नंतरची पायरी dehydrogenation आहे. गोंधळ येथूनच.
+Krebs cycle takes place in the matrix of mitochondria. | Krebs चक्र तंतुकणिकेच्या matrix मध्ये. || Hans Krebs got the Nobel Prize in 1953. | Hans Krebs यांना 1953 मध्ये नोबेल. || One glucose turns the cycle twice. | एका ग्लुकोजसाठी चक्र दोनदा फिरते.
+#R21-57
+The ribosome has no membrane. It is a small body of RNA and protein where proteins are made. Lysosomes have one membrane; chloroplast and mitochondria have two.
+रायबोझोमला आवरण नसते. RNA आणि प्रथिनांचा हा सूक्ष्म कण; येथे प्रथिने बनतात. लायसोझोमला एक, हरितलवक आणि तंतुकणिकेला दोन आवरणे.
+No membrane (आवरण नाही): Ribosome, centriole || One membrane (एक आवरण): Lysosome, Golgi, ER, vacuole || Two membranes (दोन आवरणे): Nucleus, mitochondria, chloroplast
+Lysosome and ribosome sound alike. The lysosome must have a cover as it holds strong enzymes.
+लायसोझोम आणि रायबोझोम सारखे वाटतात. लायसोझोममध्ये तीव्र विकरे असल्याने आवरण आवश्यक.
+George Palade discovered ribosomes. | रायबोझोम George Palade यांनी शोधले. || Venkatraman Ramakrishnan got the 2009 Nobel Prize for the ribosome's structure. | रायबोझोमच्या रचनेसाठी व्यंकटरमण रामकृष्णन यांना 2009 चे नोबेल. || Lysosomes are called suicide bags. | लायसोझोमला आत्मघाती पिशव्या म्हणतात.
+#R21-59
+Histones are small proteins on which DNA is wound. They have many arginine and lysine, which are basic and positive, so they hold the negative DNA. They have no tryptophan. So all three are correct.
+Histones ही लहान प्रथिने; त्यांच्यावर DNA गुंडाळलेले असते. त्यांत arginine आणि lysine ही अल्कधर्मी, धन प्रभारित अमिनो आम्ले भरपूर, म्हणून ऋण प्रभारित DNA धरतात. त्यांत tryptophan नसते. म्हणून तिन्ही बरोबर.
+Histone (हिस्टोन): Basic | arginine, lysine || Nucleosome (न्यूक्लिओसोम): 8 histones + DNA | bead || Non-histone (नॉन-हिस्टोन): Acidic proteins || Bacteria (जीवाणू): No true histones
+The third point is little known, so option (3) is chosen. It is in standard books.
+तिसरा मुद्दा कमी माहीत म्हणून पर्याय (3) निवडतात. तो प्रमाणित पुस्तकांत आहे.
+Types: H1, H2A, H2B, H3 and H4. | प्रकार: H1, H2A, H2B, H3, H4. || Histones have been nearly the same through evolution. | उत्क्रांतीत histones जवळजवळ बदलले नाहीत. || Sperm have protamines in place of histones. | शुक्रपेशीत histones ऐवजी protamines.
+#R21-60
+The Calvin cycle is the dark reaction of photosynthesis and makes sugar. Glycolysis, the citric acid (Krebs) cycle and the electron transport chain are the three parts of respiration.
+Calvin चक्र हे प्रकाशसंश्लेषणाची अंधार अभिक्रिया; त्यात शर्करा बनते. Glycolysis, citric acid (Krebs) चक्र आणि electron transport chain हे श्वसनाचे तीन भाग.
+Glycolysis (ग्लायकोलिसिस): Cytoplasm | 2 ATP net || Krebs cycle (क्रेब्ज चक्र): Matrix of mitochondria || ETC (इलेक्ट्रॉन परिवहन साखळी): Inner membrane | most ATP || Calvin cycle (केल्विन चक्र): Stroma of chloroplast
+Two options are cycles named after or like a person. Calvin for making, Krebs for breaking.
+दोन पर्याय चक्रांचे. Calvin बनवण्यासाठी, Krebs तोडण्यासाठी.
+Electron transport chain also occurs in photosynthesis. | Electron transport chain प्रकाशसंश्लेषणातही असते. || Glycolysis is also called the EMP pathway. | Glycolysis ला EMP मार्गही म्हणतात. || Melvin Calvin used radioactive carbon-14. | Melvin Calvin यांनी किरणोत्सारी कार्बन-14 वापरला.
+#R21-62
+The gastric glands of the stomach give hydrochloric acid and pepsin (as pepsinogen). HCl kills germs and starts pepsin, which breaks protein.
+जठरातील ग्रंथी HCl आणि pepsin (pepsinogen रूपात) स्रवतात. HCl जंतू मारते आणि pepsin क्रियाशील करते; pepsin प्रथिने तोडते.
+Stomach (जठर): HCl, pepsin, mucus, renin in babies || Pancreas (स्वादुपिंड): Trypsin, amylopsin, lipase || Mouth (तोंड): Ptyalin || Liver (यकृत): Bile | no enzyme
+Trypsin also breaks proteins, but it comes from the pancreas and works in the small intestine.
+Trypsin ही प्रथिने तोडते, पण ती स्वादुपिंडातून येऊन लहान आतड्यात काम करते.
+Oxyntic (parietal) cells make HCl, chief cells pepsinogen. | Oxyntic पेशी HCl, chief पेशी pepsinogen बनवतात. || Stomach pH is 1.5 to 3.5. | जठराचा सामू 1.5 ते 3.5. || Mucus saves the stomach wall from acid. | श्लेष्म जठराच्या भिंतीचे आम्लापासून रक्षण करते.
+#R21-64
+In glycolysis, fructose-6-phosphate changes into fructose-1,6-diphosphate using ATP. Option (2) shows the reverse, which belongs to the making of glucose. So it is not a step of respiration.
+Glycolysis मध्ये fructose-6-phosphate चे ATP वापरून fructose-1,6-diphosphate होते. पर्याय (2) मध्ये उलट क्रिया आहे; ती ग्लुकोज बनवण्यातील. म्हणून श्वसनाची पायरी नाही.
+Step 1 (पायरी 1): Glucose to G-6-P | hexokinase | ATP used || Step 3 (पायरी 3): F-6-P to F-1,6-diP | phosphofructokinase | ATP used || Step 7 (पायरी 7): 1,3-diPGA to 3-PGA | ATP made || End (शेवट): 2 pyruvic acid
+Options (2) and (3) are the same reaction in two directions. So the answer must be one of them.
+पर्याय (2) आणि (3) म्हणजे एकच अभिक्रिया दोन दिशांनी. म्हणून उत्तर यांतीलच.
+Net gain of glycolysis: 2 ATP and 2 NADH. | Glycolysis चा निव्वळ लाभ: 2 ATP आणि 2 NADH. || It does not need oxygen. | त्याला ऑक्सिजन लागत नाही. || The making of glucose from other matter is gluconeogenesis. | इतर पदार्थांपासून ग्लुकोज बनवणे म्हणजे gluconeogenesis.
+#R20-64
+Robert Hooke first described the cell in 1665 in his book <i>Micrographia</i>. He saw small boxes in a thin slice of cork and called them cells.
+रॉबर्ट हुक यांनी 1665 मध्ये <i>Micrographia</i> पुस्तकात प्रथम पेशीचे वर्णन केले. बुचाच्या पातळ कापात त्यांना लहान कप्पे दिसले; त्यांना cell नाव दिले.
+Robert Hooke (रॉबर्ट हुक): Cell, 1665 || Robert Brown (रॉबर्ट ब्राऊन): Nucleus, 1831 || Schwann (श्वान): Cell theory for animals || Virchow (विर्चो): Cells from cells || Purkinje (पुर्किंजे): Protoplasm
+Schwann is known for the cell theory, 170 years later. "First described" is Hooke.
+श्वान पेशी सिद्धान्तासाठी प्रसिद्ध, 170 वर्षांनंतर. "प्रथम वर्णन" हुक यांचे.
+Same fact asked in ASO 2012. | हाच मुद्दा ASO 2012 मध्ये. || Cellula is Latin for a small room. | लॅटिन cellula म्हणजे लहान खोली. || Hooke's law of springs is also his. | स्प्रिंगचा हुकचा नियमही त्यांचाच.
+#R19-7
+Golden Rice was given three genes (psy, crtI and lcy) for making beta-carotene, which the body changes into vitamin A. Two came from daffodil and one from a bacterium.
+Golden Rice मध्ये beta-carotene बनवणारी तीन जनुके (psy, crtI, lcy) घातली; शरीर त्याचे जीवनसत्त्व A करते. दोन डॅफोडिलमधून, एक जीवाणूतून.
+Golden rice (गोल्डन राइस): Transgenic | vitamin A || Kalyan Sona (कल्याण सोना): Wheat of Green Revolution | dwarf || Hybrid bajra (संकरित बाजरी): Crossing, not transgenic || Bt cotton (बीटी कापूस): Bollworm
+Kalyan Sona has "sona" (gold) in its name. It is a normal high-yielding wheat.
+कल्याण सोना नावात "सोना" आहे. तो साधा अधिक उत्पादन देणारा गहू.
+"Transgenic" means having a gene from another species. | "Transgenic" म्हणजे दुसऱ्या जातीचे जनुक असलेले. || Lack of vitamin A causes xerophthalmia. | जीवनसत्त्व A च्या कमतरतेने xerophthalmia. || M. S. Swaminathan led India's Green Revolution. | भारतातील हरितक्रांतीचे नेतृत्व एम. एस. स्वामिनाथन यांनी केले.
+#R19-8
+The number of linkage groups equals the number of kinds of chromosomes. A female grasshopper has 24 chromosomes (12 pairs) and a male 23 (11 pairs + one X), so in both there are 12 kinds and 12 groups.
+Linkage groups ची संख्या म्हणजे गुणसूत्रांच्या प्रकारांची संख्या. मादी नाकतोड्यात 24 गुणसूत्रे (12 जोड्या), नरात 23 (11 जोड्या + एक X); दोघांत 12 प्रकार, म्हणून 12 गट.
+Grasshopper (नाकतोडा): Female XX, 24 | male XO, 23 || <i>Drosophila</i> (फळमाशी): 4 groups || Human (मानव): Female 23, male 24 || Pea (वाटाणा): 7
+23 and 24 are the numbers of chromosomes, not of groups. They are given as a trap.
+23 आणि 24 हे गुणसूत्रांचे आकडे, गटांचे नाहीत. हा सापळा.
+XO type of sex determination was seen by McClung in grasshopper. | XO पद्धत McClung यांनी नाकतोड्यात पाहिली. || In birds the female is ZW. | पक्ष्यांत मादी ZW. || Genes on one chromosome go together: linkage. | एकाच गुणसूत्रावरील जनुके एकत्र जातात: linkage.
+#R19-11
+First blood is filtered in the glomerulus (ultrafiltration). Then useful matter such as glucose and most of the water is taken back (selective reabsorption). Last, wastes such as H⁺ and potassium are added (tubular secretion).
+आधी glomerulus मध्ये रक्त गाळले जाते (ultrafiltration). मग ग्लुकोज आणि बहुतेक पाणी परत घेतले जाते (selective reabsorption). शेवटी H⁺, पोटॅशियम असे टाकाऊ पदार्थ सोडले जातात (tubular secretion).
+Ultrafiltration (सूक्ष्म गाळण): Glomerulus, Bowman's capsule | 180 L a day || Reabsorption (पुनर्शोषण): Mostly PCT || Secretion (स्राव): DCT | H⁺, K⁺, NH₃ || Urine (मूत्र): 1 to 1.5 L a day
+Reabsorption and secretion are exchanged in option (2). Useful things are saved first.
+पर्याय (2) मध्ये शेवटच्या दोन पायऱ्या उलट. आधी उपयोगी वाचवले जाते.
+ADH increases taking back of water. | ADH पाणी परत घेणे वाढवते. || Henle's loop makes urine concentrated. | Henle's loop मूत्र संहत करते. || About 99% of the filtrate returns to blood. | गाळलेल्यापैकी सुमारे 99% रक्तात परततो.
+#B19-79
+Kupffer cells are large eating cells (macrophages) in the liver. They remove old red blood cells and bacteria from the blood.
+Kupffer पेशी म्हणजे यकृतातील मोठ्या भक्षक पेशी (macrophages). त्या जुन्या तांबड्या पेशी आणि जीवाणू रक्तातून काढतात.
+Liver (यकृत): Kupffer cells || Brain (मेंदू): Microglia, neurons || Kidney (मूत्रपिंड): Podocytes, nephron || Pancreas (स्वादुपिंड): Islets of Langerhans || Testis (वृषण): Leydig, Sertoli cells
+The spleen also removes old red cells, so it is a near option. Kupffer cells belong to the liver.
+प्लीहाही जुन्या तांबड्या पेशी काढते, म्हणून जवळचा पर्याय. Kupffer पेशी यकृताच्या.
+The spleen is called the graveyard of red blood cells. | प्लीहेला तांबड्या पेशींचे स्मशान म्हणतात. || Liver can grow back after a part is cut. | यकृताचा भाग कापल्यास पुन्हा वाढतो. || Hepatocytes are the main cells of the liver. | Hepatocytes या यकृताच्या मुख्य पेशी.
+#C19-83
+DNA has deoxyribose sugar, thymine and two strands. RNA has ribose sugar, uracil and one strand. Phosphoric acid is the same in both.
+DNA मध्ये deoxyribose शर्करा, thymine आणि दोन साखळ्या. RNA मध्ये ribose शर्करा, uracil आणि एक साखळी. Phosphoric acid दोन्हींत सारखे.
+DNA (डीएनए): Deoxyribose | A, T, G, C | double || RNA (आरएनए): Ribose | A, U, G, C | single || Common (समान): Phosphate, A, G, C || Work (कार्य): DNA stores, RNA makes protein
+Option (1) is right but leaves out the strands. Choose the fuller option.
+पर्याय (1) बरोबर पण साखळ्यांची संख्या नाही. पूर्ण पर्याय निवडा.
+Some viruses have single-stranded DNA or double-stranded RNA. | काही विषाणूंत एकसरी DNA किंवा दुहेरी RNA असते. || Miescher discovered nucleic acid (nuclein) in 1869. | Miescher यांनी 1869 मध्ये nuclein शोधले. || Chargaff's rule: A = T and G = C in amount. | Chargaff नियम: प्रमाणात A = T आणि G = C.
+#C19-85
+Barbara McClintock found the first transposons, or jumping genes, in maize (<i>Zea mays</i>) in the 1940s. She got the Nobel Prize alone in 1983.
+बार्बरा मॅक्लिंटॉक यांनी 1940 च्या दशकात मक्यात (<i>Zea mays</i>) पहिले transposons शोधले. 1983 मध्ये त्यांना एकटीला नोबेल मिळाले.
+McClintock (मॅक्लिंटॉक): Jumping genes || Kary Mullis (कॅरी मुलिस): PCR, 1983 || Cohen and Boyer (कोहेन आणि बॉयर): Recombinant DNA, 1973 || Alec Jeffreys (ॲलेक जेफ्रीज): DNA fingerprinting, 1984
+Cohen and Boyer are given apart as two options. Both are for genetic engineering.
+कोहेन आणि बॉयर दोन पर्यायांत वेगळे दिले. दोघे जनुक अभियांत्रिकीचे.
+Rajyaseva 2026 asked jumping genes again. | राज्यसेवा 2026 मध्ये पुन्हा विचारले. || Lalji Singh is the father of DNA fingerprinting in India. | लालजी सिंग हे भारतातील DNA fingerprinting चे जनक. || PCR makes many copies of DNA. | PCR ने DNA च्या अनेक प्रती.
+#R18-43
+Sucrose gives one glucose and one fructose. Each six-carbon sugar gives about 30 ATP by the newer count (or 38 by the old). So sucrose gives about 60 ATP.
+सुक्रोजपासून एक ग्लुकोज आणि एक फ्रुक्टोज. प्रत्येक सहा-कार्बन शर्करेपासून नवीन गणनेनुसार सुमारे 30 ATP (जुन्यानुसार 38). म्हणून सुमारे 60 ATP.
+Glucose, new count (ग्लुकोज, नवीन गणना): 30 to 32 ATP || Glucose, old count (जुनी गणना): 36 to 38 || Sucrose (सुक्रोज): 60 to 64 new | 76 old || Without oxygen (ऑक्सिजनशिवाय): 2 ATP
+With the old numbers you expect 76, which is not given. Then use 30 for each.
+जुन्या आकड्याने 76 अपेक्षित, तो पर्यायात नाही. मग प्रत्येकी 30 घ्या.
+ATP is the energy currency of the cell. | ATP हे पेशीचे ऊर्जा चलन. || Peter Mitchell explained how ATP is made (chemiosmosis). | ATP कसा बनतो ते Peter Mitchell यांनी सांगितले (chemiosmosis). || Karl Lohmann discovered ATP in 1929. | ATP चा शोध Karl Lohmann, 1929.
+#R18-46
+Natural selection (Darwin), mutation theory (de Vries) and inheritance of acquired characters (Lamarck) explain evolution. Segregation is Mendel's law of heredity.
+नैसर्गिक निवड (डार्विन), उत्परिवर्तन सिद्धान्त (de Vries) आणि संपादित गुणांचा वारसा (लॅमार्क) उत्क्रांती स्पष्ट करतात. विभक्तीकरण (segregation) हा मेंडेलचा आनुवंशिकता नियम.
+Darwin (डार्विन): Natural selection | 1859 || Lamarck (लॅमार्क): Use and disuse | 1809 || Hugo de Vries (ह्यूगो द व्रीज): Mutation | 1901 || Mendel (मेंडेल): Segregation, independent assortment | 1866
+Lamarck's theory was not accepted later, but it is still a theory of evolution.
+लॅमार्कचा सिद्धान्त नंतर मान्य राहिला नाही, तरी तो उत्क्रांतीचाच.
+De Vries worked on evening primrose (<i>Oenothera</i>). | De Vries यांनी <i>Oenothera</i> वर काम केले. || A. R. Wallace reached the same idea as Darwin. | A. R. वॉलेस यांनाही डार्विनसारखीच कल्पना सुचली. || Weismann cut the tails of mice to disprove Lamarck. | Weismann यांनी उंदरांच्या शेपट्या कापून लॅमार्कचे मत खोडले.
+#R18-49
+Mendel worked on the garden pea (<i>Pisum sativum</i>). It has clear pairs of features, a short life, many seeds and pollinates itself.
+मेंडेल यांनी वाटाण्यावर (<i>Pisum sativum</i>) काम केले. त्यात स्पष्ट विरुद्ध लक्षणे, कमी आयुष्य, भरपूर बिया आणि स्वपरागण असते.
+Pea (वाटाणा): Mendel | 7 characters || Fruit fly (फळमाशी): T. H. Morgan || Bread mould (<i>Neurospora</i>): Beadle and Tatum || Rhesus monkey (ऱ्हिसस माकड): Rh factor, Landsteiner and Wiener
+All four are famous for experiments in biology. Match each with its scientist.
+चारही जीवशास्त्रातील प्रसिद्ध प्रयोगांशी संबंधित. प्रत्येकाचा शास्त्रज्ञ जुळवा.
+Ratios: monohybrid 3:1, dihybrid 9:3:3:1. | गुणोत्तरे: 3:1 आणि 9:3:3:1. || His work was found again in 1900 by de Vries, Correns and Tschermak. | त्यांचे काम 1900 मध्ये de Vries, Correns, Tschermak यांनी पुन्हा शोधले. || Mendel was a monk at Brno. | मेंडेल ब्रनो येथील धर्मगुरू.
+#B18-77
+Three codons, UAA, UAG and UGA, do not code for any amino acid. When the ribosome reaches one of them, the peptide chain ends. Only group (c) has these three.
+UAA, UAG, UGA हे तीन codon कोणत्याही अमिनो आम्लासाठी नाहीत. रायबोझोम यांपैकी एकावर पोहोचल्यास साखळी संपते. फक्त गट (c) मध्ये हे तीन आहेत.
+UAA (यूएए): Ochre || UAG (यूएजी): Amber || UGA (यूजीए): Opal || AUG (एयूजी): Start | methionine
+UGC looks like UGA but codes for cysteine. One letter makes the group wrong.
+UGC हा UGA सारखा दिसतो, पण तो cysteine साठी. एका अक्षराने गट चूक ठरतो.
+All stop codons begin with U. | सर्व stop codon U ने सुरू. || UGA codes for tryptophan in human mitochondria. | मानवी तंतुकणिकेत UGA tryptophan साठी. || 61 of the 64 codons are for amino acids. | 64 पैकी 61 codon अमिनो आम्लांसाठी.
+#B18-79
+Brunner's glands lie in the submucosa of the duodenum. They give alkaline mucus that protects the wall from the acid coming from the stomach.
+Brunner's ग्रंथी ग्रहणीच्या (duodenum) submucosa मध्ये असतात. त्या अल्कधर्मी श्लेष्म स्रवतात; जठरातील आम्लापासून भिंतीचे रक्षण होते.
+Brunner's glands (ब्रुनर ग्रंथी): Duodenum | alkaline mucus || Crypts of Lieberkühn (लिबरकुन): Small intestine | enzymes || Peyer's patches (पेयर): Ileum | immunity || Gastric glands (जठर ग्रंथी): Stomach | HCl, pepsin
+Most glands are in the mucosa, so (2) and (4) are tempting. The Brunner's glands are deeper.
+बहुतेक ग्रंथी mucosa मध्ये. Brunner's ग्रंथी त्याखाली खोलवर.
+Duodenum is the first 25 cm of the small intestine. | Duodenum म्हणजे लहान आतड्याचा पहिला 25 cm भाग. || Bile and pancreatic juice open into it. | पित्त आणि स्वादुरस त्यात येतात. || Order: duodenum, jejunum, ileum. | क्रम: duodenum, jejunum, ileum.
+#R17-58
+Beadle and Tatum (1941) made mutants of the bread mould <i>Neurospora</i> with X-rays. Each mutant lacked one enzyme because of one changed gene. So they said: one gene, one enzyme.
+Beadle आणि Tatum (1941) यांनी X-ray ने <i>Neurospora</i> बुरशीत उत्परिवर्तन घडवले. एका जनुकातील बदलाने एकच विकर बंद पडले. म्हणून: एक जनुक, एक विकर.
+Beadle and Tatum (बीडल आणि टॅटम): One gene, one enzyme || Kornberg (कॉर्नबर्ग): DNA polymerase || Khorana (खोराना): Genetic code, artificial gene || Jacob and Monod (जेकब आणि मोनो): Lac operon
+Two options are pairs of scientists. Jacob and Monod are for control of genes, the operon.
+दोन पर्यायांत शास्त्रज्ञांची जोडी. Jacob आणि Monod जनुक नियंत्रणासाठी (operon).
+It is now called one gene, one polypeptide. | आता एक जनुक, एक polypeptide असे म्हणतात. || Archibald Garrod first linked genes with enzymes (alkaptonuria). | जनुक-विकर संबंध प्रथम Garrod यांनी (alkaptonuria). || Beadle and Tatum got the Nobel Prize in 1958. | Beadle आणि Tatum यांना 1958 मध्ये नोबेल.
+#R17-62
+Creatine is a useful substance of muscles; it stores energy as creatine phosphate. When it breaks down it becomes creatinine, which is waste. Ammonia and urea are also wastes.
+Creatine हा स्नायूंतील उपयुक्त पदार्थ; creatine phosphate रूपात ऊर्जा साठवतो. त्याचे विघटन होऊन creatinine हा टाकाऊ पदार्थ होतो. अमोनिया आणि युरियाही टाकाऊ.
+Creatine (क्रिएटिन): Muscle | energy store || Creatinine (क्रिएटिनिन): Waste | kidney test || Urea (युरिया): Main waste of man || Ammonia (अमोनिया): Water animals || Uric acid (यूरिक आम्ल): Birds, insects
+Creatine and creatinine differ by two letters. The longer word is the waste.
+Creatine आणि creatinine मध्ये दोन अक्षरांचा फरक. लांब शब्द म्हणजे टाकाऊ.
+High creatinine in blood shows weak kidneys. | रक्तात creatinine वाढणे म्हणजे मूत्रपिंड कमजोर. || Normal: about 0.6 to 1.2 mg/dL. | सामान्य: सुमारे 0.6 ते 1.2 mg/dL. || Urea is made by the ornithine cycle in the liver. | युरिया यकृतातील ornithine चक्राने बनतो.
+#R17-64
+Applied biology uses knowledge of life for human needs: agriculture, pharmacy and medical science. Microbiology is a basic branch that studies microbes. So b, c and d.
+उपयोजित जीवशास्त्र म्हणजे मानवी गरजांसाठी ज्ञानाचा वापर: कृषी, औषधनिर्माण, वैद्यक. सूक्ष्मजीवशास्त्र ही मूलभूत शाखा. म्हणून b, c आणि d.
+Pure branches (मूलभूत): Botany, zoology, microbiology, genetics || Applied branches (उपयोजित): Agriculture, pharmacy, medicine, fishery, sericulture
+Microbiology is used in many industries, so it looks applied. As a study of a group of organisms it is placed in basic biology.
+सूक्ष्मजीवशास्त्र अनेक उद्योगांत वापरतात म्हणून उपयोजित वाटते. सजीव गटाचा अभ्यास म्हणून ती मूलभूत.
+Sericulture: silk; apiculture: bees; pisciculture: fish. | Sericulture: रेशीम; apiculture: मधमाशी; pisciculture: मासे. || Biotechnology joins biology with technology. | जैवतंत्रज्ञान म्हणजे जीवशास्त्र + तंत्रज्ञान. || Father of microbiology: Leeuwenhoek; of modern microbiology: Pasteur. | सूक्ष्मजीवशास्त्राचे जनक: लेव्हेनहूक; आधुनिक: पाश्चर.
+#B17-78
+Spermatogonia grow into spermatocytes, these divide by meiosis into spermatids, and spermatids change shape into sperms.
+Spermatogonia वाढून spermatocytes, ते अर्धसूत्री विभाजनाने spermatids, आणि spermatids आकार बदलून sperms होतात.
+Spermatogonium (स्पर्मेटोगोनियम): 2n || Primary spermatocyte (प्राथमिक स्पर्मेटोसाइट): 2n | meiosis begins || Secondary spermatocyte (दुय्यम): n || Spermatid (स्पर्मेटिड): n | round || Sperm (शुक्रपेशी): n | with tail
+Spermatid and sperm are exchanged in option (4). The round cell comes first, then the tail.
+पर्याय (4) मध्ये शेवटचे दोन उलट. आधी गोल पेशी, मग शेपटी.
+The change of spermatid into sperm is spermiogenesis. | Spermatid चे sperm होणे म्हणजे spermiogenesis. || Each primary spermatocyte gives 4 sperms. | प्रत्येक प्राथमिक spermatocyte पासून 4 शुक्रपेशी. || Oogenesis gives only one egg and polar bodies. | Oogenesis मध्ये एकच अंडे आणि polar bodies.
+#B17-85
+Bile is made by the liver and stored in the gall bladder. It has no enzyme, but its salts break fat into fine drops (emulsification) so that lipase can act.
+पित्त यकृतात तयार होते आणि पित्ताशयात साठते. त्यात विकर नसते; त्याचे क्षार मेदाचे सूक्ष्म थेंब करतात (emulsification), म्हणून lipase काम करू शकते.
+Formed (निर्मिती): Liver || Stored (साठवण): Gall bladder || Works in (कार्यस्थळ): Duodenum || Colour (रंग): Bilirubin, biliverdin
+"Formed" and "stored" have different answers. If the gall bladder is an option, read the verb.
+"तयार" आणि "साठवण" यांची उत्तरे वेगळी. पित्ताशय पर्यायात असल्यास क्रियापद वाचा.
+About 500 to 1000 mL bile forms in a day. | रोज सुमारे 500 ते 1000 mL पित्त. || Stones in the gall bladder are mostly cholesterol. | पित्ताशयातील खडे बहुतेक cholesterol चे. || Horse and rat have no gall bladder. | घोडा आणि उंदराला पित्ताशय नसते.
+#R16-58
+About 1 to 1.2 litres of blood flows through the two kidneys each minute, that is, about one fifth of the blood pumped by the heart.
+दोन्ही मूत्रपिंडांतून दर मिनिटाला सुमारे 1 ते 1.2 लिटर रक्त जाते, म्हणजे हृदयाने पंप केलेल्या रक्ताचा सुमारे पाचवा भाग.
+Blood to kidneys (मूत्रपिंडांकडे रक्त): About 1.1 L per min || Heart output (हृदयाचे आउटपुट): 5 L per min || GFR (गाळण वेग): 125 mL per min | 180 L a day || Urine (मूत्र): 1 mL per min
+125 mL is what is filtered, not what flows. Know both numbers.
+125 mL म्हणजे गाळलेले, वाहणारे नाही. दोन्ही आकडे लक्षात ठेवा.
+All our blood passes through the kidneys about 300 times a day. | सर्व रक्त दिवसातून सुमारे 300 वेळा मूत्रपिंडांतून जाते. || The renal artery brings blood to the kidney. | Renal artery मूत्रपिंडाकडे रक्त नेते. || The left kidney is slightly higher than the right. | डावे मूत्रपिंड उजव्यापेक्षा थोडे वर.
+#S16-74
+A person breathes about 15 to 18 times a minute with about 500 mL each time. In a day this is about 10,000 to 15,000 litres, or roughly 10 to 20 kg of air.
+माणूस मिनिटाला 15 ते 18 वेळा, प्रत्येक वेळी सुमारे 500 mL हवा घेतो. दिवसात सुमारे 10,000 ते 15,000 लिटर, म्हणजे साधारण 10 ते 20 kg हवा.
+Air (हवा): 10 to 20 kg a day || Water (पाणी): 2 to 3 kg || Food (अन्न): About 1.5 kg || Tidal volume (एका श्वासातील हवा): 500 mL || Vital capacity (फुप्फुस क्षमता): 3.5 to 4.5 L
+100 litres is far too small: we breathe that in about 15 minutes. One litre of air weighs about 1.2 g.
+100 लिटर फारच कमी; ती सुमारे 15 मिनिटांतच लागते. एक लिटर हवेचे वजन सुमारे 1.2 g.
+So air pollution harms us more than bad food. | म्हणून हवेचे प्रदूषण दूषित अन्नापेक्षा जास्त घातक. || Inhaled air 21% oxygen, exhaled about 16%. | आत घेतलेल्या हवेत 21%, बाहेर सोडलेल्यात सुमारे 16% ऑक्सिजन. || Spirometer measures lung volumes. | फुप्फुसातील हवा spirometer मोजतो.
+#R15-50
+When a fruit is cut, the enzyme polyphenol oxidase joins oxygen with phenols and makes brown melanin. So a cut apple, brinjal or potato turns brown.
+फळ कापल्यावर polyphenol oxidase विकर phenols ला ऑक्सिजन जोडून तपकिरी melanin बनवते. म्हणून कापलेले सफरचंद, वांगे, बटाटा काळे पडतात.
+Polyphenol oxidase (पॉलिफिनॉल ऑक्सिडेज): Browning || Catalase (कॅटालेज): Breaks H₂O₂ || Peroxidase (पेरॉक्सिडेज): Off-flavour | test of blanching || Cholesterol oxidase (कोलेस्टेरॉल ऑक्सिडेज): Blood test
+Peroxidase also takes some part in browning. The key enzyme is polyphenol oxidase.
+Peroxidase चाही थोडा सहभाग. मुख्य विकर polyphenol oxidase.
+Lemon juice, salt water or heat stops browning. | लिंबूरस, मिठाचे पाणी किंवा उष्णतेने हे थांबते. || Black tea gets its colour in the same way. | काळ्या चहाचा रंगही याच क्रियेने. || Browning of bread crust is the Maillard reaction, without enzyme. | पावाचा तपकिरी रंग Maillard अभिक्रियेने, विकराशिवाय.
+#R15-57
+At the end of the electron transport chain oxygen takes up electrons and joins with hydrogen ions to form water. So it is the last electron acceptor.
+Electron transport chain च्या शेवटी ऑक्सिजन इलेक्ट्रॉन घेतो आणि hydrogen ions सोबत पाणी बनवतो. म्हणून तो अंतिम electron acceptor.
+Oxygen (ऑक्सिजन): Final electron acceptor || NADH, FADH₂ (एनएडीएच): Electron donors || Water (पाणी): Product || Cyanide (सायनाइड): Stops the last step
+Oxygen also takes protons to form water, so (4) looks right. Its role is defined by electrons.
+पाणी बनताना ऑक्सिजन प्रोटॉनही घेतो, म्हणून (4) बरोबर वाटते. त्याची भूमिका इलेक्ट्रॉनवरून ठरते.
+In bacteria without air, nitrate or sulphate takes this place. | हवेशिवायच्या जीवाणूंत nitrate किंवा sulphate ही जागा घेते. || CO₂ of respiration does not come from this oxygen directly. | श्वसनातील CO₂ थेट या ऑक्सिजनपासून नाही. || Cytochrome oxidase is the enzyme of this step. | या पायरीचे विकर cytochrome oxidase.
+#R15-59
+Hematuria means blood in urine, so (3) is right. Melanuria gives dark or black urine. Dehydration makes urine dark yellow, not colourless. Beet makes it pink-red.
+Hematuria म्हणजे मूत्रात रक्त, म्हणून (3) बरोबर. Melanuria मध्ये मूत्र काळसर. Dehydration मध्ये गडद पिवळे, रंगहीन नाही. बीटाने गुलाबी-लाल.
+Hematuria (हेमॅटुरिया): Blood || Glycosuria (ग्लायकोसुरिया): Glucose | diabetes || Albuminuria (अल्ब्युमिनुरिया): Protein | nephritis || Ketonuria (किटोनुरिया): Ketones | fasting || Urochrome (युरोक्रोम): Normal yellow colour
+Colourless urine means too much water, not too little. The option turns it round.
+रंगहीन मूत्र म्हणजे जास्त पाणी. पर्यायात उलट दिले आहे.
+"-uria" means in urine. | "-uria" म्हणजे मूत्रात. || Jaundice makes urine deep yellow due to bilirubin. | काविळीत bilirubin मुळे गडद पिवळे मूत्र. || Normal pH of urine is about 6. | मूत्राचा सामान्य सामू सुमारे 6.
+#R15-61
+The key gives acidic to alkaline. Food meets slightly acidic saliva and the strong acid of the stomach first; then bile and pancreatic juice make it alkaline in the intestine.
+उत्तरसूचीनुसार आम्लधर्मी ते अल्कधर्मी. अन्नाला आधी किंचित आम्लधर्मी लाळ आणि जठरातील तीव्र आम्ल मिळते; नंतर पित्त आणि स्वादुरसाने आतड्यात अल्कधर्मी होते.
+Mouth (तोंड): About 6.8 || Stomach (जठर): 1.5 to 3.5 || Small intestine (लहान आतडे): 7 to 8.5 || Large intestine (मोठे आतडे): 5.5 to 7
+Some books call saliva alkaline and then (1) seems right. Saliva is about 6.8, slightly acidic.
+काही पुस्तकांत लाळ अल्कधर्मी म्हटली जाते आणि (1) बरोबर वाटते. लाळेचा सामू सुमारे 6.8, किंचित आम्लधर्मी.
+Ptyalin stops working in the acid of the stomach. | जठरातील आम्लात ptyalin थांबते. || Trypsin works best near pH 8. | Trypsin सामू 8 जवळ उत्तम. || Sodium bicarbonate of pancreatic juice removes the acid. | स्वादुरसातील sodium bicarbonate आम्ल काढते.
+#A15-85
+Renal excretion goes in the order filtration, reabsorption, secretion and excretion.
+मूत्रपिंडातील उत्सर्जनाचा क्रम: गाळण, पुनर्शोषण, स्राव आणि उत्सर्जन.
+Filtration (गाळण): Glomerulus || Reabsorption (पुनर्शोषण): Glucose, water, salts back to blood || Secretion (स्राव): H⁺, K⁺, drugs into tubule || Excretion (उत्सर्जन): Urine goes out
+Options (1) and (4) differ only in the middle two steps. Taking back comes before adding.
+पर्याय (1) आणि (4) मध्ये फक्त मधल्या दोन पायऱ्या वेगळ्या. आधी परत घेणे, मग टाकणे.
+Asked again in Rajyaseva 2019. | राज्यसेवा 2019 मध्ये पुन्हा. || Path: kidney, ureter, bladder, urethra. | मार्ग: मूत्रपिंड, मूत्रवाहिनी, मूत्राशय, मूत्रमार्ग. || The nephron is the unit of the kidney. | Nephron हे मूत्रपिंडाचे कार्यात्मक एकक.
+#R14-37
+Kidneys keep blood pH near 7.4 by taking hydrogen ions out of the blood and sending them out in urine, and by saving bicarbonate.
+मूत्रपिंड रक्तातील hydrogen ions काढून मूत्रातून सोडतात आणि bicarbonate वाचवतात; त्यामुळे रक्ताचा सामू 7.4 जवळ राहतो.
+Remove H⁺ (H⁺ काढणे): Raises pH || Save HCO₃⁻ (HCO₃⁻ वाचवणे): Buffer || Lungs (फुप्फुसे): Remove CO₂ | fast || Kidneys (मूत्रपिंड): Remove acid | slow, lasting
+Option (1) says H⁺ is added to the filtrate, which is the other side of the same event. The key takes removal from blood, as that is what changes the pH of blood.
+पर्याय (1) मध्ये filtrate मध्ये H⁺ टाकणे ही त्याच क्रियेची दुसरी बाजू. रक्ताचा सामू रक्तातून काढण्याने बदलतो, म्हणून सूचीत (2).
+Blood below pH 7.35 is acidosis, above 7.45 alkalosis. | सामू 7.35 पेक्षा कमी acidosis, 7.45 पेक्षा जास्त alkalosis. || Removing bicarbonate would make blood acidic. | Bicarbonate काढल्यास रक्त आम्लधर्मी होईल. || Kidneys also make erythropoietin and renin. | मूत्रपिंड erythropoietin आणि renin ही बनवतात.
+#R14-48
+In aerobic respiration glucose is fully broken with oxygen into carbon dioxide and water, and energy is set free.
+ऑक्सिश्वसनात ग्लुकोजचे ऑक्सिजनच्या मदतीने पूर्ण विघटन होऊन CO₂ आणि पाणी तयार होते आणि ऊर्जा मुक्त होते.
+Aerobic (ऑक्सिश्वसन): CO₂ + H₂O | 36 to 38 ATP || Anaerobic in yeast (यीस्टमधील विनॉक्सी): Alcohol + CO₂ | 2 ATP || Anaerobic in muscle (स्नायूंतील विनॉक्सी): Lactic acid | 2 ATP
+CO₂ + O₂ is a mix of a product and a reactant. Oxygen is used, not made.
+CO₂ + O₂ मध्ये एक उत्पादन, एक अभिकारक. ऑक्सिजन वापरला जातो, तयार होत नाही.
+Equation: C₆H₁₂O₆ + 6O₂ give 6CO₂ + 6H₂O. | समीकरण: C₆H₁₂O₆ + 6O₂ पासून 6CO₂ + 6H₂O. || Lactic acid in muscles brings cramps and tiredness. | स्नायूंतील lactic acid मुळे थकवा, पेटके. || Lime water turns milky with breath due to CO₂. | श्वासातील CO₂ ने चुन्याची निवळी दुधाळ.
+#R14-69
+In DNA thymine pairs with adenine by two hydrogen bonds, and cytosine with guanine by three.
+DNA मध्ये thymine ची जोडी adenine शी दोन hydrogen bonds ने, cytosine ची guanine शी तीन bonds ने.
+A=T (ए=टी): Two bonds || G≡C (जी≡सी): Three bonds | stronger || Purines (प्युरिन): A, G | two rings || Pyrimidines (पिरिमिडिन): C, T, U | one ring
+A purine always pairs with a pyrimidine. Cytosine and thymine are both pyrimidines, so they cannot pair.
+प्युरिनची जोडी नेहमी पिरिमिडिनशी. Cytosine आणि thymine दोन्ही पिरिमिडिन, म्हणून जोडी नाही.
+If A is 30%, then T is 30%, G and C 20% each. | A 30% असल्यास T 30%, G आणि C प्रत्येकी 20%. || In RNA uracil takes the place of thymine. | RNA मध्ये thymine ऐवजी uracil. || DNA with more G-C needs more heat to open. | G-C जास्त असलेले DNA उघडण्यास जास्त उष्णता लागते.
+#R14-70
+The key gives mRNA. It carries the message of DNA from the nucleus to the ribosome, and its codons decide the order of amino acids.
+उत्तरसूचीनुसार mRNA. तो DNA चा संदेश केंद्रकातून रायबोझोमकडे नेतो आणि त्याचे codon अमिनो आम्लांचा क्रम ठरवतात.
+mRNA (एमआरएनए): Message | about 5% || tRNA (टीआरएनए): Brings amino acids | cloverleaf | about 15% || rRNA (आरआरएनए): Part of ribosome | about 80%
+tRNA and rRNA also take part in protein synthesis. The single best answer is the one that carries the code.
+tRNA आणि rRNA चाही सहभाग. एकच सर्वोत्तम उत्तर म्हणजे संकेत वाहणारा.
+DNA to RNA is transcription, RNA to protein translation. | DNA ते RNA: transcription; RNA ते प्रथिन: translation. || Covid vaccines of Pfizer and Moderna used mRNA (Nobel 2023). | Pfizer, Moderna च्या कोविड लसीत mRNA (नोबेल 2023). || tRNA has the anticodon. | tRNA वर anticodon असतो.
+#R13-61
+A cofactor is a non-protein part needed by an enzyme. Metal ions such as iron, zinc, copper and magnesium are cofactors. Iron is in catalase and cytochromes.
+Cofactor म्हणजे विकराला लागणारा प्रथिनेतर भाग. लोह, जस्त, तांबे, मॅग्नेशियम असे धातू cofactor. लोह catalase आणि cytochromes मध्ये असते.
+Cofactor (कोफॅक्टर): Metal ion | Fe, Zn, Mg || Coenzyme (कोएंझाइम): Organic | made from B vitamins | NAD, FAD || Apoenzyme (अपोएंझाइम): Protein part || Holoenzyme (होलोएंझाइम): Both together
+Vitamins do act as coenzymes, but those are of the B group. Vitamin D works like a hormone.
+जीवनसत्त्वे coenzyme असतात, पण B गटातील. जीवनसत्त्व D संप्रेरकासारखे काम करते.
+Zinc is in carbonic anhydrase, molybdenum in nitrogenase. | Carbonic anhydrase मध्ये जस्त, nitrogenase मध्ये मॉलिब्डेनम. || Salivary amylase needs chloride ions. | लाळेतील amylase ला chloride लागतो. || NAD is made from niacin, FAD from riboflavin. | NAD नायसिनपासून, FAD रायबोफ्लेविनपासून.
+#R13-62
+Sugar (glucose) is useful to the body, so a healthy kidney does not let it go in urine: all of it is taken back. The key means this by "not filtered". Strictly, glucose does pass the filter but is fully reabsorbed.
+शर्करा (ग्लुकोज) उपयोगी, म्हणून निरोगी मूत्रपिंड तिला मूत्रात जाऊ देत नाही; सर्व परत घेतली जाते. सूचीत "गाळली जात नाही" याचा हाच अर्थ. काटेकोरपणे ग्लुकोज गाळले जाते पण पूर्ण पुनर्शोषित होते.
+In normal urine (सामान्य मूत्रात): Water 95%, urea 2.5%, salts, uric acid || Not in normal urine (नसते): Glucose, protein, blood || Glucose in urine (मूत्रात ग्लुकोज): Diabetes | blood sugar above 180 mg/dL
+Read the question as "what does not come out in urine". Then the answer is clear.
+"मूत्रात काय येत नाही" असा प्रश्न वाचा; उत्तर स्पष्ट होते.
+Proteins and blood cells are too big to pass the filter. | प्रथिने आणि रक्तपेशी मोठ्या असल्याने गाळल्या जात नाहीत. || Renal threshold of glucose is about 180 mg/dL. | ग्लुकोजची renal threshold सुमारे 180 mg/dL. || Kidney stones are mostly calcium oxalate. | मूतखडे बहुतेक calcium oxalate चे.
+#A13-72
+The nerve cell (neuron) is the longest cell. Its axon from the spinal cord to the toe may be about 1 metre long.
+चेतापेशी (neuron) सर्वात लांब. मज्जारज्जूपासून पायाच्या बोटापर्यंत तिचा axon सुमारे 1 मीटर लांब असू शकतो.
+Longest (सर्वात लांब): Neuron || Largest (सर्वात मोठी): Ovum | 0.1 mm || Smallest (सर्वात लहान): Sperm (head) or cerebellar granule cell || Most in number (संख्येने सर्वाधिक): Red blood cells
+"Longest" and "largest" are different. The ovum is the largest by volume.
+"सर्वात लांब" आणि "सर्वात मोठी" वेगळे. आकारमानाने अंडपेशी मोठी.
+Nerve cells do not divide after birth. | चेतापेशी जन्मानंतर विभाजित होत नाहीत. || Nerve signals can go at 120 m/s. | चेतासंदेश 120 m/s वेगाने जाऊ शकतात. || Parts: dendrite, cell body, axon. | भाग: dendrite, पेशीकाय, axon.
+#A13-77
+Water passes through the egg's membrane from the weaker to the stronger solution. In plain water it goes in and the egg swells; in strong salt solution it goes out and the egg shrinks. This is osmosis.
+पाणी अंड्याच्या आवरणातून कमी संहत द्रावणाकडून जास्त संहत द्रावणाकडे जाते. साध्या पाण्यात आत जाऊन अंडे फुगते; मिठाच्या द्रावणात बाहेर जाऊन आकुंचते. हेच परासरण.
+Hypotonic (हायपोटॉनिक): Water enters | cell swells || Hypertonic (हायपरटॉनिक): Water leaves | cell shrinks || Isotonic (आयसोटॉनिक): No change | 0.9% saline || Diffusion (विसरण): No membrane needed
+The shell of the egg must be removed first with vinegar. Osmosis is through the membrane inside.
+आधी व्हिनेगरने अंड्याचे कवच काढावे लागते. परासरण आतील आवरणातून होते.
+Pickles do not rot, as salt draws water out of microbes. | मीठ सूक्ष्मजीवांतील पाणी काढते म्हणून लोणचे टिकते. || Roots take water by osmosis. | मुळे परासरणाने पाणी घेतात. || Reverse osmosis (RO) cleans water by pressure. | RO मध्ये दाबाने पाणी शुद्ध करतात.
+#S13-78
+The liver, weighing about 1.5 kg, is the largest gland, and it makes bile.
+सुमारे 1.5 kg वजनाचे यकृत ही सर्वात मोठी ग्रंथी; ती पित्त स्रवते.
+Liver (यकृत): Largest gland | bile || Pancreas (स्वादुपिंड): Second largest | insulin + enzymes || Skin (त्वचा): Largest organ || Thyroid (थायरॉइड): Largest purely endocrine gland || Pituitary (पियुषिका): Master gland | smallest
+The pancreas also sends its juice to the duodenum near bile. But it is not the largest and does not make bile.
+स्वादुपिंडाचा रसही ग्रहणीत येतो, पण ते सर्वात मोठे नाही आणि पित्त बनवत नाही.
+The liver has more than 500 functions. | यकृताची 500 पेक्षा जास्त कार्ये. || It stores glycogen, iron and vitamins A, D, B₁₂. | ते glycogen, लोह, A, D, B₁₂ साठवते. || World Liver Day is 19 April. | जागतिक यकृत दिन 19 एप्रिल.
+#S12-30
+Robert Hooke first used the word "cell" in 1665 after seeing the box-like spaces in cork.
+बुचातील कप्प्यांसारख्या पोकळ्या पाहून रॉबर्ट हुक यांनी 1665 मध्ये "cell" शब्द प्रथम वापरला.
+Robert Hooke (रॉबर्ट हुक): Cell || Robert Brown (रॉबर्ट ब्राऊन): Nucleus || Camillo Golgi (कॅमिलो गॉल्जी): Golgi body, 1898 || J. C. Bose (जे. सी. बोस): Life in plants, crescograph
+Robert Brown is put with Robert Hooke to confuse. Brown saw the nucleus.
+गोंधळासाठी रॉबर्ट ब्राऊन दिले. ब्राऊन यांनी केंद्रक पाहिले.
+Asked again in Rajyaseva 2020. | राज्यसेवा 2020 मध्ये पुन्हा. || Cork is dead tissue, so he saw only cell walls. | बूच मृत ऊती; त्यांना फक्त पेशीभित्तिका दिसल्या. || Study of cells is cytology. | पेशींचा अभ्यास cytology.
+#S12-36
+The liver is the largest gland of the body, in the upper right part of the belly.
+यकृत ही शरीरातील सर्वात मोठी ग्रंथी; पोटाच्या वरच्या उजव्या बाजूला.
+Largest gland (सर्वात मोठी ग्रंथी): Liver || Largest organ (सर्वात मोठा अवयव): Skin || Largest salivary gland (सर्वात मोठी लाळग्रंथी): Parotid || Longest bone (सर्वात लांब हाड): Femur
+Skin is the answer if "organ" is asked. Here the word is "gland".
+"अवयव" विचारल्यास त्वचा. येथे "ग्रंथी" हा शब्द.
+Asked again in ASO 2013. | ASO 2013 मध्ये पुन्हा. || The liver makes heparin and clotting proteins. | यकृत heparin आणि गोठण प्रथिने बनवते. || Alcohol damages it: cirrhosis. | मद्याने ते खराब होते: cirrhosis.
+#I11-21
+Bacteria are prokaryotes: they have no true nucleus or organelles with membranes. <i>Amoeba</i>, <i>Hydra</i> and red cells are of eukaryotes.
+जीवाणू आदिकेंद्रकी: खरे केंद्रक किंवा आवरणयुक्त अंगके नसतात. <i>Amoeba</i>, <i>Hydra</i>, तांबड्या पेशी दृश्यकेंद्रकींच्या.
+Prokaryote (आदिकेंद्रकी): Bacteria, blue-green algae | 70S || Eukaryote (दृश्यकेंद्रकी): Protists, fungi, plants, animals | 80S || Red blood cell (तांबडी पेशी): No nucleus when mature | still eukaryotic
+Human red cells have no nucleus, so they look prokaryotic. They lose it while growing up.
+मानवी तांबड्या पेशींत केंद्रक नसते, म्हणून आदिकेंद्रकी वाटतात. त्या परिपक्व होताना ते गमावतात.
+Camel's red cells are oval. | उंटाच्या तांबड्या पेशी अंडाकृती. || The DNA region of bacteria is the nucleoid. | जीवाणूंतील DNA चा भाग म्हणजे nucleoid. || Pro = before, karyon = nucleus. | Pro = आधी, karyon = केंद्रक.
+#I11-25
+Man does not make the enzyme cellulase, so cellulose passes undigested as fibre. In cows, bacteria in the rumen make cellulase.
+माणसात cellulase विकर तयार होत नाही, म्हणून cellulose न पचता तंतू म्हणून बाहेर जाते. गायीच्या rumen मधील जीवाणू cellulase बनवतात.
+Cellulase (सेल्युलेज): Cellulose | microbes || Pepsin (पेप्सिन): Protein | stomach || Amylase (अमायलेज): Starch | saliva, pancreas || Lactase (लॅक्टेज): Milk sugar
+"Celluline" and "Cellupase" are made-up names. Enzymes mostly end in -ase after the food they act on.
+"Celluline" आणि "Cellupase" बनावट नावे. विकराचे नाव सहसा पदार्थ + -ase.
+Fibre prevents constipation. | तंतूंमुळे बद्धकोष्ठता टळते. || Termites digest wood with protozoa in the gut. | वाळवी आतड्यातील आदिजीवांमुळे लाकूड पचवते. || The rumen is the largest part of a cow's stomach. | Rumen हा गायीच्या जठराचा सर्वात मोठा भाग.
+#I11-27
+Bacteria multiply mostly by binary fission: one cell divides into two. In good conditions this takes about 20 minutes, so lakhs form in a few hours.
+जीवाणू मुख्यतः द्विविभाजनाने वाढतात: एका पेशीच्या दोन होतात. अनुकूल स्थितीत सुमारे 20 मिनिटे लागतात, म्हणून काही तासांत लाखो होतात.
+Binary fission (द्विविभाजन): Bacteria, <i>Amoeba</i> || Budding (कलिकायन): Yeast, <i>Hydra</i> || Regeneration (पुनरुद्भवन): <i>Planaria</i> || Conjugation (संयुग्मन): Bacteria exchange DNA | no increase in number
+Budding is of yeast, which is a fungus. Yeast and bacteria are both microbes, so they are mixed.
+कलिकायन यीस्टचे, ती बुरशी. दोन्ही सूक्ष्मजीव म्हणून गोंधळ.
+From one cell, 2ⁿ cells form after n divisions. | एका पेशीपासून n विभाजनांनंतर 2ⁿ पेशी. || In bad times some form endospores. | प्रतिकूल काळात काही endospore तयार करतात. || Food is kept cold to slow this division. | हे विभाजन मंद करण्यासाठी अन्न थंड ठेवतात.
+#S11-33
+Mitochondria break down food with oxygen and make ATP, the energy of the cell. So they are the powerhouse of the cell.
+तंतुकणिका ऑक्सिजनच्या मदतीने अन्नाचे विघटन करून ATP बनवतात. म्हणून त्या पेशीचे ऊर्जाकेंद्र.
+Mitochondria (तंतुकणिका): Powerhouse || Chloroplast (हरितलवक): Kitchen of the cell || Lysosome (लायसोझोम): Suicide bag || Ribosome (रायबोझोम): Protein factory || Nucleus (केंद्रक): Control room
+Green plastids also deal with energy, but they store light energy in food. Mitochondria release it.
+हरितलवकही ऊर्जेशी संबंधित, पण ती प्रकाश ऊर्जा अन्नात साठवते. तंतुकणिका ती मुक्त करते.
+Muscle and heart cells have the most mitochondria. | स्नायू आणि हृदयाच्या पेशींत तंतुकणिका सर्वाधिक. || Inner folds are cristae. | आतील घड्या म्हणजे cristae. || Red blood cells have no mitochondria. | तांबड्या पेशींत तंतुकणिका नसतात.

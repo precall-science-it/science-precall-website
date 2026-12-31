@@ -1,0 +1,220 @@
+#P16-1|16|2
+Match the enzyme and the place where it is made:<br>(a) Ptyalin (b) Pepsin (c) Trypsin (d) Lactase<br>(i) Pancreas (ii) Salivary glands (iii) Small intestine (iv) Stomach
+विकर आणि ते तयार होण्याचे ठिकाण जुळवा:<br>(a) Ptyalin (b) Pepsin (c) Trypsin (d) Lactase<br>(i) स्वादुपिंड (ii) लाळग्रंथी (iii) लहान आतडे (iv) जठर
+a-iv, b-ii, c-i, d-iii|a-ii, b-iv, c-i, d-iii|a-ii, b-iv, c-iii, d-i|a-ii, b-i, c-iv, d-iii
+=
+Ptyalin (salivary amylase) comes from salivary glands, pepsin from the stomach, trypsin from the pancreas and lactase from the wall of the small intestine.
+Ptyalin लाळग्रंथींतून, pepsin जठरातून, trypsin स्वादुपिंडातून आणि lactase लहान आतड्याच्या भिंतीतून.
+Ptyalin (टायलिन): Starch to maltose || Pepsin (पेप्सिन): Protein to peptones | acid || Trypsin (ट्रिप्सिन): Protein | alkaline || Lipase (लायपेज): Fat to fatty acid + glycerol || Lactase (लॅक्टेज): Milk sugar
+Trypsin acts in the small intestine but is made in the pancreas. The question asks where it is made.
+Trypsin लहान आतड्यात काम करते पण स्वादुपिंडात बनते. प्रश्न निर्मितीचा.
+Digestion of starch begins in the mouth. | स्टार्चचे पचन तोंडात सुरू होते. || Digestion of protein begins in the stomach. | प्रथिनांचे पचन जठरात सुरू होते. || Rennin curdles milk in calves. | वासरांत rennin दूध साखळवते.
+#P16-2|16|4
+Most of the digested food is absorbed in the:
+पचलेले बहुतेक अन्न कोठे शोषले जाते?
+mouth|stomach|large intestine|small intestine
+तोंड|जठर|मोठे आतडे|लहान आतडे
+The inner wall of the small intestine has lakhs of finger-like villi with a rich blood supply. They increase the surface, so glucose and amino acids enter the blood and fats enter the lymph (lacteals).
+लहान आतड्याच्या आतील भिंतीवर रक्तपुरवठा असलेल्या लाखो बोटांसारख्या villi असतात. त्यांनी पृष्ठभाग वाढतो; ग्लुकोज, अमिनो आम्ले रक्तात आणि मेद लसीकेत जातो.
+Mouth (तोंड): Some medicines || Stomach (जठर): Alcohol, aspirin, little water || Small intestine (लहान आतडे): Food | 6 to 7 m || Large intestine (मोठे आतडे): Water, salts | 1.5 m
+The large intestine is wider, not longer. It takes back only water and salts.
+मोठे आतडे रुंद आहे, लांब नाही. ते फक्त पाणी आणि क्षार परत घेते.
+Fat goes into lacteals of villi. | मेद villi मधील lacteals मध्ये जातो. || The appendix joins the large intestine at the caecum. | Appendix हे caecum ला जोडलेले. || Movement of the food pipe is peristalsis. | अन्ननलिकेची हालचाल म्हणजे peristalsis.
+#P16-3|16|1
+Consider the statements:<br>(a) Plant cells have a cell wall.<br>(b) Animal cells have chloroplasts.<br>(c) Centrioles are found mostly in animal cells.<br>Which are correct?
+विधानांचा विचार करा:<br>(a) वनस्पती पेशीला पेशीभित्तिका असते.<br>(b) प्राणी पेशीत हरितलवके असतात.<br>(c) Centriole मुख्यतः प्राणी पेशीत आढळतात.<br>कोणती बरोबर?
+(a) and (c)|(a) and (b)|(b) and (c)|(a), (b) and (c)
+(a) आणि (c)|(a) आणि (b)|(b) आणि (c)|(a), (b) आणि (c)
+Plant cells have a wall of cellulose, chloroplasts and a large vacuole. Animal cells have none of these but have centrioles, which help in division.
+वनस्पती पेशीत cellulose ची भित्तिका, हरितलवके आणि मोठी रिक्तिका. प्राणी पेशीत हे नसते पण विभाजनास मदत करणारे centriole असतात.
+Plant cell (वनस्पती पेशी): Wall, chloroplast, large vacuole || Animal cell (प्राणी पेशी): Centriole, lysosomes, small vacuoles || Both (दोन्ही): Nucleus, mitochondria, ribosomes, membrane
+Cell wall and cell membrane are mixed. Every cell has a membrane; the wall is only in some.
+पेशीभित्तिका आणि पेशी आवरण यांचा गोंधळ. आवरण प्रत्येक पेशीला, भित्तिका काहींनाच.
+The cell wall is dead and lets all pass; the membrane chooses. | भित्तिका मृत आणि पूर्ण पारगम्य; आवरण निवडक. || Sea slug <i>Elysia</i> keeps chloroplasts of algae, a rare exception. | समुद्री गोगलगाय <i>Elysia</i> शैवालाची हरितलवके ठेवते; दुर्मीळ अपवाद. || Nucleus controls the cell. | केंद्रक पेशीचे नियंत्रण करते.
+#P16-4|16|3
+The number of chromosomes in a human sperm is:
+मानवी शुक्रपेशीत किती गुणसूत्रे असतात?
+46|44|23|22
+=
+Sperm and egg are haploid: 23 each. On fertilisation they form a zygote with 46.
+शुक्रपेशी आणि अंडपेशी एकगुणित: प्रत्येकी 23. फलनानंतर युग्मनजात 46.
+Body cell (शरीर पेशी): 46 | 44 + XX or XY || Gamete (युग्मक): 23 | 22 + X or Y || Down syndrome (डाऊन सिंड्रोम): 47 | extra 21 || Turner (टर्नर): 45 | XO || Klinefelter (क्लाइनफेल्टर): 47 | XXY
+22 is only the autosomes. With the sex chromosome it is 23.
+22 म्हणजे फक्त autosomes. लिंग गुणसूत्र धरून 23.
+The father decides the sex of the child. | बाळाचे लिंग वडिलांच्या गुणसूत्रावर ठरते. || PCPNDT Act bans sex testing (1994). | PCPNDT कायदा लिंगनिदानास बंदी घालतो (1994). || Tjio and Levan fixed the number 46 in 1956. | 46 ही संख्या Tjio आणि Levan यांनी 1956 मध्ये निश्चित केली.
+#P16-5|16|2
+Which organelle is called the "suicide bag" of the cell?
+पेशीची "आत्मघाती पिशवी" कोणत्या अंगकाला म्हणतात?
+Ribosome|Lysosome|Golgi body|Vacuole
+रायबोझोम|लायसोझोम|गॉल्जी पिंड|रिक्तिका
+Lysosomes have strong digesting enzymes. When a cell is badly damaged, they burst and digest the cell itself.
+लायसोझोममध्ये तीव्र पाचक विकरे. पेशी खराब झाल्यास ती फुटून स्वतःच्या पेशीलाच पचवतात.
+Lysosome (लायसोझोम): Digests | de Duve || Golgi body (गॉल्जी पिंड): Packs and sends || Ribosome (रायबोझोम): Protein || ER (आंतर्द्रव्यजालिका): Transport | RER protein, SER fat || Vacuole (रिक्तिका): Stores
+Golgi bodies make the lysosomes. The bag itself, though, is the lysosome.
+लायसोझोम गॉल्जी पिंडापासून बनतात. पण "पिशवी" म्हणजे लायसोझोमच.
+Tail of the tadpole goes by the work of lysosomes. | डिंभाची शेपटी लायसोझोममुळे जाते. || Christian de Duve got the Nobel Prize in 1974. | Christian de Duve यांना 1974 मध्ये नोबेल. || Yoshinori Ohsumi got it in 2016 for autophagy. | Autophagy साठी Yoshinori Ohsumi यांना 2016 मध्ये.
+#P16-6|16|4
+In a cross between two hybrid tall pea plants (Tt × Tt), the share of dwarf plants is:
+दोन संकरित उंच वाटाण्यांच्या (Tt × Tt) संकरात बुटक्या रोपांचे प्रमाण किती?
+75%|50%|0%|25%
+=
+Tt × Tt gives TT : 2Tt : tt. Only tt is dwarf, that is, 1 in 4 or 25%. Tall to dwarf is 3 : 1.
+Tt × Tt पासून TT : 2Tt : tt. फक्त tt बुटके, म्हणजे 4 पैकी 1 किंवा 25%. उंच : बुटके = 3 : 1.
+Phenotype (दृश्यरूप): 3 : 1 || Genotype (जनुकरूप): 1 : 2 : 1 || Test cross (चाचणी संकर) Tt × tt: 1 : 1 || Dihybrid (द्विसंकर): 9 : 3 : 3 : 1
+50% is the share of hybrid (Tt) plants, not dwarf. Read which plant is asked.
+50% हे संकरित (Tt) रोपांचे प्रमाण. कोणते रोप विचारले ते वाचा.
+Dominant feature shows even with one gene. | प्रभावी गुण एका जनुकानेही दिसतो. || Mendel's 7 pairs include seed shape and flower colour. | मेंडेलच्या 7 जोड्यांत बीचा आकार, फुलाचा रंग. || Reginald Punnett gave the square for such sums. | अशा गणितासाठी चौकट Punnett यांनी दिली.
+#P16-7|16|1
+Assertion (A): Oral insulin tablets are generally not given to diabetics.<br>Reason (R): Insulin is a protein and is digested in the stomach.
+विधान (A): मधुमेहींना इन्सुलिन सहसा गोळीने दिले जात नाही.<br>कारण (R): इन्सुलिन हे प्रथिन असल्याने जठरात पचते.
+Both are true and (R) explains (A)|Both are true but (R) does not explain (A)|(A) is true, (R) is false|(A) is false, (R) is true
+दोन्ही बरोबर आणि (R) हे (A) चे स्पष्टीकरण|दोन्ही बरोबर पण (R) हे (A) चे स्पष्टीकरण नाही|(A) बरोबर, (R) चूक|(A) चूक, (R) बरोबर
+Insulin is made of 51 amino acids. Pepsin and trypsin would break it like any other protein, so it is given by injection under the skin.
+इन्सुलिन 51 अमिनो आम्लांचे. Pepsin आणि trypsin ते इतर प्रथिनांप्रमाणे तोडतील, म्हणून त्वचेखाली इंजेक्शनने देतात.
+Insulin (इन्सुलिन): Injection | lowers sugar || Metformin (मेटफॉर्मिन): Tablet | not insulin || Humulin (ह्युम्युलिन): Human insulin from <i>E. coli</i>, 1982 || Glucagon (ग्लुकॅगॉन): Raises sugar
+Tablets for diabetes exist, but they are other medicines that help the body use insulin.
+मधुमेहाच्या गोळ्या असतात, पण त्या वेगळी औषधे; इन्सुलिन नाही.
+Frederick Sanger found the structure of insulin. | इन्सुलिनची रचना Frederick Sanger यांनी शोधली. || It is made by beta cells of the pancreas. | ते स्वादुपिंडाच्या beta पेशी बनवतात. || Sprays of insulin for breathing in are also made. | श्वासावाटे घेण्याचे इन्सुलिनही तयार झाले आहे.
+#P16-8|16|3
+The number of ATP gained in fermentation of one glucose by yeast is:
+यीस्टच्या किण्वनात एका ग्लुकोजपासून किती ATP मिळतात?
+36|38|2|18
+=
+Without oxygen only glycolysis goes on, and its net gain is 2 ATP. The rest of the energy stays in alcohol. With oxygen 36 to 38 ATP are made.
+ऑक्सिजनशिवाय फक्त glycolysis होते; निव्वळ 2 ATP. उरलेली ऊर्जा अल्कोहोलमध्ये राहते. ऑक्सिजनसह 36 ते 38 ATP.
+Fermentation (किण्वन): 2 ATP | ethanol + CO₂ || Aerobic (ऑक्सिश्वसन): 36 to 38 ATP | CO₂ + H₂O || Lactic (लॅक्टिक): 2 ATP | curd, tired muscle
+Glycolysis makes 4 ATP but uses 2. The gain is 2, not 4.
+Glycolysis मध्ये 4 ATP बनतात, 2 वापरले जातात. लाभ 2, 4 नाही.
+CO₂ of yeast makes bread and idli rise. | यीस्टच्या CO₂ मुळे पाव फुगतो. || Buchner showed that yeast juice also ferments. | Buchner यांनी यीस्टच्या रसानेही किण्वन होते हे दाखवले. || Study of fermentation is zymology. | किण्वनाचा अभ्यास zymology.
+#P16-9|16|2
+Which pair is <b>wrong</b>?
+कोणती जोडी <b>चूक</b> आहे?
+Watson and Crick: DNA model|Robert Brown: ribosome|Virchow: cells arise from cells|Mendel: laws of heredity
+वॉटसन आणि क्रिक: DNA मॉडेल|रॉबर्ट ब्राऊन: रायबोझोम|विर्चो: पेशीपासून पेशी|मेंडेल: आनुवंशिकतेचे नियम
+Robert Brown discovered the nucleus in orchid cells in 1831. Ribosomes were found by George Palade in the 1950s.
+रॉबर्ट ब्राऊन यांनी 1831 मध्ये ऑर्किडच्या पेशीत केंद्रक शोधले. रायबोझोम George Palade यांनी 1950 च्या दशकात शोधले.
+Brown (ब्राऊन): Nucleus | also Brownian motion || Palade (पॅलाडे): Ribosome || Golgi (गॉल्जी): Golgi body || Altmann, Benda (आल्टमन, बेंडा): Mitochondria || Boveri (बोव्हेरी): Centriole
+Ribosomes cannot be seen with an ordinary microscope, so a date of 1831 is impossible for them.
+साध्या सूक्ष्मदर्शकाने रायबोझोम दिसत नाहीत, म्हणून ब्राऊन यांच्या काळात शोध शक्य नव्हता.
+The electron microscope was made by Knoll and Ruska (1931). | Electron microscope: Knoll आणि Ruska (1931). || Janssen made the first compound microscope. | पहिला संयुक्त सूक्ष्मदर्शक Janssen यांचा. || Benda named the mitochondrion. | Mitochondrion हे नाव Benda यांनी दिले.
+#P16-10|16|1
+The hormone which reduces the loss of water in urine is:
+मूत्रातून पाणी जाणे कमी करणारे संप्रेरक कोणते?
+ADH|insulin|thyroxine|gastrin
+ADH|इन्सुलिन|थायरॉक्सिन|गॅस्ट्रिन
+ADH (vasopressin) from the pituitary makes the last part of the nephron take back more water. So urine becomes less and concentrated, as happens in summer.
+पियुषिका ग्रंथीतील ADH (vasopressin) nephron च्या शेवटच्या भागात जास्त पाणी परत घेते. म्हणून मूत्र कमी आणि संहत होते, जसे उन्हाळ्यात.
+ADH (एडीएच): Water saved || Aldosterone (अल्डोस्टेरॉन): Sodium saved | adrenal || ANF (एएनएफ): Sodium lost | heart || Lack of ADH (ADH ची कमतरता): Diabetes insipidus
+Alcohol and tea lower ADH, so one passes more urine. More urine in diabetes mellitus is due to sugar.
+अल्कोहोल, चहा ADH कमी करतात म्हणून लघवी वाढते. मधुमेहात ती साखरेमुळे वाढते.
+ADH is made in the hypothalamus and stored in the pituitary. | ADH hypothalamus मध्ये बनते, पियुषिकेत साठते. || Kangaroo rat hardly drinks water. | Kangaroo rat जवळजवळ पाणी पीत नाही. || Urine is about 95% water. | मूत्रात सुमारे 95% पाणी.
+#P16-11|16|4
+Curd is formed from milk by the action of:
+दुधाचे दही कशामुळे होते?
+yeast|virus|<i>Penicillium</i>|<i>Lactobacillus</i>
+यीस्ट|विषाणू|<i>Penicillium</i>|<i>Lactobacillus</i>
+<i>Lactobacillus</i> changes lactose, the sugar of milk, into lactic acid. The acid curdles casein, so milk sets and tastes sour.
+<i>Lactobacillus</i> दुधातील लॅक्टोजचे lactic acid करतो. आम्लामुळे casein साखळते, दूध घट्ट आणि आंबट होते.
+<i>Lactobacillus</i> (लॅक्टोबॅसिलस): Curd || Yeast (यीस्ट): Bread, alcohol || <i>Acetobacter</i> (ॲसिटोबॅक्टर): Vinegar || <i>Penicillium roqueforti</i> (पेनिसिलियम): Blue cheese || <i>Aspergillus niger</i> (ॲस्परजिलस): Citric acid
+Yeast is the usual answer for fermentation. Milk is the work of bacteria.
+किण्वन म्हटले की यीस्ट. दुधात जीवाणू काम करतात.
+Curd sets faster in summer, near 40 °C. | उन्हाळ्यात, 40 °C जवळ दही लवकर लागते. || Lactose becomes less in curd, so it suits those who cannot digest milk. | दह्यात लॅक्टोज कमी, म्हणून दूध न पचणाऱ्यांना चालते. || Bacteria that help the gut are probiotics. | आतड्यास उपयुक्त जीवाणू म्हणजे probiotics.
+#P16-12|16|3
+Which cell organelle is found in plants but <b>not</b> in animals?
+वनस्पतीत असणारे पण प्राण्यांत <b>नसणारे</b> अंगक कोणते?
+Mitochondria|Ribosome|Plastid|Golgi body
+तंतुकणिका|रायबोझोम|लवक (plastid)|गॉल्जी पिंड
+Plastids are only in plants and algae. Chloroplasts are green and make food, chromoplasts give colour to flowers and fruits, and leucoplasts store food.
+लवके फक्त वनस्पती आणि शैवालांत. हरितलवक अन्न बनवते, वर्णलवक फुले-फळांना रंग देते, अवर्णलवक अन्न साठवते.
+Chloroplast (हरितलवक): Green | food || Chromoplast (वर्णलवक): Yellow, red | carrot, tomato || Leucoplast (अवर्णलवक): Colourless | potato starch || Mitochondria (तंतुकणिका): In both
+Plants have mitochondria too; they also respire. So option (1) is common to both.
+वनस्पतींतही तंतुकणिका असतात; त्याही श्वसन करतात. म्हणून पर्याय (1) दोन्हींत.
+Green tomato turns red as chloroplasts become chromoplasts. | हरितलवकांचे वर्णलवक झाल्याने टोमॅटो लाल होतो. || Golgi bodies in plants are called dictyosomes. | वनस्पतींतील गॉल्जी पिंडांना dictyosomes म्हणतात. || Plastids have their own DNA. | लवकांत स्वतःचे DNA असते.
+#P16-13|16|2
+Arrange the parts of the food canal in order:
+अन्ननलिकेचे भाग क्रमाने लावा:
+Mouth, stomach, oesophagus, small intestine, large intestine|Mouth, oesophagus, stomach, small intestine, large intestine|Mouth, oesophagus, small intestine, stomach, large intestine|Mouth, oesophagus, stomach, large intestine, small intestine
+तोंड, जठर, अन्ननलिका, लहान आतडे, मोठे आतडे|तोंड, अन्ननलिका, जठर, लहान आतडे, मोठे आतडे|तोंड, अन्ननलिका, लहान आतडे, जठर, मोठे आतडे|तोंड, अन्ननलिका, जठर, मोठे आतडे, लहान आतडे
+Food goes from the mouth through the oesophagus to the stomach, then the small intestine and the large intestine, and waste goes out by the anus.
+अन्न तोंडातून अन्ननलिकेद्वारे जठरात, मग लहान आणि मोठ्या आतड्यात जाते; टाकाऊ भाग गुदद्वारातून बाहेर.
+Oesophagus (ग्रासनलिका): 25 cm | no digestion || Stomach (जठर): J shape | 3 to 4 h || Small intestine (लहान आतडे): 6 to 7 m || Large intestine (मोठे आतडे): 1.5 m
+The liver and pancreas are not in the path of food; they only send juices.
+यकृत आणि स्वादुपिंड अन्नाच्या मार्गात नाहीत; ते फक्त रस पाठवतात.
+The epiglottis stops food entering the windpipe. | Epiglottis अन्नाला श्वासनलिकेत जाऊ देत नाही. || Intestine is long in plant eaters, short in flesh eaters. | शाकाहारींचे आतडे लांब, मांसाहारींचे आखूड. || Total length is about 9 m. | एकूण लांबी सुमारे 9 m.
+#P16-14|16|1
+Tooth decay is caused mainly because bacteria:
+दात किडण्याचे मुख्य कारण म्हणजे जीवाणू:
+change sugar into acid that dissolves enamel|eat calcium directly|block blood to the teeth|harden the enamel
+साखरेचे आम्ल करतात आणि ते इनॅमल विरघळवते|कॅल्शियम थेट खातात|दातांचा रक्तपुरवठा रोखतात|इनॅमल कठीण करतात
+<i>Streptococcus mutans</i> acts on sugar left on teeth and makes lactic acid. When the pH in the mouth falls below 5.5, enamel begins to dissolve.
+<i>Streptococcus mutans</i> दातांवरील साखरेपासून lactic acid बनवतो. तोंडाचा सामू 5.5 पेक्षा खाली गेल्यास इनॅमल विरघळू लागते.
+Enamel (इनॅमल): Calcium phosphate | hardest part || Acid (आम्ल): Below pH 5.5 || Toothpaste (टूथपेस्ट): Alkaline | removes acid || Fluoride (फ्लोराइड): Makes enamel stronger
+Sweets do not harm teeth directly. The acid made from them does.
+गोड पदार्थ थेट इजा करत नाहीत; त्यांपासून बनलेले आम्ल करते.
+Adults have 32 teeth, children 20 milk teeth. | प्रौढांना 32, मुलांना 20 दुधाचे दात. || Dental formula of man: 2123/2123. | मानवाचे दंतसूत्र: 2123/2123. || Brushing at night is most useful. | रात्री दात घासणे सर्वात उपयुक्त.
+#P16-15|16|4
+Bile helps in digestion of fats by:
+पित्त मेदाच्या पचनास कशी मदत करते?
+making fat into protein|giving lipase|making the food acidic|breaking fat into very small drops
+मेदाचे प्रथिन करून|lipase देऊन|अन्न आम्लधर्मी करून|मेदाचे अतिसूक्ष्म थेंब करून
+Bile salts act like soap: large drops of fat become very fine ones. This is emulsification. Lipase then gets more surface to work on. Bile also makes food alkaline.
+पित्तक्षार साबणासारखे काम करतात: मेदाचे मोठे थेंब सूक्ष्म होतात. याला emulsification म्हणतात. मग lipase ला जास्त पृष्ठभाग मिळतो. पित्त अन्न अल्कधर्मीही करते.
+Bile (पित्त): Emulsifies | no enzyme || Lipase (लायपेज): Digests fat | pancreas || Soap (साबण): Emulsifies grease || Bilirubin (बिलिरुबिन): Yellow colour | from old red cells
+Bile is a digestive juice, so it is thought to have enzymes. It has none.
+पित्त पाचक रस म्हणून विकरे असतील असे वाटते. त्यात एकही नाही.
+If the bile duct is blocked, stools are pale and jaundice comes. | पित्तनलिका बंद झाल्यास विष्ठा फिकट आणि कावीळ. || Fat stays longest in the stomach. | मेद जठरात सर्वाधिक वेळ राहतो. || Bile salts are made from cholesterol. | पित्तक्षार cholesterol पासून बनतात.
+#P16-16|16|3
+If one strand of DNA has the bases ATGC, the other strand will be:
+DNA च्या एका साखळीत ATGC असल्यास दुसऱ्या साखळीत काय असेल?
+ATGC|UACG|TACG|GCAT
+=
+A pairs with T, T with A, G with C and C with G. So ATGC pairs with TACG.
+A-T, T-A, G-C, C-G. म्हणून ATGC ची जोडी TACG.
+DNA to DNA (डीएनए ते डीएनए): TACG || DNA to RNA (डीएनए ते आरएनए): UACG || A with T (ए-टी): 2 bonds || G with C (जी-सी): 3 bonds
+UACG is the RNA copy. If the question says mRNA, choose that.
+UACG ही RNA प्रत. प्रश्नात mRNA असल्यास ते निवडा.
+Copying of DNA is replication (semi-conservative). | DNA ची प्रत होणे म्हणजे replication (semi-conservative). || Meselson and Stahl proved it in 1958. | Meselson आणि Stahl यांनी 1958 मध्ये सिद्ध केले. || DNA fingerprinting is used to find criminals and parents. | DNA fingerprinting गुन्हेगार आणि पालक ओळखण्यासाठी.
+#P16-17|16|2
+Which blood vessel takes digested food from the intestine to the liver?
+आतड्यातील पचलेले अन्न यकृताकडे नेणारी रक्तवाहिनी कोणती?
+Renal artery|Hepatic portal vein|Pulmonary vein|Aorta
+वृक्क धमनी|यकृत निवाहिका शिरा (hepatic portal vein)|फुप्फुस शिरा|महाधमनी
+The hepatic portal vein brings blood rich in glucose and amino acids to the liver. The liver stores extra glucose as glycogen and removes poisons before blood goes to the heart.
+Hepatic portal vein ग्लुकोज आणि अमिनो आम्लांनी युक्त रक्त यकृताकडे नेते. यकृत जादा ग्लुकोज glycogen म्हणून साठवते आणि विषारी पदार्थ काढते; मग रक्त हृदयाकडे.
+Hepatic portal vein (यकृत निवाहिका): Intestine to liver || Hepatic artery (यकृत धमनी): Oxygen to liver || Renal artery (वृक्क धमनी): To kidney || Pulmonary vein (फुप्फुस शिरा): Pure blood | lung to heart
+Veins usually go to the heart. A portal vein is special: it ends in another organ.
+शिरा सहसा हृदयाकडे जातात. Portal vein विशेष: ती दुसऱ्या अवयवात संपते.
+After a meal this vein has the most glucose. | जेवणानंतर या शिरेत सर्वाधिक ग्लुकोज. || Blood with the least urea leaves the kidney. | सर्वात कमी युरिया मूत्रपिंडातून निघणाऱ्या रक्तात. || The liver gets blood from two sources. | यकृताला दोन मार्गांनी रक्त मिळते.
+#P16-18|16|1
+Mitosis differs from meiosis because in mitosis:
+समसूत्री विभाजन (mitosis) अर्धसूत्रीपेक्षा वेगळे, कारण त्यात:
+two cells with the same number of chromosomes are formed|four cells with half the number are formed|crossing over always takes place|it occurs only in reproductive organs
+समान गुणसूत्र संख्येच्या दोन पेशी तयार होतात|निम्म्या संख्येच्या चार पेशी तयार होतात|crossing over नेहमी होते|ते फक्त प्रजनन अवयवांत होते
+Mitosis is for growth and repair: one cell gives two like itself. Meiosis makes gametes: four cells with half the chromosomes, with crossing over.
+Mitosis वाढ आणि दुरुस्तीसाठी: एका पेशीपासून तिच्यासारख्या दोन. Meiosis युग्मके बनवते: निम्म्या गुणसूत्रांच्या चार पेशी, crossing over सह.
+Mitosis (समसूत्री): 2 cells | same number | body cells || Meiosis (अर्धसूत्री): 4 cells | half | gametes || Amitosis (असूत्री): Direct division | bacteria, <i>Amoeba</i> || Cancer (कर्करोग): Uncontrolled mitosis
+Mitosis has a "t", like "two" and "toes"; meiosis is for eggs and sperms.
+MiTosis मधील T म्हणजे Two; meiosis युग्मकांसाठी.
+Stages: prophase, metaphase, anaphase, telophase. | अवस्था: prophase, metaphase, anaphase, telophase. || Chromosomes are clearest in metaphase. | Metaphase मध्ये गुणसूत्रे सर्वात स्पष्ट. || Colchicine stops division at metaphase. | Colchicine metaphase ला विभाजन थांबवते.
+#P16-19|16|4
+The functional unit of the kidney is the:
+मूत्रपिंडाचे कार्यात्मक एकक कोणते?
+neuron|alveolus|villus|nephron
+चेतापेशी (neuron)|वायुकोश (alveolus)|villus|वृक्काणू (nephron)
+Each nephron has a cup (Bowman's capsule) with a bunch of capillaries (glomerulus) and a long tube. It filters blood and forms urine.
+प्रत्येक nephron मध्ये केशिकांचा पुंजका (glomerulus) असलेला प्याला (Bowman's capsule) आणि लांब नलिका असते. ते रक्त गाळून मूत्र बनवते.
+Nephron (वृक्काणू): Kidney || Neuron (चेतापेशी): Nervous system || Alveolus (वायुकोश): Lung || Villus (व्हिलस): Small intestine || Sarcomere (सार्कोमिअर): Muscle
+Nephron and neuron look alike in spelling. "Neph" is kidney, "neur" nerve.
+Nephron आणि neuron चे स्पेलिंग सारखे. "Neph" मूत्रपिंड, "neur" चेता.
+Study of kidneys is nephrology. | मूत्रपिंडाचा अभ्यास nephrology. || One kidney is enough to live. | जगण्यासाठी एक मूत्रपिंड पुरेसे. || First kidney transplant: Joseph Murray, 1954. | पहिले मूत्रपिंड प्रत्यारोपण: Joseph Murray, 1954.
+#P16-20|16|3
+Dolly, the first mammal cloned from an adult body cell (1996), was a:
+प्रौढ शरीरपेशीपासून clone केलेला पहिला सस्तन प्राणी डॉली (1996) कोणता होता?
+cow|monkey|sheep|dog
+गाय|माकड|मेंढी|कुत्रा
+Ian Wilmut and Keith Campbell put the nucleus of a mammary cell of one sheep into an egg without nucleus of another. Dolly was a copy of the sheep that gave the nucleus.
+Ian Wilmut आणि Keith Campbell यांनी एका मेंढीच्या स्तनपेशीचे केंद्रक दुसऱ्या मेंढीच्या केंद्रकविरहित अंडपेशीत घातले. डॉली केंद्रक देणाऱ्या मेंढीची प्रत होती.
+Dolly (डॉली): Sheep | 1996 || Garima (गरिमा): Buffalo | NDRI Karnal || Snuppy (स्नप्पी): Dog | 2005 || Noori (नूरी): Pashmina goat | Kashmir, 2012 || Zhong Zhong (झोंग झोंग): Monkey | 2018
+Three animals had a part: nucleus, egg and the mother that carried. Dolly is like the one that gave the nucleus.
+तीन मेंढ्यांचा सहभाग: केंद्रक, अंडपेशी, गर्भ वाढवणारी. डॉली केंद्रक देणाऱ्यासारखी.
+Method: somatic cell nuclear transfer. | पद्धत: somatic cell nuclear transfer. || Dolly lived 6 years. | डॉली 6 वर्षे जगली. || Gir cow "Ganga" was cloned at NDRI in 2023. | 2023 मध्ये NDRI येथे गीर गाय "गंगा" clone केली.
