@@ -16,3 +16,7 @@ Official website for Science PreCall – General Science learning platform for M
 - `img/topics/NN.webp` are still pictures of the same drawings, used on the topic cards.
 - Colours, type and shared components are in `css/style.css`; `css/home.css`, `css/about.css` and `css/pyq.css` hold what is special to those pages.
 - The subject chapters and the sample questions on the home page are written by `python3 tools/build_pyqs.py`.
+
+## Original Papers
+
+`original-papers.html` is generated from `data/papers.json`; the PDFs are in `papers/`. To add a paper, put `<file>.pdf` and `<file>-final-key.pdf` in `papers/`, add one line to `data/papers.json` and run `python3 tools/build_papers.py`. Set `final_key` to true only when the key itself says its answers are final (अंतिम). Keep scans under about 10 MB.

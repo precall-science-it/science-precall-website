@@ -153,8 +153,8 @@ def both(en, mr, tag='span'):
 
 def page(title, desc, body, up, active):
     nav = [('index.html','Home'),('topics.html','Topics'),('pyq.html','PYQs'),('pyq-bank.html','Question Bank'),
-           ('practice-mcq.html','Practice MCQ'),('study-modules.html','Study Modules'),('about-mentor.html','About Mentor')]
-    act = lambda h: ' class="active"' if active and h == 'pyq.html' else ''
+           ('practice-mcq.html','Practice MCQ'),('original-papers.html','Original Papers'),('about-mentor.html','About Mentor')]
+    act = lambda h: ' class="active"' if h == (active if isinstance(active, str) else 'pyq.html' if active else '') else ''
     links = '\n'.join(f'        <a href="{up}{h}"{act(h)}>{n}</a>' for h, n in nav)
     mob = '\n'.join(f'    <a href="{up}{h}"{act(h)}>{n}</a>' for h, n in nav)
     return f'''<!DOCTYPE html>
@@ -219,7 +219,7 @@ def page(title, desc, body, up, active):
           <h4>Resources</h4>
           <ul>
             <li><a href="{up}topics.html">Topics</a></li>
-            <li><a href="{up}study-modules.html">Study Modules</a></li>
+            <li><a href="{up}original-papers.html">Original Papers</a></li>
             <li><a href="{up}about-mentor.html">About Mentor</a></li>
           </ul>
         </div>
@@ -471,4 +471,5 @@ def main():
     open('index.html', 'w', encoding='utf8').write(h)
     print(len(qs), 'questions;', {t: len(q) for t, q in by.items()})
 
-main()
+if __name__ == '__main__':
+    main()
