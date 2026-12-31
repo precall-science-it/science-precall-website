@@ -1,0 +1,252 @@
+#B26-80
+Vitamins of the B group and vitamin C dissolve in water. Extra amounts leave the body in urine, so they must come in food every day.
+B गटातील जीवनसत्त्वे आणि जीवनसत्त्व C पाण्यात विरघळतात. जास्त झालेली मूत्रातून बाहेर जातात, म्हणून ती रोज आहारातून लागतात.
+Water-soluble (जलविद्राव्य): B group, C | not stored || Fat-soluble (मेदविद्राव्य): A, D, E, K | stored in liver and fat || Exception (अपवाद): B₁₂ is stored in the liver
+Every wrong option has at least one of A, D, E, K. Learn the word KEDA (K, E, D, A) for fat-soluble.
+प्रत्येक चुकीच्या पर्यायात A, D, E, K पैकी एक आहे. मेदविद्राव्यसाठी KEDA (K, E, D, A) लक्षात ठेवा.
+Vitamin C is destroyed by heat and by cutting vegetables long before cooking. | जीवनसत्त्व C उष्णतेने आणि भाज्या आधीच चिरून ठेवल्याने नष्ट होते. || Too much of A and D is harmful. | A आणि D जास्त झाल्यास हानिकारक. || Casimir Funk gave the word vitamine in 1912. | Casimir Funk यांनी 1912 मध्ये vitamine हा शब्द दिला.
+#R25-69
+Glucose is one sugar unit (monosaccharide), sucrose two (glucose + fructose), raffinose three (galactose + glucose + fructose) and starch very many. So A-iii, B-iv, C-i, D-ii.
+ग्लुकोज एक शर्करा एकक (monosaccharide), सुक्रोज दोन (ग्लुकोज + फ्रुक्टोज), raffinose तीन (galactose + glucose + fructose) आणि स्टार्च अनेक. म्हणून A-iii, B-iv, C-i, D-ii.
+Mono (एक): Glucose, fructose, galactose || Di (दोन): Sucrose, maltose, lactose || Tri (तीन): Raffinose || Poly (अनेक): Starch, cellulose, glycogen
+Raffinose is the strange name. The other three are known, so it takes the place left, trisaccharide.
+Raffinose हे अपरिचित नाव. इतर तीन माहीत असल्याने उरलेली जागा trisaccharide त्याची.
+Raffinose in pulses causes gas in the intestine. | कडधान्यांतील raffinose मुळे पोटात वायू होतो. || Fructose is the sweetest natural sugar. | Fructose ही सर्वात गोड नैसर्गिक शर्करा. || Inulin is a polysaccharide of fructose. | Inulin हे fructose चे polysaccharide.
+#B25-78
+Vitamin K is needed by the liver to make prothrombin and other clotting factors. When it is lacking, bleeding does not stop quickly.
+Prothrombin आणि इतर गोठण घटक तयार करण्यासाठी यकृताला जीवनसत्त्व K लागते. कमतरतेत रक्तस्राव लवकर थांबत नाही.
+Vitamin K (जीवनसत्त्व K): Phylloquinone | clotting || Vitamin E (जीवनसत्त्व E): Tocopherol | antioxidant || Vitamin D (जीवनसत्त्व D): Calciferol | bones || Vitamin C (जीवनसत्त्व C): Ascorbic acid | gums
+Lack of vitamin C also causes bleeding, from the gums. That is due to weak vessels, not to a fault in clotting.
+जीवनसत्त्व C च्या कमतरतेनेही हिरड्यांतून रक्त येते. ते कमकुवत वाहिन्यांमुळे, गोठण्यातील दोषामुळे नाही.
+K comes from the German/Danish word Koagulation. | K हे अक्षर Koagulation या शब्दावरून. || Bacteria of our large intestine make some vitamin K. | मोठ्या आतड्यातील जीवाणू काही जीवनसत्त्व K तयार करतात. || Newborns get a vitamin K injection. | नवजात बाळाला जीवनसत्त्व K चे इंजेक्शन देतात.
+#B24-71
+Kwashiorkor is due to lack of protein, mostly after a child stops getting mother's milk. The belly and feet swell (oedema), hair turns reddish and growth stops.
+Kwashiorkor प्रथिनांच्या कमतरतेने, बहुधा आईचे दूध बंद झाल्यानंतर होतो. पोट आणि पाय सुजतात (oedema), केस तांबूस होतात आणि वाढ थांबते.
+Kwashiorkor (क्वाशिओरकोर): Protein less | swelling || Marasmus (मॅरास्मस): Protein and calories less | no swelling | skin and bones || Diabetes (मधुमेह): Insulin || Parkinson's (पार्किन्सन): Dopamine in brain
+In marasmus protein is also lacking, but it is not in the options. When both are given, "only protein" means kwashiorkor.
+मॅरास्मसमध्येही प्रथिने कमी असतात. दोन्ही पर्याय असल्यास "फक्त प्रथिने" म्हणजे क्वाशिओरकोर.
+Cicely Williams described kwashiorkor in Ghana (1933). | Cicely Williams यांनी घानामध्ये (1933) त्याचे वर्णन केले. || Swelling is due to low albumin in the blood. | सूज रक्तातील albumin कमी झाल्याने. || Pulses, milk, egg and soybean are good sources of protein. | डाळी, दूध, अंडी, सोयाबीन हे प्रथिनांचे स्रोत.
+#C24-79
+The thyroid gland needs iodine to make thyroxine. When iodine is short, the gland becomes bigger to catch more of it, and the neck swells. This is goitre.
+थायरॉइड ग्रंथीला थायरॉक्सिन बनवण्यासाठी आयोडीन लागते. कमी पडल्यास ते मिळवण्यासाठी ग्रंथी मोठी होते आणि मान सुजते. हाच गलगंड.
+Iodine (आयोडीन): Goitre || Iron (लोह): Anaemia || Calcium (कॅल्शियम): Weak bones || Sodium (सोडियम): Cramps, low blood pressure || Fluorine (फ्लोरिन): Tooth decay if less, fluorosis if more
+Iron deficiency is the most common in India, but it causes anaemia. The question ties the mineral to goitre.
+भारतात लोहाची कमतरता सर्वाधिक, पण तिने ॲनिमिया होतो. प्रश्न गलगंडाचा आहे.
+Iodised salt has at least 15 ppm iodine at home. | घरी वापरताना आयोडीनयुक्त मिठात किमान 15 ppm आयोडीन असावे. || Sea fish and seaweed are rich in iodine. | समुद्री मासे आणि शैवाल आयोडीनयुक्त. || Global Iodine Deficiency Day is 21 October. | जागतिक आयोडीन न्यूनता दिन 21 ऑक्टोबर.
+#R23-42
+Vitamin A: night blindness. Vitamin D: rickets. Vitamin C: scurvy. Vitamin B₁₂: anaemia. So a-iv, b-i, c-ii, d-iii.
+जीवनसत्त्व A: रातांधळेपणा. D: मुडदूस. C: स्कर्व्ही. B₁₂: ॲनिमिया. म्हणून a-iv, b-i, c-ii, d-iii.
+A (रेटिनॉल): Night blindness, xerophthalmia || D (कॅल्सिफेरॉल): Rickets, osteomalacia || C (ॲस्कॉर्बिक आम्ल): Scurvy || B₁ (थायमिन): Beriberi || B₃ (नायसिन): Pellagra || B₁₂ (सायनोकोबालामिन): Pernicious anaemia
+Scurvy and rickets are often exchanged. Scurvy is gums, rickets is bones.
+स्कर्व्ही आणि मुडदूस यांची अदलाबदल होते. स्कर्व्ही हिरड्या, मुडदूस हाडे.
+Pure vegetarians may lack B₁₂. | शुद्ध शाकाहारींना B₁₂ ची कमतरता होऊ शकते. || James Lind cured scurvy with lemons (1747). | James Lind यांनी लिंबाने स्कर्व्ही बरा केला (1747). || Folic acid (B₉) lack also causes anaemia. | फोलिक आम्लाच्या (B₉) कमतरतेनेही ॲनिमिया.
+#B23-76
+Vitamin E (tocopherol) protects the fats of cell membranes from damage by oxygen. So it is an antioxidant.
+जीवनसत्त्व E (tocopherol) पेशी आवरणातील मेदाचे ऑक्सिजनमुळे होणारे नुकसान टाळते. म्हणून ते antioxidant.
+Antioxidant vitamins (अँटिऑक्सिडंट जीवनसत्त्वे): A (beta-carotene), C, E || Vitamin E (जीवनसत्त्व E): Main one in fat | beauty vitamin || Vitamin K (जीवनसत्त्व K): Clotting || Vitamin D (जीवनसत्त्व D): Works like a hormone
+Vitamin A also comes in the list ACE of antioxidants. Between A and E, the main antioxidant is E.
+ACE या यादीत जीवनसत्त्व A ही येते. A आणि E मध्ये मुख्य antioxidant E.
+Vitamin E is also called the anti-sterility vitamin. | जीवनसत्त्व E ला वंध्यत्वविरोधी जीवनसत्त्वही म्हणतात. || Sources: vegetable oils, nuts, seeds. | स्रोत: वनस्पती तेले, सुका मेवा, बिया. || Selenium is a mineral antioxidant. | Selenium हे खनिज antioxidant.
+#B19-83
+Nutrient-dense foods have many vitamins and minerals for few calories, e.g. leafy vegetables, fruits, pulses and milk with little fat.
+Nutrient dense अन्नात कमी कॅलरीत भरपूर जीवनसत्त्वे आणि खनिजे, उदा. पालेभाज्या, फळे, डाळी, कमी मेदाचे दूध.
+Nutrient-dense (पोषकघन): Many vitamins | few calories || Empty calories (रिक्त कॅलरी): Sugar, cold drink, chips || Energy-dense (ऊर्जाघन): Oil, ghee, sweets || Junk food (जंक फूड): Much fat, salt, sugar
+"Dense" is taken to mean heavy with calories. Here it means nutrients per calorie.
+"Dense" म्हणजे कॅलरीने भरलेले असे वाटते. येथे अर्थ प्रति कॅलरी पोषकद्रव्ये.
+Option (1) describes empty-calorie food. | पर्याय (1) रिक्त कॅलरी अन्नाचे वर्णन. || Millets such as ragi and bajra are nutrient-dense; 2023 was the year of millets. | नाचणी, बाजरी पोषकघन; 2023 हे भरडधान्य वर्ष. || India's My Plate advice comes from NIN, Hyderabad. | भारताचा My Plate सल्ला NIN, हैदराबादचा.
+#R18-55
+Fats and oils are lipids. They do not dissolve in water but dissolve in ether and chloroform. One glycerol joins with three fatty acids to form a triglyceride.
+मेद आणि तेले हे lipids. ते पाण्यात विरघळत नाहीत, ether आणि chloroform मध्ये विरघळतात. एक glycerol आणि तीन मेदाम्ले मिळून triglyceride.
+Lipids (स्निग्ध पदार्थ): Fats, oils, wax, cholesterol | 9 kcal/g || Carbohydrates (कर्बोदके): Sugar, starch | 4 kcal/g || Proteins (प्रथिने): Amino acids | 4 kcal/g || Terpenes (टर्पीन): Essential oils, rubber
+Essential oils such as mint and eucalyptus oil are terpenes, not fats, though we call them oils.
+पुदिना, निलगिरी तेल terpenes आहेत, मेद नाहीत, जरी आपण त्यांना तेल म्हणतो.
+Fat is solid and oil is liquid at room temperature. | सामान्य तापमानाला मेद घन, तेल द्रव. || Soap is made from fat and alkali (saponification). | मेद आणि अल्क यांपासून साबण (saponification). || Hydrogenation turns oil into vanaspati ghee. | Hydrogenation ने तेलाचे वनस्पती तूप.
+#R17-57
+Vitamin B₁₂ is made only by bacteria. We get it from animal foods such as meat, fish and liver, in which it is stored, and bacteria in the intestine also make it. Plant foods have almost none.
+जीवनसत्त्व B₁₂ फक्त जीवाणू तयार करतात. मांस, मासे, यकृत या प्राणिज अन्नांत ते साठलेले असते; आतड्यातील जीवाणूही तयार करतात. वनस्पतिज अन्नात जवळजवळ नसते.
+B₁₂ (सायनोकोबालामिन): Cobalt | liver, meat, milk, egg || Folic acid (फोलिक आम्ल): Green leaves || Vitamin C (जीवनसत्त्व C): Amla, citrus, guava || Vitamin A (जीवनसत्त्व A): Carrot, papaya, fish liver oil
+"All of the above" is attractive, but options 2 and 3 are plant foods.
+"वरील सर्व" आकर्षक, पण पर्याय 2 आणि 3 वनस्पतिज अन्न.
+Vegetarians get B₁₂ from milk and curd. | शाकाहारींना B₁₂ दूध आणि दह्यातून. || Intrinsic factor of the stomach is needed to absorb it. | शोषणासाठी जठरातील intrinsic factor लागतो. || Its lack causes pernicious anaemia and nerve damage. | कमतरतेने pernicious anaemia आणि चेतातंतूंना इजा.
+#R16-66
+Sucrose, the common sugar, is made of two units, glucose and fructose. So it is a disaccharide. Glucose and fructose are single units; cellulose has thousands.
+नेहमीची साखर सुक्रोज दोन एककांची: ग्लुकोज आणि फ्रुक्टोज. म्हणून disaccharide. ग्लुकोज, फ्रुक्टोज एकेरी; cellulose मध्ये हजारो एकके.
+Sucrose (सुक्रोज): Glucose + fructose | cane || Maltose (माल्टोज): Glucose + glucose | sprouted barley || Lactose (लॅक्टोज): Glucose + galactose | milk || Cellulose (सेल्युलोज): Polysaccharide
+All names end in -ose. Sucrose, maltose and lactose are the only common "di".
+सर्व नावे -ose ने संपतात. सामान्य "di" फक्त सुक्रोज, माल्टोज, लॅक्टोज.
+Sucrose is a non-reducing sugar. | सुक्रोज ही non-reducing शर्करा. || Lactose intolerance is lack of the enzyme lactase. | Lactose intolerance म्हणजे lactase विकराची कमतरता. || Cotton is almost pure cellulose. | कापूस जवळजवळ शुद्ध cellulose.
+#I16-80
+Methionine and cysteine have sulphur in their side chains. Sulphur bridges between two cysteines (disulphide bonds) hold proteins such as keratin of the hair in shape.
+Methionine आणि cysteine यांच्या उपसाखळीत गंधक असते. दोन cysteine मधील गंधकाचे बंध (disulphide) केसातील keratin सारख्या प्रथिनांना आकार देतात.
+Sulphur (गंधकयुक्त): Methionine, cysteine || Branched (शाखायुक्त): Leucine, isoleucine, valine || Acidic (आम्लधर्मी): Aspartic, glutamic acid || Basic (अल्कधर्मी): Lysine, arginine, histidine
+"Thio" in methionine means sulphur. This gives the hint.
+Methionine मधील "thio" म्हणजे गंधक. हीच खूण.
+Methionine is the first amino acid of every protein (AUG). | प्रत्येक प्रथिनाचे पहिले अमिनो आम्ल methionine (AUG). || Pulses are poor in methionine, cereals in lysine. | डाळींत methionine कमी, धान्यांत lysine कमी. || Burnt hair smells because of sulphur. | जळलेल्या केसांचा वास गंधकामुळे.
+#I16-84
+Marasmus comes when an infant gets too few calories and too little protein. The body uses its own fat and muscle, so only skin and bones are left. There is no swelling (oedema).
+Marasmus बाळाला कॅलरी आणि प्रथिने दोन्ही फार कमी मिळाल्याने होतो. शरीर स्वतःचा मेद आणि स्नायू वापरते, म्हणून हाडे-कातडी उरते. सूज (oedema) नसते.
+Marasmus (मॅरास्मस): Below 1 year | both lacking | no oedema || Kwashiorkor (क्वाशिओरकोर): 1 to 3 years or more | protein lacking | oedema || Mumps (गालगुंड): Viral | salivary gland || Measles (गोवर): Viral | rash
+The clue is "no edema". With swelling the answer becomes kwashiorkor.
+"No edema" ही खूण. सूज असल्यास उत्तर क्वाशिओरकोर.
+Marasmus is from a Greek word for wasting. | Marasmus हा ग्रीक शब्द झिजणे या अर्थाचा. || MUAC tape on the arm finds malnourished children. | दंडाच्या MUAC पट्टीने कुपोषित बालके ओळखतात. || Poshan Abhiyaan began in 2018. | पोषण अभियान 2018 मध्ये सुरू झाले.
+#S16-83
+Vitamin B₁₂ has a cobalt atom in its centre, so its name is cyanocobalamin.
+जीवनसत्त्व B₁₂ च्या केंद्रस्थानी कोबाल्टचा अणू असतो, म्हणून त्याचे नाव cyanocobalamin.
+B₁₂ (बी12): Cobalt || Haemoglobin (हिमोग्लोबिन): Iron || Chlorophyll (हरितद्रव्य): Magnesium || Thyroxine (थायरॉक्सिन): Iodine || Insulin (इन्सुलिन): Zinc
+Copper and manganese are also minerals of the body. The word "cobal" in the name settles it.
+तांबे आणि मँगनीजही शरीरातील खनिजे. नावातील "cobal" हा शब्द निर्णायक.
+It is the only vitamin with a metal. | धातू असलेले हे एकमेव जीवनसत्त्व. || Dorothy Hodgkin found its structure (Nobel 1964). | Dorothy Hodgkin यांनी त्याची रचना शोधली (नोबेल 1964). || It is red in colour. | त्याचा रंग लाल.
+#R15-48
+Butter is kept at about –20 °C in commercial cold stores. At this cold microbes cannot grow and the fat does not turn rancid for months.
+व्यावसायिक शीतगृहात लोणी सुमारे –20 °C ला ठेवतात. या थंडीत सूक्ष्मजीव वाढत नाहीत आणि मेद अनेक महिने खवट होत नाही.
+Butter (लोणी): –20 °C || Milk (दूध): 4 °C || Ice cream (आइस्क्रीम): About –18 °C or lower || Potato (बटाटा): 2 to 4 °C || Home freezer (घरगुती फ्रीझर): –18 °C
+4 °C is the temperature of a home fridge and suits milk, so it is marked. The question says commercial cold storage.
+4 °C हे घरगुती फ्रिजचे तापमान, दुधासाठी योग्य; म्हणून निवडले जाते. प्रश्न व्यावसायिक शीतगृहाचा.
+Rancidity is oxidation or breaking of fat; it gives a bad smell. | खवटपणा म्हणजे मेदाचे ऑक्सिडीकरण किंवा विघटन. || Butter must have at least 80% milk fat. | लोण्यात किमान 80% दुग्धमेद हवा. || Cold does not kill microbes; it stops them. | थंडीने सूक्ष्मजीव मरत नाहीत; थांबतात.
+#R15-65
+Sodium is the main ion of the fluid outside cells. With bicarbonate (NaHCO₃) it keeps the pH of blood near 7.4. So the key gives sodium.
+सोडियम हा पेशीबाहेरील द्रवातील मुख्य आयन. Bicarbonate सोबत (NaHCO₃) तो रक्ताचा सामू 7.4 च्या जवळ ठेवतो. म्हणून उत्तरसूचीत सोडियम.
+Sodium (सोडियम): Outside cells | acid-base, water balance || Potassium (पोटॅशियम): Inside cells | nerves, heart || Calcium (कॅल्शियम): Bones, clotting, muscles || Iron (लोह): Haemoglobin
+Potassium also helps in acid-base balance, inside cells. For the body as a whole, sodium is taken.
+पोटॅशियमही पेशीच्या आत मदत करते. संपूर्ण शरीरासाठी सोडियम धरतात.
+Kidneys and lungs keep the pH of blood steady. | मूत्रपिंड आणि फुप्फुसे रक्ताचा सामू स्थिर ठेवतात. || Too much salt raises blood pressure. | जास्त मीठ रक्तदाब वाढवते. || Banana is rich in potassium. | केळ्यात पोटॅशियम भरपूर.
+#A15-83
+Protein gives 4 kcal per gram, the same as carbohydrate. The body prefers to use protein for growth and repair, and burns it for energy only when needed.
+प्रथिने प्रति ग्रॅम 4 kcal देतात, कर्बोदकांइतकीच. शरीर प्रथिने वाढ आणि दुरुस्तीसाठी वापरते; ऊर्जेसाठी गरजेपुरतेच.
+Carbohydrate (कर्बोदके): 4 kcal/g || Protein (प्रथिने): 4 kcal/g || Fat (मेद): 9 kcal/g || Alcohol (अल्कोहोल): 7 kcal/g || Vitamins, minerals, water (जीवनसत्त्वे, खनिजे, पाणी): 0
+9 is of fat and 7 of alcohol. Learn the four numbers together.
+9 हे मेदाचे, 7 अल्कोहोलचे. चारही आकडे एकत्र पाठ करा.
+1 kcal = 4.18 kJ, so 4 kcal is about 17 kJ. | 1 kcal = 4.18 kJ, म्हणून 4 kcal म्हणजे सुमारे 17 kJ. || Adults need about 0.8 to 1 g protein per kg weight. | प्रौढाला प्रति kg सुमारे 0.8 ते 1 g प्रथिने. || Soybean has about 40% protein. | सोयाबीनमध्ये सुमारे 40% प्रथिने.
+#A15-84
+Golden Rice has genes that make beta-carotene in the grain, so it looks yellow. The body changes beta-carotene into vitamin A, which prevents night blindness.
+Golden Rice मध्ये दाण्यात beta-carotene तयार करणारी जनुके असतात, म्हणून तो पिवळा दिसतो. शरीर beta-carotene चे जीवनसत्त्व A करते; रातांधळेपणा टळतो.
+Beta-carotene (बीटा कॅरोटीन): Yellow-orange | source of vitamin A || Anthocyanin (अँथोसायनिन): Red-purple | black rice || Agglutinin (ॲग्लुटिनिन): Antibody of blood groups || Haemopoietin (हिमोपोएटिन): Red cells
+Golden Rice has carotene, not ready vitamin A. If both are options, choose beta-carotene.
+Golden Rice मध्ये carotene असते, तयार जीवनसत्त्व A नाही. दोन्ही पर्याय असल्यास beta-carotene.
+Made by Ingo Potrykus and Peter Beyer (2000). | Ingo Potrykus आणि Peter Beyer यांनी तयार केला (2000). || The Philippines first approved growing it (2021). | फिलिपिन्सने प्रथम लागवडीस मान्यता दिली (2021). || Carrot, papaya and mango also have beta-carotene. | गाजर, पपई, आंब्यातही beta-carotene.
+#R14-63
+All four uses are given in the guidelines: to keep food value (antioxidants), to keep food from spoiling (antimicrobials, inert gases), to improve look and taste (colours, flavours) and to help in processing (buffers, emulsifiers).
+चारही उपयोग मार्गदर्शक तत्त्वांत आहेत: पोषणमूल्य टिकवणे (antioxidants), अन्न टिकवणे (antimicrobials, निष्क्रिय वायू), रूप-चव सुधारणे (रंग, स्वाद) आणि प्रक्रियेस मदत (buffers).
+Antioxidant (अँटिऑक्सिडंट): BHA, BHT, vitamin E || Antimicrobial (सूक्ष्मजीवरोधी): Sodium benzoate, sorbate || Inert gas (निष्क्रिय वायू): Nitrogen in chips packets || Buffer (बफर): Keeps pH steady | citrate
+Colouring agents seem harmful, so (c) is doubted. Allowed colours in fixed amounts are permitted.
+रंग हानिकारक वाटतात म्हणून (c) वर शंका. ठरावीक प्रमाणात मान्य रंगांना परवानगी आहे.
+Additives must never hide bad food. | खराब अन्न लपवण्यासाठी additives वापरता येत नाहीत. || FSSAI makes these rules in India (Act of 2006). | भारतात FSSAI नियम करते (कायदा 2006). || Metanil yellow is a banned colour in dal and sweets. | Metanil yellow हा डाळ, मिठाईत बंदी असलेला रंग.
+#R14-65
+Sucrose breaks into one glucose and one fructose with water, with the help of acid or the enzyme invertase. The mixture is called invert sugar.
+आम्ल किंवा invertase विकराच्या मदतीने सुक्रोजचे पाण्यासोबत एक ग्लुकोज आणि एक फ्रुक्टोज होते. मिश्रणाला invert sugar म्हणतात.
+Sucrose (सुक्रोज): Glucose + fructose || Lactose (लॅक्टोज): Glucose + galactose || Maltose (माल्टोज): Glucose + glucose || Ribose (रायबोज): 5-carbon sugar of RNA
+Lactose and maltose are themselves double sugars. Breaking a double sugar gives single ones.
+लॅक्टोज आणि माल्टोज स्वतः दुहेरी शर्करा. दुहेरी शर्करा तोडल्यास एकेरी मिळतात.
+Honey is mostly glucose and fructose. | मध मुख्यतः ग्लुकोज आणि फ्रुक्टोज. || Invert sugar is sweeter than sucrose. | Invert sugar सुक्रोजपेक्षा गोड. || Equimolar means equal number of moles. | Equimolar म्हणजे समान मोल.
+#A14-84
+Fat gives 9 kcal per gram, more than double of carbohydrate or protein. So the body stores extra energy as fat.
+मेद प्रति ग्रॅम 9 kcal देतो, कर्बोदके किंवा प्रथिनांच्या दुपटीपेक्षा जास्त. म्हणून शरीर जादा ऊर्जा मेदात साठवते.
+Fat (मेद): 9 || Alcohol (अल्कोहोल): 7 || Carbohydrate (कर्बोदके): 4 || Protein (प्रथिने): 4
+Carbohydrate is our main source of energy, but fat gives the most per gram. Two different questions.
+मुख्य ऊर्जास्रोत कर्बोदके, पण प्रति ग्रॅम सर्वाधिक मेद. दोन वेगळे प्रश्न.
+A camel's hump stores fat, not water. | उंटाच्या मदारीत मेद साठतो, पाणी नाही. || Fat should give 20 to 30% of our calories. | एकूण कॅलरींपैकी 20 ते 30% मेदातून. || Bomb calorimeter measures the energy of food. | Bomb calorimeter अन्नातील ऊर्जा मोजतो.
+#I14-83
+Vitamin D helps the intestine to take in calcium and phosphorus and to put them into bones. Without it bones become soft: rickets in children, osteomalacia in adults.
+जीवनसत्त्व D आतड्याला कॅल्शियम आणि स्फुरद शोषण्यास व हाडांत साठवण्यास मदत करते. कमतरतेने हाडे मऊ होतात: मुलांत मुडदूस, प्रौढांत osteomalacia.
+Vitamin D (जीवनसत्त्व D): Calcium, phosphorus | sunlight || Vitamin A (जीवनसत्त्व A): Eyes, skin || Vitamin E (जीवनसत्त्व E): Antioxidant || Vitamin K (जीवनसत्त्व K): Clotting
+Vitamin K also has a role in bones, but absorption of calcium is the work of D.
+जीवनसत्त्व K ची हाडांत भूमिका आहे, पण कॅल्शियम शोषण D चे काम.
+Vitamin C helps absorption of iron. | जीवनसत्त्व C लोह शोषणास मदत करते. || Parathyroid hormone raises calcium in the blood. | Parathyroid संप्रेरक रक्तातील कॅल्शियम वाढवते. || Ragi is rich in calcium. | नाचणीत कॅल्शियम भरपूर.
+#I14-84
+Egg white is about 10 to 11% protein, mainly albumin, with almost no fat. In one egg the white holds a little more than half of the protein. So the key gives egg white.
+अंड्याच्या पांढऱ्या भागात सुमारे 10 ते 11% प्रथिने, मुख्यतः albumin, आणि मेद जवळजवळ नसतो. एका अंड्यातील निम्म्यापेक्षा थोडी जास्त प्रथिने पांढऱ्या भागात. म्हणून उत्तर पांढरा भाग.
+Egg white (पांढरा बलक): Albumin | almost no fat || Egg yolk (पिवळा बलक): Fat, cholesterol, vitamins A, D, B₁₂, iron || Shell (कवच): Calcium carbonate
+Gram for gram the yolk has more protein, but it is smaller and mostly fat. The question is on the part with most protein in an egg.
+प्रति ग्रॅम पाहिल्यास पिवळ्या भागात प्रथिने जास्त, पण तो लहान आणि मेदयुक्त. प्रश्न अंड्यातील सर्वाधिक प्रथिने असलेल्या भागाचा.
+Egg has no vitamin C. | अंड्यात जीवनसत्त्व C नसते. || Egg protein is the standard for quality (biological value about 100). | प्रथिनांच्या गुणवत्तेसाठी अंडे हे मानक. || One egg has about 6 g protein. | एका अंड्यात सुमारे 6 g प्रथिने.
+#S14-83
+Vegetable fats have mostly unsaturated fatty acids, which have double bonds. Their molecules do not pack closely, so they remain liquid: groundnut, sunflower and soybean oil.
+वनस्पतिज मेदांत मुख्यतः दुहेरी बंध असलेली असंपृक्त मेदाम्ले. रेणू जवळ बसत नाहीत म्हणून ती द्रव राहतात: शेंगदाणा, सूर्यफूल, सोयाबीन तेल.
+Unsaturated (असंपृक्त): Double bonds | liquid | plant oils, fish oil || Saturated (संपृक्त): No double bond | solid | ghee, butter || Trans fat (ट्रान्स फॅट): Partly hydrogenated | harms heart || Coconut oil (खोबरेल तेल): Plant, but saturated
+Coconut and palm oil are of plants but saturated, so coconut oil becomes solid in winter. It is an exception.
+खोबरेल आणि पाम तेल वनस्पतिज पण संपृक्त, म्हणून खोबरेल हिवाळ्यात गोठते. हा अपवाद.
+Fish oil is unsaturated though it is of an animal. | मासे तेल प्राणिज असूनही असंपृक्त. || India limited trans fat to 2% from January 2022. | भारतात जानेवारी 2022 पासून trans fat ची मर्यादा 2%. || Iodine value shows how unsaturated an oil is. | तेल किती असंपृक्त हे iodine value सांगते.
+#S14-84
+Most Indians get vitamin A from the carotene of yellow and green plant foods such as carrot, papaya, mango and spinach. The body changes it to vitamin A.
+बहुतेक भारतीयांना जीवनसत्त्व A गाजर, पपई, आंबा, पालक यांतील carotene पासून मिळते. शरीर त्याचे जीवनसत्त्व A करते.
+Carotene (कॅरोटीन): Plant foods | becomes vitamin A || Retinol (रेटिनॉल): Ready vitamin A | milk, egg, liver || Phytin, tannin (फायटिन, टॅनिन): Hinder absorption of iron, calcium || Oxytocin (ऑक्सिटोसिन): Hormone of birth and milk
+All four end in "-in/-ene" and look like chemicals of food. Oxytocin is a hormone.
+चारही नावे अन्नातील रसायने वाटतात. Oxytocin हे संप्रेरक.
+Tea just after a meal lowers iron absorption because of tannin. | जेवणानंतर लगेच चहा घेतल्यास tannin मुळे लोह कमी शोषले जाते. || Children get vitamin A doses from 9 months. | बालकांना 9 महिन्यांपासून जीवनसत्त्व A चे डोस. || A little fat in food helps absorb carotene. | थोडा मेद carotene शोषणास मदत करतो.
+#A13-73
+Energy of food is generally given in calories (kilocalories). One kcal is the heat that raises 1 kg water by 1 °C. The SI unit is the joule, but the calorie is in common use.
+अन्नातील ऊर्जा सामान्यतः कॅलरीत (kilocalorie) मोजतात. 1 kcal म्हणजे 1 kg पाण्याचे तापमान 1 °C ने वाढवणारी उष्णता. SI एकक joule, पण कॅलरी प्रचलित.
+Calorie (कॅलरी): Food energy | 4.18 J || Joule (ज्यूल): SI unit || Erg (अर्ग): CGS unit | 10⁻⁷ J || Coulomb (कूलॉम): Electric charge
+Kilojoule is also right in science, and food packets in Europe print it. "Generally" points to calories.
+Kilojoule ही शास्त्रीय दृष्ट्या बरोबर. "सामान्यतः" हा शब्द कॅलरीकडे नेतो.
+A sitting man needs about 2100 kcal and a woman about 1660 kcal a day (ICMR 2020). | बैठे काम करणाऱ्या पुरुषाला सुमारे 2100, स्त्रीला 1660 kcal (ICMR 2020). || 1 food Calorie = 1000 calories. | अन्नातील 1 Calorie = 1000 calorie. || Poverty line once used 2400 kcal rural, 2100 urban. | दारिद्र्यरेषेसाठी पूर्वी ग्रामीण 2400, शहरी 2100 kcal.
+#A12-38
+Enzymes already present in the food go on working after harvest or slaughter. They blacken banana skin, soften meat too much and change the taste of grapes. So the reason is enzymatic.
+कापणी किंवा कत्तलीनंतरही अन्नातील विकरे काम करत राहतात. त्यांमुळे केळ्याची साल काळी पडते, मांस बिघडते आणि द्राक्षांची चव बदलते. म्हणून कारण विकरे.
+Enzymatic (विकरांमुळे): Browning of apple, banana || Microbial (सूक्ष्मजीव): Curdling, mould, foul smell || Oxidation (ऑक्सिडीकरण): Rancid oil || Physical (भौतिक): Drying, freezing damage
+Microbes are the usual cause of spoilage. But here all three changes happen even without them.
+नासण्याचे नेहमीचे कारण सूक्ष्मजीव. पण हे तिन्ही बदल त्यांच्याशिवायही होतात.
+Blanching in hot water stops enzymes. | गरम पाण्यात बुडवल्याने (blanching) विकरे थांबतात. || Lemon juice stops browning of cut apple. | लिंबाच्या रसाने सफरचंद काळे पडत नाही. || Papain of papaya makes meat tender. | पपईतील papain मांस मऊ करते.
+#I12-29
+Carbohydrates give 55 to 65% of the energy in our diet: chapati, rice, bhakri, potato. They are digested fast and are cheap.
+आहारातील 55 ते 65% ऊर्जा कर्बोदके देतात: चपाती, भात, भाकरी, बटाटा. ती लवकर पचतात आणि स्वस्त असतात.
+Carbohydrates (कर्बोदके): Main source of energy || Fats (मेद): Most energy per gram | store || Proteins (प्रथिने): Growth, repair || Vitamins (जीवनसत्त्वे): Protection | no energy
+Fat gives more energy per gram, but we eat much more carbohydrate. "Main source" is about the total.
+प्रति ग्रॅम मेद जास्त ऊर्जा देतो, पण आपण कर्बोदके जास्त खातो. "मुख्य स्रोत" म्हणजे एकूण.
+The brain mostly uses glucose. | मेंदू मुख्यतः ग्लुकोज वापरतो. || Extra glucose is stored as glycogen in liver and muscle. | जादा ग्लुकोज यकृत आणि स्नायूंत glycogen म्हणून साठते. || Fibre is a carbohydrate that gives no energy but clears the bowels. | तंतू हे ऊर्जा न देणारे पण पोट साफ ठेवणारे कर्बोदक.
+#I12-30
+A: night blindness. B (B₁): beriberi. C: scurvy. K: haemorrhage, that is, bleeding. Option (3) has all four correct.
+A: रातांधळेपणा. B (B₁): बेरीबेरी. C: स्कर्व्ही. K: रक्तस्राव (haemorrhage). पर्याय (3) मध्ये चारही बरोबर.
+A (रेटिनॉल): Night blindness || B₁ (थायमिन): Beriberi || C (ॲस्कॉर्बिक आम्ल): Scurvy || K (फायलोक्विनोन): Bleeding || D (कॅल्सिफेरॉल): Rickets
+A is the same in all options, so check B next. Beriberi leaves two, and then C decides.
+A सर्वत्र सारखे, म्हणून आधी B पाहा. बेरीबेरीने दोन पर्याय उरतात, मग C ठरवते.
+Beriberi came to people eating polished rice; Eijkman studied it. | पॉलिश केलेला भात खाणाऱ्यांना बेरीबेरी; Eijkman यांनी अभ्यास केला. || Beriberi means "I cannot" in Sinhalese. | सिंहली भाषेत beriberi म्हणजे "मला जमत नाही". || Parboiled rice keeps more B₁. | उकड्या तांदळात B₁ जास्त टिकते.
+#S12-38
+Ultraviolet rays of sunlight change 7-dehydrocholesterol under the skin into vitamin D₃. So it is called the sunshine vitamin.
+सूर्यप्रकाशातील अतिनील किरण त्वचेखालील 7-dehydrocholesterol चे जीवनसत्त्व D₃ करतात. म्हणून त्याला sunshine vitamin म्हणतात.
+Vitamin D₃ (कोलेकॅल्सिफेरॉल): Skin, animals || Vitamin D₂ (एर्गोकॅल्सिफेरॉल): Plants, fungi || Vitamin K (जीवनसत्त्व K): Made by gut bacteria || Vitamin A, C (जीवनसत्त्व A, C): Must come from food
+The rays that make vitamin D are strongest from about 11 to 3, though the question follows the common belief of morning sun.
+जीवनसत्त्व D बनवणारे किरण सुमारे 11 ते 3 मध्ये सर्वाधिक; प्रश्न "सकाळचे ऊन" या प्रचलित समजुतीवर आहे.
+Glass stops the needed UV-B rays. | काच आवश्यक UV-B किरण रोखते. || Dark skin needs more time in the sun. | गडद त्वचेला जास्त वेळ ऊन लागते. || Vitamin D works like a hormone. | जीवनसत्त्व D संप्रेरकासारखे काम करते.
+#S12-40
+Vitamin A forms rhodopsin, the pigment in the rod cells of the retina which lets us see in dim light. When it is less, a child cannot see at dusk.
+जीवनसत्त्व A पासून rhodopsin हे दृष्टिपटलातील दंडपेशींचे रंगद्रव्य बनते; त्यामुळे अंधुक प्रकाशात दिसते. कमी पडल्यास संध्याकाळी दिसत नाही.
+Vitamin A (जीवनसत्त्व A): Night blindness, then xerophthalmia, keratomalacia || Vitamin B₂ (जीवनसत्त्व B₂): Cracks at mouth corners || Vitamin C (जीवनसत्त्व C): Scurvy || Vitamin D (जीवनसत्त्व D): Rickets
+Colour blindness is different: it is genetic and no vitamin cures it.
+रंगांधता वेगळी: ती आनुवंशिक; जीवनसत्त्वाने बरी होत नाही.
+Bitot's spots on the eye are an early sign. | डोळ्यावरील Bitot's spots हे सुरुवातीचे लक्षण. || Rods are for dim light, cones for colour. | दंडपेशी अंधुक प्रकाशासाठी, शंकूपेशी रंगासाठी. || Vitamin A is stored in the liver. | जीवनसत्त्व A यकृतात साठते.
+#A11-37
+Following the key, the adolescent of 12 to 18 years needs the most, as height, muscles and organs grow fast at this age. Boys of 16 to 18 need about 55 g a day.
+उत्तरसूचीनुसार 12 ते 18 वर्षांच्या किशोराला सर्वाधिक, कारण या वयात उंची, स्नायू आणि अवयव वेगाने वाढतात. 16 ते 18 वयाच्या मुलांना रोज सुमारे 55 g.
+Adolescent (किशोर): Fast growth | protein || Pregnant woman (गर्भवती): Extra protein, iron, folic acid || Farm worker (शेतमजूर): More calories || Scientist (शास्त्रज्ञ): Sitting work | normal
+A farm worker needs more energy, that is, carbohydrate and fat, not much more protein.
+शेतमजुराला जास्त ऊर्जा, म्हणजे कर्बोदके आणि मेद लागतात; प्रथिने फार जास्त नाही.
+In late pregnancy the need goes up by about 22 g a day (ICMR 2020). | गर्भारपणाच्या शेवटी गरज रोज सुमारे 22 g ने वाढते (ICMR 2020). || Per kg of weight, an infant needs the most protein. | प्रति kg वजनाला बाळाची गरज सर्वाधिक. || There are 9 essential amino acids for adults. | प्रौढांसाठी 9 आवश्यक अमिनो आम्ले.
+#A11-38
+The key gives (3): fats are easily oxidised, that is, they give much energy on oxidation. The top of the pyramid is the smallest part, so such food must be eaten the least.
+उत्तरसूचीनुसार (3): मेदाचे सहज ऑक्सिडीकरण होते आणि खूप ऊर्जा मिळते. पिरॅमिडचे टोक सर्वात लहान, म्हणजे असे पदार्थ सर्वात कमी खावेत.
+Base (पाया): Cereals | most || Second (दुसरा स्तर): Vegetables, fruits || Third (तिसरा स्तर): Milk, pulses, egg, meat || Top (टोक): Fat, sugar, salt | least
+Option (4) is false, as fat is the main store of the body. Option (1) is false, as fat is digested slowly.
+पर्याय (4) चूक, मेद शरीरात साठतो. पर्याय (1) चूक, मेद हळू पचतो.
+The top does not mean most important. | टोक म्हणजे सर्वात महत्त्वाचे नव्हे. || Fat carries vitamins A, D, E and K. | मेद A, D, E, K जीवनसत्त्वे वाहतो. || ICMR-NIN gave 17 dietary guidelines in 2024. | ICMR-NIN ने 2024 मध्ये 17 आहार मार्गदर्शक तत्त्वे दिली.
+#I11-22
+The MPSC key gives niacin (B₃), as alcoholics often get pellagra. Medical books stress thiamine (B₁) more: its lack in alcoholics causes Wernicke-Korsakoff syndrome. Alcohol lessens the whole B group.
+MPSC उत्तरसूचीनुसार नायसिन (B₃); मद्यपींना अनेकदा pellagra होतो. वैद्यकीय पुस्तके थायमिनवर (B₁) अधिक भर देतात: त्याच्या कमतरतेने Wernicke-Korsakoff syndrome. मद्यामुळे संपूर्ण B गट कमी होतो.
+Niacin B₃ (नायसिन): Pellagra | 3 Ds: dermatitis, diarrhoea, dementia || Thiamine B₁ (थायमिन): Beriberi || Retinol (रेटिनॉल): Vitamin A | eyes || Ascorbic acid (ॲस्कॉर्बिक आम्ल): Vitamin C
+Two options are B vitamins, and science supports thiamine strongly. Know the key for this paper, but in another exam think of thiamine too.
+दोन पर्याय B गटातील आणि शास्त्र थायमिनला जास्त पाठिंबा देते. या प्रश्नाची सूची लक्षात ठेवा, पण इतर परीक्षेत थायमिनही तपासा.
+Alcohol harms the liver, where vitamins are stored. | मद्य यकृताला हानी करते; तेथेच जीवनसत्त्वे साठतात. || Maize eaters also get pellagra. | फक्त मका खाणाऱ्यांनाही pellagra होतो. || Niacin can be made from tryptophan. | Tryptophan पासून नायसिन बनू शकते.
+#I11-38
+Ice cream has milk fat, milk solids and much sugar, so it has the most calories. Milk gives about 65 kcal per 100 mL, juice and sharbat less.
+आइस्क्रीममध्ये दुग्धमेद, दुधातील घन पदार्थ आणि भरपूर साखर, म्हणून सर्वाधिक कॅलरी. दूध 100 mL ला सुमारे 65 kcal; रस आणि सरबत कमी.
+Ice cream (आइस्क्रीम): About 200 kcal per 100 g || Milk (दूध): About 65 || Mango juice (आंब्याचा रस): About 60 || Sharbat (सरबत): About 40 or more by sugar
+Milk is called complete food, so it is marked. Complete food does not mean highest in calories.
+दूध पूर्णान्न म्हणून निवडतात. पूर्णान्न म्हणजे सर्वाधिक कॅलरी नव्हे.
+Milk lacks iron and vitamin C. | दुधात लोह आणि जीवनसत्त्व C कमी. || Buffalo milk has more fat than cow milk. | म्हशीच्या दुधात गायीपेक्षा मेद जास्त. || Fat is what raises the calories most. | कॅलरी सर्वाधिक वाढवतो तो मेद.
+#S11-23
+WHO advises less than 5 g of salt a day, about one small teaspoon. More sodium holds water in the body and raises blood pressure.
+WHO च्या सल्ल्यानुसार रोज 5 g पेक्षा कमी मीठ, म्हणजे सुमारे एक लहान चमचा. जास्त सोडियम शरीरात पाणी धरून ठेवते आणि रक्तदाब वाढवते.
+Salt (मीठ): Below 5 g a day || Sodium (सोडियम): Below 2 g a day || Sugar (साखर): Below 10% of energy, better below 5% || Normal blood pressure (सामान्य रक्तदाब): 120/80 mm Hg
+2 g is the limit for sodium, not salt. 5 g of salt has about 2 g sodium.
+2 g ही सोडियमची मर्यादा, मिठाची नाही. 5 g मिठात सुमारे 2 g सोडियम.
+Indians eat about 8 to 10 g a day. | भारतीय रोज सुमारे 8 ते 10 g मीठ खातात. || Papad, pickle and chips have hidden salt. | पापड, लोणचे, चिप्स यांत लपलेले मीठ. || World Hypertension Day is 17 May. | जागतिक उच्च रक्तदाब दिन 17 मे.

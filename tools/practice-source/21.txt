@@ -1,0 +1,220 @@
+#P21-1|21|2
+Match the vitamin with its chemical name:<br>(a) B₁ (b) B₂ (c) C (d) E<br>(i) Tocopherol (ii) Ascorbic acid (iii) Thiamine (iv) Riboflavin
+जीवनसत्त्व आणि रासायनिक नाव जुळवा:<br>(a) B₁ (b) B₂ (c) C (d) E<br>(i) टोकोफेरॉल (ii) ॲस्कॉर्बिक आम्ल (iii) थायमिन (iv) रायबोफ्लेविन
+a-iv, b-iii, c-ii, d-i|a-iii, b-iv, c-ii, d-i|a-iii, b-iv, c-i, d-ii|a-iii, b-ii, c-iv, d-i
+=
+B₁ is thiamine, B₂ riboflavin, C ascorbic acid and E tocopherol.
+B₁ थायमिन, B₂ रायबोफ्लेविन, C ॲस्कॉर्बिक आम्ल आणि E टोकोफेरॉल.
+A (रेटिनॉल): Eyes || D (कॅल्सिफेरॉल): Bones || K (फायलोक्विनोन): Clotting || B₃ (नायसिन): Pellagra || B₉ (फोलिक आम्ल): Anaemia, neural tube defect || B₁₂ (सायनोकोबालामिन): Cobalt
+Thiamine and riboflavin are often exchanged. Learn them in order: B₁ thiamine, B₂ riboflavin, B₃ niacin.
+थायमिन आणि रायबोफ्लेविन यांची अदलाबदल होते. क्रमाने पाठ करा: B₁ थायमिन, B₂ रायबोफ्लेविन, B₃ नायसिन.
+Riboflavin gives milk a slight yellow-green colour. | रायबोफ्लेविनमुळे दुधाच्या पाण्याला पिवळसर-हिरवी छटा. || Light destroys riboflavin. | प्रकाशाने रायबोफ्लेविन नष्ट होते. || B₇ is biotin; raw egg white blocks it. | B₇ म्हणजे biotin; कच्चा पांढरा बलक ते रोखतो.
+#P21-2|21|3
+Folic acid tablets are given to women before and in early pregnancy mainly to prevent:
+गर्भधारणेपूर्वी आणि सुरुवातीला फोलिक आम्लाच्या गोळ्या मुख्यतः काय टाळण्यासाठी देतात?
+goitre|night blindness|defects of the baby's brain and spinal cord|rickets
+गलगंड|रातांधळेपणा|बाळाच्या मेंदू आणि मज्जारज्जूतील दोष|मुडदूस
+The neural tube, which becomes the brain and spinal cord, closes in the first four weeks. Folic acid (B₉) is needed for cell division then. Without it spina bifida may occur.
+मेंदू आणि मज्जारज्जू बनवणारी neural tube पहिल्या चार आठवड्यांत बंद होते. तेव्हा पेशी विभाजनासाठी फोलिक आम्ल (B₉) लागते. नसल्यास spina bifida होऊ शकतो.
+Folic acid (फोलिक आम्ल): B₉ | neural tube, red cells || Iron (लोह): Haemoglobin || Calcium (कॅल्शियम): Bones of baby || Iodine (आयोडीन): Brain growth, thyroid
+Iron and folic acid are given in one tablet (IFA), so both seem to have the same work. Iron is for haemoglobin.
+लोह आणि फोलिक आम्ल एकाच गोळीत (IFA) देतात म्हणून काम एकच वाटते. लोह हिमोग्लोबिनसाठी.
+Folium means leaf: green leaves have it. | Folium म्हणजे पान: हिरव्या पानांत ते असते. || Anemia Mukt Bharat uses the 6 × 6 × 6 plan. | ॲनिमिया मुक्त भारत 6 × 6 × 6 पद्धत वापरते. || Lack of folic acid causes large immature red cells. | कमतरतेने मोठ्या अपरिपक्व तांबड्या पेशी होतात.
+#P21-3|21|1
+Consider the statements:<br>(a) Vitamins give energy.<br>(b) Vitamin C is destroyed by heating.<br>(c) Vitamin K is made by bacteria in our intestine.<br>Which are correct?
+विधानांचा विचार करा:<br>(a) जीवनसत्त्वे ऊर्जा देतात.<br>(b) जीवनसत्त्व C उष्णतेने नष्ट होते.<br>(c) जीवनसत्त्व K आपल्या आतड्यातील जीवाणू तयार करतात.<br>कोणती बरोबर?
+(b) and (c)|(a) and (b)|(a) and (c)|All
+(b) आणि (c)|(a) आणि (b)|(a) आणि (c)|सर्व
+Vitamins help enzymes to work, but give no energy themselves. So (a) is wrong. (b) and (c) are right.
+जीवनसत्त्वे विकरांना मदत करतात, पण स्वतः ऊर्जा देत नाहीत. म्हणून (a) चूक. (b) आणि (c) बरोबर.
+Give energy (ऊर्जा देतात): Carbohydrate, fat, protein || Do not (देत नाहीत): Vitamins, minerals, water, fibre || Made in body (शरीरात तयार): D (skin), K (gut bacteria)
+Advertisements say that vitamins give energy. They only help to release it from food.
+जाहिरातीत जीवनसत्त्वे ऊर्जा देतात असे म्हणतात. ती फक्त अन्नातून ऊर्जा मुक्त होण्यास मदत करतात.
+Long use of antibiotics may cause lack of vitamin K. | प्रतिजैविकांच्या दीर्घ वापराने K कमी होऊ शकते. || Amla keeps much vitamin C even on drying. | आवळा वाळल्यावरही बरेच जीवनसत्त्व C टिकवतो. || Vitamins needed for enzymes act as co-enzymes. | विकरांसाठी जीवनसत्त्वे co-enzyme म्हणून काम करतात.
+#P21-4|21|4
+A meal has 100 g carbohydrate, 20 g protein and 10 g fat. Its energy is:
+एका जेवणात 100 g कर्बोदके, 20 g प्रथिने आणि 10 g मेद आहे. एकूण ऊर्जा किती?
+520 kcal|1170 kcal|490 kcal|570 kcal
+=
+100 × 4 + 20 × 4 + 10 × 9 = 400 + 80 + 90 = 570 kcal.
+100 × 4 + 20 × 4 + 10 × 9 = 400 + 80 + 90 = 570 kcal.
+Carbohydrate (कर्बोदके): × 4 || Protein (प्रथिने): × 4 || Fat (मेद): × 9 || In kilojoules (किलोज्यूलमध्ये): × 4.18
+520 comes when fat is also multiplied by 4. Only fat has 9.
+मेदालाही 4 ने गुणल्यास 520 येते. फक्त मेदाला 9.
+570 kcal is about 2383 kJ. | 570 kcal म्हणजे सुमारे 2383 kJ. || Share of fat here is 90 ÷ 570, about 16%. | येथे मेदाचा वाटा 90 ÷ 570, सुमारे 16%. || Atwater gave these energy values. | ही मूल्ये Atwater यांनी दिली.
+#P21-5|21|2
+Anaemia in Indian women is most commonly due to lack of:
+भारतीय स्त्रियांतील ॲनिमिया बहुतेक वेळा कशाच्या कमतरतेमुळे?
+iodine|iron|calcium|fluorine
+आयोडीन|लोह|कॅल्शियम|फ्लोरिन
+Iron is the centre of haemoglobin. When it is less, blood carries less oxygen, so the person is pale and tired. The need is higher in women because of monthly blood loss and pregnancy.
+लोह हिमोग्लोबिनच्या केंद्रस्थानी. कमी झाल्यास रक्त कमी ऑक्सिजन वाहते; फिकटपणा आणि थकवा येतो. मासिक पाळी आणि गर्भारपणामुळे स्त्रियांना जास्त लागते.
+Iron (लोह): Green leaves, jaggery, liver, dates || Normal haemoglobin (सामान्य हिमोग्लोबिन): Man 13 to 17 | woman 12 to 15 g/dL || Helps absorption (शोषण वाढवते): Vitamin C || Hinders (अडथळा): Tea, coffee
+B₁₂ and folic acid also cause anaemia, but iron is by far the most common cause.
+B₁₂ आणि फोलिक आम्लामुळेही ॲनिमिया होतो, पण लोह हे सर्वात सामान्य कारण.
+Cooking in an iron pan adds iron to food. | लोखंडी कढईत शिजवल्याने लोह वाढते. || Worms such as hookworm cause anaemia; albendazole is given. | अंकुशकृमीमुळे ॲनिमिया; albendazole देतात. || National Deworming Day is 10 February. | राष्ट्रीय जंतनाशक दिन 10 फेब्रुवारी.
+#P21-6|21|1
+Assertion (A): Lemon should be squeezed on dal or leafy vegetables.<br>Reason (R): Vitamin C increases absorption of iron.
+विधान (A): वरण किंवा पालेभाजीवर लिंबू पिळावे.<br>कारण (R): जीवनसत्त्व C लोहाचे शोषण वाढवते.
+Both are true and (R) explains (A)|Both are true but (R) does not explain (A)|(A) is true, (R) is false|(A) is false, (R) is true
+दोन्ही बरोबर आणि (R) हे (A) चे स्पष्टीकरण|दोन्ही बरोबर पण (R) हे (A) चे स्पष्टीकरण नाही|(A) बरोबर, (R) चूक|(A) चूक, (R) बरोबर
+Iron of plants is mostly ferric (Fe³⁺), which is hard to absorb. Vitamin C changes it to ferrous (Fe²⁺), which the intestine takes in easily.
+वनस्पतींतील लोह बहुतेक ferric (Fe³⁺), जे शोषणे कठीण. जीवनसत्त्व C त्याचे ferrous (Fe²⁺) करते; ते आतडे सहज शोषते.
+Vitamin C (जीवनसत्त्व C): Iron || Vitamin D (जीवनसत्त्व D): Calcium || Fat (मेद): Vitamins A, D, E, K || Tannin, phytate (टॅनिन, फायटेट): Block iron
+Lemon should be added after cooking, as heat destroys vitamin C.
+लिंबू शिजवल्यानंतर पिळावे; उष्णतेने C नष्ट होते.
+Heme iron of meat is absorbed better. | मांसातील heme लोह अधिक शोषले जाते. || Guava has more vitamin C than orange. | पेरूत संत्र्यापेक्षा जास्त C. || Iron is absorbed mostly in the duodenum. | लोह मुख्यतः ग्रहणीत (duodenum) शोषले जाते.
+#P21-7|21|3
+Pellagra, with the "three Ds", is caused by lack of:
+"तीन D" असलेला pellagra कशाच्या कमतरतेने होतो?
+thiamine|riboflavin|niacin|vitamin C
+थायमिन|रायबोफ्लेविन|नायसिन|जीवनसत्त्व C
+The three Ds are dermatitis (skin), diarrhoea and dementia (mind). It is found where people live mainly on maize or jowar, which give little usable niacin.
+तीन D: dermatitis (त्वचा), diarrhoea (अतिसार), dementia (मनोविकार). फक्त मका किंवा ज्वारीवर जगणाऱ्यांत दिसतो; त्यांतून नायसिन कमी मिळते.
+B₁ (थायमिन): Beriberi || B₂ (रायबोफ्लेविन): Ariboflavinosis | sores at mouth corners || B₃ (नायसिन): Pellagra || B₆ (पायरिडॉक्सिन): Fits, anaemia
+All three first options are vitamins and two are of the B group beside niacin. Fix it by the number: B₃ and three Ds.
+तीन D आणि B₃: दोन्हींत तीन. असे लक्षात ठेवा.
+Joseph Goldberger found that pellagra was due to diet. | Pellagra आहारामुळे होतो हे Joseph Goldberger यांनी शोधले. || Groundnut is a good source of niacin. | भुईमूग नायसिनचा चांगला स्रोत. || Pellagra means rough skin. | Pellagra म्हणजे खरखरीत त्वचा.
+#P21-8|21|4
+Which pair of vitamin and source is <b>wrong</b>?
+जीवनसत्त्व आणि स्रोताची कोणती जोडी <b>चूक</b> आहे?
+Vitamin A: carrot|Vitamin C: amla|Vitamin D: fish liver oil|Vitamin B₁₂: spinach
+जीवनसत्त्व A: गाजर|जीवनसत्त्व C: आवळा|जीवनसत्त्व D: माशाचे यकृत तेल|जीवनसत्त्व B₁₂: पालक
+Spinach and other plants do not have vitamin B₁₂. It comes from milk, egg, meat and liver.
+पालक किंवा इतर वनस्पतींत B₁₂ नसते. ते दूध, अंडी, मांस, यकृत यांतून मिळते.
+A (ए): Carrot, papaya, liver || C (सी): Amla, guava, lemon || D (डी): Sun, fish liver oil || B₁₂ (बी12): Animal foods || K (के): Green leaves, cabbage
+Spinach is known as rich in iron, folic acid and vitamin K. So it is believed to have every vitamin.
+पालक लोह, फोलिक आम्ल, K साठी प्रसिद्ध. म्हणून सर्व जीवनसत्त्वे आहेत असे वाटते.
+Amla has about 400 to 600 mg vitamin C per 100 g. | आवळ्यात 100 g ला सुमारे 400 ते 600 mg C. || Oxalate of spinach hinders calcium. | पालकातील oxalate कॅल्शियमला अडथळा करते. || Fermented foods such as curd have some B₁₂. | दह्यासारख्या आंबवलेल्या पदार्थांत थोडे B₁₂.
+#P21-9|21|2
+Which test shows starch in food by turning blue-black?
+कोणत्या चाचणीत अन्नातील स्टार्च निळा-काळा रंग देतो?
+Biuret test|Iodine test|Benedict's test|Sudan III test
+Biuret चाचणी|आयोडीन चाचणी|Benedict चाचणी|Sudan III चाचणी
+Iodine goes into the coils of the starch molecule and gives a blue-black colour. Rice, potato and bread show it.
+आयोडीन स्टार्चच्या सर्पिल रेणूत शिरून निळा-काळा रंग देते. भात, बटाटा, पाव यांत दिसतो.
+Starch (स्टार्च): Iodine | blue-black || Protein (प्रथिने): Biuret | violet || Glucose (ग्लुकोज): Benedict or Fehling | brick red || Fat (मेद): Sudan III red | grease spot on paper
+Biuret also gives a deep colour, violet, for protein. Blue-black is only for starch.
+Biuret मध्ये प्रथिनांना जांभळा रंग. निळा-काळा फक्त स्टार्चला.
+Benedict's test was used to find sugar in urine. | मूत्रातील साखर शोधण्यासाठी Benedict चाचणी वापरत. || Iodine shows adulteration of milk or paneer with starch. | दूध-पनीरमधील स्टार्च भेसळ आयोडीनने कळते. || Xanthoproteic test gives yellow for protein. | Xanthoproteic चाचणीत प्रथिने पिवळी.
+#P21-10|21|3
+Fluorosis, with yellow-brown patches on teeth, is caused by:
+दातांवर पिवळे-तपकिरी डाग येणारा fluorosis कशामुळे होतो?
+lack of fluoride|lack of calcium|excess of fluoride in drinking water|excess of iodine
+फ्लोराइडची कमतरता|कॅल्शियमची कमतरता|पिण्याच्या पाण्यात जास्त फ्लोराइड|जास्त आयोडीन
+A little fluoride makes teeth strong, but above about 1.5 mg per litre it stains teeth and later makes bones stiff. Groundwater in parts of Rajasthan, Telangana and Vidarbha has this problem.
+थोडे फ्लोराइड दात मजबूत करते, पण लिटरला सुमारे 1.5 mg पेक्षा जास्त झाल्यास दातांवर डाग आणि नंतर हाडे ताठर होतात. राजस्थान, तेलंगणा आणि विदर्भाच्या काही भागांतील भूजलात ही समस्या.
+Fluoride less (कमी फ्लोराइड): Tooth decay || Fluoride more (जास्त फ्लोराइड): Fluorosis | knock-knee || Nitrate more (जास्त नायट्रेट): Blue baby || Arsenic (अर्सेनिक): Black foot || Mercury (पारा): Minamata
+Toothpaste has fluoride for good, so "lack" seems right. The disease with "-osis" here is due to excess.
+टूथपेस्टमध्ये फ्लोराइड चांगल्यासाठी, म्हणून "कमतरता" बरोबर वाटते. हा रोग अतिरेकाने.
+Nalgonda technique removes fluoride with alum and lime. | Nalgonda पद्धतीत तुरटी आणि चुन्याने फ्लोराइड काढतात. || Hardest part of the body is tooth enamel. | शरीरातील सर्वात कठीण भाग दातांचे इनॅमल. || Fluorine is found in fluorspar (CaF₂). | फ्लोरिन fluorspar (CaF₂) मध्ये आढळते.
+#P21-11|21|1
+Protein molecules are long chains of:
+प्रथिनांचे रेणू कशाच्या लांब साखळ्या असतात?
+amino acids|fatty acids|glucose|nucleotides
+अमिनो आम्ले|मेदाम्ले|ग्लुकोज|न्यूक्लिओटाइड
+Twenty kinds of amino acids join by peptide bonds to form proteins. Their order decides the shape and work of the protein.
+वीस प्रकारची अमिनो आम्ले peptide बंधांनी जोडून प्रथिने बनतात. त्यांचा क्रम प्रथिनाचा आकार आणि कार्य ठरवतो.
+Protein (प्रथिने): Amino acids | peptide bond || Starch (स्टार्च): Glucose | glycosidic bond || Fat (मेद): Fatty acids + glycerol | ester bond || DNA (डीएनए): Nucleotides | phosphodiester bond
+"Acid" is in two options. Amino acids have nitrogen, fatty acids do not.
+दोन पर्यायांत "आम्ल" आहे. अमिनो आम्लांत नायट्रोजन असते, मेदाम्लांत नाही.
+Nine amino acids must come from food. | नऊ अमिनो आम्ले आहारातूनच मिळवावी लागतात. || Dal with rice together give all essential ones. | वरण-भात एकत्र घेतल्यास सर्व आवश्यक अमिनो आम्ले. || Collagen is the most abundant protein of our body. | Collagen हे शरीरातील सर्वाधिक प्रथिन.
+#P21-12|21|4
+Calcium in our body is stored most in:
+शरीरातील कॅल्शियम सर्वाधिक कोठे साठते?
+blood|muscles|liver|bones and teeth
+रक्त|स्नायू|यकृत|हाडे आणि दात
+About 99% of calcium is in bones and teeth as calcium phosphate. The rest in blood and cells is needed for clotting, muscles and nerves.
+सुमारे 99% कॅल्शियम हाडे आणि दातांत calcium phosphate रूपात. उरलेले रक्त आणि पेशींत गोठणे, स्नायू आणि चेतातंतूंसाठी.
+Calcium (कॅल्शियम): Bones | milk, ragi, sesame || Phosphorus (स्फुरद): Bones, ATP || Iron (लोह): 70% in haemoglobin || Iodine (आयोडीन): Thyroid
+Iron is stored in the liver as ferritin. Calcium is not.
+लोह यकृतात ferritin म्हणून साठते. कॅल्शियम नाही.
+Calcium is the most abundant metal in the body. | कॅल्शियम हा शरीरातील सर्वाधिक धातू. || Weak bones of old age are osteoporosis. | वृद्धत्वातील ठिसूळ हाडे म्हणजे osteoporosis. || Oxygen is the most abundant element in the body by mass. | वस्तुमानाने शरीरात सर्वाधिक मूलद्रव्य ऑक्सिजन.
+#P21-13|21|2
+Pasteurisation of milk by the HTST method means heating it to:
+HTST पद्धतीने दुधाचे pasteurisation म्हणजे किती तापवणे?
+100 °C for 1 hour|72 °C for 15 seconds|40 °C for 30 minutes|0 °C for 15 seconds
+100 °C, 1 तास|72 °C, 15 सेकंद|40 °C, 30 मिनिटे|0 °C, 15 सेकंद
+HTST means high temperature short time: 72 °C for 15 seconds and then quick cooling. It kills disease germs without spoiling taste and food value.
+HTST म्हणजे high temperature short time: 72 °C ला 15 सेकंद आणि लगेच थंड करणे. चव आणि पोषण न बिघडता रोगजंतू मरतात.
+HTST (एचटीएसटी): 72 °C | 15 s || LTLT (एलटीएलटी): 63 °C | 30 min || UHT (यूएचटी): 135 to 140 °C | 2 to 5 s | tetra pack || Boiling (उकळणे): 100 °C | home
+Pasteurisation does not kill all microbes, so the milk must still be kept cold.
+Pasteurisation ने सर्व सूक्ष्मजीव मरत नाहीत, म्हणून दूध थंडच ठेवावे.
+Phosphatase test shows if milk is properly pasteurised. | Phosphatase चाचणीने pasteurisation नीट झाले का ते कळते. || Louis Pasteur first used it for wine. | लुई पाश्चर यांनी प्रथम ते वाइनसाठी वापरले. || Lactometer measures the purity of milk. | दुधाची शुद्धता lactometer मोजतो.
+#P21-14|21|3
+Which substance is added to jam and squash as a preservative?
+जॅम आणि स्क्वॅश टिकवण्यासाठी कोणता पदार्थ घालतात?
+Sodium hydroxide|Calcium carbide|Sodium benzoate|Copper sulphate
+सोडियम हायड्रॉक्साइड|कॅल्शियम कार्बाइड|सोडियम बेंझोएट|मोरचूद
+Sodium benzoate stops the growth of yeast and mould in acidic food. It is allowed only up to a fixed amount.
+सोडियम बेंझोएट आम्लधर्मी अन्नातील यीस्ट आणि बुरशीची वाढ रोखते. ठरावीक प्रमाणातच परवानगी.
+Sodium benzoate (सोडियम बेंझोएट): Squash, jam, sauce || Potassium metabisulphite (KMS): Colourless juice || Salt, sugar, vinegar, oil (मीठ, साखर, व्हिनेगर, तेल): Natural preservatives || Nitrogen gas (नायट्रोजन वायू): Chips packet
+Calcium carbide is used, illegally, for ripening fruit. It is not a preservative.
+कॅल्शियम कार्बाइड फळे पिकवण्यासाठी (बेकायदेशीर) वापरतात. ते परिरक्षक नाही.
+Sugar and salt draw water out of microbes by osmosis. | साखर-मीठ परासरणाने सूक्ष्मजीवांतील पाणी काढून घेतात. || Vinegar is 4 to 8% acetic acid. | व्हिनेगर म्हणजे 4 ते 8% acetic acid. || KMS is not used in red juices as it bleaches colour. | KMS रंग उडवते म्हणून लाल रसांत वापरत नाहीत.
+#P21-15|21|1
+The disease in which a child has bent legs and soft bones is:
+मुलाचे पाय वाकणे आणि हाडे मऊ होणे हा कोणता रोग?
+rickets|scurvy|beriberi|goitre
+मुडदूस (rickets)|स्कर्व्ही|बेरीबेरी|गलगंड
+Rickets is due to lack of vitamin D, so calcium does not settle in growing bones. The legs bend under the weight of the body.
+मुडदूस जीवनसत्त्व D च्या कमतरतेने; वाढत्या हाडांत कॅल्शियम बसत नाही. शरीराच्या वजनाने पाय वाकतात.
+Rickets (मुडदूस): Children | vitamin D || Osteomalacia (ऑस्टिओमलेशिया): Adults | vitamin D || Osteoporosis (ऑस्टिओपोरोसिस): Old age | bone mass less || Scurvy (स्कर्व्ही): Gums | vitamin C
+Bone disease makes one think only of calcium. Without vitamin D even enough calcium is not used.
+हाडांचा रोग म्हटले की फक्त कॅल्शियम आठवते. D नसल्यास पुरेसे कॅल्शियमही वापरले जात नाही.
+Rickets is also seen in cities where children do not go out in the sun. | उन्हात न जाणाऱ्या शहरी मुलांतही मुडदूस दिसतो. || Pigeon chest is a sign of rickets. | Pigeon chest हे मुडदूसाचे लक्षण. || Milk is often fortified with vitamins A and D. | दुधात A आणि D जीवनसत्त्वे मिसळतात.
+#P21-16|21|4
+Match the deficiency disease and its remedy:<br>(a) Goitre (b) Scurvy (c) Kwashiorkor (d) Beriberi<br>(i) Amla (ii) Unpolished rice (iii) Iodised salt (iv) Milk and pulses
+कमतरतेचा रोग आणि उपाय जुळवा:<br>(a) गलगंड (b) स्कर्व्ही (c) क्वाशिओरकोर (d) बेरीबेरी<br>(i) आवळा (ii) बिनपॉलिश तांदूळ (iii) आयोडीनयुक्त मीठ (iv) दूध आणि डाळी
+a-iii, b-iv, c-i, d-ii|a-i, b-iii, c-iv, d-ii|a-iii, b-i, c-ii, d-iv|a-iii, b-i, c-iv, d-ii
+=
+Goitre needs iodine, scurvy vitamin C (amla), kwashiorkor protein (milk and pulses) and beriberi vitamin B₁, which is in the outer layer of rice.
+गलगंडाला आयोडीन, स्कर्व्हीला C (आवळा), क्वाशिओरकोरला प्रथिने (दूध-डाळी), बेरीबेरीला B₁ जे तांदळाच्या बाहेरील थरात असते.
+Iodine (आयोडीन): Goitre || Vitamin C (जीवनसत्त्व C): Scurvy || Protein (प्रथिने): Kwashiorkor || Vitamin B₁ (जीवनसत्त्व B₁): Beriberi
+Polished rice looks better, but loses B₁ with the bran.
+पॉलिश केलेला तांदूळ छान दिसतो, पण कोंड्यासोबत B₁ जाते.
+Fortified rice has iron, folic acid and B₁₂. | Fortified तांदळात लोह, फोलिक आम्ल, B₁₂. || Washing rice many times removes B vitamins. | तांदूळ वारंवार धुतल्याने B जीवनसत्त्वे जातात. || +F is the logo of fortified food in India. | भारतात fortified अन्नाचे चिन्ह +F.
+#P21-17|21|2
+The BMI of a person weighing 64 kg with a height of 1.6 m is:
+64 kg वजन आणि 1.6 m उंची असलेल्या व्यक्तीचा BMI किती?
+20|25|30|40
+=
+BMI = weight in kg ÷ (height in m)² = 64 ÷ (1.6 × 1.6) = 64 ÷ 2.56 = 25.
+BMI = वजन (kg) ÷ (उंची m)² = 64 ÷ (1.6 × 1.6) = 64 ÷ 2.56 = 25.
+Below 18.5 (18.5 पेक्षा कमी): Underweight || 18.5 to 24.9 (सामान्य): Normal || 25 to 29.9 (जास्त वजन): Overweight || 30 and above (30 किंवा जास्त): Obese
+40 comes if height is not squared. Always square the height.
+उंचीचा वर्ग न केल्यास 40 येते. उंचीचा वर्ग नेहमी करा.
+For Indians, 23 and above is taken as overweight. | भारतीयांसाठी 23 आणि जास्त म्हणजे जास्त वजन. || Quetelet gave this index. | हा निर्देशांक Quetelet यांनी दिला. || BMI cannot tell muscle from fat. | BMI स्नायू आणि मेद यांत फरक करत नाही.
+#P21-18|21|3
+Which fat is considered most harmful for the heart?
+हृदयासाठी सर्वात हानिकारक मेद कोणता?
+Omega-3|Monounsaturated|Trans fat|Vitamin E
+ओमेगा-3|मोनोअनसॅच्युरेटेड|ट्रान्स फॅट|जीवनसत्त्व E
+Trans fat forms when oil is partly hydrogenated. It raises LDL, the bad cholesterol, and lowers HDL, the good one. It is found in vanaspati, bakery items and food fried again and again.
+तेलाचे अंशतः hydrogenation करताना trans fat तयार होतो. तो वाईट cholesterol (LDL) वाढवतो आणि चांगला (HDL) कमी करतो. वनस्पती तूप, बेकरी पदार्थ आणि वारंवार तळलेल्या अन्नात असतो.
+Trans fat (ट्रान्स फॅट): LDL up, HDL down || Saturated (संपृक्त): LDL up | ghee, coconut oil || Unsaturated (असंपृक्त): Better | groundnut, olive || Omega-3 (ओमेगा-3): Good | fish, linseed
+Vanaspati is made from vegetable oil, so it is thought to be healthy. Hydrogenation is the problem.
+वनस्पती तूप वनस्पती तेलापासून म्हणून चांगले वाटते. अडचण hydrogenation ची.
+WHO aimed to remove industrial trans fat by 2023. | औद्योगिक trans fat संपवण्याचे WHO चे लक्ष्य 2023. || Catalyst of hydrogenation is nickel. | Hydrogenation चा उत्प्रेरक निकेल. || Total blood cholesterol should be below 200 mg/dL. | रक्तातील एकूण cholesterol 200 mg/dL पेक्षा कमी असावे.
+#P21-19|21|1
+Milk is not a fully complete food because it is poor in:
+दूध पूर्णपणे परिपूर्ण अन्न नाही, कारण त्यात काय कमी असते?
+iron and vitamin C|calcium and protein|fat and sugar|water
+लोह आणि जीवनसत्त्व C|कॅल्शियम आणि प्रथिने|मेद आणि शर्करा|पाणी
+Milk has protein (casein), fat, lactose, calcium and vitamins A and B₂, but very little iron and vitamin C. So after six months babies need other food too.
+दुधात प्रथिने (casein), मेद, लॅक्टोज, कॅल्शियम आणि A, B₂ असतात, पण लोह आणि C फार कमी. म्हणून सहा महिन्यांनंतर बाळाला इतर अन्नही लागते.
+Milk protein (दुधातील प्रथिन): Casein || Milk sugar (दुधातील शर्करा): Lactose || White colour (पांढरा रंग): Casein || Yellow tint of cow milk (गायीच्या दुधाचा पिवळेपणा): Carotene
+Milk is known for calcium, so option (2) is just the opposite of the truth.
+दूध कॅल्शियमसाठी प्रसिद्ध; पर्याय (2) अगदी उलट.
+Curd is formed by <i>Lactobacillus</i>. | दही <i>Lactobacillus</i> मुळे तयार होते. || First milk, colostrum, has antibodies (IgA). | पहिल्या दुधात (colostrum) प्रतिपिंडे (IgA) असतात. || National Milk Day, 26 November, is for Verghese Kurien. | राष्ट्रीय दूध दिन 26 नोव्हेंबर, वर्गीस कुरियन यांच्या स्मरणार्थ.
+#P21-20|21|4
+Lathyrism, a disease that makes the legs weak, comes from eating too much:
+पायांची शक्ती जाणारा lathyrism कशाच्या अतिसेवनाने होतो?
+gram|moong|soybean|khesari (lakh) dal
+हरभरा|मूग|सोयाबीन|खेसारी (लाख) डाळ
+Khesari dal (<i>Lathyrus sativus</i>) has a poison called BOAA (ODAP) which harms the nerves of the spinal cord. Eaten daily for months, it paralyses the legs.
+खेसारी डाळीत (<i>Lathyrus sativus</i>) BOAA (ODAP) हे विष असते; ते मज्जारज्जूच्या चेतापेशींना इजा करते. अनेक महिने रोज खाल्ल्यास पाय पंगू होतात.
+Lathyrism (लॅथिरिझम): Khesari dal | nerves || Epidemic dropsy (ड्रॉप्सी): Argemone in mustard oil | swelling || Aflatoxicosis (ॲफ्लाटॉक्सिकोसिस): Mouldy groundnut | liver || Ergotism (अरगटिझम): Ergot in bajra
+Khesari was mixed in tur dal as it looks alike and is cheap. So it is asked under adulteration also.
+खेसारी तूर डाळीसारखी दिसते आणि स्वस्त म्हणून भेसळीत वापरत. त्यामुळे भेसळीच्या प्रश्नातही येते.
+Soaking in hot water and throwing the water removes much of the poison. | गरम पाण्यात भिजवून पाणी टाकल्यास बरेच विष जाते. || Argemone is called satyanashi or pivala dhotra. | Argemone म्हणजे पिवळा धोत्रा. || Low-toxin varieties such as Ratan have been made. | Ratan सारखे कमी विष असलेले वाण तयार केले आहेत.
