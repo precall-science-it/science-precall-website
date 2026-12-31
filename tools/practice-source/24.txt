@@ -1,0 +1,220 @@
+#P24-1|24|3
+Match the day with the date:<br>(a) World Water Day (b) Earth Day (c) World Environment Day (d) Biodiversity Day<br>(i) 22 April (ii) 5 June (iii) 22 May (iv) 22 March
+दिवस आणि तारीख जुळवा:<br>(a) जागतिक जल दिन (b) वसुंधरा दिन (c) जागतिक पर्यावरण दिन (d) जैवविविधता दिन<br>(i) 22 एप्रिल (ii) 5 जून (iii) 22 मे (iv) 22 मार्च
+a-i, b-iv, c-ii, d-iii|a-iv, b-iii, c-ii, d-i|a-iv, b-i, c-ii, d-iii|a-iii, b-i, c-ii, d-iv
+=
+Water 22 March, Earth 22 April, Biodiversity 22 May and Environment 5 June.
+जल 22 मार्च, वसुंधरा 22 एप्रिल, जैवविविधता 22 मे आणि पर्यावरण 5 जून.
+21 March (21 मार्च): Forest || 22 March (22 मार्च): Water || 22 April (22 एप्रिल): Earth || 22 May (22 मे): Biodiversity || 29 July (29 जुलै): Tiger || 16 September (16 सप्टेंबर): Ozone
+Three dates are 22. Learn the order of months as W, E, B: water, earth, biodiversity.
+तीन तारखा 22. महिन्यांचा क्रम: जल, वसुंधरा, जैवविविधता.
+Earth Day began in 1970 in the U.S.A. | वसुंधरा दिन 1970 मध्ये अमेरिकेत सुरू. || Environment Day marks the Stockholm Conference of 1972. | पर्यावरण दिन 1972 च्या Stockholm परिषदेची आठवण. || World Wetlands Day, 2 February, marks Ramsar 1971. | पाणथळ दिन 2 फेब्रुवारी, Ramsar 1971.
+#P24-2|24|1
+If plants in a food chain have 10,000 J of energy, a secondary consumer gets:
+अन्नसाखळीत वनस्पतींत 10,000 J ऊर्जा असल्यास द्वितीयक भक्षकाला किती मिळते?
+100 J|1,000 J|10 J|10,000 J
+=
+Each step gets about 10%. Primary consumer: 1,000 J. Secondary consumer: 100 J.
+प्रत्येक पातळीला सुमारे 10%. प्राथमिक भक्षक: 1,000 J. द्वितीयक: 100 J.
+Producer (उत्पादक): 10,000 || Primary (प्राथमिक): 1,000 || Secondary (द्वितीयक): 100 || Tertiary (तृतीयक): 10
+1,000 J is for the primary consumer. Count two steps after the plant.
+1,000 J हे प्राथमिक भक्षकाचे. वनस्पतीनंतर दोन पायऱ्या मोजा.
+So chains rarely have more than 4 or 5 steps. | म्हणून साखळीत क्वचितच 4-5 पेक्षा जास्त पातळ्या. || Plants use about 1% of the sun's light. | वनस्पती सूर्यप्रकाशाच्या सुमारे 1% वापरतात. || Vegetarian food feeds more people per hectare. | शाकाहारी अन्न प्रति हेक्टर जास्त लोकांना पुरते.
+#P24-3|24|4
+Consider the statements:<br>(a) The ozone layer is in the stratosphere.<br>(b) Ozone absorbs ultraviolet rays.<br>(c) The Montreal Protocol is related to ozone.<br>Which are correct?
+विधानांचा विचार करा:<br>(a) ओझोन थर स्थितांबरात आहे.<br>(b) ओझोन अतिनील किरण शोषतो.<br>(c) Montreal Protocol ओझोनशी संबंधित आहे.<br>कोणती बरोबर?
+(a) only|(a) and (b)|(b) and (c)|(a), (b) and (c)
+फक्त (a)|(a) आणि (b)|(b) आणि (c)|(a), (b) आणि (c)
+The ozone layer lies in the stratosphere, takes in most UV-B and all UV-C, and is protected by the Montreal Protocol of 1987.
+ओझोन थर स्थितांबरात, बहुतेक UV-B आणि सर्व UV-C शोषतो; 1987 च्या Montreal Protocol ने त्याचे संरक्षण.
+Montreal (मॉन्ट्रियल): Ozone | 1987 || Kyoto (क्योटो): Greenhouse gases | 1997 || Paris (पॅरिस): Climate | 2015 || Ramsar (रामसर): Wetlands | 1971 || CITES (साइट्स): Wildlife trade | 1973 || Basel (बासेल): Hazardous waste | 1989
+Montreal, Kyoto and Paris are often mixed. Montreal is ozone, the other two climate.
+Montreal, Kyoto, Paris यांचा गोंधळ. Montreal ओझोन, इतर दोन हवामान.
+Formula of ozone is O₃, bluish with a sharp smell. | ओझोन O₃, निळसर, उग्र वास. || Schönbein found ozone in 1840. | ओझोनचा शोध Schönbein, 1840. || Ozone is used to clean water. | पाणी शुद्धीकरणासाठी ओझोन वापरतात.
+#P24-4|24|2
+Eutrophication of a lake is caused by:
+तलावाचे eutrophication कशामुळे होते?
+lack of nutrients|too much nitrate and phosphate|too much oxygen|cold water
+पोषकद्रव्यांची कमतरता|जास्त नायट्रेट आणि फॉस्फेट|जास्त ऑक्सिजन|थंड पाणी
+Fertiliser and detergent bring nitrate and phosphate into the lake. Algae grow fast (algal bloom), then die and rot, using up the oxygen, so fish die.
+खते आणि डिटर्जंटमधील नायट्रेट-फॉस्फेट तलावात येतात. शैवाल झपाट्याने वाढते, मरून कुजते, ऑक्सिजन संपतो; मासे मरतात.
+Eutrophication (सुपोषण): N, P high | O₂ low || Algal bloom (शैवाल बहर): Green water || Water hyacinth (जलपर्णी): "Terror of Bengal" || BOD (बीओडी): Rises
+Algae make oxygen by day, so (3) is tempting. When they rot, oxygen goes down.
+शैवाल दिवसा ऑक्सिजन देते म्हणून (3) वाटते. कुजताना ऑक्सिजन संपतो.
+Eutrophic means well fed. | Eutrophic म्हणजे सुपोषित. || Phosphate-free detergents help. | फॉस्फेटविरहित डिटर्जंट उपयोगी. || Panchganga and Rankala had such trouble. | पंचगंगा, रंकाळा येथे ही समस्या दिसली.
+#P24-5|24|3
+Which is <b>not</b> a greenhouse gas?
+हरितगृह वायू <b>नसलेला</b> कोणता?
+Methane|Nitrous oxide|Oxygen|Water vapour
+मिथेन|नायट्रस ऑक्साइड|ऑक्सिजन|बाष्प
+Oxygen and nitrogen, made of two same atoms, do not absorb heat rays. Methane, nitrous oxide and water vapour do.
+दोन समान अणूंचे ऑक्सिजन आणि नायट्रोजन उष्णता किरण शोषत नाहीत. मिथेन, नायट्रस ऑक्साइड, बाष्प शोषतात.
+Absorb heat (उष्णता शोषतात): CO₂, CH₄, N₂O, H₂O, O₃, CFC || Do not (शोषत नाहीत): N₂, O₂, Ar || GWP (जीडब्ल्यूपी): CO₂ is 1
+Water vapour does not sound like a pollutant, but it is the most abundant greenhouse gas.
+बाष्प प्रदूषक वाटत नाही, पण तो सर्वाधिक प्रमाणातील हरितगृह वायू.
+Nitrous oxide is laughing gas. | नायट्रस ऑक्साइड म्हणजे laughing gas. || Black carbon (soot) also warms the air. | काजळी (black carbon) ही तापमान वाढवते. || Moon has no greenhouse effect as it has no air. | चंद्रावर हवा नसल्याने हरितगृह परिणाम नाही.
+#P24-6|24|1
+Assertion (A): Lichens are not found near factories.<br>Reason (R): Lichens are killed by sulphur dioxide.
+विधान (A): कारखान्यांजवळ दगडफूल (lichen) आढळत नाही.<br>कारण (R): सल्फर डायऑक्साइडमुळे दगडफूल मरते.
+Both are true and (R) explains (A)|Both are true but (R) does not explain (A)|(A) is true, (R) is false|(A) is false, (R) is true
+दोन्ही बरोबर आणि (R) हे (A) चे स्पष्टीकरण|दोन्ही बरोबर पण (R) हे (A) चे स्पष्टीकरण नाही|(A) बरोबर, (R) चूक|(A) चूक, (R) बरोबर
+Lichens take water and gases straight from the air, so SO₂ kills them soon. Their absence shows polluted air: they are bioindicators.
+दगडफूल थेट हवेतून पाणी आणि वायू घेते; SO₂ ने लवकर मरते. ते नसणे म्हणजे प्रदूषित हवा: जैवनिर्देशक.
+Lichen (दगडफूल): SO₂ | alga + fungus || <i>E. coli</i> (ई. कोलाय): Sewage in water || Frog (बेडूक): Health of ecosystem || Pea (वाटाणा): SO₂ damage on leaves
+Lichen can live on bare rock, so it seems very hardy. It is tough for dryness, not for SO₂.
+दगडफूल खडकावरही वाढते म्हणून चिवट वाटते. ते कोरडेपणाला चिवट, SO₂ ला नाही.
+Litmus is made from lichen. | Litmus दगडफुलापासून. || Dagad phool is used as a spice. | दगडफूल मसाल्यात वापरतात. || Lichens begin plant life on rocks. | खडकावर वनस्पतीजीवनाची सुरुवात दगडफूल करते.
+#P24-7|24|4
+PM2.5 means particles in air with a size of:
+PM2.5 म्हणजे हवेतील किती आकाराचे कण?
+2.5 mm or less|2.5 cm or less|2.5 nm or less|2.5 micrometre or less
+2.5 mm किंवा कमी|2.5 cm किंवा कमी|2.5 nm किंवा कमी|2.5 micrometre किंवा कमी
+PM is particulate matter. Particles of 2.5 micrometre or less, about one thirtieth of a hair, reach the alveoli and even the blood.
+PM म्हणजे particulate matter. 2.5 micrometre किंवा कमी, म्हणजे केसाच्या सुमारे तीसाव्या भागाएवढे कण वायुकोशांत आणि रक्तातही जातात.
+PM10 (पीएम10): Nose, throat || PM2.5 (पीएम2.5): Lungs, blood || AQI 0 to 50 (हवा गुणवत्ता 0-50): Good || AQI above 400 (400 पेक्षा जास्त): Severe
+Units are changed in the options. The unit here is micrometre (micron).
+पर्यायांत एकके बदलली आहेत. येथे एकक micrometre.
+National Clean Air Programme began in 2019. | National Clean Air Programme 2019 मध्ये सुरू. || Vehicles, dust and burning of straw are the sources. | स्रोत: वाहने, धूळ, पेंढा जाळणे. || N95 masks stop 95% of very fine particles. | N95 मास्क 95% सूक्ष्म कण अडवतो.
+#P24-8|24|2
+Which human disease is caused by nitrate in drinking water?
+पिण्याच्या पाण्यातील नायट्रेटमुळे कोणता रोग होतो?
+Minamata|Blue baby syndrome|Itai-itai|Black lung
+मिनामाटा|ब्लू बेबी सिंड्रोम|इटाई-इटाई|ब्लॅक लंग
+Nitrate becomes nitrite in a baby's body and changes haemoglobin into methaemoglobin, which cannot carry oxygen. The skin looks blue.
+बाळाच्या शरीरात नायट्रेटचे nitrite होऊन हिमोग्लोबिनचे methaemoglobin होते; ते ऑक्सिजन वाहत नाही. त्वचा निळसर दिसते.
+Nitrate (नायट्रेट): Blue baby | limit 45 to 50 mg/L || Mercury (पारा): Minamata || Cadmium (कॅडमियम): Itai-itai || Coal dust (कोळसा धूळ): Black lung || Silica (सिलिका): Silicosis || Asbestos (ॲसबेस्टॉस): Asbestosis
+Blue baby is also used for a hole in the heart from birth. In a pollution question it is nitrate.
+जन्मजात हृदयदोषालाही blue baby म्हणतात. प्रदूषणाच्या प्रश्नात नायट्रेट.
+Nitrate comes from fertiliser and sewage. | नायट्रेट खते आणि सांडपाण्यातून. || Methylene blue is the medicine. | औषध: methylene blue. || Boiling does not remove nitrate. | उकळल्याने नायट्रेट जात नाही.
+#P24-9|24|3
+Arrange the Acts of India from the earliest:<br>(a) Environment Protection Act (b) Wildlife Protection Act (c) Water Act (d) Air Act
+भारतातील कायदे कालानुक्रमे लावा:<br>(a) पर्यावरण संरक्षण कायदा (b) वन्यजीव संरक्षण कायदा (c) जल कायदा (d) वायू कायदा
+a, b, c, d|b, d, c, a|b, c, d, a|c, b, d, a
+=
+Wildlife 1972, Water 1974, Air 1981 and Environment 1986.
+वन्यजीव 1972, जल 1974, वायू 1981, पर्यावरण 1986.
+1972 (1972): Wildlife || 1974 (1974): Water || 1980 (1980): Forest || 1981 (1981): Air || 1986 (1986): Environment || 2002 (2002): Biodiversity || 2010 (2010): NGT
+The Environment Act is the widest, so it is thought to be first. It came after Bhopal.
+पर्यावरण कायदा सर्वात व्यापक म्हणून पहिला वाटतो. तो भोपाळनंतर आला.
+Environment Act is called an umbrella act. | पर्यावरण कायद्याला umbrella act म्हणतात. || Forest Rights Act is of 2006. | वन हक्क कायदा 2006. || NGT has its main seat in New Delhi and a bench at Pune. | NGT चे मुख्यपीठ नवी दिल्ली, एक खंडपीठ पुणे.
+#P24-10|24|1
+A close partnership in which both species gain is:
+दोन्ही जातींना फायदा होणारा संबंध कोणता?
+mutualism|parasitism|commensalism|predation
+सहजीवन (mutualism)|परजीविता|सहभोजिता|भक्ष्य-भक्षक
+In mutualism both gain (+ +). <i>Rhizobium</i> gives nitrogen to a pulse plant and gets food and shelter in its root.
+Mutualism मध्ये दोघांना फायदा (+ +). <i>Rhizobium</i> कडधान्याला नायट्रोजन देतो आणि मुळात अन्न-निवारा मिळवतो.
+Mutualism (सहजीवन): + + || Commensalism (सहभोजिता): + 0 || Parasitism (परजीविता): + – || Predation (भक्षण): + – | kills || Amensalism (अमेन्सॅलिझम): – 0
+Commensalism has one gain only. See if the second partner gets anything.
+Commensalism मध्ये एकालाच फायदा. दुसऱ्याला काही मिळते का ते पाहा.
+Lichen: alga + fungus. | दगडफूल: शैवाल + बुरशी. || Fig and wasp cannot live without each other. | उंबर आणि wasp एकमेकांशिवाय जगू शकत नाहीत. || Termite and its gut protozoa also gain together. | वाळवी आणि तिच्या आतड्यातील आदिजीव हेही उदाहरण.
+#P24-11|24|4
+Which is a non-biodegradable waste?
+अविघटनशील (non-biodegradable) कचरा कोणता?
+Banana peel|Paper|Cotton cloth|Plastic bag
+केळीची साल|कागद|सुती कापड|प्लास्टिक पिशवी
+Microbes cannot break common plastic, so it stays for hundreds of years. Peel, paper and cotton rot.
+सूक्ष्मजीव नेहमीचे प्लास्टिक तोडू शकत नाहीत; ते शेकडो वर्षे टिकते. साल, कागद, सूत कुजतात.
+Biodegradable (विघटनशील): Food, paper, cotton, wool | green bin || Non-biodegradable (अविघटनशील): Plastic, glass, metal | blue bin || Hazardous (घातक): Batteries, paint || E-waste (ई-कचरा): Phones, computers
+Cotton cloth stays long at home, so it is doubted. In soil it rots in months.
+सुती कापड घरात टिकते, म्हणून शंका. मातीत काही महिन्यांत कुजते.
+Single-use plastic was banned in India from 1 July 2022. | एकदाच वापराचे प्लास्टिक भारतात 1 जुलै 2022 पासून बंद. || 3 R: reduce, reuse, recycle. | 3 R: reduce, reuse, recycle. || Tiny plastic below 5 mm is microplastic. | 5 mm पेक्षा लहान प्लास्टिक म्हणजे microplastic.
+#P24-12|24|2
+Which protected area allows no grazing or collection of wood at all?
+कोणत्या संरक्षित क्षेत्रात चराई किंवा लाकूड गोळा करण्यास पूर्ण मनाई?
+Wildlife sanctuary|National park|Reserved forest|Buffer zone
+वन्यजीव अभयारण्य|राष्ट्रीय उद्यान|राखीव वन|बफर क्षेत्र
+A national park has the strictest rules: no grazing, farming or private rights. In a sanctuary some activities may be allowed.
+राष्ट्रीय उद्यानात सर्वात कडक नियम: चराई, शेती, खासगी हक्क नाहीत. अभयारण्यात काही गोष्टींना परवानगी असू शकते.
+National park (राष्ट्रीय उद्यान): Strictest || Sanctuary (अभयारण्य): Some rights || Biosphere reserve (जीवावरण राखीव): Core, buffer, transition || Zoo, seed bank (प्राणिसंग्रहालय): Ex situ
+"Sanctuary" sounds the safest place. In law the national park is stricter.
+"अभयारण्य" सर्वात सुरक्षित वाटते. कायद्याने राष्ट्रीय उद्यान अधिक कडक.
+India's first biosphere reserve is Nilgiri (1986). | भारताचे पहिले जीवावरण राखीव निलगिरी (1986). || Great Indian Bustard sanctuary is at Nannaj, Solapur. | माळढोक अभयारण्य नान्नज, सोलापूर. || Maharashtra has 6 tiger reserves. | महाराष्ट्रात 6 व्याघ्र प्रकल्प.
+#P24-13|24|3
+The Red Data Book of threatened species is published by:
+धोक्यातील जातींचे Red Data Book कोण प्रकाशित करते?
+WWF|UNESCO|IUCN|WHO
+=
+The International Union for Conservation of Nature (IUCN), Switzerland, puts species in groups such as extinct, critically endangered, endangered and vulnerable.
+International Union for Conservation of Nature (IUCN), स्वित्झर्लंड जातींना नामशेष, अतिधोकाग्रस्त, धोकाग्रस्त, असुरक्षित अशा गटांत ठेवते.
+IUCN (आययूसीएन): Red list | 1948 || WWF (डब्ल्यूडब्ल्यूएफ): Panda logo | 1961 || UNESCO (युनेस्को): World heritage, biosphere || CITES (साइट्स): Trade || ZSI (झेडएसआय): Animals of India
+WWF is better known for wildlife, but the list is of IUCN.
+वन्यजीवांसाठी WWF अधिक परिचित, पण यादी IUCN ची.
+Red pages are for endangered species. | लाल पाने धोकाग्रस्त जातींसाठी. || Great Indian Bustard is critically endangered. | माळढोक अतिधोकाग्रस्त. || Cheetah was declared extinct in India in 1952. | चित्ता भारतात 1952 मध्ये नामशेष जाहीर.
+#P24-14|24|1
+The normal pH of rain in clean air is about:
+स्वच्छ हवेतील पावसाचा सामान्य सामू सुमारे किती?
+5.6|7.0|8.5|3.0
+=
+Rain takes in carbon dioxide from the air and forms weak carbonic acid, so its pH is about 5.6. Below this it is acid rain.
+पाऊस हवेतील CO₂ घेऊन कमकुवत carbonic acid बनवतो; सामू सुमारे 5.6. यापेक्षा कमी म्हणजे आम्लवर्षा.
+Pure water (शुद्ध पाणी): 7 || Clean rain (स्वच्छ पाऊस): 5.6 || Acid rain (आम्लवर्षा): Below 5.6 || Sea water (समुद्राचे पाणी): About 8.1 || Gases (वायू): SO₂, NO₂
+Pure water is 7, so we expect rain also to be 7. The CO₂ of air lowers it.
+शुद्ध पाण्याचा सामू 7 म्हणून पावसाचाही तसाच वाटतो. CO₂ मुळे तो कमी.
+Acid rain is called lake killer. | आम्लवर्षेला lake killer म्हणतात. || More CO₂ makes the sea acidic and harms corals. | जास्त CO₂ ने समुद्र आम्लधर्मी, प्रवाळांना हानी. || Lime is used to correct acidic soil. | आम्लधर्मी जमिनीसाठी चुना.
+#P24-15|24|4
+Which layer of the atmosphere reflects radio waves back to the Earth?
+रेडिओ लहरी पृथ्वीकडे परावर्तित करणारा थर कोणता?
+Troposphere|Ozone layer|Mesosphere|Ionosphere
+तपांबर|ओझोन थर|मध्यांबर|आयनांबर (Ionosphere)
+The ionosphere, mostly within the thermosphere, has charged particles made by the sun's rays. They turn short radio waves back, so far stations are heard.
+आयनांबर (बहुतांश thermosphere मध्ये) सूर्यकिरणांनी तयार झालेले प्रभारित कण असतात. ते लघु रेडिओ लहरी परत पाठवतात; दूरची केंद्रे ऐकू येतात.
+Ionosphere (आयनांबर): 80 to 400 km | radio, aurora || Stratosphere (स्थितांबर): Jets, ozone || Mesosphere (मध्यांबर): Meteors, –90 °C || Exosphere (बाह्यांबर): Satellites
+The ozone layer also stops waves, but these are ultraviolet, and it absorbs them.
+ओझोन थरही लहरी अडवतो, पण त्या अतिनील आणि तो शोषतो.
+TV signals pass through it, so satellites are needed. | TV लहरी त्यातून निघून जातात, म्हणून उपग्रह लागतात. || Aurora is seen near the poles. | Aurora ध्रुवांजवळ दिसतो. || Kármán line at 100 km marks the start of space. | 100 km वरील Kármán रेषेपासून अवकाश सुरू.
+#P24-16|24|2
+Bacteria that turn nitrate of soil back into nitrogen gas are:
+जमिनीतील नायट्रेटचे पुन्हा नायट्रोजन वायूत रूपांतर करणारे जीवाणू कोणते?
+nitrogen fixing|denitrifying|nitrifying|ammonifying
+नायट्रोजन स्थिर करणारे|विनायट्रीकरण करणारे (denitrifying)|नायट्रीकरण करणारे|अमोनीकरण करणारे
+Denitrifying bacteria such as <i>Pseudomonas</i> turn nitrate into nitrogen gas in wet soil without air. So the soil loses nitrogen.
+<i>Pseudomonas</i> सारखे जीवाणू हवा नसलेल्या ओल्या जमिनीत नायट्रेटचे नायट्रोजन वायू करतात. जमिनीतील नायट्रोजन कमी होतो.
+Fixation (स्थिरीकरण): N₂ to ammonia | <i>Rhizobium</i> || Ammonification (अमोनीकरण): Dead matter to ammonia || Nitrification (नायट्रीकरण): Ammonia to nitrite to nitrate | <i>Nitrosomonas, Nitrobacter</i> || Denitrification (विनायट्रीकरण): Nitrate to N₂
+Nitrifying makes nitrate; "de" undoes it. One prefix reverses the meaning.
+Nitrifying नायट्रेट बनवते; "de" म्हणजे उलट क्रिया.
+Ploughing lets air in and stops this loss. | नांगरटीने हवा खेळते आणि ही हानी थांबते. || Plants take nitrogen mainly as nitrate. | वनस्पती नायट्रोजन मुख्यतः नायट्रेट रूपात घेतात. || Lightning also makes nitrates. | विजेमुळेही नायट्रेट बनतात.
+#P24-17|24|3
+Pyramid of energy in any ecosystem is:
+कोणत्याही परिसंस्थेतील ऊर्जेचा पिरॅमिड कसा असतो?
+always inverted|sometimes inverted|always upright|like a spindle
+नेहमी उलटा|कधी कधी उलटा|नेहमी सरळ|चातीसारखा
+Energy is lost as heat at each step, so the next level always has less. So this pyramid is never inverted.
+प्रत्येक पातळीवर ऊर्जा उष्णतेच्या रूपात जाते; पुढील पातळीत नेहमी कमी. म्हणून हा पिरॅमिड कधीच उलटा नसतो.
+Energy (ऊर्जा): Always upright || Number (संख्या): Inverted on a tree || Biomass (जैववस्तुमान): Inverted in a pond or sea || Elton (एल्टन): Gave the idea, 1927
+"Sometimes inverted" is true for number and biomass. The word here is energy.
+"कधी कधी उलटा" हे संख्या आणि जैववस्तुमानासाठी. येथे शब्द ऊर्जा.
+One tree feeds many birds and insects: inverted number. | एका झाडावर अनेक पक्षी-कीटक: संख्येचा उलटा पिरॅमिड. || Decomposers are not shown in pyramids. | पिरॅमिडमध्ये विघटक दाखवत नाहीत. || Total energy fixed by plants is gross primary productivity. | वनस्पतींनी स्थिर केलेली एकूण ऊर्जा म्हणजे GPP.
+#P24-18|24|1
+Which pair is <b>wrong</b>?
+कोणती जोडी <b>चूक</b> आहे?
+Chipko movement: Medha Patkar|Bhopal: methyl isocyanate|Silent Spring: Rachel Carson|Ramsar: wetlands
+चिपको आंदोलन: मेधा पाटकर|भोपाळ: methyl isocyanate|Silent Spring: Rachel Carson|Ramsar: पाणथळ जागा
+The Chipko movement (1973, Uttarakhand) is linked with Sunderlal Bahuguna, Chandi Prasad Bhatt and Gaura Devi. Medha Patkar led the Narmada Bachao Andolan.
+चिपको आंदोलन (1973, उत्तराखंड) सुंदरलाल बहुगुणा, चंडीप्रसाद भट्ट, गौरा देवी यांच्याशी संबंधित. मेधा पाटकर नर्मदा बचाव आंदोलनाच्या नेत्या.
+Chipko (चिपको): Bahuguna | 1973 || Appiko (अप्पिको): Karnataka | Pandurang Hegde || Narmada (नर्मदा): Medha Patkar || Silent Valley (सायलेंट व्हॅली): Kerala || Bishnoi (बिश्नोई): Amrita Devi | 1730
+Both are well-known movements for nature. Tie Chipko with hugging trees in the hills.
+दोन्ही प्रसिद्ध आंदोलने. चिपको म्हणजे झाडांना मिठी.
+Silent Spring told the world of the harm of DDT. | Silent Spring ने DDT चे धोके सांगितले. || Lonar is a Ramsar site of Maharashtra. | लोणार हे महाराष्ट्रातील Ramsar स्थळ. || Nandur Madhmeshwar was the first in the State. | नांदूर मध्यमेश्वर हे राज्यातील पहिले.
+#P24-19|24|4
+The source of energy that causes the least pollution is:
+सर्वात कमी प्रदूषण करणारा ऊर्जास्रोत कोणता?
+coal|diesel|wood|wind
+कोळसा|डिझेल|लाकूड|वारा
+A windmill turns with moving air and gives no smoke or carbon dioxide while it runs. The others give CO₂, soot and other gases on burning.
+पवनचक्की वाऱ्याने फिरते; चालताना धूर किंवा CO₂ देत नाही. इतर जळताना CO₂, काजळी, वायू देतात.
+Clean (स्वच्छ): Sun, wind, tide, hydrogen || Fossil (जीवाश्म): Coal, petrol, diesel || Biomass (जैववस्तुमान): Wood, dung | smoke || Green hydrogen (हरित हायड्रोजन): By solar or wind power
+Wood is natural and renewable, but its smoke harms the lungs of those who cook.
+लाकूड नैसर्गिक आणि पुनर्नवीकरणीय, पण धुराने फुप्फुसांना इजा.
+Hydrogen gives only water on burning. | हायड्रोजन जळून फक्त पाणी मिळते. || Tamil Nadu and Gujarat lead in wind power. | पवनऊर्जेत तमिळनाडू आणि गुजरात आघाडीवर. || India aims at 500 GW non-fossil power by 2030. | भारताचे 2030 पर्यंत 500 GW बिगर-जीवाश्म वीज लक्ष्य.
+#P24-20|24|2
+A water sample has a very high BOD. This means the water:
+पाण्याचा BOD फार जास्त आहे. म्हणजे ते पाणी:
+is fit for drinking|has much organic waste|has much dissolved oxygen|has no microbes
+पिण्यास योग्य|सेंद्रिय घाण जास्त असलेले|विरघळलेला ऑक्सिजन जास्त असलेले|सूक्ष्मजीव नसलेले
+BOD is the oxygen which microbes need to break organic waste in water. The more the waste, the higher the BOD and the lower the dissolved oxygen.
+BOD म्हणजे पाण्यातील सेंद्रिय घाण तोडण्यास सूक्ष्मजीवांना लागणारा ऑक्सिजन. घाण जास्त तितका BOD जास्त, विरघळलेला ऑक्सिजन कमी.
+Clean river (स्वच्छ नदी): BOD below 3 || Polluted (प्रदूषित): Above 6 || Raw sewage (सांडपाणी): 200 to 400 mg/L || Dissolved oxygen (विरघळलेला ऑक्सिजन): Falls when BOD rises
+"Oxygen demand" is read as "oxygen present". Demand means need, so it is the reverse.
+"Oxygen demand" म्हणजे मागणी, उपलब्धता नाही; अर्थ उलट.
+Sewage plants lower the BOD by air and microbes. | सांडपाणी केंद्रात हवा आणि सूक्ष्मजीवांनी BOD कमी करतात. || Namami Gange began in 2014. | नमामि गंगे 2014 मध्ये सुरू. || Hot water from plants holds less oxygen. | कारखान्यांचे गरम पाणी कमी ऑक्सिजन धरते.

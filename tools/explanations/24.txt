@@ -1,0 +1,322 @@
+#B25-69
+From the ground upwards: troposphere, stratosphere, mesosphere, thermosphere (and then exosphere).
+जमिनीपासून वर: तपांबर (troposphere), स्थितांबर (stratosphere), मध्यांबर (mesosphere), उष्मांबर (thermosphere) आणि मग बाह्यांबर.
+Troposphere (तपांबर): 0 to 12 km | weather || Stratosphere (स्थितांबर): 12 to 50 km | ozone, jets || Mesosphere (मध्यांबर): 50 to 80 km | coldest, meteors burn || Thermosphere (उष्मांबर): Above 80 km | aurora, ISS
+We live in the troposphere, so the order must start with it. Only one option does.
+आपण troposphere मध्ये राहतो, म्हणून क्रम त्यापासूनच सुरू. एकच पर्याय तसा.
+Temperature falls 6.5 °C per km in the troposphere. | Troposphere मध्ये दर km ला 6.5 °C ने तापमान घटते. || Ionosphere reflects radio waves. | Ionosphere रेडिओ लहरी परावर्तित करतो. || Troposphere is thicker at the Equator. | विषुववृत्तावर troposphere जाड.
+#MB24-76
+CFCs rise to the stratosphere, where ultraviolet rays free chlorine from them. One chlorine atom can destroy about one lakh ozone molecules.
+CFC स्थितांबरात जातात; तेथे अतिनील किरणांनी त्यांतून क्लोरीन मुक्त होते. एक क्लोरीन अणू सुमारे एक लाख ozone रेणू नष्ट करू शकतो.
+CFC (सीएफसी): Old fridges, AC, sprays || Methane, CO₂ (मिथेन): Global warming || Montreal Protocol (मॉन्ट्रियल करार): 1987 | stops CFC || Kigali (किगाली): 2016 | HFC || Dobson unit (डॉब्सन): Measures ozone
+CO₂ is the best known pollutant, but it is for warming. Ozone loss goes with CFC.
+CO₂ सर्वात परिचित, पण ते तापमानवाढीसाठी. ओझोन क्षय म्हणजे CFC.
+Ozone hole was seen over Antarctica in 1985. | 1985 मध्ये अंटार्क्टिकावर ozone hole दिसले. || Nitrogen oxides also destroy ozone, but less. | नायट्रोजन ऑक्साइडही ओझोन नष्ट करतात, पण कमी. || Molina, Rowland and Crutzen got the Nobel Prize in 1995. | Molina, Rowland, Crutzen यांना 1995 मध्ये नोबेल.
+#MC24-75
+BOD (biological oxygen demand) and COD (chemical oxygen demand) show how much oxygen is needed to break the waste in water. More BOD means dirtier water.
+BOD (biological oxygen demand) आणि COD (chemical oxygen demand) पाण्यातील घाण विघटनास किती ऑक्सिजन लागतो ते दाखवतात. BOD जास्त म्हणजे पाणी अधिक दूषित.
+BOD (बीओडी): Microbes | 5 days, 20 °C || COD (सीओडी): Chemicals, potassium dichromate | 2 to 3 h || Air (हवा): AQI || Sound (ध्वनी): Decibel || Clean water (स्वच्छ पाणी): BOD below 3 mg/L
+Soil also has organic matter, so "c and d" looks right. The two tests are of water.
+जमिनीतही सेंद्रिय पदार्थ असतात म्हणून "c आणि d" वाटते. चाचण्या पाण्याच्या.
+COD is always more than BOD. | COD नेहमी BOD पेक्षा जास्त. || Fish need dissolved oxygen above 4 to 5 mg/L. | माशांना 4 ते 5 mg/L पेक्षा जास्त विरघळलेला ऑक्सिजन हवा. || Sewage has high BOD. | सांडपाण्याचा BOD जास्त.
+#C24-78
+In commensalism one gains and the other is not affected, as an orchid on a mango tree.
+Commensalism मध्ये एकाला फायदा, दुसऱ्यावर परिणाम नाही, जसे आंब्यावरील ऑर्किड.
+Mutualism (सहजीवन): + + | lichen, <i>Rhizobium</i> || Commensalism (सहभोजिता): + 0 | orchid, sucker fish on shark || Parasitism (परजीविता): + – | Cuscuta || Amensalism (अमेन्सॅलिझम): – 0 | <i>Penicillium</i> || Competition (स्पर्धा): – –
+Amensalism is the opposite: one is harmed, the other not affected. Learn the signs.
+Amensalism उलट: एकाचे नुकसान, दुसऱ्यावर परिणाम नाही. चिन्हे पाठ करा.
+Cattle egret and grazing cattle are an example. | गायबगळा आणि चरणारी गुरे हे उदाहरण. || Barnacles on a whale also. | देवमाशावरील barnacles ही. || Mycorrhiza is mutualism of fungus and roots. | Mycorrhiza हे बुरशी आणि मुळांचे सहजीवन.
+#MC23-75
+Nitrogen is 78% of clean air and does not react easily, so it is not a pollutant. Ammonia, chlorine and hydrogen sulphide are harmful gases.
+नायट्रोजन स्वच्छ हवेचा 78% भाग आणि कमी क्रियाशील, म्हणून प्रदूषक नाही. अमोनिया, क्लोरीन, हायड्रोजन सल्फाइड हानिकारक.
+Nitrogen N₂ (नायट्रोजन): Not a pollutant || Nitrogen oxides NOₓ (नायट्रोजन ऑक्साइड): Pollutant | smog, acid rain || H₂S (हायड्रोजन सल्फाइड): Smell of rotten eggs || Chlorine (क्लोरीन): Yellow-green, poisonous
+Oxides of nitrogen are pollutants, so nitrogen gets a bad name. N₂ and NO₂ are different.
+नायट्रोजनची ऑक्साइडे प्रदूषक, म्हणून गोंधळ. N₂ आणि NO₂ वेगळे.
+AQI of India uses 8 pollutants. | भारताच्या AQI मध्ये 8 प्रदूषके. || PM2.5 goes deep into the lungs. | PM2.5 फुप्फुसांत खोलवर जाते. || Lichens die in SO₂, so they are indicators of clean air. | SO₂ मुळे दगडफूल मरते, म्हणून ते स्वच्छ हवेचे निर्देशक.
+#R22-47
+All four are the working processes of an ecosystem: making of food (productivity), breaking of dead matter (decomposition), going round of nutrients and flow of energy.
+चारही परिसंस्थेच्या कार्यप्रक्रिया: अन्न निर्मिती (productivity), मृत पदार्थांचे विघटन, पोषकद्रव्यांचे चक्र आणि ऊर्जेचा प्रवाह.
+Biotic (जैविक): Producers, consumers, decomposers || Abiotic (अजैविक): Light, water, soil, heat || Energy flow (ऊर्जा प्रवाह): One way | 10% law || Nutrients (पोषकद्रव्ये): Cycle, used again
+Option (4) leaves out nutrient cycling. Nutrients do go round in every ecosystem.
+पर्याय (4) मध्ये पोषकद्रव्यांचे चक्र नाही. ते प्रत्येक परिसंस्थेत असते.
+Tansley gave the word ecosystem in 1935. | Ecosystem हा शब्द Tansley यांनी 1935 मध्ये दिला. || Lindeman gave the 10% law (1942). | 10% नियम Lindeman (1942). || Pyramid of energy is always upright. | ऊर्जेचा पिरॅमिड नेहमी सरळ.
+#R22-52
+The troposphere, the lowest layer, holds about 70 to 80% of all air, as gravity keeps the gases near the ground.
+गुरुत्वाकर्षणामुळे वायू जमिनीजवळ राहतात; म्हणून सर्वात खालच्या troposphere मध्ये सुमारे 70 ते 80% हवा.
+Troposphere (तपांबर): Most air, nearly all water vapour || Stratosphere (स्थितांबर): About 19% || Upper layers (वरचे थर): Very thin air || Sea level pressure (समुद्रसपाटीचा दाब): 1013 millibar
+The thermosphere is the thickest layer but its air is the thinnest. Height is not amount.
+Thermosphere सर्वात उंच थर, पण हवा सर्वात विरळ. उंची म्हणजे प्रमाण नाही.
+Clouds, rain and storms are in the troposphere. | ढग, पाऊस, वादळे troposphere मध्ये. || Its upper edge is the tropopause. | त्याची वरची सीमा tropopause. || Half of the air is below about 5.5 km. | निम्मी हवा सुमारे 5.5 km च्या खाली.
+#C22-74
+Mercury (Hg) in the waste of the Chisso factory got into the fish of Minamata Bay. People who ate them had damage of the nerves (1956).
+Chisso कारखान्याच्या सांडपाण्यातील पारा (Hg) Minamata उपसागरातील माशांत गेला. ते खाणाऱ्यांच्या चेतासंस्थेला इजा झाली (1956).
+Mercury Hg (पारा): Minamata || Cadmium Cd (कॅडमियम): Itai-itai || Arsenic As (अर्सेनिक): Black foot || Lead Pb (शिसे): Plumbism | anaemia || Nitrate (नायट्रेट): Blue baby || Fluoride (फ्लोराइड): Knock-knee
+Ag is silver and Hg is mercury. The symbols look alike.
+Ag म्हणजे चांदी, Hg म्हणजे पारा. चिन्हे सारखी दिसतात.
+Hg comes from hydrargyrum, liquid silver. | Hg हे hydrargyrum (द्रव चांदी) वरून. || Minamata Convention on mercury was signed in 2013. | पाऱ्यावरील Minamata करार 2013. || Asked in 2012, 2014, 2017 and 2022. | 2012, 2014, 2017, 2022 मध्ये विचारले.
+#R21-58
+Ernst Haeckel, a German biologist, used the word ecology in 1866 from oikos (house) and logos (study).
+जर्मन जीवशास्त्रज्ञ Ernst Haeckel यांनी 1866 मध्ये oikos (घर) आणि logos (अभ्यास) यांवरून ecology शब्द दिला.
+Haeckel (हेकेल): Ecology, 1866 || Tansley (टॅन्सली): Ecosystem, 1935 || Shelford (शेल्फर्ड): Law of tolerance || Suess (सुएस): Biosphere, 1875 || Ramdeo Misra (रामदेव मिश्रा): Father of Indian ecology
+Ecology and ecosystem have different fathers. Tansley is for ecosystem.
+Ecology आणि ecosystem चे जनक वेगळे. Tansley ecosystem साठी.
+Some books credit Reiter (1868) for first use. | काही पुस्तके Reiter (1868) यांना प्रथम वापराचे श्रेय देतात. || Study of one species is autecology. | एका जातीचा अभ्यास autecology. || Study of a community is synecology. | समुदायाचा अभ्यास synecology.
+#B21-61
+In sunlight, hydrocarbons and nitrogen oxides from vehicles form ozone, aldehydes, ketones and PAN (peroxyacetyl nitrate). These are secondary pollutants and make photochemical smog.
+सूर्यप्रकाशात वाहनांतील hydrocarbons आणि नायट्रोजन ऑक्साइडपासून ozone, aldehydes, ketones आणि PAN बनतात. ही दुय्यम प्रदूषके; photochemical smog तयार होतो.
+Primary (प्राथमिक): SO₂, NOₓ, CO, dust || Secondary (दुय्यम): O₃, PAN, acid rain || Los Angeles smog (लॉस एंजेलिस): Photochemical | brown, hot, dry || London smog (लंडन): SO₂ + smoke + fog | 1952
+Each wrong option has "only". The complete list is the answer.
+प्रत्येक चुकीच्या पर्यायात "only". पूर्ण यादी हेच उत्तर.
+PAN harms leaves and burns the eyes. | PAN पानांना इजा करते, डोळे चुरचुरतात. || Ozone is good above, bad below. | ओझोन वर चांगला, खाली वाईट. || Smog = smoke + fog. | Smog = smoke + fog.
+#R20-57
+Solar energy never ends: inexhaustible. The stratosphere has the ozone layer. Coal and petrol are non-renewable. CFCs come from human activity. So a-iii, b-iv, c-ii, d-i.
+सौर ऊर्जा अक्षय. Stratosphere मध्ये ओझोन थर. कोळसा, पेट्रोल अपुनर्नवीकरणीय. CFC मानवी कृतीतून. म्हणून a-iii, b-iv, c-ii, d-i.
+Inexhaustible (अक्षय): Sun, wind, tide || Renewable (पुनर्नवीकरणीय): Forest, water || Non-renewable (अपुनर्नवीकरणीय): Coal, petroleum, minerals || Anthropogenic (मानवनिर्मित): Made by man
+"Anthropogenic" is the hard word. Anthropos is man, so it goes with CFC.
+"Anthropogenic" हा कठीण शब्द. Anthropos म्हणजे मानव, म्हणून CFC.
+International Solar Alliance has its office in Gurugram. | International Solar Alliance चे मुख्यालय गुरुग्राम. || Coal takes crores of years to form. | कोळसा तयार होण्यास कोट्यवधी वर्षे. || Biogas is renewable. | बायोगॅस पुनर्नवीकरणीय.
+#R20-59
+Biosphere: living things. Lithosphere: solid land. Hydrosphere: water. Atmosphere: gas cover. So a-ii, b-iv, c-i, d-iii.
+जीवावरण: सजीव. शिलावरण: घन भाग. जलावरण: पाणी. वातावरण: वायूंचे आवरण. म्हणून a-ii, b-iv, c-i, d-iii.
+Bio (जीव): Life || Litho (शिला): Stone || Hydro (जल): Water || Atmos (वात): Vapour, gas || Cryosphere (हिमावरण): Ice
+The Greek roots give the full answer. Begin with hydro, water.
+ग्रीक मूळ शब्दांतून पूर्ण उत्तर मिळते. Hydro म्हणजे पाणी यापासून सुरू करा.
+About 71% of the Earth's surface is water. | पृथ्वीचा सुमारे 71% पृष्ठभाग पाणी. || About 97% of water is salty. | सुमारे 97% पाणी खारे. || Most fresh water is in ice. | बहुतेक गोडे पाणी बर्फात.
+#C19-84
+Coliforms such as <i>E. coli</i> live in huge numbers in the human intestine. If they are in water, human waste must have mixed with it.
+<i>E. coli</i> सारखे coliforms मानवी आतड्यात प्रचंड संख्येने असतात. पाण्यात ते आढळल्यास मानवी मैला मिसळला आहे.
+Coliform (कोलीफॉर्म): Sewage in water | MPN test || Lichen (दगडफूल): SO₂ in air || Diatoms, <i>Daphnia</i> (डायटम, डॅफ्निया): Water quality || Potable water (पिण्याचे पाणी): 0 coliform in 100 mL
+They do ferment lactose and grow in 48 hours, and this is used in the test. But the reason for choosing them is where they live.
+ते lactose किण्वन करतात आणि 48 तासांत वाढतात; त्याचा चाचणीत उपयोग. पण निवडीचे कारण म्हणजे त्यांचे वास्तव्य.
+Most <i>E. coli</i> are harmless. | बहुतेक <i>E. coli</i> निरुपद्रवी. || Chlorine tablets kill them. | क्लोरीन गोळ्यांनी ते मरतात. || Typhoid, cholera and hepatitis A spread by such water. | अशा पाण्यातून विषमज्वर, कॉलरा, hepatitis A पसरतात.
+#R18-16
+Nitrogen oxides are in air, petroleum hydrocarbons in the sea (oil spills), fluorides in fresh water and mycotoxins (poisons of fungi) in food. So a-III, b-I, c-IV, d-II.
+नायट्रोजन ऑक्साइड हवेत, पेट्रोलियम hydrocarbons समुद्रात (तेलगळती), fluoride गोड्या पाण्यात, mycotoxins (बुरशीचे विष) अन्नात. म्हणून a-III, b-I, c-IV, d-II.
+NOₓ (नायट्रोजन ऑक्साइड): Air || Oil (तेल): Sea | birds, fish die || Fluoride (फ्लोराइड): Groundwater | fluorosis || Aflatoxin (ॲफ्लाटॉक्सिन): Groundnut, maize | <i>Aspergillus flavus</i>
+Options (3) and (4) differ only in c and d. Myco means fungus, which grows on food.
+पर्याय (3), (4) मध्ये फक्त c, d वेगळे. Myco म्हणजे बुरशी; ती अन्नावर वाढते.
+UNEP was founded in 1972 and is at Nairobi. | UNEP ची स्थापना 1972, मुख्यालय नैरोबी. || "Oil zapper" bacteria clean oil spills. | "Oil zapper" जीवाणू तेलगळती साफ करतात. || Aflatoxin causes liver cancer. | Aflatoxin मुळे यकृताचा कर्करोग.
+#R18-17
+16 September is World Ozone Day, as the Montreal Protocol was signed on this day in 1987.
+16 सप्टेंबर हा जागतिक ओझोन दिन; 1987 मध्ये या दिवशी Montreal Protocol वर स्वाक्षऱ्या झाल्या.
+16 September (16 सप्टेंबर): Ozone || 5 June (5 जून): Environment || 22 April (22 एप्रिल): Earth || 22 March (22 मार्च): Water || 21 March (21 मार्च): Forests || 22 May (22 मे): Biodiversity || 2 February (2 फेब्रुवारी): Wetlands
+5 June is the best known environment date. It is not the ozone day.
+5 जून ही सर्वात परिचित तारीख; ती पर्यावरण दिनाची.
+The first ozone day was in 1995. | पहिला ओझोन दिन 1995. || Vienna Convention came before it, in 1985. | त्याआधी Vienna Convention, 1985. || The ozone layer may heal by about 2066. | ओझोन थर सुमारे 2066 पर्यंत पूर्ववत होण्याची अपेक्षा.
+#R18-18
+CFCs do not exist in nature; man made them for fridges and sprays. Methane, CO₂ and nitrous oxide have natural sources too.
+CFC निसर्गात नसतात; फ्रिज आणि स्प्रेसाठी मानवाने बनवले. मिथेन, CO₂, nitrous oxide यांचे नैसर्गिक स्रोतही आहेत.
+CFC (सीएफसी): Only man-made || CO₂ (कार्बन डायऑक्साइड): Breathing, fuels | GWP 1 || CH₄ (मिथेन): Marsh, rice fields, cattle | GWP about 28 || N₂O (नायट्रस ऑक्साइड): Soil, fertiliser | GWP about 270
+CO₂ rises because of man, but it is also natural. The word "entirely" decides.
+CO₂ मानवामुळे वाढतो, पण तो नैसर्गिकही. "Entirely" हा शब्द निर्णायक.
+SF₆ is the strongest greenhouse gas. | SF₆ हा सर्वात प्रभावी हरितगृह वायू. || Water vapour is the most abundant one. | सर्वाधिक प्रमाणात बाष्प. || CFC harms both ozone and climate. | CFC ओझोन आणि हवामान दोन्हींना घातक.
+#R18-19
+An ecotone is the zone where two ecosystems or communities meet, such as a mangrove between land and sea.
+दोन परिसंस्था किंवा समुदाय मिळतात तो संक्रमण पट्टा म्हणजे ecotone, जसे जमीन आणि समुद्र यांमधील खारफुटी.
+Ecotone (इकोटोन): Meeting zone | mangrove, estuary, grassland edge || Edge effect (कडेचा परिणाम): More species in it || Ecotype (इकोटाइप): Local form of a species || Niche (निश): Role of a species
+Ecotone and ecotype differ by the last letters. "Tone" means tension between two.
+Ecotone आणि ecotype चा शेवट वेगळा. Ecotype म्हणजे जातीचे स्थानिक रूप.
+Species that live only there are edge species. | फक्त तेथे राहणाऱ्या जाती म्हणजे edge species. || Sundarbans is the largest mangrove. | सुंदरबन हे सर्वात मोठे खारफुटी वन. || Maharashtra's state mangrove is <i>Sonneratia alba</i>. | महाराष्ट्राचे राज्य खारफुटी झाड <i>Sonneratia alba</i> (पांढरी चिप्पी).
+#R18-20
+Man has changed the climate for a long time: cutting forests, burning and overgrazing, rice fields that give methane, and most of all industry since about 1750. So all.
+मानव दीर्घकाळापासून हवामान बदलत आहे: जंगलतोड, आग आणि अतिचराई, मिथेन देणारी भातशेती आणि सर्वाधिक 1750 नंतरची औद्योगिक क्रांती. म्हणून सर्व.
+Forest cutting (जंगलतोड): CO₂ rises || Wet paddy (ओली भातशेती): CH₄ || Overgrazing (अतिचराई): Bare land | desert || Industry (उद्योग): CO₂ from coal and oil
+Most mark only the industrial revolution. The question says "has been induced by", from the early days.
+बहुतेक फक्त औद्योगिक क्रांती निवडतात. प्रश्न सुरुवातीपासूनच्या परिणामांचा.
+CO₂ was about 280 ppm in 1750, now above 420. | 1750 मध्ये CO₂ सुमारे 280 ppm, आता 420 पेक्षा जास्त. || Paris Agreement aims at 1.5 to 2 °C. | पॅरिस कराराचे लक्ष्य 1.5 ते 2 °C. || India aims at net zero by 2070. | भारताचे net zero लक्ष्य 2070.
+#B17-74
+Bacteria change mercury in water into methyl mercury, which collects in fish and then in man, and harms the brain and nerves.
+पाण्यातील पाऱ्याचे जीवाणू methyl mercury करतात; ते माशांत आणि मग माणसात साठून मेंदू आणि चेतासंस्थेला इजा करते.
+Methyl mercury (मिथाइल मर्क्युरी): Minamata, 1956 || Methyl isocyanate (मिथाइल आयसोसायनेट): Bhopal, 1984 || Tetraethyl lead (टेट्राइथाइल लेड): Old petrol || Arsenate (अर्सेनेट): Groundwater
+Three options begin with methyl. Bhopal and Minamata are the pair to keep apart.
+तीन पर्याय methyl ने सुरू. भोपाळ आणि Minamata वेगळे ठेवा.
+Cats of the bay danced and died first. | आधी तेथील मांजरे विचित्र वागून मेली. || Mercury thermometers are being stopped. | पाऱ्याचे तापमापक बंद होत आहेत. || Lead-free petrol began in all India in 2000. | संपूर्ण भारतात शिसेविरहित पेट्रोल 2000 पासून.
+#R16-33
+China became the highest emitter of carbon dioxide in about 2006, passing the U.S.A., and it was first in 2011. It is still first.
+चीन सुमारे 2006 मध्ये अमेरिकेला मागे टाकून CO₂ उत्सर्जनात पहिला झाला; 2011 मध्येही पहिला. आजही पहिला.
+China (चीन): 1st total || U.S.A. (अमेरिका): 2nd total | much higher per person || India (भारत): 3rd total | low per person || Russia (रशिया): 4th
+Per person the U.S.A. is far above China and India. The question is on total.
+दरडोई अमेरिका चीन-भारतापेक्षा खूप पुढे. प्रश्न एकूण उत्सर्जनाचा.
+World Resources Institute is in Washington. | World Resources Institute वॉशिंग्टनमध्ये. || India's share is about 7 to 8%. | भारताचा वाटा सुमारे 7 ते 8%. || COP28 was at Dubai, COP29 at Baku, COP30 at Belém. | COP28 दुबई, COP29 बाकू, COP30 बेलेम.
+#R16-34
+Lion Project 1972, Tiger Project 1973, Crocodile Breeding Project 1975, Rhino Conservation Project 1987. So a, b, c, d.
+सिंह प्रकल्प 1972, व्याघ्र प्रकल्प 1973, मगर प्रजनन प्रकल्प 1975, गेंडा संवर्धन प्रकल्प 1987. म्हणून a, b, c, d.
+Lion (सिंह): 1972 | Gir || Tiger (वाघ): 1 April 1973 | Corbett || Crocodile (मगर): 1975 | Odisha || Rhino (गेंडा): 1987 || Elephant (हत्ती): 1992 || Snow leopard (हिमबिबट्या): 2009
+Project Tiger is the most famous, so it is thought to be first. The lion came a year before.
+व्याघ्र प्रकल्प प्रसिद्ध म्हणून पहिला वाटतो. सिंह प्रकल्प एक वर्ष आधी.
+Kailash Sankhala was the first director of Project Tiger. | व्याघ्र प्रकल्पाचे पहिले संचालक कैलाश सांखला. || Project Cheetah began on 17 September 2022 at Kuno. | चित्ता प्रकल्प 17 सप्टेंबर 2022, कुनो. || Wildlife Protection Act is of 1972. | वन्यजीव संरक्षण कायदा 1972.
+#R16-37
+The Brundtland Report of 1987 is titled "Our Common Future". It gave the well-known meaning of sustainable development.
+1987 च्या Brundtland अहवालाचे नाव "Our Common Future". त्याने शाश्वत विकासाची प्रसिद्ध व्याख्या दिली.
+Our Common Future (अवर कॉमन फ्युचर): 1987 | Brundtland, Norway || Stockholm (स्टॉकहोम): 1972 | first conference || Rio Earth Summit (रिओ): 1992 | Agenda 21 || SDGs (शाश्वत विकास उद्दिष्टे): 2015 | 17 goals, by 2030
+"Sustainable Development" is its subject, not its name.
+"Sustainable Development" हा विषय, शीर्षक नाही.
+Meaning: meet today's needs without harming those of the future. | अर्थ: भावी पिढ्यांच्या गरजांना बाधा न आणता आजच्या गरजा भागवणे. || "Only One Earth" was the slogan of 1972. | 1972 चे घोषवाक्य "Only One Earth". || "Silent Spring" is by Rachel Carson (1962). | "Silent Spring" Rachel Carson यांचे (1962).
+#R16-51
+Loud noise harms hearing, raises blood pressure, disturbs thinking and talk, and studies link it with effects on reproduction and the foetus. The key takes all five.
+मोठ्या आवाजाने श्रवणशक्ती कमी होते, रक्तदाब वाढतो, विचार आणि संवाद बिघडतो; अभ्यासांत प्रजनन आणि गर्भावरील परिणामही आढळले. सूचीत पाचही.
+Whisper (कुजबुज): 20 to 30 dB || Talk (बोलणे): 60 dB || Harmful (घातक): Above 85 dB for long || Pain (वेदना): 120 to 140 dB || Residential limit (निवासी मर्यादा): 55 dB day, 45 dB night
+Effects on the foetus and reproduction seem too much. Hence options leave out b or c.
+गर्भ आणि प्रजननावरील परिणाम अतिशयोक्ती वाटतात, म्हणून पर्यायांत ते वगळलेले.
+Silence zone is 100 m round hospitals and schools. | रुग्णालये, शाळांभोवती 100 m शांतता क्षेत्र. || Noise rules of India are of 2000. | भारताचे ध्वनी नियम 2000 चे. || Loudspeakers are not allowed from 10 pm to 6 am. | रात्री 10 ते सकाळी 6 ध्वनिक्षेपकास मनाई.
+#A16-74
+Statements (1), (2) and (3) are all true of Freons. So none is incorrect and the answer is "none of the above".
+विधाने (1), (2), (3) Freon बद्दल बरोबर. म्हणून चुकीचे कोणतेही नाही; उत्तर "वरीलपैकी नाही".
+Freon-12 (फ्रीऑन-12): CCl₂F₂ | refrigerators || Below (खाली): Safe, unreactive || Above (वर): UV frees chlorine | ozone lost || Now used (आता): HFC, isobutane (R-600a)
+"Non-toxic, unreactive" seems wrong for such a harmful gas. They harm ozone, not us directly.
+"बिनविषारी, निष्क्रिय" हे चूक वाटते. ते ओझोनला घातक, थेट आपल्याला नाही.
+Thomas Midgley made Freon (1928). | Freon चा शोध Thomas Midgley (1928). || HFCs save ozone but warm the Earth. | HFC ओझोन वाचवतात, पण तापमान वाढवतात. || CFCs last 50 to 100 years in air. | CFC हवेत 50 ते 100 वर्षे टिकतात.
+#I16-76
+Ammonia (NH₃) is not counted as a greenhouse gas. CO₂, CH₄ and N₂O hold the heat (infrared) that the Earth sends out.
+अमोनिया (NH₃) हरितगृह वायूंत धरत नाहीत. CO₂, CH₄, N₂O पृथ्वीने सोडलेली उष्णता (infrared) अडवतात.
+Greenhouse gases (हरितगृह वायू): CO₂, CH₄, N₂O, water vapour, O₃, CFC || Not (नाहीत): N₂, O₂, Ar, NH₃ || Kyoto gases (क्योटो वायू): CO₂, CH₄, N₂O, HFC, PFC, SF₆
+N₂O and NH₃ both have nitrogen. Nitrous oxide is the greenhouse gas.
+N₂O आणि NH₃ दोन्हींत नायट्रोजन. हरितगृह वायू N₂O.
+Without the greenhouse effect the Earth would be at –18 °C. | हरितगृह परिणाम नसता तर पृथ्वी –18 °C असती. || Now it is about 15 °C on average. | आता सरासरी सुमारे 15 °C. || Kyoto Protocol is of 1997. | Kyoto Protocol 1997 चा.
+#S16-76
+Carbon dioxide lets sunlight in but stops the heat going out, so the Earth becomes warm. It has the largest share in global warming.
+कार्बन डायऑक्साइड सूर्यप्रकाश आत येऊ देतो पण उष्णता बाहेर जाऊ देत नाही; पृथ्वी तापते. जागतिक तापमानवाढीत त्याचा वाटा सर्वाधिक.
+CO₂ (कार्बन डायऑक्साइड): Largest share | about 60 to 65% || CH₄ (मिथेन): Second || O₂, N₂ (ऑक्सिजन, नायट्रोजन): No effect || O₃ (ओझोन): Small effect
+Ozone also holds some heat, but it is known for stopping UV. The main gas is CO₂.
+ओझोनही थोडी उष्णता अडवतो, पण तो UV साठी प्रसिद्ध. मुख्य वायू CO₂.
+Svante Arrhenius linked CO₂ with warming (1896). | CO₂ आणि तापमानवाढ यांचा संबंध Arrhenius यांनी दाखवला (1896). || Venus is the hottest planet due to CO₂. | CO₂ मुळे शुक्र सर्वात उष्ण ग्रह. || Greenhouses let plants grow in cold lands. | थंड प्रदेशात हरितगृहात रोपे वाढवतात.
+#S16-85
+Fungi can grow in petrol and fuel tanks (a), microbes corrode metals (b), and some bacteria and fungi break down plastics (c). (d) is wrong: bacteria do spoil cosmetics, so preservatives are added.
+बुरशी इंधनात वाढते (a), सूक्ष्मजीव धातू झिजवतात (b), काही जीवाणू-बुरशी प्लास्टिक खराब करतात (c). (d) चूक: जीवाणू सौंदर्यप्रसाधने बिघडवतात, म्हणून परिरक्षक घालतात.
+Petrol (पेट्रोल): Fungus <i>Hormoconis</i> || Metal (धातू): Sulphate reducing bacteria || Plastic (प्लास्टिक): <i>Ideonella sakaiensis</i> eats PET || Cosmetics (प्रसाधने): Bacteria, fungi | parabens added
+(a) seems impossible as petrol is not food. Microbes live on its carbon where a little water is present.
+पेट्रोल अन्न नाही म्हणून (a) अशक्य वाटते. थोडे पाणी असल्यास सूक्ष्मजीव त्यातील कार्बनवर जगतात.
+<i>Pseudomonas</i> helps to clean oil. | <i>Pseudomonas</i> तेल साफ करण्यास मदत करतो. || Anand Chakrabarty made the superbug for oil. | तेलासाठी superbug आनंद चक्रवर्ती यांनी बनवला. || Cleaning by microbes is bioremediation. | सूक्ष्मजीवांनी स्वच्छता म्हणजे bioremediation.
+#R14-30
+All four change the sun's heat: the tilt of the axis gives seasons, the length of the day and the angle of rays decide the amount, and clouds stop a part. So all the above.
+चारही घटक परिणाम करतात: अक्षाच्या कलाने ऋतू, दिवसाची लांबी आणि किरणांचा कोन प्रमाण ठरवतात, ढग काही भाग अडवतात. म्हणून सर्व.
+Axis tilt (अक्षाचा कल): 23.5° | seasons || Straight rays (लंब किरण): More heat | Equator || Slant rays (तिरपे किरण): Less heat | poles || Clouds (ढग): Reflect sunlight
+Clouds are weather, so (c) is doubted. They do change the amount on a day.
+ढग म्हणजे हवामान म्हणून (c) वर शंका. तेही दिवसभराचे प्रमाण बदलतात.
+Diurnal means daily. | Diurnal म्हणजे दैनंदिन. || Earth reflects about 30% of light: albedo. | पृथ्वी सुमारे 30% प्रकाश परावर्तित करते: albedo. || Solar constant is about 1361 W/m². | सौर स्थिरांक सुमारे 1361 W/m².
+#R14-31
+Mercury collects in the body and causes Minamata disease: shaking, loss of sight and hearing, and paralysis.
+पारा शरीरात साठून Minamata रोग होतो: थरथर, दृष्टी-श्रवण कमी होणे, अर्धांगवायू.
+Itai-itai (इटाई-इटाई): Cadmium | painful bones || Methaemoglobinaemia (मेथहिमोग्लोबिनेमिया): Nitrate | blue baby || Minamata (मिनामाटा): Mercury || Polio (पोलिओ): Virus
+Itai-itai is also from Japan. Link it with C: Cadmium "cries" in pain.
+Itai-itai ही जपानचाच. तो कॅडमियमचा, हाडांत वेदना.
+Itai-itai means "it hurts". | Itai-itai म्हणजे "दुखते". || Cadmium is in Ni-Cd batteries. | Ni-Cd बॅटरीत कॅडमियम असते. || Mercury amalgam was used in teeth. | दातांत पाऱ्याचे amalgam वापरत.
+#R14-32
+Biomagnification is the rise in the amount of a poison at every step of a food chain. DDT was a few parts in water but lakhs of times more in fish-eating birds.
+अन्नसाखळीच्या प्रत्येक पातळीवर विषाचे प्रमाण वाढत जाणे म्हणजे biomagnification. DDT पाण्यात नगण्य, पण मासे खाणाऱ्या पक्ष्यांत लाखो पट.
+Biomagnification (जैवविशालन): Up the food chain || Bioaccumulation (जैवसंचय): In one organism over time || Bioremediation (जैवोपचार): Cleaning by microbes || Biodegradation (जैवविघटन): Breakdown by microbes
+Bioaccumulation is inside one body; magnification is from level to level. "Successive trophic levels" is the clue.
+Accumulation एका शरीरात; magnification पातळी दर पातळी. "Successive trophic levels" ही खूण.
+DDT made birds' eggshells thin. | DDT मुळे पक्ष्यांच्या अंड्यांचे कवच पातळ झाले. || The top consumer suffers the most. | सर्वोच्च भक्षकाला सर्वाधिक त्रास. || Diclofenac killed vultures in India. | Diclofenac मुळे भारतातील गिधाडे मेली.
+#R14-33
+Chlorofluorocarbons (CFCs) are the main cause of the loss of ozone, through the chlorine set free from them.
+Chlorofluorocarbons (CFC) मधून मुक्त होणाऱ्या क्लोरीनमुळे ओझोनचा क्षय; हे मुख्य कारण.
+CFC (सीएफसी): Chlorine || Halons (हॅलॉन): Bromine | fire extinguishers | stronger || NOₓ (नायट्रोजन ऑक्साइड): High flying jets || CO₂, CH₄ (सीओटू, मिथेन): Warming
+Bromine is worse atom for atom, but CFCs are much more in amount.
+प्रत्येक अणूमागे ब्रोमीन जास्त घातक, पण CFC चे प्रमाण जास्त.
+Ozone loss raises skin cancer and cataract. | ओझोन क्षयाने त्वचेचा कर्करोग, मोतीबिंदू वाढतो. || Hole is largest in September and October. | छिद्र सप्टेंबर-ऑक्टोबरमध्ये सर्वात मोठे. || 1 Dobson unit = 0.01 mm of ozone. | 1 Dobson unit = 0.01 mm ओझोन.
+#R14-34
+Decomposers, mainly bacteria and fungi, break dead bodies and wastes into simple substances which plants use again.
+विघटक, मुख्यतः जीवाणू आणि बुरशी, मृत अवशेषांचे साध्या पदार्थांत विघटन करतात; वनस्पती ते पुन्हा वापरतात.
+Autotroph (स्वयंपोषी): Green plants || Consumer (भक्षक): Animals || Decomposer (विघटक): Bacteria, fungi || Detritivore (अपघटक): Earthworm, crab || Scavenger (मृतभक्षक): Vulture
+Consumers are also heterotrophs. But breaking dead matter into simple form is for decomposers.
+भक्षकही परपोषी. पण मृत पदार्थ साध्या रूपात आणणारे विघटक.
+They are called nature's cleaners. | त्यांना निसर्गाचे सफाई कामगार म्हणतात. || Compost is made by them. | कंपोस्ट खत त्यांच्यामुळे. || Humus is the dark matter formed in soil. | Humus म्हणजे मातीतील गडद सेंद्रिय पदार्थ.
+#R14-35
+Jim Corbett National Park in Uttarakhand was set up in 1936 as Hailey National Park, the first in India.
+उत्तराखंडमधील Jim Corbett राष्ट्रीय उद्यान 1936 मध्ये Hailey National Park नावाने स्थापन; भारतातील पहिले.
+Corbett (कॉर्बेट): 1936 | India's first || Tadoba (ताडोबा): 1955 | Maharashtra's first || Yellowstone (यलोस्टोन): 1872 | world's first || Gir (गीर): Asiatic lion || Kanha (कान्हा): Barasingha || Sanjay Gandhi (संजय गांधी): Mumbai
+Gir and Kanha are more famous for their animals. First in time is Corbett.
+गीर, कान्हा प्राण्यांसाठी प्रसिद्ध. कालानुक्रमे पहिले Corbett.
+Project Tiger started from here in 1973. | व्याघ्र प्रकल्प 1973 मध्ये येथूनच. || Hemis in Ladakh is the largest national park of India. | लडाखमधील Hemis भारतातील सर्वात मोठे. || Maharashtra has 6 national parks. | महाराष्ट्रात 6 राष्ट्रीय उद्याने.
+#R14-36
+NCEPC was set up in 1972, the year of the Stockholm Conference. The Wildlife Protection Act also came in 1972.
+NCEPC ची स्थापना 1972 मध्ये, Stockholm परिषदेच्या वर्षी. वन्यजीव संरक्षण कायदाही 1972 चाच.
+1972 (1972): NCEPC, Wildlife Act, Stockholm || 1974 (1974): Water Act || 1980 (1980): Forest Conservation Act || 1981 (1981): Air Act || 1986 (1986): Environment Protection Act || 2010 (2010): National Green Tribunal
+1974 is the Water Act and is very near. Put the acts in order.
+1974 हे जल कायद्याचे वर्ष. कायदे क्रमाने पाठ करा.
+The Environment Act came after the Bhopal tragedy. | पर्यावरण कायदा भोपाळ दुर्घटनेनंतर. || CPCB was formed in 1974. | CPCB ची स्थापना 1974. || Article 48A and 51A(g) speak of environment. | कलम 48A आणि 51A(g) पर्यावरणाशी संबंधित.
+#A14-74
+On the night of 2-3 December 1984, methyl isocyanate (MIC) leaked from the Union Carbide pesticide plant at Bhopal and killed thousands.
+2-3 डिसेंबर 1984 च्या रात्री भोपाळच्या Union Carbide कीटकनाशक कारखान्यातून methyl isocyanate (MIC) गळून हजारो मृत्यू.
+MIC (एमआयसी): CH₃NCO | Bhopal || Chernobyl (चेर्नोबिल): 1986 | radiation || Fukushima (फुकुशिमा): 2011 || Vizag (विशाखापट्टणम): 2020 | styrene || Sevin (सेविन): Pesticide made at Bhopal
+All four names begin with methyl. Remember the short form MIC: isocyanate.
+चारही नावे methyl ने. MIC हे लघुरूप लक्षात ठेवा: isocyanate.
+2 December is National Pollution Control Day. | 2 डिसेंबर राष्ट्रीय प्रदूषण नियंत्रण दिन. || MIC reacts with water and gives much heat. | MIC पाण्याशी क्रिया करून खूप उष्णता देते. || It harms the eyes and lungs. | ते डोळे आणि फुप्फुसांना इजा करते.
+#A14-76
+Carbon dioxide absorbs infrared (IR) rays, that is, heat rays sent out by the warm Earth. This is the greenhouse effect.
+कार्बन डायऑक्साइड infrared (IR) म्हणजे तापलेल्या पृथ्वीने सोडलेली उष्णता शोषतो. हाच हरितगृह परिणाम.
+Infrared (अवरक्त): Heat | CO₂, CH₄ absorb || Ultraviolet (अतिनील): Ozone absorbs || Visible (दृश्य): Passes through || Microwave (मायक्रोवेव्ह): Water molecules | oven
+UV is for ozone, IR is for CO₂. The two are exchanged in options.
+UV म्हणजे ओझोन, IR म्हणजे CO₂. दोन्हींची अदलाबदल होते.
+TV remote works on infrared. | TV रिमोट infrared वर चालतो. || Cloudy nights are warmer as clouds hold heat. | ढगाळ रात्र उबदार, कारण ढग उष्णता अडवतात. || Snakes such as pit viper sense infrared. | Pit viper सारखे साप infrared ओळखतात.
+#R12-34
+Ozone in the stratosphere absorbs harmful ultraviolet (UV) rays. When it becomes thin, more UV reaches us.
+स्थितांबरातील ओझोन घातक अतिनील (UV) किरण शोषतो. तो विरळ झाल्यास जास्त UV आपल्यापर्यंत येतात.
+UV-A (यूव्ही-ए): Reaches ground | ageing of skin || UV-B (यूव्ही-बी): Mostly absorbed | burn, cancer, vitamin D || UV-C (यूव्ही-सी): Fully absorbed | kills germs || IR (आयआर): Heat
+Ozone loss and global warming are two separate problems. IR belongs to warming.
+ओझोन क्षय आणि तापमानवाढ वेगळ्या समस्या. IR तापमानवाढीशी संबंधित.
+UV harms eyes, skin and plankton. | UV डोळे, त्वचा आणि plankton ला घातक. || UV-C lamps are used in water purifiers. | पाणी शुद्धीकरणात UV-C दिवे. || Ozone layer is thickest at 20 to 25 km. | ओझोन थर 20 ते 25 km वर सर्वात दाट.
+#R12-54
+Grass, grasshopper, frog, snake and eagle is a grazing food chain of the grassland ecosystem.
+गवत, नाकतोडा, बेडूक, साप, गरुड ही गवताळ परिसंस्थेची चराऊ अन्नसाखळी.
+Producer (उत्पादक): Grass || Primary consumer (प्राथमिक भक्षक): Grasshopper || Secondary (द्वितीयक): Frog || Tertiary (तृतीयक): Snake || Top (सर्वोच्च): Eagle || Detritus chain (अपघटक साखळी): Dead leaves, worm, bird
+The frog brings a marsh to mind. A chain is named after its producer, here grass.
+बेडकामुळे दलदल आठवते. साखळीचे नाव उत्पादकावरून, येथे गवत.
+Only about 10% energy goes to the next step. | पुढच्या पातळीवर सुमारे 10% ऊर्जा जाते. || Many chains together form a food web. | अनेक साखळ्या मिळून अन्नजाळे. || If snakes are killed, rats and frogs increase. | साप मारल्यास उंदीर, बेडूक वाढतात.
+#R12-57
+Hg is mercury. Its poisoning through fish of Minamata Bay in Japan caused the disease.
+Hg म्हणजे पारा. जपानच्या Minamata उपसागरातील माशांतून विषबाधा झाली.
+As (अर्सेनिक): Black foot | West Bengal || Cd (कॅडमियम): Itai-itai || Pb (शिसे): Plumbism || Hg (पारा): Minamata
+The options are given in symbols. Pb is lead (plumbum), Hg mercury.
+पर्याय चिन्हांत. Pb म्हणजे शिसे (plumbum), Hg पारा.
+Lead harms the brain of children. | शिसे मुलांच्या मेंदूला घातक. || Arsenic limit in water is 0.01 mg/L. | पाण्यात अर्सेनिकची मर्यादा 0.01 mg/L. || These are called heavy metals. | यांना जड धातू म्हणतात.
+#I12-21
+Nitrogen is about 78% of air, nearly 4/5.
+हवेत नायट्रोजन सुमारे 78%, म्हणजे जवळजवळ 4/5.
+Nitrogen (नायट्रोजन): 78% | about 4/5 || Oxygen (ऑक्सिजन): 21% | about 1/5 || Argon (आर्गॉन): 0.93% || Carbon dioxide (कार्बन डायऑक्साइड): 0.04%
+3/4 is 75% and is also near. 78 is a little nearer to 80 and the usual school figure is 4/5.
+3/4 म्हणजे 75%, तेही जवळ. 78 हा 80 च्या अधिक जवळ आणि शालेय आकडा 4/5.
+Lightning and <i>Rhizobium</i> fix nitrogen. | वीज आणि <i>Rhizobium</i> नायट्रोजन स्थिर करतात. || Rutherford (Daniel) found nitrogen in 1772. | नायट्रोजनचा शोध Daniel Rutherford, 1772. || Liquid nitrogen is at –196 °C. | द्रव नायट्रोजन –196 °C.
+#I12-24
+Sulphur dioxide and nitrogen dioxide from fuels join water in clouds to form sulphuric and nitric acids. The rain then has pH below 5.6.
+इंधनातील SO₂ आणि NO₂ ढगांतील पाण्याशी मिळून sulphuric आणि nitric acid बनवतात. पावसाचा सामू 5.6 पेक्षा कमी होतो.
+SO₂ (सल्फर डायऑक्साइड): Sulphuric acid | main || NO₂ (नायट्रोजन डायऑक्साइड): Nitric acid || CO₂ (कार्बन डायऑक्साइड): Weak carbonic acid | pH 5.6 is normal || H₂S (हायड्रोजन सल्फाइड): Rotten egg smell
+CO₂ also forms an acid, but that is the normal rain. It is not called acid rain.
+CO₂ ही आम्ल बनवतो, पण तो सामान्य पाऊस; आम्लवर्षा नाही.
+Taj Mahal's marble is eaten by it: stone cancer. | ताजमहालचा संगमरवर झिजतो: stone cancer. || Robert Angus Smith gave the term (1872). | ही संज्ञा Robert Angus Smith (1872). || Lime is added to lakes to remove acid. | आम्ल घालवण्यासाठी तलावांत चुना टाकतात.
+#I12-25
+Biodiversity means the variety of living things on the Earth: of genes, of species and of ecosystems.
+पृथ्वीवरील सजीवांची विविधता म्हणजे जैवविविधता: जनुके, जाती आणि परिसंस्था यांची.
+Genetic (जनुकीय): Kinds of rice, mango || Species (जातींची): Many plants and animals || Ecosystem (परिसंस्था): Forest, desert, sea || Hotspots of India (भारतातील हॉटस्पॉट): Western Ghats, Himalaya, Indo-Burma, Sundaland (Nicobar)
+Biology is the study of life; biodiversity is the variety itself.
+Biology म्हणजे अभ्यास; biodiversity म्हणजे विविधताच.
+22 May is World Biodiversity Day. | 22 मे जागतिक जैवविविधता दिन. || Biological Diversity Act is of 2002. | जैवविविधता कायदा 2002. || Walter Rosen gave the word (1985). | हा शब्द Walter Rosen (1985).
+#I12-32
+CH₄ (methane) and CO₂ are greenhouse gases. Ethane (C₂H₆) is not counted among them, so every option with it is wrong.
+CH₄ (मिथेन) आणि CO₂ हरितगृह वायू. इथेन (C₂H₆) त्यांत धरत नाहीत, म्हणून ते असलेला प्रत्येक पर्याय चूक.
+CO₂ (कार्बन डायऑक्साइड): Fuels, forest loss || CH₄ (मिथेन): Paddy, cattle, waste || N₂O (नायट्रस ऑक्साइड): Urea fertiliser || C₂H₆ (इथेन): Not in the list
+N₂O in option (4) is right, but its partner C₂H₆ is not. Both must be right.
+पर्याय (4) मधील N₂O बरोबर, पण जोडीदार C₂H₆ नाही. दोन्ही बरोबर हवेत.
+Asked again in STI 2011. | STI 2011 मध्येही. || Methane stays in air for about 12 years. | मिथेन हवेत सुमारे 12 वर्षे राहतो. || Global Methane Pledge aims at a cut of 30% by 2030. | Global Methane Pledge: 2030 पर्यंत 30% घट.
+#A11-32
+In a paddy field water stands, so soil has no oxygen. Bacteria there (methanogens) break organic matter and give methane.
+भातखाचरात पाणी साचते, जमिनीत ऑक्सिजन नसतो. तेथील methanogen जीवाणू सेंद्रिय पदार्थांपासून मिथेन बनवतात.
+Paddy (भात): Standing water | methane || Marsh (दलदल): Marsh gas || Cattle (गुरे): Rumen bacteria || Biogas plant (बायोगॅस): 55 to 70% methane || Dry crops (कोरडवाहू पिके): No methane
+Cotton and wheat fields do give nitrous oxide from fertiliser. Methane needs standing water.
+कापूस, गहू शेतात खतामुळे N₂O निघतो. मिथेनसाठी साचलेले पाणी लागते.
+SRI method of rice saves water and lowers methane. | भाताची SRI पद्धत पाणी वाचवते, मिथेन कमी करते. || Methane burns with a blue flame. | मिथेन निळ्या ज्योतीने जळतो. || Coal mines also give methane (fire damp). | कोळसा खाणीतही मिथेन (fire damp).
+#I11-29
+The key gives 0.03%, the share of carbon dioxide in air by older books, from which carbon enters the cycle. The present value is about 0.042%.
+सूचीनुसार 0.03%, जुन्या पुस्तकांतील हवेतील CO₂ चे प्रमाण; याच मार्गे कार्बन चक्रात येतो. सध्याचे प्रमाण सुमारे 0.042%.
+CO₂ in air (हवेतील CO₂): 0.03% old | 0.042% now || Carbon in (कार्बन शोषण): Photosynthesis, sea || Carbon out (कार्बन उत्सर्जन): Breathing, burning, decay || Largest store (सर्वात मोठा साठा): Rocks, then ocean
+0.3 and 0.003 test the place of the decimal. 300 ppm = 0.03%.
+0.3 आणि 0.003 दशांशाची परीक्षा. 300 ppm = 0.03%.
+Carbon cycle is a gaseous cycle; phosphorus a sedimentary one. | कार्बन चक्र वायुरूप; स्फुरद चक्र अवसादी. || CO₂ is measured at Mauna Loa, Hawaii. | CO₂ ची नोंद Mauna Loa, हवाई येथे. || Carbon in sea and mangroves is blue carbon. | समुद्र, खारफुटीतील कार्बन म्हणजे blue carbon.
+#I11-32
+CH₄ and CO₂ are greenhouse gases. Ethane (C₂H₆) and acetylene (C₂H₂) are fuels and are not in the list.
+CH₄ आणि CO₂ हरितगृह वायू. इथेन (C₂H₆) आणि ॲसिटिलीन (C₂H₂) ही इंधने, यादीत नाहीत.
+CH₄, CO₂ (मिथेन, सीओटू): Greenhouse || C₂H₆ (इथेन): In natural gas || C₂H₂ (ॲसिटिलीन): Welding, 3000 °C flame || N₂O (नायट्रस ऑक्साइड): Laughing gas | greenhouse
+Same options come in another order in STI 2012. Look for the pair, not the number.
+STI 2012 मध्ये तेच पर्याय वेगळ्या क्रमाने. क्रमांक नाही, जोडी लक्षात ठेवा.
+IPCC, formed in 1988, studies climate. | हवामान अभ्यासणारी IPCC, 1988. || Carbon credit: 1 tonne of CO₂. | एक carbon credit = 1 टन CO₂. || India's Mission LiFE began in 2022. | भारताचे Mission LiFE 2022 मध्ये सुरू.
