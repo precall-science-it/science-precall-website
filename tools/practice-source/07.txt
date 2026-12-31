@@ -192,7 +192,7 @@ How many moles are there in 88 g of carbon dioxide, and how much volume does it 
 2 मोल; 44.8 L|2 मोल; 22.4 L|4 मोल; 89.6 L|1 मोल; 22.4 L
 Molar mass of CO₂ = 12 + 32 = 44 g. Moles = 88 ÷ 44 = 2. One mole of a gas takes 22.4 L at STP, so 2 × 22.4 = 44.8 L.
 CO₂ चे मोलर वस्तुमान = 12 + 32 = 44 g. मोल = 88 ÷ 44 = 2. STP ला एक मोल वायू 22.4 L व्यापतो, म्हणून 2 × 22.4 = 44.8 L.
-44 g CO₂ (44 g CO₂): 1 mol | 22.4 L || 88 g CO₂ (88 g CO₂): 2 mol | 44.8 L || 2 g H₂ (2 g हायड्रोजन): 1 mol | 22.4 L also
+44 g CO₂ (44 g कार्बन डायऑक्साइड): 1 mol | 22.4 L || 88 g CO₂ (88 g कार्बन डायऑक्साइड): 2 mol | 44.8 L || 2 g H₂ (2 g हायड्रोजन): 1 mol | 22.4 L also
 44.8 and 22.4 are both known figures. After finding the moles, do not forget to multiply.
 44.8 आणि 22.4 दोन्ही ओळखीचे अंक आहेत. मोल काढल्यावर गुणाकार विसरू नका.
 STP here means 0 °C and 1 atmosphere pressure. | येथे STP म्हणजे 0 °C आणि 1 वातावरण दाब. || Solid carbon dioxide is called dry ice. | स्थायू कार्बन डायऑक्साइडला शुष्क बर्फ म्हणतात. || The volume of a mole does not depend on which gas it is. | एका मोलचे आकारमान वायू कोणता यावर अवलंबून नसते.
