@@ -1,0 +1,252 @@
+#R26-68
+Fluorine pulls shared electrons most strongly. Its value on the Pauling scale is 4.0, the highest of all.
+Fluorine बंधातील electrons सर्वात जास्त ओढतो. Pauling scale वर त्याची किंमत 4.0, सर्वाधिक.
+Fluorine (फ्लोरीन): 4.0 || Oxygen (ऑक्सिजन): 3.5 || Chlorine, nitrogen (क्लोरीन, नायट्रोजन): 3.0 (about) || Caesium, francium (सीझियम, फ्रॅन्सियम): 0.7 | lowest
+Chlorine has the highest electron affinity, not electronegativity. The two are asked in turn.
+Chlorine ची electron affinity सर्वाधिक, electronegativity नाही.
+Electronegativity rises across a period and falls down a group. | आवर्तात डावीकडून उजवीकडे वाढते, गणात खाली घटते. || Highest ionisation energy: helium. | सर्वाधिक आयनीभवन ऊर्जा helium. || Fluorine always has oxidation state −1. | Fluorine ची oxidation state नेहमी −1.
+#R26-69
+An element in its free form, in any allotrope, has oxidation state zero. Diamond, graphite, O₂, O₃, P₄ and S₈ are all zero.
+मूलद्रव्य मुक्त अवस्थेत, कोणत्याही अपरूपात, oxidation state शून्य. Diamond, graphite, O₂, O₃, P₄, S₈ सर्व शून्य.
+Free element (मुक्त मूलद्रव्य): 0 || Oxygen (ऑक्सिजन): −2 usually | −1 in H₂O₂ | +2 in OF₂ || Hydrogen (हायड्रोजन): +1 | −1 in NaH || Sodium (सोडियम): +1
+O₃ has three atoms and still zero. Number of atoms does not matter.
+O₃ मध्ये तीन अणू तरी शून्य.
+Sum in a neutral compound is zero. | उदासीन संयुगात बेरीज शून्य. || In KMnO₄, Mn is +7. | KMnO₄ मध्ये Mn +7. || In K₂Cr₂O₇, Cr is +6. | K₂Cr₂O₇ मध्ये Cr +6.
+#B26-70
+Indium is in group 13, so its last electron goes to a p orbital. Francium is s-block, copper d-block and uranium f-block.
+Indium गण 13 मध्ये; शेवटचा electron p orbital मध्ये. Francium s-block, copper d-block, uranium f-block.
+s-block (एस खंड): Groups 1, 2 || p-block (पी खंड): Groups 13 to 18 || d-block (डी खंड): Groups 3 to 12 | transition metals || f-block (एफ खंड): Lanthanides, actinides
+Indium is a metal, so p-block looks odd. The p-block has metals, metalloids and non-metals.
+Indium धातू म्हणून शंका. p-block मध्ये धातू, धातुसदृश, अधातू तिन्ही.
+Noble gases are p-block, except helium's s² form. | उदासीन वायू p-block मध्ये; helium ची रचना s². || Indium is used in touch screens (ITO). | Indium touch screen मध्ये (ITO). || Group 13: B, Al, Ga, In, Tl. | गण 13: B, Al, Ga, In, Tl.
+#R25-66
+Magnesium gives two electrons, one to each chlorine. Mg²⁺ and Cl⁻ attract each other: an ionic bond.
+Magnesium दोन electrons देतो, प्रत्येक chlorine ला एक. Mg²⁺ आणि Cl⁻ यांचे आकर्षण: ionic bond.
+Ionic (आयनिक): Metal + non-metal | transfer || Covalent (सहसंयुज): Non-metals | sharing || Coordinate (समन्वय): One atom gives both electrons | NH₄⁺ || Metallic (धातू बंध): Sea of electrons
+Two chlorine atoms may suggest sharing as in Cl₂. Here a metal is present.
+Cl₂ मध्ये सहसंयुज बंध; येथे धातू आहे.
+Ionic compounds have high melting points. | आयनिक संयुगांचा वितळणांक जास्त. || They conduct in water or when molten. | पाण्यात किंवा वितळल्यावर वीज वाहतात. || Same type: CaCl₂ in Group C 2025. | गट क 2025: CaCl₂.
+#MB25-76
+Across a period, protons increase but electrons go into the same shell. The nucleus pulls harder (effective nuclear charge), so the atom becomes smaller.
+आवर्तात protons वाढतात पण electrons त्याच कक्षेत जातात. केंद्रकाचे ओढणे (effective nuclear charge) वाढते, म्हणून अणू लहान होतो.
+Across a period (आवर्तात): Size falls || Down a group (गणात खाली): Size rises | new shell || Largest in a period (आवर्तात मोठा): Alkali metal || Smallest atom (सर्वात लहान): Helium
+More shells and more shielding explain the increase down a group, not the decrease across.
+जास्त कक्षा आणि shielding हे गणातील वाढीचे कारण.
+Cation is smaller than its atom, anion larger. | धन आयन अणूपेक्षा लहान, ऋण आयन मोठा. || Protons rise and never fall across a period. | आवर्तात protons वाढतात. || Ionisation energy rises with this. | यासोबत आयनीभवन ऊर्जा वाढते.
+#MC25-76
+The modern periodic law, from Moseley (1913), says the properties of elements are periodic functions of their atomic numbers.
+आधुनिक आवर्त नियम (Moseley, 1913): मूलद्रव्यांचे गुणधर्म हे त्यांच्या अणुअंकांचे आवर्ती फल.
+Mendeleev (मेंडेलीव्ह): Atomic mass | 1869 || Moseley (मोस्ले): Atomic number | X-rays || Newlands (न्यूलँड्स): Octaves | 1864 || Dobereiner (डोबेरायनर): Triads | 1829
+Atomic weight is Mendeleev's law. The word "modern" decides.
+Atomic weight हा Mendeleev चा नियम. "Modern" हा शब्द निर्णायक.
+Modern table: 7 periods, 18 groups. | आधुनिक सारणी: 7 आवर्त, 18 गण. || 118 elements are known. | 118 मूलद्रव्ये ज्ञात. || Isotopes take one place as the number is the same. | समस्थानिकांना एकच जागा.
+#C25-71
+Calcium gives two electrons to two chlorine atoms. Ca²⁺ and 2Cl⁻ are held by an ionic bond.
+Calcium दोन chlorine अणूंना दोन electrons देतो. Ca²⁺ आणि 2Cl⁻ यांत ionic bond.
+CaCl₂ (कॅल्शियम क्लोराइड): Ionic | absorbs moisture || HCl, H₂O (एचसीएल, पाणी): Covalent, polar || Cu, Fe (तांबे, लोखंड): Metallic || DNA, water (डीएनए, पाणी): Hydrogen bonds between units
+Hydrogen bond needs hydrogen with F, O or N. There is none here.
+Hydrogen bond साठी F, O, N सह hydrogen हवा; येथे नाही.
+CaCl₂ is used to dry gases. | CaCl₂ वायू कोरडे करण्यासाठी. || It melts ice on roads. | रस्त्यावरील बर्फ वितळवण्यासाठी. || MgCl₂ in Rajyaseva 2025. | राज्यसेवा 2025: MgCl₂.
+#MB24-75
+From lithium to fluorine the nuclear charge rises in the same shell, so the radius goes on decreasing. Only (b) is correct.
+Lithium ते fluorine त्याच कक्षेत केंद्रकीय प्रभार वाढतो, म्हणून त्रिज्या घटत जाते. फक्त (b).
+Li to F (Li ते F): 152 pm to about 64 pm || Order (क्रम): Li > Be > B > C > N > O > F || Neon (निऑन): Value seems larger | measured differently
+Statement (c) is thought of because of neon. The question stops at fluorine.
+Neon मुळे (c) वाटते; प्रश्न fluorine पर्यंतच.
+In the same period, electronegativity rises. | त्याच आवर्तात electronegativity वाढते. || Metallic nature falls. | धातू गुणधर्म घटतो. || Second period has 8 elements. | दुसऱ्या आवर्तात 8 मूलद्रव्ये.
+#C24-71
+CHCl₃ has three C-Cl bonds and one C-H bond, so the pulls do not cancel (about 1.0 D). CH₄ and CCl₄ are fully symmetrical: zero. In CHI₃ iodine pulls less.
+CHCl₃ मध्ये तीन C-Cl आणि एक C-H; ओढ रद्द होत नाही (सुमारे 1.0 D). CH₄, CCl₄ पूर्ण सममित: शून्य. CHI₃ मध्ये iodine ची ओढ कमी.
+CHCl₃ (क्लोरोफॉर्म): Largest here || CH₄, CCl₄ (मिथेन, कार्बन टेट्राक्लोराइड): 0 || CO₂, BF₃ (सीओ२, बीएफ३): 0 || H₂O (पाणी): 1.85 D || NH₃ (अमोनिया): 1.47 D
+CCl₄ has four polar bonds and seems the most polar. Symmetry makes it zero.
+CCl₄ मध्ये चार ध्रुवीय बंध, पण सममितीमुळे शून्य.
+Unit is debye. | एकक debye. || CCl₄ was asked in Group C 2019. | गट क 2019 मध्ये CCl₄. || Microwave heats food as water is polar. | पाणी ध्रुवीय म्हणून microwave अन्न तापवतो.
+#R23-63
+N in NH₃ has three bond pairs and one lone pair, so it is pyramidal. B in BF₃ has three bond pairs only, so it is flat (trigonal planar).
+NH₃ मध्ये N ला तीन bond pairs आणि एक lone pair: pyramidal. BF₃ मध्ये B ला फक्त तीन bond pairs: planar.
+NH₃ (अमोनिया): sp³ | 107° | pyramidal || BF₃ (बोरॉन ट्रायफ्लोराइड): sp² | 120° | planar || CH₄ (मिथेन): sp³ | 109.5° | tetrahedral || H₂O (पाणी): sp³ | 104.5° | bent || CO₂ (सीओ२): sp | 180° | linear
+Both have formula AB₃, so the same shape is expected. The lone pair makes the difference.
+दोघांचे सूत्र AB₃, पण lone pair मुळे आकार वेगळा.
+BF₃ is a Lewis acid, NH₃ a Lewis base. | BF₃ Lewis आम्ल, NH₃ Lewis आम्लारी. || BF₃ has dipole moment zero. | BF₃ चा dipole moment शून्य. || Boron has only 6 electrons here. | येथे boron भोवती फक्त 6 electrons.
+#R22-53
+A lone pair is held by one nucleus only and takes more room. So repulsion falls in the order lp-lp > lp-bp > bp-bp.
+Lone pair फक्त एका केंद्रकाशी बांधलेला, जास्त जागा घेतो. म्हणून प्रतिकर्षण: lp-lp > lp-bp > bp-bp.
+CH₄ (मिथेन): No lone pair | 109.5° || NH₃ (अमोनिया): One | 107° || H₂O (पाणी): Two | 104.5° || Theory (सिद्धांत): VSEPR
+Option 1 has the same order of names but with the sign turned round. Look at the sign.
+पर्याय 1 मध्ये क्रम तोच, चिन्ह उलटे. चिन्ह पाहा.
+VSEPR: Sidgwick and Powell, later Gillespie and Nyholm. | VSEPR: Sidgwick-Powell, नंतर Gillespie-Nyholm. || More lone pairs, smaller angle. | Lone pairs जास्त, कोन कमी. || SF₆ is octahedral. | SF₆ octahedral.
+#R22-55
+Let V be x. 2x + 7(−2) = −4, so 2x = +10 and x = +5.
+V = x मानू. 2x + 7(−2) = −4, म्हणून 2x = +10, x = +5.
+Oxygen (ऑक्सिजन): −2 each | −14 || Charge (प्रभार): −4 || Two V (दोन V): +10 || One V (एक V): +5
++10 is for both atoms together. Divide by two.
++10 दोन्ही अणूंचे. दोनने भागा.
+V₂O₅ is the catalyst in making sulphuric acid. | गंधकाम्ल निर्मितीत V₂O₅ उत्प्रेरक. || In SO₄²⁻, S is +6. | SO₄²⁻ मध्ये S +6. || In NO₃⁻, N is +5. | NO₃⁻ मध्ये N +5.
+#B22-75
+In a bonding orbital the electron density between the two nuclei is high; this holds the atoms together. So "very low" is the incorrect statement.
+Bonding orbital मध्ये दोन केंद्रकांमध्ये electron घनता जास्त असते; ती अणूंना जोडते. म्हणून "very low" चूक.
+Bonding (बंधकारक): Added | lower energy | σ, π || Antibonding (प्रतिबंधकारक): Subtracted | higher energy | σ*, π* | a node between nuclei || Bond order (बंध क्रम): (Nb − Na)/2
+Low density between nuclei is true for the antibonding orbital.
+केंद्रकांमध्ये कमी घनता हे antibonding चे वर्णन.
+O₂ has bond order 2 and is paramagnetic. | O₂ चा bond order 2; समचुंबकीय. || N₂ has bond order 3. | N₂ चा bond order 3. || He₂ has bond order 0, so it does not form. | He₂ चा bond order 0; तयार होत नाही.
+#C22-75
+In PCl₅ phosphorus makes five bonds using one s, three p and one d orbital: sp³d. The shape is trigonal bipyramidal.
+PCl₅ मध्ये phosphorus एक s, तीन p, एक d orbital वापरून पाच बंध करतो: sp³d. आकार trigonal bipyramidal.
+sp (एसपी): 2 | BeCl₂ | 180° || sp² (एसपी२): 3 | BF₃ | 120° || sp³ (एसपी३): 4 | CH₄ | 109.5° || sp³d (एसपी३डी): 5 | PCl₅ || sp³d² (एसपी३डी२): 6 | SF₆ | octahedral
+Five chlorines need five orbitals. Count: 1 + 3 + 1 = 5. sp³d² gives six.
+पाच chlorine साठी पाच orbitals: 1 + 3 + 1. sp³d² म्हणजे सहा.
+In PCl₅ two bonds are longer (axial). | PCl₅ मध्ये दोन बंध (axial) लांब. || PCl₃ is pyramidal, sp³. | PCl₃ pyramidal, sp³. || dsp² is square planar: [Ni(CN)₄]²⁻. | dsp² म्हणजे square planar: [Ni(CN)₄]²⁻.
+#R21-65
+Calcium (2,8,8,2) gives both its outer electrons to one oxygen (2,6). Both then have eight in the outer shell.
+Calcium (2,8,8,2) बाहेरील दोन्ही electrons एका oxygen (2,6) ला देतो. दोघांच्या बाह्य कक्षेत आठ.
+Ca²⁺ (कॅल्शियम आयन): 2,8,8 || O²⁻ (ऑक्साइड आयन): 2,8 || CaO (चुनकळी): Ionic | quicklime | basic || Metal (धातू): Gives electrons
+Oxygen never gives electrons to calcium. Non-metals take.
+Oxygen कधीही calcium ला electrons देत नाही; अधातू घेतात.
+CaO + H₂O gives Ca(OH)₂ and much heat. | CaO + H₂O: Ca(OH)₂ आणि खूप उष्णता. || Octet rule: Kossel and Lewis, 1916. | अष्टक नियम: Kossel, Lewis, 1916. || CaO is got by heating limestone. | चुनखडी तापवून CaO.
+#R21-68
+Mg²⁺ has the stable neon structure and a stronger pull on fewer electrons. Taking out one more electron needs the most energy.
+Mg²⁺ ची रचना neon सारखी स्थिर, आणि कमी electrons वर जास्त ओढ. आणखी एक electron काढण्यास सर्वाधिक ऊर्जा.
+Mg (मॅग्नेशियम): 738 kJ/mol || Mg⁺ (एमजी+): 1451 || Mg²⁺ (एमजी२+): 7733 | breaks the full shell || Rule (नियम): IE₁ < IE₂ < IE₃
+"All of the above" cannot be true for a word like maximum.
+"Maximum" विचारल्यावर "All of the above" शक्य नाही.
+A big jump shows the valency: here after 2. | मोठी उडी संयुजा दाखवते: येथे 2 नंतर. || Lowest ionisation energy: caesium (francium). | सर्वात कमी: caesium (francium). || Magnesium is at the centre of chlorophyll. | हरितद्रव्याच्या मध्यभागी magnesium.
+#B21-59
+In diamond each carbon is joined to four others by covalent bonds in a giant network. So it is a covalent crystal.
+हिऱ्यात प्रत्येक carbon चार carbon शी सहसंयुज बंधाने जोडलेला; विशाल जाळे. म्हणून covalent crystal.
+Covalent (सहसंयुज): Diamond, SiC, quartz | very hard || Ionic (आयनिक): NaCl, ZnS || Metallic (धातू): Cu, Fe || Molecular (रेण्वीय): Ice, dry ice, iodine | soft
+Diamond is made of one kind of atom like metals, but it has no free electrons.
+धातूंप्रमाणे एकाच प्रकारचे अणू, पण मुक्त electrons नाहीत.
+Diamond is the hardest natural substance. | हिरा सर्वात कठीण नैसर्गिक पदार्थ. || Carbon in it is sp³. | त्यातील carbon sp³. || 1 carat = 200 mg. | 1 carat = 200 mg.
+#C21-76
+The s-block has groups 1 and 2. Sodium is in group 1 and calcium, barium and radium are in group 2.
+s-block म्हणजे गण 1 आणि 2. Sodium गण 1; calcium, barium, radium गण 2.
+Group 1 (गण 1): H, Li, Na, K, Rb, Cs, Fr || Group 2 (गण 2): Be, Mg, Ca, Sr, Ba, Ra || Ta (टँटलम): d-block || Pa (प्रोटॅक्टिनियम): f-block || Re (ऱ्हेनियम): d-block | Ge, Se p-block
+Ta, Pa and Ra look alike. Only Ra is s-block.
+Ta, Pa, Ra सारखे दिसतात; फक्त Ra s-block.
+Group 1 metals are kept in kerosene. | गण 1 चे धातू रॉकेलमध्ये ठेवतात. || Lithium is the lightest metal. | Lithium सर्वात हलका धातू. || Radium was found by the Curies in 1898. | Radium: Curie दांपत्य, 1898.
+#R20-68
+Down a group a new shell is added, so the radius increases (a). Across a period the nuclear pull rises, so it decreases (d).
+गणात खाली नवी कक्षा, म्हणून त्रिज्या वाढते (a). आवर्तात केंद्रकाची ओढ वाढते, म्हणून घटते (d).
+Radius (त्रिज्या): Down up | across down || Ionisation energy (आयनीभवन ऊर्जा): Down falls | across rises || Electronegativity (विद्युतऋणता): Down falls | across rises || Metallic nature (धातू गुण): Down rises | across falls
+Radius and metallic nature go together; the other two go the opposite way.
+त्रिज्या आणि धातू गुण एकत्र; इतर दोन उलट.
+Caesium is a very large atom. | Caesium चा अणू खूप मोठा. || Zr and Hf are nearly equal: lanthanide contraction. | Zr, Hf जवळजवळ समान: lanthanide contraction. || Radius is measured in picometre. | त्रिज्या picometre मध्ये.
+#R20-70
+In Ni(CO)₄ nickel is in the zero state. CO pushes the 4s electrons into 3d, which becomes full (3d¹⁰). So there is no unpaired electron.
+Ni(CO)₄ मध्ये nickel ची oxidation state शून्य. CO मुळे 4s electrons 3d मध्ये जातात; 3d¹⁰ पूर्ण. म्हणून unpaired electron नाही.
+Ni(CO)₄ (एनआय(सीओ)४): sp³ | tetrahedral | diamagnetic || [NiCl₄]²⁻ (एनआयसीएल४): sp³ | 2 unpaired || [Ni(CN)₄]²⁻ (एनआय(सीएन)४): dsp² | square planar | 0 unpaired
+[NiCl₄]²⁻ is also tetrahedral but has two unpaired electrons. Cl⁻ is a weak ligand.
+[NiCl₄]²⁻ ही tetrahedral, पण 2 unpaired; Cl⁻ दुर्बल ligand.
+Mond's process purifies nickel through Ni(CO)₄. | Mond पद्धतीत Ni(CO)₄ मधून nickel शुद्ध होते. || CO is a neutral ligand. | CO उदासीन ligand. || CO binds haemoglobin about 200 to 250 times more than oxygen. | CO हिमोग्लोबिनशी सुमारे 200 ते 250 पट जास्त बांधतो.
+#B20-50
+In a crystal the particles are in regular order. So it has a fixed shape, a sharp melting point and different values along different directions (anisotropy). All three are right.
+स्फटिकात कण नियमित रचनेत. म्हणून निश्चित आकार, नेमका वितळणांक आणि दिशेनुसार वेगळे गुण (anisotropy). तिन्ही बरोबर.
+Crystalline (स्फटिकी): NaCl, diamond, sugar | anisotropic || Amorphous (अस्फटिकी): Glass, rubber, plastic | isotropic | softens slowly || Isotropic (समदिक): Same in all directions
+"Iso" means same and is for glass. "Aniso" is for crystals.
+"Iso" म्हणजे समान: काचेसाठी. "Aniso" स्फटिकासाठी.
+Seven crystal systems, 14 Bravais lattices. | सात स्फटिक प्रणाली, 14 Bravais lattices. || Glass is a supercooled liquid. | काच हा अतिशीत द्रव मानतात. || X-rays show crystal structure (Bragg). | X-rays ने स्फटिकरचना (Bragg).
+#B20-51
+Moseley studied X-rays of elements in 1913 and showed that atomic number, not mass, is the true basis.
+Moseley यांनी 1913 मध्ये मूलद्रव्यांच्या X-rays वरून अणुअंक हाच खरा पाया असल्याचे दाखवले.
+Mendeleev (मेंडेलीव्ह): Atomic mass || Moseley (मोस्ले): Atomic number || Lothar Meyer (लोथर मेयर): Atomic volume curve || Dalton (डाल्टन): Atomic theory
+Atomic weight and atomic mass are both given; they are the same, so neither can be the single answer.
+Atomic weight आणि atomic mass एकच; म्हणून दोन्ही उत्तर असू शकत नाहीत.
+It removed the faults of argon-potassium and cobalt-nickel. | argon-potassium, cobalt-nickel क्रमातील दोष दूर. || Moseley died in the First World War. | Moseley पहिल्या महायुद्धात मरण पावले. || Mendeleev predicted eka-aluminium (gallium). | Mendeleev यांनी eka-aluminium (gallium) चे भाकीत केले.
+#R19-19
+HF and bent H₂O are polar (a). CH₄ is tetrahedral and CO₂ linear, so their dipoles cancel (b). SO₂ is bent and polar, so (c) is false.
+HF आणि वाकडा H₂O ध्रुवीय (a). CH₄ tetrahedral, CO₂ सरळ; dipoles रद्द (b). SO₂ वाकडा, ध्रुवीय; (c) चूक.
+Polar (ध्रुवीय): H₂O, HF, NH₃, SO₂, CHCl₃ || Non-polar (अध्रुवीय): CO₂, CH₄, CCl₄, BF₃, benzene || Rule (नियम): Like dissolves like
+CO₂ and SO₂ look the same in formula. One is straight, the other bent.
+CO₂, SO₂ चे सूत्र सारखे; एक सरळ, दुसरा वाकडा.
+Oil does not mix in water as it is non-polar. | तेल अध्रुवीय म्हणून पाण्यात मिसळत नाही. || S in SO₂ has one lone pair. | SO₂ मधील S वर एक lone pair. || HF has strong hydrogen bonds. | HF मध्ये प्रबळ hydrogen bonds.
+#B19-75
+Miller indices are found from the reciprocals of the intercepts: 1/2, 1/3, 1/4. Multiply by 12: 6, 4, 3.
+Miller indices छेदांच्या व्यस्तावरून: 1/2, 1/3, 1/4. 12 ने गुणा: 6, 4, 3.
+Step 1 (पायरी 1): Intercepts 2, 3, 4 || Step 2 (पायरी 2): Reciprocals || Step 3 (पायरी 3): Clear fractions | (643) || Parallel to an axis (अक्षाला समांतर): Index 0
+2, 3, 4 are the intercepts themselves. Turn them over first.
+2, 3, 4 हे छेद; आधी व्यस्त घ्या.
+Small index means the face cuts that axis far away. | Index लहान म्हणजे छेद दूर. || Cube face is (100). | घनाचा पृष्ठ (100). || Given by W. H. Miller, 1839. | W. H. Miller, 1839.
+#C19-74
+In ⁺O–C≡O⁻ the oxygen with a triple bond is given a negative charge and the one with a single bond a positive charge. It must be the reverse, as in ⁻O–C≡O⁺. So this structure is wrong.
+⁺O–C≡O⁻ मध्ये तिहेरी बंधाच्या oxygen वर ऋण आणि एकेरी बंधाच्या oxygen वर धन प्रभार दाखवला. खरे उलट हवे: ⁻O–C≡O⁺. म्हणून ही रचना चूक.
+O with 1 bond (1 बंध): Charge −1 || O with 2 bonds (2 बंध): Charge 0 || O with 3 bonds (3 बंध): Charge +1 || Formal charge (औपचारिक प्रभार): Valence − lone − bonds
+Options 2 and 3 differ only in signs. Work out the formal charge of one oxygen.
+पर्याय 2, 3 मध्ये फक्त चिन्हांचा फरक. एका oxygen चा formal charge काढा.
+Carbon in CO₂ is sp. | CO₂ मधील carbon sp. || Resonance makes both C-O bonds equal, 1.16 Å. | Resonance मुळे दोन्ही C-O बंध समान. || Benzene is the best known case of resonance. | Resonance चे प्रसिद्ध उदाहरण benzene.
+#C19-76
+CCl₄ is a regular tetrahedron. The four C-Cl pulls are equal and in balanced directions, so the net dipole is zero.
+CCl₄ नियमित tetrahedron. चार C-Cl ओढी समान आणि संतुलित दिशांत, म्हणून एकूण dipole शून्य.
+CCl₄ (सीसीएल४): Bonds polar | molecule non-polar || CHCl₃ (सीएचसीएल३): Polar || Tetrahedral angle (कोन): 109°28′ || Use (उपयोग): Old fire extinguisher (Pyrene), solvent
+It is not flat. Carbon with four single bonds is always tetrahedral.
+तो सपाट नाही; चार एकेरी बंधांचा carbon नेहमी tetrahedral.
+Asked again through CHCl₃ in Group C 2024. | गट क 2024 मध्ये CHCl₃ द्वारे. || CCl₄ harms ozone and the liver. | CCl₄ ओझोन आणि यकृताला घातक. || van't Hoff gave the tetrahedral carbon. | Tetrahedral carbon: van't Hoff.
+#R18-50
+In the triad calcium 40, strontium 88, barium 137, the middle mass is nearly the mean: (40 + 137)/2 = 88.5. So M is strontium.
+त्रिकूट: calcium 40, strontium 88, barium 137. मधले सरासरीजवळ: 88.5. म्हणून M = Sr.
+Ca, Sr, Ba (कॅ, स्ट्रॉ, बे): 40, 88, 137 || Li, Na, K (ली, सो, पो): 7, 23, 39 || Cl, Br, I (क्लो, ब्रो, आ): 35.5, 80, 127 || S, Se, Te (स, से, टे): 32, 79, 128
+Mg is in the same group but lighter than Ca, so it cannot be in the middle.
+Mg त्याच गणात, पण Ca पेक्षा हलका; मध्ये येऊ शकत नाही.
+Dobereiner gave triads in 1829. | Dobereiner त्रिके 1829. || Newlands compared with the notes of music. | Newlands यांनी संगीताच्या सप्तकाशी तुलना केली. || Strontium gives red colour in fireworks. | फटाक्यांत लाल रंग strontium मुळे.
+#C18-49
+An element of period 2 is like the one placed diagonally below it in period 3. The pairs are Li-Mg, Be-Al and B-Si.
+दुसऱ्या आवर्तातील मूलद्रव्य तिसऱ्या आवर्तातील कर्णरेषेवरील मूलद्रव्यासारखे: Li-Mg, Be-Al, B-Si.
+Li, Mg (लिथियम, मॅग्नेशियम): Form nitrides || Be, Al (बेरिलियम, ॲल्युमिनियम): Oxides are amphoteric || B, Si (बोरॉन, सिलिकॉन): Metalloids | acidic oxides || Cause (कारण): Similar charge/size ratio
+Each pair is correct, so "all of these". Do not stop at the first known pair.
+प्रत्येक जोडी बरोबर; पहिल्या जोडीवर थांबू नका.
+C and P are also compared at times. | C आणि P यांचीही तुलना होते. || First member of a group differs from the rest. | गणातील पहिले मूलद्रव्य इतरांपेक्षा वेगळे. || Long form has 18 groups. | दीर्घ सारणीत 18 गण.
+#C18-51
+In ethylene (C₂H₄) there are four C-H sigma bonds and one C-C sigma bond: 5. The double bond has one more pi bond.
+Ethylene (C₂H₄) मध्ये चार C-H आणि एक C-C sigma: 5. दुहेरी बंधात आणखी एक pi.
+Single bond (एकेरी): 1σ || Double (दुहेरी): 1σ + 1π || Triple (तिहेरी): 1σ + 2π || Ethane (इथेन): 7σ || Ethylene (इथिलीन): 5σ, 1π || Acetylene (ॲसिटिलीन): 3σ, 2π
+1 is the number of pi bonds. Read sigma.
+1 ही pi बंधांची संख्या.
+Sigma is stronger than pi. | Sigma बंध pi पेक्षा प्रबळ. || Benzene has 12σ and 3π. | Benzene: 12σ, 3π. || Ethylene ripens fruit. | Ethylene ने फळे पिकतात.
+#B17-75
+Oxygen is highly electronegative (1), so water has hydrogen bonds (2), and molecules join in groups (3). These hold it as a liquid. S, Se and Te cannot do this well.
+Oxygen ची विद्युतऋणता जास्त (1), म्हणून hydrogen bonds (2) आणि रेणूंचे गट (3). त्यामुळे पाणी द्रव. S, Se, Te मध्ये असे नाही.
+H₂O (पाणी): Boils at 100 °C || H₂S (हायड्रोजन सल्फाइड): −60 °C || H₂Se (एचटूएसई): −41 °C || H₂Te (एचटूटीई): −2 °C || Hydrogen bond (हायड्रोजन बंध): With F, O, N
+Option 2 is enough for many. But 1 is its cause and 3 its result, so all are right.
+पर्याय 2 पुरेसा वाटतो; पण 1 त्याचे कारण, 3 परिणाम.
+Ice floats due to hydrogen bonds. | Hydrogen bonds मुळे बर्फ तरंगतो. || Water is densest at 4 °C. | पाण्याची घनता 4 °C ला सर्वाधिक. || H₂S smells of rotten eggs. | H₂S ला सडक्या अंड्यांचा वास.
+#A15-76
+Silicon has some properties of metals and some of non-metals, so it is a metalloid. Aluminium, lead and calcium are metals.
+Silicon मध्ये धातू आणि अधातू दोन्हींचे काही गुण; म्हणून metalloid (धातुसदृश). Al, Pb, Ca धातू.
+Metalloids (धातुसदृश): B, Si, Ge, As, Sb, Te || Metal (धातू): Shiny, conducts || Non-metal (अधातू): Dull, brittle || Position (स्थान): Along the zig-zag line
+Aluminium is next to the line and has an amphoteric oxide, but it is a metal.
+Aluminium रेषेजवळ, oxide amphoteric, पण धातूच.
+Silicon is second in the Earth's crust, after oxygen. | भूकवचात oxygen नंतर silicon. || Arsenic poisons ground water in Bengal. | बंगालमध्ये भूजलात arsenic. || Mercury is a liquid metal, bromine a liquid non-metal. | पारा द्रव धातू, bromine द्रव अधातू.
+#R13-65
+Inside a molecule atoms are joined by bonds, that is, intramolecular forces. Forces between one molecule and another are intermolecular.
+रेणूच्या आत अणू बंधांनी जोडलेले: intramolecular बले. दोन रेणूंमधील बले intermolecular.
+Intra (आंतर, आतील): Covalent, ionic bond | strong || Inter (दोन रेणूंमधील): van der Waals, dipole, hydrogen bond | weak || Boiling (उकळणे): Breaks inter only
+Intra is within, inter is between. Think of internet: between networks.
+Intra म्हणजे आत, inter म्हणजे दरम्यान.
+Van der Waals is the weakest. | Van der Waals सर्वात दुर्बल. || Gecko walks on walls by such forces. | पाल अशा बलांमुळे भिंतीवर चालते. || H₂O boiling does not break O-H bonds. | पाणी उकळताना O-H बंध तुटत नाहीत.
+#A13-84
+In the modern table elements are placed in the increasing order of atomic number.
+आधुनिक आवर्तसारणीत मूलद्रव्ये वाढत्या अणुअंकानुसार.
+Atomic number (अणुअंक): Protons || Mass number (वस्तुमानांक): Protons + neutrons || Mendeleev's table (मेंडेलीव्ह): Atomic mass || Period (आवर्त): Number of shells
+Properties repeat because of this order; they are not the basis of it.
+गुणधर्मांची पुनरावृत्ती हा परिणाम; आधार अणुअंक.
+Group number tells valence electrons. | गणावरून संयुजा electrons. || First period has 2 elements. | पहिल्या आवर्तात 2 मूलद्रव्ये. || Element 118 is oganesson. | मूलद्रव्य 118 oganesson.
+#S12-21
+Mg has valency 2 and Cl 1. Cross over: Mg₁Cl₂, that is MgCl₂.
+Mg ची संयुजा 2, Cl ची 1. तिरकस गुणाकार: MgCl₂.
+MgCl₂ (एमजीसीएल२): 2 × 1 = 1 × 2 || Al₂O₃ (एएल२ओ३): Al 3, O 2 || CaCO₃ (सीएसीओ३): Ca 2, CO₃ 2 || Na₂SO₄ (एनए२एसओ४): Na 1, SO₄ 2
+Mg₂Cl₂ gives the right atoms but wrong numbers. Cross the valencies.
+Mg₂Cl₂ मध्ये संख्या चूक. संयुजा तिरकस लिहा.
+Valency of noble gases is zero. | उदासीन वायूंची संयुजा शून्य. || Epsom salt is MgSO₄·7H₂O. | Epsom salt: MgSO₄·7H₂O. || MgCl₂ makes water hard. | MgCl₂ मुळे पाणी जड.
+#S12-23
+The modern table is based on the atomic number of elements, as shown by Moseley.
+आधुनिक सारणी अणुअंकावर; Moseley यांनी दाखवले.
+Octaves (अष्टके): Newlands || Triads (त्रिके): Dobereiner || Atomic mass (अणुवस्तुमान): Mendeleev || Atomic number (अणुअंक): Moseley | modern
+All four options are real steps in history. The word "modern" fits one.
+चारही पर्याय इतिहासातील खरे टप्पे; "modern" एकालाच लागू.
+Asked in 2012, 2013, 2020 and 2025. | 2012, 2013, 2020, 2025 मध्ये विचारले. || Mendeleev left gaps for new elements. | Mendeleev यांनी नव्या मूलद्रव्यांसाठी जागा सोडल्या. || 2019 was the year of the periodic table (150 years). | 2019 हे आवर्तसारणी वर्ष (150 वर्षे).
+#S11-35
+Neon has 2,8: its outer shell has eight electrons. Helium has only two, a complete duplet.
+Neon ची रचना 2,8: बाह्य कक्षेत आठ. Helium मध्ये फक्त दोन (पूर्ण द्विक).
+He (हेलियम): 2 | duplet || Ne (निऑन): 2,8 | octet || Na (सोडियम): 2,8,1 || Mg (मॅग्नेशियम): 2,8,2
+Helium is also a noble gas and stable, but octet means eight.
+Helium ही स्थिर, पण octet म्हणजे आठ.
+Noble gases: He, Ne, Ar, Kr, Xe, Rn. | उदासीन वायू: He, Ne, Ar, Kr, Xe, Rn. || Radon is radioactive. | Radon किरणोत्सारी. || Argon is the most in air (0.93%). | हवेत argon सर्वाधिक (0.93%).

@@ -1,0 +1,220 @@
+#P8-1|8|3
+Match the scientist with the basis of classification:<br>(a) Dobereiner (b) Newlands (c) Mendeleev (d) Moseley<br>(i) Atomic number (ii) Triads (iii) Atomic mass (iv) Octaves
+शास्त्रज्ञ आणि वर्गीकरणाचा आधार जुळवा:<br>(a) Dobereiner (b) Newlands (c) Mendeleev (d) Moseley<br>(i) अणुअंक (ii) त्रिके (iii) अणुवस्तुमान (iv) अष्टके
+a-iv, b-ii, c-iii, d-i|a-ii, b-iv, c-i, d-iii|a-ii, b-iv, c-iii, d-i|a-iii, b-iv, c-ii, d-i
+=
+Dobereiner made triads (1829), Newlands octaves (1864), Mendeleev used atomic mass (1869) and Moseley atomic number (1913).
+Dobereiner त्रिके (1829), Newlands अष्टके (1864), Mendeleev अणुवस्तुमान (1869), Moseley अणुअंक (1913).
+Dobereiner (डोबेरायनर): Middle mass = mean || Newlands (न्यूलँड्स): Every eighth | good up to calcium || Mendeleev (मेंडेलीव्ह): 63 elements | left gaps || Moseley (मोस्ले): X-rays
+Mendeleev and Moseley begin with M. The later one is atomic number.
+Mendeleev आणि Moseley दोन्ही M; नंतरचा अणुअंकाचा.
+Lavoisier first grouped metals and non-metals. | Lavoisier: धातू-अधातू वर्गीकरण. || Mendeleev is called father of the periodic table. | Mendeleev: आवर्तसारणीचे जनक. || Element 101 is mendelevium. | मूलद्रव्य 101: mendelevium.
+#P8-2|8|1
+An element has the structure 2, 8, 7. It is in:
+मूलद्रव्याची रचना 2, 8, 7. त्याचे स्थान:
+period 3, group 17|period 7, group 3|period 3, group 7|period 2, group 17
+आवर्त 3, गण 17|आवर्त 7, गण 3|आवर्त 3, गण 7|आवर्त 2, गण 17
+Three shells give period 3. Seven outer electrons give group 10 + 7 = 17. This is chlorine.
+तीन कक्षा: आवर्त 3. बाहेर सात electrons: गण 17. हे chlorine.
+Period (आवर्त): Number of shells || Group, 1 or 2 outer (गण): Same number || Group, 3 to 8 outer (गण): 10 + number || Valency (संयुजा): 8 − 7 = 1
+Group 7 is the old way (VII A). In the modern table it is 17.
+गण 7 हे जुने (VII A); आधुनिक 17.
+Group 17 is halogens, "salt makers". | गण 17: halogens. || Chlorine cleans drinking water. | पिण्याचे पाणी chlorine ने शुद्ध. || Bromine is a liquid, iodine a solid. | Bromine द्रव, iodine स्थायू.
+#P8-3|8|4
+Which of these compounds has a covalent bond?
+कोणत्या संयुगात सहसंयुज (covalent) बंध आहे?
+NaCl|CaO|KBr|CH₄
+=
+Carbon and hydrogen are non-metals and share electrons. The other three are of a metal with a non-metal and are ionic.
+Carbon, hydrogen अधातू; electrons वाटून घेतात. इतर तीन धातू-अधातू: आयनिक.
+Covalent (सहसंयुज): CH₄, H₂O, Cl₂, CO₂ | low melting point || Ionic (आयनिक): NaCl, CaO, KBr | high melting point || Both kinds (दोन्ही): NH₄Cl, NaOH
+NaCl and CaO are common names in both types of question. Look for the metal.
+धातू आहे का ते पाहा.
+Covalent compounds mostly do not conduct. | सहसंयुज संयुगे बहुधा वीज वाहत नाहीत. || CuSO₄·5H₂O has ionic, covalent and coordinate bonds. | CuSO₄·5H₂O मध्ये आयनिक, सहसंयुज, समन्वय बंध. || N₂ has a triple bond. | N₂ मध्ये तिहेरी बंध.
+#P8-4|8|2
+Assertion (A): Atomic radius decreases from left to right in a period.<br>Reason (R): A new shell is added at each step in a period.
+विधान (A): आवर्तात डावीकडून उजवीकडे अणुत्रिज्या घटते.<br>कारण (R): आवर्तात प्रत्येक पायरीला नवी कक्षा जोडली जाते.
+Both are true and (R) explains (A)|(A) is true, (R) is false|(A) is false, (R) is true|Both are false
+दोन्ही बरोबर आणि (R) हे (A) चे स्पष्टीकरण|(A) बरोबर, (R) चूक|(A) चूक, (R) बरोबर|दोन्ही चूक
+In a period electrons enter the same shell while protons increase, so the atom shrinks. New shells come down a group.
+आवर्तात electrons त्याच कक्षेत, protons वाढतात, म्हणून अणू लहान. नवी कक्षा गणात खाली.
+Period (आवर्त): Same shell | radius falls || Group (गण): New shell | radius rises || Largest here (आवर्त 3): Na || Smallest here (आवर्त 3): Cl
+If a new shell came at each step, the radius would rise. (R) goes against (A).
+प्रत्येक पायरीला नवी कक्षा असती तर त्रिज्या वाढली असती.
+Asked in Group B mains 2024 and 2025. | गट ब मुख्य 2024, 2025. || Order: Na > Mg > Al > Si > P > S > Cl. | क्रम: Na > Mg > Al > Si > P > S > Cl. || Na⁺ is smaller than Na. | Na⁺ हा Na पेक्षा लहान.
+#P8-5|8|3
+Arrange F, Cl, Br and I in decreasing order of electronegativity:
+F, Cl, Br, I यांचा विद्युतऋणतेचा उतरता क्रम:
+I > Br > Cl > F|Cl > F > Br > I|F > Cl > Br > I|F > Br > Cl > I
+=
+Down a group atoms become larger and pull shared electrons less. So fluorine 4.0, chlorine 3.0 (3.16), bromine 2.8 (2.96), iodine 2.5 (2.66).
+गणात खाली अणू मोठे, ओढ कमी. म्हणून F 4.0, Cl 3.0, Br 2.8, I 2.5.
+Electronegativity (विद्युतऋणता): F > Cl > Br > I || Electron affinity (इलेक्ट्रॉन आसक्ती): Cl > F > Br > I || Atomic size (आकार): I > Br > Cl > F || Acid strength (आम्ल तीव्रता): HI > HBr > HCl > HF
+Option 2 is the order of electron affinity.
+पर्याय 2 हा electron affinity चा क्रम.
+Pauling gave the scale. | Scale Pauling यांचा. || F₂ is the strongest oxidising agent. | F₂ सर्वात प्रबळ oxidising agent. || Fluoride in water protects teeth, excess harms. | पाण्यातील fluoride दातांसाठी चांगले, जास्त घातक.
+#P8-6|8|1
+Which molecule has zero dipole moment?
+कोणत्या रेणूचा dipole moment शून्य?
+CO₂|H₂O|NH₃|SO₂
+=
+CO₂ is a straight molecule. The two C=O pulls are equal and opposite, so they cancel. The others are bent or pyramidal.
+CO₂ सरळ रेणू; दोन C=O ओढी समान आणि विरुद्ध, रद्द होतात. इतर वाकडे किंवा pyramidal.
+CO₂ (सीओ२): Linear | 0 || H₂O (पाणी): Bent | 1.85 D || NH₃ (अमोनिया): Pyramidal | 1.47 D || SO₂ (एसओ२): Bent | 1.6 D
+SO₂ has a formula like CO₂, but it has a lone pair and is bent.
+SO₂ चे सूत्र CO₂ सारखे, पण lone pair मुळे वाकडा.
+Asked in Group C 2019 and 2024. | गट क 2019, 2024 मध्ये विचारले. || BF₃ and CCl₄ are also zero. | BF₃, CCl₄ हेही शून्य. || CO₂ is still a greenhouse gas. | तरीही CO₂ हरितगृह वायू.
+#P8-7|8|4
+The oxidation number of chromium in K₂Cr₂O₇ is:
+K₂Cr₂O₇ मध्ये chromium चा oxidation number:
++3|+7|+12|+6
+=
+2(+1) + 2x + 7(−2) = 0. So 2x = 12 and x = +6.
+2(+1) + 2x + 7(−2) = 0. म्हणून x = +6.
+K₂Cr₂O₇ (पोटॅशियम डायक्रोमेट): Cr +6 | orange || KMnO₄ (पोटॅशियम परमँगनेट): Mn +7 | violet || H₂SO₄ (गंधकाम्ल): S +6 || HNO₃ (नत्राम्ल): N +5
++12 is for two atoms, +7 is the value of Mn in KMnO₄.
++12 दोन अणूंचे; +7 हे KMnO₄ मधील Mn चे.
+Old breath tests for alcohol used dichromate: orange turns green. | जुन्या मद्य चाचणीत dichromate: नारिंगी ते हिरवा. || Cr⁶⁺ is poisonous. | Cr⁶⁺ विषारी. || Rajyaseva 2022 asked V₂O₇⁴⁻. | राज्यसेवा 2022: V₂O₇⁴⁻.
+#P8-8|8|2
+The bond angle in a water molecule is about:
+पाण्याच्या रेणूतील बंधकोन सुमारे:
+109.5°|104.5°|120°|180°
+=
+Oxygen is sp³ with two lone pairs. They push the two O-H bonds closer, from 109.5° to 104.5°.
+Oxygen sp³, दोन lone pairs. ते O-H बंध जवळ ढकलतात: 109.5° वरून 104.5°.
+CH₄ (मिथेन): 109.5° || NH₃ (अमोनिया): 107° || H₂O (पाणी): 104.5° || BF₃ (बीएफ३): 120° || CO₂ (सीओ२): 180°
+109.5 is the ideal value without lone pairs.
+109.5 हा lone pair नसतानाचा कोन.
+More lone pairs, less angle. | Lone pairs जास्त, कोन कमी. || Water has 2 lone pairs, ammonia 1. | पाण्यात 2, अमोनियात 1. || Shape of water: bent or V. | पाण्याचा आकार V.
+#P8-9|8|3
+Which set has only metalloids?
+कोणत्या संचात फक्त metalloids (धातुसदृश)?
+Al, Si, Ge|C, Si, P|Si, Ge, As|Na, B, Sb
+=
+Silicon, germanium and arsenic have mixed properties. Aluminium and sodium are metals; carbon and phosphorus are non-metals.
+Silicon, germanium, arsenic मिश्र गुणांचे. Al, Na धातू; C, P अधातू.
+Metalloids (धातुसदृश): B, Si, Ge, As, Sb, Te || Metals (धातू): More than 75% of elements || Non-metals (अधातू): About 17 || Use (उपयोग): Semiconductors
+One wrong member spoils the set. Check each symbol.
+एक चूक सदस्य संच बाद करतो.
+Germanium was predicted as eka-silicon. | Germanium चे भाकीत eka-silicon म्हणून. || Boron is used in control rods. | Boron नियंत्रक कांड्यांत. || Antimony is in matchbox side paste. | Antimony काडेपेटीच्या बाजूच्या लेपात.
+#P8-10|8|1
+The number of sigma and pi bonds in acetylene (HC≡CH) is:
+Acetylene (HC≡CH) मध्ये sigma आणि pi बंध:
+3 sigma, 2 pi|2 sigma, 3 pi|5 sigma, 1 pi|3 sigma, 3 pi
+3 sigma, 2 pi|2 sigma, 3 pi|5 sigma, 1 pi|3 sigma, 3 pi
+Two C-H bonds and one C-C bond are sigma: 3. A triple bond has two pi bonds.
+दोन C-H आणि एक C-C sigma: 3. तिहेरी बंधात दोन pi.
+Ethane (इथेन): 7σ, 0π || Ethylene (इथिलीन): 5σ, 1π || Acetylene (ॲसिटिलीन): 3σ, 2π || Benzene (बेन्झीन): 12σ, 3π
+Option 3 is for ethylene, asked in Group C 2018.
+पर्याय 3 ethylene साठी (गट क 2018).
+Acetylene comes from calcium carbide and water. | Calcium carbide + पाणी = acetylene. || Oxy-acetylene flame welds metals. | Oxy-acetylene ज्योतीने वेल्डिंग. || Carbon in it is sp. | त्यातील carbon sp.
+#P8-11|8|4
+Consider the statements about noble gases:<br>(a) They are in group 18.<br>(b) Their valency is zero.<br>(c) All of them have eight electrons in the outer shell.<br>Which are correct?
+उदासीन वायूंविषयी विधाने:<br>(a) ते गण 18 मध्ये.<br>(b) त्यांची संयुजा शून्य.<br>(c) सर्वांच्या बाह्य कक्षेत आठ electrons.<br>कोणती बरोबर?
+(a), (b) and (c)|(b) and (c)|(a) and (c)|(a) and (b)
+(a), (b) आणि (c)|(b) आणि (c)|(a) आणि (c)|(a) आणि (b)
+Helium has only two electrons, so (c) is false. The other two are right.
+Helium मध्ये फक्त दोन electrons, म्हणून (c) चूक.
+Helium (हेलियम): Balloons, MRI cooling || Neon (निऑन): Signs || Argon (आर्गॉन): Bulbs, welding || Krypton, xenon (क्रिप्टॉन, झेनॉन): Flash lamps || Radon (रेडॉन): Radioactive
+"All of them" is the weak word. Helium is the exception.
+"All of them" हा शब्द कमकुवत; helium अपवाद.
+Xenon does form compounds such as XeF₂. | Xenon XeF₂ सारखी संयुगे बनवतो. || Ramsay found many of them. | अनेकांचा शोध Ramsay यांनी लावला. || Helium was first seen in sunlight, 1868. | Helium प्रथम सूर्यप्रकाशात दिसला, 1868.
+#P8-12|8|2
+Ice floats on water because hydrogen bonds in ice:
+बर्फ पाण्यावर तरंगतो कारण बर्फातील hydrogen bonds:
+make it heavier|keep the molecules apart in an open structure|break fully|change water into hydrogen
+त्याला जड करतात|रेणूंना मोकळ्या रचनेत दूर ठेवतात|पूर्ण तुटतात|पाण्याचे hydrogen बनवतात
+In ice each molecule is joined to four others in an open cage. There is empty space, so density falls to 0.92.
+बर्फात प्रत्येक रेणू चार रेणूंशी जोडलेला, पिंजऱ्यासारखी मोकळी रचना; घनता 0.92.
+Ice (बर्फ): 0.92 g/cm³ || Water at 4 °C (4 °C चे पाणी): 1.00 | highest || Hydrogen bond (हायड्रोजन बंध): Weak | with F, O, N || Result (परिणाम): Fish live under ice
+Hydrogen bond is not the bond inside the molecule. It is between molecules.
+Hydrogen bond रेणूच्या आत नसून रेणूंमध्ये.
+Water pipes burst in cold as ice takes more room. | थंडीत पाण्याचे पाइप फुटतात. || DNA strands are held by hydrogen bonds. | DNA चे धागे hydrogen bonds ने. || Water's high boiling point is also due to it. | पाण्याचा उच्च उत्कलनांकही यामुळे.
+#P8-13|8|3
+How many elements are there in the third period of the periodic table?
+आवर्तसारणीच्या तिसऱ्या आवर्तात किती मूलद्रव्ये?
+2|18|8|32
+=
+The third period runs from sodium (11) to argon (18): eight elements.
+तिसरे आवर्त sodium (11) ते argon (18): आठ मूलद्रव्ये.
+Period 1 (आवर्त 1): 2 || 2 and 3 (2, 3): 8 each || 4 and 5 (4, 5): 18 each || 6 and 7 (6, 7): 32 each || Total (एकूण): 118
+The third shell can hold 18, so 18 is marked. But 3d fills only in period 4.
+तिसऱ्या कक्षेत 18 मावतात म्हणून 18 वाटते; 3d आवर्त 4 मध्ये भरते.
+Shell capacity is 2n². | कक्षेची क्षमता 2n². || Period 7 is now complete. | आवर्त 7 आता पूर्ण. || Lanthanides belong to period 6. | Lanthanides आवर्त 6 मध्ये.
+#P8-14|8|4
+Which pair shows a diagonal relationship?
+कर्णसंबंध (diagonal relationship) असलेली जोडी:
+Li and Na|Mg and Ca|B and Al|Be and Al
+Li आणि Na|Mg आणि Ca|B आणि Al|Be आणि Al
+Beryllium (period 2, group 2) and aluminium (period 3, group 13) lie on a diagonal and behave alike, for example both oxides are amphoteric.
+Beryllium (आवर्त 2, गण 2) आणि aluminium (आवर्त 3, गण 13) कर्णरेषेवर; दोघांचे oxide amphoteric.
+Li, Mg (लिथियम, मॅग्नेशियम): Diagonal || Be, Al (बेरिलियम, ॲल्युमिनियम): Diagonal || B, Si (बोरॉन, सिलिकॉन): Diagonal || Li, Na (लिथियम, सोडियम): Same group
+The other three pairs are of the same group.
+इतर तीन जोड्या एकाच गणातील.
+Asked in Group C 2018. | गट क 2018 मध्ये विचारले. || Amphoteric oxides: ZnO, Al₂O₃, BeO, PbO. | Amphoteric oxides: ZnO, Al₂O₃, BeO, PbO. || Emerald is a mineral of beryllium. | पाचू (emerald) हे beryllium चे खनिज.
+#P8-15|8|1
+In ammonium ion (NH₄⁺) the fourth N-H bond is formed by nitrogen giving both electrons. This is a:
+NH₄⁺ आयनात चौथ्या N-H बंधासाठी nitrogen दोन्ही electrons देतो. हा:
+coordinate bond|ionic bond|metallic bond|hydrogen bond
+समन्वय (coordinate) बंध|आयनिक बंध|धातू बंध|hydrogen बंध
+H⁺ has no electron. Nitrogen shares its lone pair with it. Such one-sided sharing is a coordinate (dative) bond.
+H⁺ कडे electron नाही. Nitrogen आपला lone pair वाटतो. अशी एकतर्फी भागीदारी म्हणजे coordinate (dative) बंध.
+Donor (दाता): NH₃, H₂O || Acceptor (स्वीकारणारा): H⁺, BF₃ || Shown by (दर्शक): Arrow || Examples (उदाहरणे): NH₄⁺, H₃O⁺, complexes
+The ion has a charge, so ionic is marked. Inside the ion the bonds are covalent.
+आयनावर प्रभार म्हणून ionic वाटते; आतील बंध सहसंयुज.
+Once formed, all four N-H bonds are alike. | तयार झाल्यावर चारही N-H बंध समान. || Haemoglobin holds O₂ by such a bond to iron. | हिमोग्लोबिनमध्ये O₂ लोहाशी अशा बंधाने. || Werner is the father of coordination chemistry. | Werner: coordination chemistry चे जनक.
+#P8-16|8|2
+Which has the highest first ionisation energy?
+प्रथम आयनीभवन ऊर्जा सर्वाधिक कोणाची?
+Fluorine|Helium|Neon|Hydrogen
+=
+Helium is very small and has a full shell, so its electron is held most tightly (2372 kJ/mol).
+Helium अतिशय लहान आणि पूर्ण कक्षा; electron सर्वात घट्ट (2372 kJ/mol).
+Helium (हेलियम): 2372 || Neon (निऑन): 2081 || Fluorine (फ्लोरीन): 1681 || Hydrogen (हायड्रोजन): 1312 || Caesium (सीझियम): 376 | very low
+Fluorine is highest in electronegativity. Ionisation energy goes to helium.
+Fluorine विद्युतऋणतेत सर्वाधिक; आयनीभवन ऊर्जेत helium.
+Highest electron affinity: chlorine. | सर्वाधिक electron affinity: chlorine. || Caesium is used in photocells. | Caesium photocell मध्ये. || Metals have low ionisation energy. | धातूंची आयनीभवन ऊर्जा कमी.
+#P8-17|8|4
+Which is an amorphous solid?
+अस्फटिकी (amorphous) स्थायू कोणता?
+Common salt|Diamond|Sugar|Glass
+मीठ|हिरा|साखर|काच
+In glass the particles have no long regular order. It softens slowly on heating and has no sharp melting point.
+काचेत कणांची दीर्घ नियमित रचना नाही. तापवल्यास हळूहळू मऊ होते; नेमका वितळणांक नाही.
+Crystalline (स्फटिकी): Salt, sugar, diamond, quartz || Amorphous (अस्फटिकी): Glass, rubber, plastic, tar || Melting (वितळणे): Sharp | over a range
+Glass is clear and hard like a crystal, and "crystal glass" is a common name.
+काच पारदर्शक, कठीण; "crystal glass" या नावाने फसू नका.
+Glass is mainly silica with soda and lime. | काच: silica, सोडा, चुना. || Fibre glass is glass drawn into thin threads. | Fibre glass म्हणजे काचेचे बारीक धागे. || Quartz is crystalline SiO₂. | Quartz म्हणजे स्फटिकी SiO₂.
+#P8-18|8|1
+Valencies of aluminium and oxygen are 3 and 2. The formula of aluminium oxide is:
+Aluminium आणि oxygen यांच्या संयुजा 3 आणि 2. Aluminium oxide चे सूत्र:
+Al₂O₃|Al₃O₂|AlO|AlO₂
+=
+Cross the valencies: Al gets 2 and O gets 3. Check: 2 × 3 = 3 × 2.
+संयुजा तिरकस: Al ला 2, O ला 3. पडताळा: 2 × 3 = 3 × 2.
+Al₂O₃ (ॲल्युमिना): Alumina | ruby, sapphire || MgCl₂ (एमजीसीएल२): 2 and 1 || Fe₂O₃ (हेमॅटाइट): Haematite || Ca₃(PO₄)₂ (कॅल्शियम फॉस्फेट): Bones
+Al₃O₂ writes each number under its own element. It must be crossed.
+Al₃O₂ मध्ये संयुजा स्वतःखालीच लिहिली; तिरकस हवी.
+Alumina is amphoteric. | Alumina amphoteric. || Bauxite is its ore. | Bauxite हे त्याचे खनिज. || Ruby is Al₂O₃ with a little chromium. | माणिक: Al₂O₃ + थोडे chromium.
+#P8-19|8|3
+Which statement is <b>not</b> true for ionic compounds?
+आयनिक संयुगांबाबत कोणते विधान <b>बरोबर नाही</b>?
+They have high melting points|They conduct electricity when molten|They conduct electricity in the solid state|They mostly dissolve in water
+त्यांचा वितळणांक जास्त|वितळल्यावर वीज वाहतात|स्थायू अवस्थेत वीज वाहतात|बहुधा पाण्यात विरघळतात
+In the solid the ions are fixed and cannot move, so there is no conduction. In water or on melting they are free.
+स्थायूत आयन स्थिर; हालत नाहीत, म्हणून वीज नाही. पाण्यात किंवा वितळल्यावर मुक्त.
+Solid (स्थायू): Ions fixed | no current || Molten (वितळलेले): Ions free | current || In kerosene (रॉकेलमध्ये): Do not dissolve || Metals (धातू): Conduct in solid by electrons
+Metals conduct in the solid state, and this is mixed up with ionic compounds.
+स्थायू अवस्थेत धातू वीज वाहतात; आयनिक संयुगे नाहीत.
+NaCl melts at 801 °C. | NaCl चा वितळणांक 801 °C. || They are hard but brittle. | ती कठीण पण ठिसूळ. || Covalent compounds melt easily. | सहसंयुज संयुगे सहज वितळतात.
+#P8-20|8|2
+The shape and hybridisation of SF₆ are:
+SF₆ चा आकार आणि hybridisation:
+tetrahedral, sp³|octahedral, sp³d²|trigonal bipyramidal, sp³d|square planar, dsp²
+=
+Sulphur makes six equal bonds using one s, three p and two d orbitals. Six bonds point to the corners of an octahedron at 90°.
+Sulphur एक s, तीन p, दोन d orbitals वापरून सहा समान बंध करतो; octahedron, कोन 90°.
+4 bonds (4 बंध): sp³ | CH₄ || 5 bonds (5 बंध): sp³d | PCl₅ || 6 bonds (6 बंध): sp³d² | SF₆ || 7 bonds (7 बंध): sp³d³ | IF₇
+PCl₅ came in Group C 2022, so sp³d is fresh in mind. Count six here.
+PCl₅ (गट क 2022) मुळे sp³d आठवते; येथे सहा मोजा.
+SF₆ is used in switchgear as an insulator. | SF₆ विद्युत switchgear मध्ये. || It is a very strong greenhouse gas. | तो अतिशय प्रबळ हरितगृह वायू. || Octa means eight faces. | Octa म्हणजे आठ पृष्ठे.
