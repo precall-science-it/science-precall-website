@@ -1,0 +1,105 @@
+#R26-61
+Marsupials of Australia and placental mammals of other continents evolved separately. Yet similar surroundings gave them similar bodies: the Tasmanian wolf looks like a true wolf, and the marsupial mole like a true mole. Unrelated groups becoming alike in this way is convergent evolution.
+ऑस्ट्रेलियातील शिशुधानी (marsupial) आणि इतर खंडांतील अपरायुक्त (placental) सस्तन प्राणी वेगवेगळे विकसित झाले. तरी सारख्या परिस्थितीमुळे त्यांची शरीरे सारखी झाली: टास्मानियन लांडगा खऱ्या लांडग्यासारखा, शिशुधानी मोल खऱ्या मोलसारखा दिसतो. दूरच्या गटांत असे साम्य येणे म्हणजे अभिसारी (convergent) उत्क्रांती.
+Convergent (अभिसारी): Different ancestors become alike | analogous organs | wing of a bird and of a butterfly || Divergent (अपसारी): One ancestor, different forms | homologous organs | human hand and whale flipper || Parallel (समांतर): Related groups change in the same way | close ancestors
+Within Australia, one early marsupial gave rise to kangaroo, koala and others. That is divergent evolution (adaptive radiation). The comparison of marsupials with placentals is convergent.
+ऑस्ट्रेलियात एकाच पूर्वज शिशुधानीपासून कांगारू, कोआला इत्यादी झाले; ती अपसारी उत्क्रांती. शिशुधानी आणि अपरायुक्त यांची तुलना मात्र अभिसारी.
+Darwin's finches of the Galápagos show adaptive radiation. | गॅलापागोस बेटांवरील डार्विनच्या फिंच पक्ष्यांत अनुकूली प्रसारण दिसते. || Homologous organs: same origin, different work. Analogous: different origin, same work. | समजात अवयव: उगम एक, काम वेगळे. समकार्य अवयव: उगम वेगळा, काम एक. || Eyes of the octopus and of mammals are an example of convergence. | ऑक्टोपस आणि सस्तन प्राण्यांचे डोळे हे अभिसरणाचे उदाहरण.
+#C25-73
+(a), (b) and (d) are true: kangaroos live on the grasslands of Australia and Tasmania, eat grass, and the female carries the young in a pouch called the marsupium. (c) is false because it is reversed: the hind limbs are long and powerful for jumping, and the fore limbs are short.
+(a), (b), (d) बरोबर: कांगारू ऑस्ट्रेलिया आणि टास्मानियाच्या गवताळ भागात राहते, गवत खाते आणि मादी पिल्लाला marsupium नावाच्या पिशवीत ठेवते. (c) चूक, कारण ते उलटे आहे: उडी मारण्यासाठी मागचे पाय लांब आणि बळकट, पुढचे पाय आखूड असतात.
+Hind limbs (मागचे पाय): Long, strong | jumping || Fore limbs (पुढचे पाय): Short | holding food || Tail (शेपटी): Thick | balance and support || Marsupium (शिशुधानी): Pouch in the female | young one grows inside
+Statement (c) uses true words in the wrong places. When a statement compares two parts, check whether they have been exchanged.
+विधान (c) मध्ये शब्द बरोबर, पण जागा चुकीच्या. दोन भागांची तुलना असेल तर त्यांची अदलाबदल झाली आहे का ते पाहा.
+Scientific name of the red kangaroo: <i>Macropus rufus</i>. | लाल कांगारूचे शास्त्रीय नाव <i>Macropus rufus</i>. || The young is born very immature, about 2 cm long, after about 33 days. | पिल्लू सुमारे 33 दिवसांनी अपूर्ण वाढलेले, सुमारे 2 cm लांबीचे जन्मते. || Other marsupials: koala, wombat, Tasmanian devil. | इतर शिशुधानी प्राणी: कोआला, वोम्बॅट, टास्मानियन डेव्हिल.
+#MC24-78
+All three are features of birds. Feathers cover the body and are found only in birds among living animals. Birds breathe air with lungs that have air sacs. They keep a constant body temperature, so they are warm-blooded. So "All of the above", written as (d), is the answer.
+तिन्ही पक्ष्यांची वैशिष्ट्ये आहेत. शरीर पिसांनी झाकलेले असते; आजच्या प्राण्यांत पिसे फक्त पक्ष्यांत असतात. वायुकोश असलेल्या फुप्फुसांनी ते हवेतून श्वास घेतात. शरीराचे तापमान स्थिर राखतात, म्हणजे ते उष्णरक्ती. म्हणून (d) "वरील सर्व" हे उत्तर.
+Birds (पक्षी): Feathers | 4-chambered heart | lay eggs || Mammals (सस्तन): Hair | 4-chambered heart | milk || Reptiles (सरीसृप): Dry scales | cold-blooded | mostly 3-chambered heart
+The option "d only" looks strange beside three true statements. (d) itself says all of the above, so "d only" covers everything.
+तीन बरोबर विधानांसमोर "फक्त d" विचित्र वाटते. पण (d) म्हणजेच "वरील सर्व", म्हणून त्यात सर्व येते.
+Bird bones are hollow (pneumatic), which makes the body light. | पक्ष्यांची हाडे पोकळ असल्याने शरीर हलके होते. || Birds have no teeth; food is ground in the gizzard. | पक्ष्यांना दात नसतात; अन्न पेषणीत (gizzard) दळले जाते. || Feathers, claws and hair are all made of keratin. | पिसे, नखे आणि केस केराटिनचे बनलेले असतात.
+#B24-72
+Mammals have hair, females feed the young with milk from mammary glands, and a few such as the platypus lay eggs. So (a), (c) and (d) are correct. (b) is false: the mammalian heart has four chambers.
+सस्तन प्राण्यांच्या अंगावर केस असतात, मादी स्तनग्रंथीतून पिल्लांना दूध पाजते, आणि प्लॅटिपससारखे काही अंडी घालतात. म्हणून (a), (c), (d) बरोबर. (b) चूक: सस्तन प्राण्यांच्या हृदयाचे चार कप्पे असतात.
+Fish (मासे): 2 chambers || Amphibians (उभयचर): 3 chambers || Reptiles (सरीसृप): 3 chambers | crocodile has 4 || Birds, mammals (पक्षी, सस्तन): 4 chambers
+Option 3, (a) and (c) only, attracts those who believe no mammal lays eggs. The platypus and the echidna do.
+एकही सस्तन अंडी घालत नाही असे मानणारे पर्याय 3 निवडतात. प्लॅटिपस आणि एकिडना अंडी घालतात.
+Mature red blood cells of mammals have no nucleus; the camel's are oval. | सस्तनांच्या प्रौढ तांबड्या पेशींत केंद्रक नसते; उंटाच्या पेशी अंडाकृती असतात. || Mammals have a diaphragm for breathing. | सस्तनांत श्वसनासाठी श्वासपटल (diaphragm) असते. || Most mammals have 7 neck bones, the giraffe too. | बहुतेक सस्तनांच्या मानेत 7 मणके, जिराफातही.
+#C24-73
+The kangaroo has hair and feeds its young with milk, so it belongs to Mammalia. It is a pouched mammal (marsupial). Strictly, Mammalia is a class; its phylum is Chordata.
+कांगारूच्या अंगावर केस असतात आणि ते पिल्लांना दूध पाजते, म्हणून ते Mammalia मध्ये येते. ते शिशुधानी सस्तन आहे. काटेकोरपणे Mammalia हा वर्ग (class) आहे; संघ (phylum) Chordata.
+Kingdom (सृष्टी): Animalia || Phylum (संघ): Chordata || Class (वर्ग): Mammalia || Genus (प्रजाती): <i>Macropus</i>
+The question says "Phylum", but the options are all classes. Choose the correct group among those given; do not leave the question.
+प्रश्नात "संघ" म्हटले आहे, पण सर्व पर्याय वर्ग आहेत. दिलेल्यांतून योग्य गट निवडा; प्रश्न सोडू नका.
+Mammals are of three kinds: egg-laying, pouched and placental. | सस्तन तीन प्रकारचे: अंडी घालणारे, शिशुधानी आणि अपरायुक्त. || The kangaroo is the national animal of Australia. | कांगारू हा ऑस्ट्रेलियाचा राष्ट्रीय प्राणी. || Levels: Kingdom, Phylum, Class, Order, Family, Genus, Species. | स्तर: सृष्टी, संघ, वर्ग, गण, कुल, प्रजाती, जाती.
+#MC23-78
+<i>Macropus</i> is the kangaroo (pouched). <i>Pteropus</i> is the flying fox, a large bat (flying). <i>Bradypus</i> is the sloth, placed among the "toothless" mammals. <i>Manis</i> is the pangolin, which eats ants. So a-ii, b-iv, c-i, d-iii.
+<i>Macropus</i> म्हणजे कांगारू (शिशुधानी). <i>Pteropus</i> म्हणजे मोठे वटवाघूळ (उडणारे). <i>Bradypus</i> म्हणजे स्लॉथ, "दंतहीन" गटात ठेवलेला. <i>Manis</i> म्हणजे खवले मांजर, मुंग्या खाणारे. म्हणून a-ii, b-iv, c-i, d-iii.
+<i>Macropus</i> (कांगारू): Pouched | Australia || <i>Pteropus</i> (मोठे वटवाघूळ): Flying | eats fruit || <i>Bradypus</i> (स्लॉथ): Order name Edentata means toothless || <i>Manis</i> (खवले मांजर): Pangolin | scales, long sticky tongue
+The pangolin truly has no teeth, while the sloth has simple cheek teeth. The question follows the old group name Edentata, so the sloth goes with "toothless".
+खवले मांजराला खरोखर दात नसतात, तर स्लॉथला साधे दाढेचे दात असतात. प्रश्न Edentata या जुन्या गटनावाप्रमाणे आहे, म्हणून स्लॉथ "दंतहीन".
+The pangolin is the only mammal covered with scales. | खवले असलेला एकमेव सस्तन प्राणी म्हणजे खवले मांजर. || It is among the most illegally traded wild mammals in the world. | जगात सर्वाधिक अवैध व्यापार होणाऱ्या वन्य सस्तनांपैकी तो एक. || <i>Pteropus</i> bats are the natural home of the Nipah virus. | <i>Pteropus</i> वटवाघळे ही निपाह विषाणूचे नैसर्गिक आश्रयस्थान.
+#B21-63
+All four pairs are correct. The Asiatic lion is <i>Panthera leo persica</i>, the tiger <i>Panthera tigris</i>, the Indian one-horned rhinoceros <i>Rhinoceros unicornis</i>, and the thamin or brow-antlered deer <i>Cervus eldi</i> (now <i>Rucervus eldii</i>).
+चारही जोड्या बरोबर आहेत. आशियाई सिंह <i>Panthera leo persica</i>, वाघ <i>Panthera tigris</i>, भारतीय एकशिंगी गेंडा <i>Rhinoceros unicornis</i>, आणि थामिन हरिण <i>Cervus eldi</i> (आता <i>Rucervus eldii</i>).
+Asiatic lion (आशियाई सिंह): Gir, Gujarat || Tiger (वाघ): National animal | Project Tiger 1973 || One-horned rhinoceros (एकशिंगी गेंडा): Kaziranga, Assam || Sangai deer (संगाई हरिण): Keibul Lamjao, Manipur | a form of thamin
+The thamin deer is not well known, so students doubt (d) and look for an option without it. If the first three are surely right, only "All of the above" fits.
+थामिन हरिण फारसे माहीत नसल्याने (d) बद्दल शंका येते. पहिल्या तीन जोड्या नक्की असतील तर फक्त "वरील सर्व" जुळते.
+Keibul Lamjao on Loktak Lake is the only floating national park. | लोकटाक सरोवरावरील केइबुल लामजाओ हे एकमेव तरंगते राष्ट्रीय उद्यान. || In a scientific name the genus begins with a capital letter, the species with a small one. | शास्त्रीय नावात प्रजाती मोठ्या अक्षराने, जाती लहान अक्षराने सुरू होते. || Binomial naming was given by Carl Linnaeus. | द्विनाम पद्धत कार्ल लिनियस यांनी दिली.
+#R16-35
+Carnivores tear flesh, so they have pointed canine teeth. Meat is digested easily, so their intestine is short. Plants have cellulose, which takes long to digest, so herbivores have a longer intestine. Both statements are correct.
+मांसाहारी प्राणी मांस फाडतात, म्हणून त्यांचे सुळे टोकदार असतात. मांस सहज पचते, म्हणून त्यांचे आतडे आखूड. वनस्पतींतील सेल्युलोज पचायला वेळ लागतो, म्हणून शाकाहारींचे आतडे लांब. दोन्ही विधाने बरोबर.
+Carnivore (मांसाहारी): Pointed canines | short intestine | lion || Herbivore (शाकाहारी): Flat, broad molars | long intestine | cow || Omnivore (मिश्राहारी): Both kinds of teeth | middle length | human, bear
+Some feel that a strong flesh eater must have a longer intestine. Length depends on how hard the food is to digest, not on strength.
+बलवान मांसाहारी प्राण्याचे आतडे लांब असेल असे काहींना वाटते. लांबी अन्न पचायला किती कठीण यावर अवलंबून असते, ताकदीवर नाही.
+Bacteria in the rumen of cattle digest cellulose. | गुरांच्या रुमेनमधील जीवाणू सेल्युलोज पचवतात. || The cow's stomach has four parts: rumen, reticulum, omasum, abomasum. | गायीच्या जठराचे चार भाग: रुमेन, रेटिक्युलम, ओमॅसम, ॲबोमॅसम. || The human small intestine is about 6 to 7 m long. | माणसाचे लहान आतडे सुमारे 6 ते 7 m लांब.
+#I16-77
+<i>Archaeopteryx</i> had features of two classes. Like birds it had feathers and wings; like reptiles it had teeth, claws on the wings and a long bony tail. So it is called the link between Reptilia and Aves.
+<i>Archaeopteryx</i> मध्ये दोन वर्गांची लक्षणे होती. पक्ष्यांसारखी पिसे आणि पंख; सरीसृपांसारखे दात, पंखांवर नखे आणि लांब हाडांची शेपटी. म्हणून तो सरीसृप आणि पक्षी यांतील दुवा.
+<i>Archaeopteryx</i> (आर्किओप्टेरिक्स): Reptiles and birds || <i>Peripatus</i> (पेरिपॅटस): Annelids and arthropods || Lungfish (फुप्फुसमासा): Fishes and amphibians || Platypus (प्लॅटिपस): Reptiles and mammals
+Flying and having teeth makes some think of bats and mark Aves and Mammalia. The bat is a full mammal, not a link.
+उडणे आणि दात यांमुळे वटवाघूळ आठवून काही जण पक्षी आणि सस्तन निवडतात. वटवाघूळ पूर्णपणे सस्तन आहे, दुवा नाही.
+Its fossil was found in Bavaria, Germany, in 1861. | त्याचा जीवाश्म 1861 मध्ये जर्मनीतील बव्हेरियात सापडला. || It lived in the Jurassic period, about 150 million years ago. | तो ज्युरासिक काळात, सुमारे 15 कोटी वर्षांपूर्वी होता. || <i>Archaeopteryx</i> means "ancient wing". | <i>Archaeopteryx</i> म्हणजे "प्राचीन पंख".
+#A14-77
+The answer in MPSC's key is the giraffe. Its heart is about 60 cm long and weighs about 11 kg. It must push blood up a neck of nearly 2 m to the brain, so its walls are very thick and its blood pressure is about double that of humans.
+MPSC च्या उत्तरतालिकेनुसार उत्तर जिराफ. त्याचे हृदय सुमारे 60 cm लांब आणि सुमारे 11 kg वजनाचे असते. सुमारे 2 m लांब मानेतून मेंदूपर्यंत रक्त ढकलावे लागते, म्हणून त्याच्या भिंती जाड आणि रक्तदाब माणसाच्या सुमारे दुप्पट असतो.
+Giraffe (जिराफ): About 11 kg | very high blood pressure || Elephant (हत्ती): Heavier in kilograms, about 12 to 20 kg | but a much larger body || Blue whale (निळा देवमासा): Largest heart of all animals | not in the options || Crocodile (मगर): 4 chambers, unlike other reptiles
+By weight an elephant's heart is generally heavier, so many mark elephant. The question follows the popular fact about the giraffe; for the exam remember the key.
+वजनाने हत्तीचे हृदय सहसा जास्त जड असते, म्हणून अनेक जण हत्ती निवडतात. प्रश्न जिराफाच्या प्रसिद्ध माहितीवर आधारित आहे; परीक्षेसाठी उत्तरतालिका लक्षात ठेवा.
+The giraffe is the tallest land animal, up to about 5.5 m. | जिराफ हा सर्वात उंच भूचर प्राणी, सुमारे 5.5 m पर्यंत. || Its neck too has only 7 bones. | त्याच्या मानेतही फक्त 7 मणके असतात. || Smaller animals have faster heartbeats. | लहान प्राण्यांचे हृदय जास्त वेगाने धडधडते.
+#I14-77
+Cro-Magnon man, an early form of <i>Homo sapiens</i>, had a brain of about 1,600 cc. Modern man has about 1,350 to 1,450 cc on average. So the answer is Cro-Magnon.
+क्रो-मॅग्नॉन मानव हा <i>Homo sapiens</i> चा आरंभीचा प्रकार; त्याची कर्परक्षमता सुमारे 1,600 cc होती. आधुनिक मानवाची सरासरी सुमारे 1,350 ते 1,450 cc. म्हणून उत्तर क्रो-मॅग्नॉन.
+Java man (जावा मानव): About 900 cc | <i>Homo erectus</i> || Peking man (पेकिंग मानव): About 1,050 cc | <i>Homo erectus</i> || Neanderthal (निअँडरथल): About 1,400 to 1,500 cc || Cro-Magnon (क्रो-मॅग्नॉन): About 1,600 cc
+The Neanderthal brain was also as large as ours or a little larger, so this option is close. Cro-Magnon had the largest among the four.
+निअँडरथलचा मेंदूही आपल्याइतका किंवा थोडा मोठा होता, म्हणून तो पर्याय जवळचा आहे. चौघांत सर्वात मोठा क्रो-मॅग्नॉनचा.
+Cro-Magnon people made the cave paintings of France and Spain. | फ्रान्स आणि स्पेनमधील गुहाचित्रे क्रो-मॅग्नॉन मानवाने काढली. || Neanderthals were the first known to bury their dead. | मृतांना पुरणारे पहिले ज्ञात मानव निअँडरथल. || <i>Homo habilis</i> is called the handy man, as he made tools. | हत्यारे बनवणाऱ्या <i>Homo habilis</i> ला कुशल मानव म्हणतात.
+#I14-78
+The platypus lays eggs, yet it has hair and feeds its young with milk, so it is a mammal. It lives in the rivers of eastern Australia. The echidna (spiny anteater) is the other egg-laying mammal.
+प्लॅटिपस अंडी घालतो, तरी त्याच्या अंगावर केस असतात आणि तो पिल्लांना दूध पाजतो, म्हणून तो सस्तन. तो पूर्व ऑस्ट्रेलियातील नद्यांत राहतो. एकिडना हा अंडी घालणारा दुसरा सस्तन.
+Platypus, echidna (प्लॅटिपस, एकिडना): Lay eggs | prototheria || Kangaroo (कांगारू): Gives birth, pouch | metatheria || Whale (देवमासा): Gives birth, placenta | eutheria || Penguin (पेंग्विन): Lays eggs | but a bird
+The penguin lays eggs and cannot fly, so it is mistaken for a mammal. It has feathers, so it is a bird.
+पेंग्विन अंडी घालतो आणि उडत नाही, म्हणून तो सस्तन वाटतो. त्याला पिसे असतात, म्हणून तो पक्षी.
+Scientific name of the platypus: <i>Ornithorhynchus anatinus</i>. | प्लॅटिपसचे शास्त्रीय नाव <i>Ornithorhynchus anatinus</i>. || The male platypus has a poison spur on the hind leg. | नर प्लॅटिपसच्या मागच्या पायावर विषारी काटा असतो. || It has no nipples; milk oozes on the skin. | त्याला स्तनाग्रे नसतात; दूध त्वचेवर पाझरते.
+#S14-77
+(a) is false: the silverfish (<i>Lepisma</i>) is an insect without wings, found in old books. (b) is false in MPSC's key: many dogs live 10 to 15 years, but some live beyond 20, so 15 is not the maximum.
+(a) चूक: सिल्व्हरफिश (<i>Lepisma</i>) हा पंख नसलेला कीटक आहे; जुन्या पुस्तकांत आढळतो. (b) MPSC च्या उत्तरतालिकेत चूक: बहुतेक कुत्रे 10 ते 15 वर्षे जगतात, पण काही 20 पेक्षा जास्त जगतात, म्हणून 15 ही कमाल मर्यादा नाही.
+Silverfish (सिल्व्हरफिश): Insect || Jellyfish (जेलीफिश): Coelenterate || Starfish (तारामासा): Echinoderm || Cuttlefish (कटलफिश): Mollusc || Dogfish, sea horse (डॉगफिश, समुद्री घोडा): True fish
+"Average" and "maximum" are different. 15 years is about the usual life of a dog, so (b) looks true.
+"सरासरी" आणि "कमाल" यांत फरक आहे. 15 वर्षे हे कुत्र्याचे साधारण आयुष्य असल्याने (b) बरोबर वाटते.
+True fish have a backbone, gills and fins. | खऱ्या माशांना पाठीचा कणा, कल्ले आणि पर असतात. || Silverfish eat the starch and glue in books. | सिल्व्हरफिश पुस्तकांतील स्टार्च आणि डिंक खातात. || The giant tortoise lives for more than 150 years. | महाकाय कासव 150 वर्षांपेक्षा जास्त जगते.
+#A12-21
+Ornithology is the study of birds; <i>ornis</i> is the Greek word for bird. Dr Salim Ali is known as the Birdman of India.
+Ornithology म्हणजे पक्ष्यांचा अभ्यास; ग्रीक भाषेत <i>ornis</i> म्हणजे पक्षी. डॉ. सलीम अली यांना भारताचे पक्षिमानव म्हणतात.
+Ornithology (पक्षिशास्त्र): Birds || Osteology (अस्थिशास्त्र): Bones || Geology (भूशास्त्र): Earth || Entomology (कीटकशास्त्र): Insects
+Ornithology and osteology both begin with O. Remember osteo = bone, as in osteoporosis.
+Ornithology आणि osteology दोन्ही O ने सुरू होतात. Osteo म्हणजे हाड, जसे osteoporosis.
+Salim Ali's autobiography is <i>The Fall of a Sparrow</i>. | सलीम अली यांचे आत्मचरित्र <i>The Fall of a Sparrow</i>. || Salim Ali's birthday, 12 November, is National Bird Watching Day. | सलीम अली यांचा जन्मदिवस, 12 नोव्हेंबर, राष्ट्रीय पक्षी निरीक्षण दिन. || Ichthyology: fishes; herpetology: reptiles and amphibians. | Ichthyology: मासे; herpetology: सरीसृप आणि उभयचर.
+#I12-40
+The bat is the only mammal that truly flies. Its wing is a fold of skin stretched over long fingers. It has hair and gives birth to young ones, which it feeds with milk.
+वटवाघूळ हा खऱ्या अर्थाने उडणारा एकमेव सस्तन प्राणी. त्याचा पंख म्हणजे लांब बोटांवर ताणलेली त्वचेची घडी. त्याच्या अंगावर केस असतात, ते पिल्लांना जन्म देते आणि दूध पाजते.
+Bat (वटवाघूळ): Mammal | wing of skin || Parrot, owl, kite (पोपट, घुबड, घार): Birds | wings of feathers || Flying squirrel (उडती खार): Mammal | only glides || Flying lizard <i>Draco</i> (उडता सरडा): Reptile | only glides
+The owl also moves at night, like the bat, and this confuses some. The owl has feathers and lays eggs.
+घुबडही वटवाघळाप्रमाणे रात्री फिरते, म्हणून गोंधळ होतो. घुबडाला पिसे असतात आणि ते अंडी घालते.
+Bats belong to the order Chiroptera, "hand wing". | वटवाघळे Chiroptera (हात-पंख) या गणात येतात. || Fruit bats help in pollination and in spreading seeds. | फळे खाणारी वटवाघळे परागण आणि बीजप्रसारास मदत करतात. || The giant squirrel (shekru) is the state animal of Maharashtra. | शेकरू हा महाराष्ट्राचा राज्यप्राणी.

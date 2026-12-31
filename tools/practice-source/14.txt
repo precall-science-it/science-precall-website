@@ -1,0 +1,220 @@
+#P14-1|14|3
+Which of the following pairs of State symbol of Maharashtra is <b>wrong</b>?
+महाराष्ट्राच्या राज्यचिन्हांची कोणती जोडी <b>चूक</b> आहे?
+State animal: Shekru (giant squirrel)|State bird: Yellow-footed green pigeon|State butterfly: Common crow|State flower: Jarul (Tamhan)
+राज्यप्राणी: शेकरू|राज्यपक्षी: हरियाल (हिरवे कबूतर)|राज्य फुलपाखरू: कॉमन क्रो|राज्यपुष्प: ताम्हण (जारूल)
+The state butterfly of Maharashtra is the Blue Mormon (<i>Papilio polymnestor</i>), declared in 2015. The other three pairs are right.
+महाराष्ट्राचे राज्य फुलपाखरू ब्लू मॉरमॉन (<i>Papilio polymnestor</i>), 2015 मध्ये घोषित. इतर तिन्ही जोड्या बरोबर.
+Shekru (शेकरू): <i>Ratufa indica</i> | Bhimashankar || Green pigeon (हरियाल): <i>Treron phoenicopterus</i> | rarely comes to the ground || Blue Mormon (ब्लू मॉरमॉन): State butterfly || Mango (आंबा): State tree
+The peacock and the tiger are national symbols. Students give them for the state also.
+मोर आणि वाघ ही राष्ट्रीय चिन्हे आहेत. विद्यार्थी तीच राज्यासाठीही देतात.
+Bhimashankar Sanctuary is known for the giant squirrel. | भीमाशंकर अभयारण्य शेकरूसाठी प्रसिद्ध. || Maharashtra was the first state to declare a state butterfly. | राज्य फुलपाखरू घोषित करणारे महाराष्ट्र हे पहिले राज्य. || The national aquatic animal is the Gangetic river dolphin. | राष्ट्रीय जलचर प्राणी गंगा नदीतील डॉल्फिन.
+#P14-2|14|1
+Birds can take in enough oxygen even at great heights mainly because of:
+खूप उंचीवरही पक्ष्यांना पुरेसा ऑक्सिजन मिळतो, याचे मुख्य कारण:
+air sacs joined to the lungs|gills|a three-chambered heart|breathing through the skin
+फुप्फुसांना जोडलेले वायुकोश|कल्ले|तीन कप्प्यांचे हृदय|त्वचेद्वारे श्वसन
+Air sacs store air and push it through the lungs in one direction. Fresh air passes the lungs both while breathing in and while breathing out, so more oxygen is taken up.
+वायुकोश हवा साठवतात आणि ती फुप्फुसांतून एकाच दिशेने ढकलतात. श्वास घेताना आणि सोडताना दोन्ही वेळी ताजी हवा फुप्फुसांतून जाते, म्हणून ऑक्सिजन जास्त शोषला जातो.
+Birds (पक्षी): Lungs + air sacs || Fish (मासे): Gills || Frog (बेडूक): Lungs, skin and mouth lining || Insects (कीटक): Tracheal tubes
+Air sacs do not themselves exchange gases. The exchange takes place in the lungs; the sacs only move the air.
+वायुकोशांत वायूंची देवाणघेवाण होत नाही. ती फुप्फुसांत होते; वायुकोश फक्त हवा पुढे नेतात.
+The bar-headed goose flies over the Himalayas. | पट्टेरी डोक्याचा हंस हिमालयावरून उडतो. || The keel on the breastbone holds the flight muscles. | छातीच्या हाडावरील कणा (keel) उडण्याचे स्नायू धरून ठेवतो. || The sound box of birds is called syrinx. | पक्ष्यांच्या स्वरयंत्राला syrinx म्हणतात.
+#P14-3|14|4
+Match the animal with the type of mammal:<br>(a) Echidna (b) Koala (c) Dolphin<br>(i) Placental (ii) Egg-laying (iii) Pouched
+प्राणी आणि सस्तनाचा प्रकार यांच्या जोड्या लावा:<br>(a) एकिडना (b) कोआला (c) डॉल्फिन<br>(i) अपरायुक्त (ii) अंडी घालणारा (iii) शिशुधानी
+a-i, b-ii, c-iii|a-iii, b-ii, c-i|a-ii, b-i, c-iii|a-ii, b-iii, c-i
+=
+The echidna lays eggs. The koala carries its young in a pouch. The dolphin's young grows inside the body, fed through a placenta.
+एकिडना अंडी घालतो. कोआला पिल्लाला पिशवीत ठेवते. डॉल्फिनचे पिल्लू शरीरात वारेद्वारे (placenta) पोषण घेऊन वाढते.
+Prototheria (अंडी घालणारे): Platypus, echidna || Metatheria (शिशुधानी): Kangaroo, koala, wombat || Eutheria (अपरायुक्त): Human, whale, bat, elephant
+The koala is called a bear, so some take it as placental. It is not a bear; it is a pouched animal.
+कोआलाला अस्वल म्हणतात, म्हणून तो अपरायुक्त वाटतो. तो अस्वल नाही; शिशुधानी प्राणी आहे.
+The koala eats eucalyptus leaves. | कोआला निलगिरीची पाने खातो. || The opossum is a marsupial of America. | ओपॉसम हा अमेरिकेतील शिशुधानी प्राणी. || Egg-laying mammals live only in Australia and New Guinea. | अंडी घालणारे सस्तन फक्त ऑस्ट्रेलिया आणि न्यू गिनीत.
+#P14-4|14|2
+Which animal is a mammal?
+पुढीलपैकी सस्तन प्राणी कोणता?
+Shark|Dolphin|Penguin|Sea horse
+शार्क|डॉल्फिन|पेंग्विन|समुद्री घोडा
+The dolphin breathes air with lungs, gives birth to young ones and feeds them with milk. It is warm-blooded. So it is a mammal that lives in water.
+डॉल्फिन फुप्फुसांनी हवेतून श्वास घेतो, पिल्लांना जन्म देतो आणि दूध पाजतो. तो उष्णरक्ती आहे. म्हणून तो पाण्यात राहणारा सस्तन.
+Shark (शार्क): Cartilage fish | gills || Dolphin, whale, seal (डॉल्फिन, देवमासा, सील): Mammals | lungs || Penguin (पेंग्विन): Bird | feathers || Sea horse (समुद्री घोडा): Bony fish
+Some sharks give birth to young ones, so they look like mammals. They have gills and no milk glands.
+काही शार्क पिल्लांना जन्म देतात, म्हणून ते सस्तन वाटतात. त्यांना कल्ले असतात आणि स्तनग्रंथी नसतात.
+Whales move the tail up and down; fishes move it sideways. | देवमासे शेपूट वर-खाली हलवतात; मासे आडवे. || The dugong (sea cow) is a plant-eating sea mammal. | डुगाँग (समुद्री गाय) हा वनस्पती खाणारा सागरी सस्तन. || The blue whale is the largest animal ever known. | निळा देवमासा हा आजवरचा सर्वात मोठा प्राणी.
+#P14-5|14|3
+Consider the statements:<br>(a) The ostrich is the largest living bird.<br>(b) All birds can fly.<br>(c) The heart of birds has four chambers.<br>Which are correct?
+विधानांचा विचार करा:<br>(a) शहामृग हा सर्वात मोठा जिवंत पक्षी आहे.<br>(b) सर्व पक्षी उडू शकतात.<br>(c) पक्ष्यांच्या हृदयाला चार कप्पे असतात.<br>कोणती बरोबर?
+(a) and (b)|(b) and (c)|(a) and (c)|(a), (b) and (c)
+(a) आणि (b)|(b) आणि (c)|(a) आणि (c)|(a), (b) आणि (c)
+The ostrich can be about 2.7 m tall. Bird hearts have four chambers, so pure and impure blood do not mix. (b) is false: the ostrich, emu, kiwi and penguin cannot fly.
+शहामृग सुमारे 2.7 m उंच असू शकतो. पक्ष्यांच्या हृदयाला चार कप्पे असल्याने शुद्ध आणि अशुद्ध रक्त मिसळत नाही. (b) चूक: शहामृग, इमू, किवी आणि पेंग्विन उडू शकत नाहीत.
+Flightless (न उडणारे): Ostrich, emu, kiwi, cassowary, penguin || Largest bird (सर्वात मोठा): Ostrich || Smallest bird (सर्वात लहान): Bee hummingbird || Heaviest flying bird in India (भारतातील सर्वात जड उडणारा): Great Indian Bustard
+"All" makes statement (b) wrong. One example, the ostrich in statement (a), is enough to disprove it.
+"सर्व" या शब्दामुळे विधान (b) चूक. विधान (a) मधील शहामृग हे एकच उदाहरण पुरेसे आहे.
+The ostrich egg is the largest egg among living birds. | जिवंत पक्ष्यांत सर्वात मोठे अंडे शहामृगाचे. || The kiwi is the national bird of New Zealand. | किवी हा न्यूझीलंडचा राष्ट्रीय पक्षी. || Great Indian Bustard (maldhok) sanctuary in Maharashtra: Nannaj, Solapur. | महाराष्ट्रातील माळढोक अभयारण्य: नान्नज, सोलापूर.
+#P14-6|14|1
+The forelimb of a human, the wing of a bat and the flipper of a whale are:
+माणसाचा हात, वटवाघळाचा पंख आणि देवमाशाचा वल्हा (flipper) हे कोणते अवयव आहेत?
+homologous organs|analogous organs|vestigial organs|artificial organs
+समजात अवयव|समकार्य अवयव|अवशेषांगे|कृत्रिम अवयव
+All three have the same basic bones: humerus, radius, ulna, wrist bones and fingers. Their work differs: holding, flying, swimming. Same origin with different work means homologous organs.
+तिन्हींत हाडांची मूळ रचना तीच: दंडाचे हाड, बहिःप्रकोष्ठास्थी, अंतःप्रकोष्ठास्थी, मनगट आणि बोटे. काम वेगळे: पकडणे, उडणे, पोहणे. उगम एक आणि काम वेगळे म्हणजे समजात अवयव.
+Homologous (समजात): Same structure, different work | hand, bat wing || Analogous (समकार्य): Different structure, same work | wings of bird and insect || Vestigial (अवशेषांगे): No longer useful | appendix, tail bone
+Bat wing appears in both kinds of question. With a human hand it is homologous; with an insect wing it is analogous.
+वटवाघळाचा पंख दोन्ही प्रश्नांत येतो. माणसाच्या हाताबरोबर समजात; कीटकाच्या पंखाबरोबर समकार्य.
+Homologous organs show common ancestry (divergent evolution). | समजात अवयव समान पूर्वज दाखवतात (अपसारी उत्क्रांती). || Wisdom teeth and ear muscles are vestigial in humans. | अक्कलदाढ आणि कानाचे स्नायू ही माणसातील अवशेषांगे. || Darwin's <i>On the Origin of Species</i> came out in 1859. | डार्विन यांचे <i>On the Origin of Species</i> 1859 मध्ये प्रसिद्ध झाले.
+#P14-7|14|2
+Which scientific name is matched <b>wrongly</b>?
+कोणत्या शास्त्रीय नावाची जोडी <b>चूक</b> आहे?
+Peacock: <i>Pavo cristatus</i>|Lion: <i>Panthera pardus</i>|Elephant (Asian): <i>Elephas maximus</i>|Human: <i>Homo sapiens</i>
+मोर: <i>Pavo cristatus</i>|सिंह: <i>Panthera pardus</i>|आशियाई हत्ती: <i>Elephas maximus</i>|माणूस: <i>Homo sapiens</i>
+<i>Panthera pardus</i> is the leopard. The lion is <i>Panthera leo</i>. The other names are correct.
+<i>Panthera pardus</i> म्हणजे बिबट्या. सिंह <i>Panthera leo</i>. इतर नावे बरोबर.
+Tiger (वाघ): <i>Panthera tigris</i> || Lion (सिंह): <i>Panthera leo</i> || Leopard (बिबट्या): <i>Panthera pardus</i> || Snow leopard (हिम बिबट्या): <i>Panthera uncia</i>
+All the big cats share the first name <i>Panthera</i>, so the option looks right. Check the second name.
+सर्व मोठ्या मांजरवर्गीयांचे पहिले नाव <i>Panthera</i>, म्हणून पर्याय बरोबर वाटतो. दुसरे नाव तपासा.
+The cheetah is <i>Acinonyx jubatus</i>; it came to Kuno, India, from Namibia in 2022. | चित्ता <i>Acinonyx jubatus</i>; 2022 मध्ये तो नामिबियातून कुनो येथे आणला. || Animals of the same genus are close relatives. | एकाच प्रजातीतील (genus) प्राणी जवळचे नातेवाईक असतात. || Elephant is India's national heritage animal (2010). | हत्ती हा भारताचा राष्ट्रीय वारसा प्राणी (2010).
+#P14-8|14|4
+Pigeons feed their young with "pigeon milk". It is produced in the:
+कबूतर पिल्लांना "कबूतराचे दूध" देते. ते कोठे तयार होते?
+mammary glands|stomach|liver|crop
+स्तनग्रंथी|जठर|यकृत|अन्नपुट (crop)
+Pigeon milk is a fatty, protein-rich material shed from the lining of the crop, a bag in the food pipe. Both the male and the female make it. It is not true milk, as birds have no mammary glands.
+कबूतराचे दूध म्हणजे अन्ननलिकेतील अन्नपुटाच्या (crop) अस्तरापासून सुटणारा स्निग्ध, प्रथिनयुक्त पदार्थ. नर आणि मादी दोन्ही ते तयार करतात. ते खरे दूध नाही, कारण पक्ष्यांना स्तनग्रंथी नसतात.
+Crop (अन्नपुट): Stores food | pigeon milk || Gizzard (पेषणी): Grinds food with small stones || Cloaca (अवस्कर): Common opening for waste and eggs || Mammary gland (स्तनग्रंथी): Only in mammals
+The word "milk" pulls students to mammary glands and even to the idea that a pigeon is a mammal.
+"दूध" या शब्दामुळे स्तनग्रंथी आठवतात आणि कबूतर सस्तन वाटू लागते.
+Flamingos and some penguins also make crop milk. | रोहित आणि काही पेंग्विनही असे दूध तयार करतात. || The hormone prolactin controls pigeon milk as well as mammal milk. | प्रोलॅक्टिन संप्रेरक कबूतराचे आणि सस्तनांचे दूध दोन्ही नियंत्रित करते. || Rock pigeon: <i>Columba livia</i>. | कबूतराचे शास्त्रीय नाव <i>Columba livia</i>.
+#P14-9|14|3
+Assertion (A): Birds and mammals remain active even in cold weather.<br>Reason (R): They can keep their body temperature constant.
+विधान (A): पक्षी आणि सस्तन प्राणी थंडीतही सक्रिय राहतात.<br>कारण (R): ते शरीराचे तापमान स्थिर राखू शकतात.
+(A) is true, (R) is false|(A) is false, (R) is true|Both are true and (R) explains (A)|Both are true but (R) does not explain (A)
+(A) बरोबर, (R) चूक|(A) चूक, (R) बरोबर|दोन्ही बरोबर आणि (R) हे (A) चे स्पष्टीकरण|दोन्ही बरोबर पण (R) हे (A) चे स्पष्टीकरण नाही
+Warm-blooded animals burn food to keep the body at the same temperature, and hair or feathers hold the heat. Their enzymes keep working even in cold weather, so they stay active. The reason explains the assertion.
+उष्णरक्ती प्राणी अन्नापासून ऊर्जा मिळवून शरीराचे तापमान कायम ठेवतात; केस किंवा पिसे उष्णता धरून ठेवतात. थंडीतही त्यांची विकरे काम करतात, म्हणून ते सक्रिय राहतात. कारण हे विधानाचे स्पष्टीकरण.
+Warm-blooded (उष्णरक्ती): Birds, mammals | constant temperature || Cold-blooded (शीतरक्ती): Fish, frogs, reptiles | changes with surroundings || Bird body temperature (पक्ष्याचे तापमान): About 40 to 42 °C || Human (माणूस): About 37 °C
+Cold-blooded does not mean that the blood is always cold. It means the temperature follows the surroundings.
+शीतरक्ती म्हणजे रक्त नेहमी थंड असे नाही. तापमान परिसराप्रमाणे बदलते असा अर्थ.
+Frogs sleep through winter (hibernation) as well as summer (aestivation). | बेडूक शीतनिद्रा तसेच उन्हाळी निद्रा घेतात. || The hypothalamus controls our body temperature. | हायपोथॅलॅमस आपल्या शरीराचे तापमान नियंत्रित करतो. || Fat under the skin (blubber) keeps whales warm. | त्वचेखालील चरबी (blubber) देवमाशांना उबदार ठेवते.
+#P14-10|14|2
+Which feature is found <b>only</b> in mammals?
+कोणते वैशिष्ट्य <b>फक्त</b> सस्तन प्राण्यांत आढळते?
+Backbone|Mammary glands|Four-chambered heart|Lungs
+पाठीचा कणा|स्तनग्रंथी|चार कप्प्यांचे हृदय|फुप्फुसे
+Mammary glands, which make milk for the young, occur only in mammals; the class is named after them. The other features are present in other groups too.
+पिल्लांसाठी दूध तयार करणाऱ्या स्तनग्रंथी फक्त सस्तनांत असतात; वर्गाचे नावही त्यावरूनच. इतर वैशिष्ट्ये इतर गटांतही आढळतात.
+Mammary glands (स्तनग्रंथी): Mammals only || Hair (केस): Mammals only || Four-chambered heart (चार कप्प्यांचे हृदय): Mammals, birds, crocodiles || Feathers (पिसे): Birds only
+A four-chambered heart is taught with mammals, so it looks special to them. Birds and crocodiles also have it.
+चार कप्प्यांचे हृदय सस्तनांबरोबर शिकवतात, म्हणून ते खास वाटते. पक्षी आणि मगरीतही ते असते.
+Three small ear bones are also found only in mammals. | कानातील तीन लहान हाडेही फक्त सस्तनांत. || Sweat glands help mammals keep cool. | घर्मग्रंथी सस्तनांना थंड राहण्यास मदत करतात. || Milk sugar is lactose; milk protein is casein. | दुधातील साखर लॅक्टोज; प्रथिन केसीन.
+#P14-11|14|1
+Arrange by the usual gestation period, shortest first: elephant, human, cow, rat.
+गर्भावधी कमी ते जास्त या क्रमाने मांडा: हत्ती, माणूस, गाय, उंदीर.
+Rat, human, cow, elephant|Rat, cow, human, elephant|Human, rat, cow, elephant|Elephant, cow, human, rat
+उंदीर, माणूस, गाय, हत्ती|उंदीर, गाय, माणूस, हत्ती|माणूस, उंदीर, गाय, हत्ती|हत्ती, गाय, माणूस, उंदीर
+Rat about 21 days, human about 266 to 280 days, cow about 283 days, elephant about 22 months.
+उंदीर सुमारे 21 दिवस, माणूस सुमारे 266 ते 280 दिवस, गाय सुमारे 283 दिवस, हत्ती सुमारे 22 महिने.
+Rat (उंदीर): 21 days || Human (माणूस): About 9 months || Cow (गाय): About 283 days || Buffalo (म्हैस): About 310 days || Elephant (हत्ती): About 22 months | longest among land animals
+Human and cow are very close, and options 1 and 2 differ only in this. The cow takes a few days more.
+माणूस आणि गाय अगदी जवळ आहेत आणि पर्याय 1 व 2 यांत फरक तेवढाच. गायीला थोडे दिवस जास्त लागतात.
+Goat and sheep: about 150 days. | शेळी आणि मेंढी: सुमारे 150 दिवस. || Dog: about 63 days. | कुत्रा: सुमारे 63 दिवस. || The hen's egg hatches in 21 days. | कोंबडीचे अंडे 21 दिवसांत उबते.
+#P14-12|14|4
+The hump of a camel mainly stores:
+उंटाच्या मदारीत (वशिंडात) मुख्यतः काय साठवलेले असते?
+water|blood|air|fat
+पाणी|रक्त|हवा|चरबी
+The hump is a store of fat. When there is no food, the fat is broken down for energy, and some water is also formed. As all fat is in one place, heat can leave the rest of the body easily.
+मदार म्हणजे चरबीचा साठा. अन्न नसताना चरबीचे विघटन होऊन ऊर्जा आणि थोडे पाणी मिळते. सर्व चरबी एका जागी असल्याने उरलेल्या शरीरातून उष्णता सहज बाहेर जाते.
+Hump (मदार): Fat || Kidney (मूत्रपिंड): Makes very thick urine, saves water || Red blood cells (तांबड्या पेशी): Oval | keep flowing when water is less || Feet (पाय): Broad pads | do not sink in sand
+The camel lives long without water, so water in the hump is a very common belief. The water is saved by the kidneys, not stored in the hump.
+उंट पाण्याशिवाय बराच काळ राहतो, म्हणून मदारीत पाणी असते असा गैरसमज आहे. पाणी मूत्रपिंडे वाचवतात; ते मदारीत साठवलेले नसते.
+The dromedary has one hump; the Bactrian camel has two. | ड्रोमेडरी उंटाला एक मदार; बॅक्ट्रियन उंटाला दोन. || In India two-humped camels live in Ladakh (Nubra valley). | भारतात दोन मदारींचे उंट लडाखमध्ये (नुब्रा खोरे). || National Research Centre on Camel is in Bikaner. | राष्ट्रीय उंट संशोधन केंद्र बिकानेर येथे.
+#P14-13|14|3
+The place Melghat in Maharashtra is best known for the protection of the:
+महाराष्ट्रातील मेळघाट कोणत्या प्राण्याच्या संरक्षणासाठी प्रसिद्ध आहे?
+lion|rhinoceros|tiger|wild ass
+सिंह|गेंडा|वाघ|रानगाढव
+Melghat, in Amravati district, was made a tiger reserve in 1973-74, among the first nine in India under Project Tiger. It is the first tiger reserve of Maharashtra.
+अमरावती जिल्ह्यातील मेळघाट 1973-74 मध्ये प्रोजेक्ट टायगरच्या पहिल्या नऊ व्याघ्र प्रकल्पांपैकी एक झाला. तो महाराष्ट्राचा पहिला व्याघ्र प्रकल्प.
+Tiger (वाघ): Melghat, Tadoba, Pench || Lion (सिंह): Gir, Gujarat || Rhinoceros (गेंडा): Kaziranga, Assam || Wild ass (रानगाढव): Little Rann of Kutch, Gujarat
+Tadoba is the oldest national park of the state (1955), Melghat the first tiger reserve. The two "firsts" are often exchanged.
+ताडोबा हे राज्यातील सर्वात जुने राष्ट्रीय उद्यान (1955), मेळघाट पहिला व्याघ्र प्रकल्प. हे दोन "पहिले" अनेकदा बदलतात.
+Maharashtra has six tiger reserves: Melghat, Tadoba-Andhari, Pench, Sahyadri, Nawegaon-Nagzira, Bor. | महाराष्ट्रातील सहा व्याघ्र प्रकल्प: मेळघाट, ताडोबा-अंधारी, पेंच, सह्याद्री, नवेगाव-नागझिरा, बोर. || International Tiger Day is 29 July. | आंतरराष्ट्रीय व्याघ्र दिन 29 जुलै. || Tigers are counted every four years in India. | भारतात दर चार वर्षांनी व्याघ्रगणना होते.
+#P14-14|14|2
+Which bird does not build a nest but lays its eggs in the nest of a crow?
+कोणता पक्षी स्वतः घरटे न बांधता कावळ्याच्या घरट्यात अंडी घालतो?
+Weaver bird|Koel|Parrot|Hornbill
+सुगरण|कोकिळा|पोपट|धनेश
+The Asian koel lays its eggs in a crow's nest, and the crow hatches and feeds the chicks. This is called brood parasitism.
+कोकिळा कावळ्याच्या घरट्यात अंडी घालते आणि कावळा ती उबवून पिल्लांना अन्न देतो. याला अंडपरजीविता (brood parasitism) म्हणतात.
+Koel (कोकिळा): Uses the crow's nest || Weaver bird (सुगरण): Hanging woven nest | made by the male || Parrot (पोपट): Hole in a tree || Hornbill (धनेश): Female is sealed inside a tree hole
+The sweet song is of the male koel, which is black. The female is brown and spotted.
+गोड गाणारा नर कोकीळ असतो आणि तो काळा असतो. मादी तपकिरी आणि ठिपकेदार असते.
+Koel: <i>Eudynamys scolopaceus</i>. | कोकिळेचे शास्त्रीय नाव <i>Eudynamys scolopaceus</i>. || The great hornbill is the state bird of Kerala and Arunachal Pradesh. | मोठा धनेश हा केरळ आणि अरुणाचल प्रदेशाचा राज्यपक्षी. || The tailor bird stitches leaves to make its nest. | शिंपी पक्षी पाने शिवून घरटे बनवतो.
+#P14-15|14|4
+Vultures in India became very few because cattle were treated with:
+जनावरांना कोणते औषध दिल्यामुळे भारतातील गिधाडे फार कमी झाली?
+paracetamol|penicillin|oxytocin|diclofenac
+पॅरासिटामॉल|पेनिसिलिन|ऑक्सिटोसिन|डायक्लोफेनॅक
+Diclofenac is a pain killer once given to cattle. Vultures that ate the bodies of such cattle got kidney failure and died. India banned its veterinary use in 2006.
+डायक्लोफेनॅक हे जनावरांना दिले जाणारे वेदनाशामक. अशा मृत जनावरांचे मांस खाल्लेल्या गिधाडांचे मूत्रपिंड निकामी होऊन ती मेली. भारताने 2006 मध्ये त्याच्या पशुवैद्यकीय वापरावर बंदी घातली.
+Diclofenac (डायक्लोफेनॅक): Harms vultures | kidney failure || Meloxicam (मेलॉक्सिकॅम): Safe for vultures | used instead || DDT (डीडीटी): Thins the eggshells of birds of prey || Oxytocin (ऑक्सिटोसिन): Misused for milk letdown in cattle
+DDT is also known for harm to birds, but by thin eggshells. The fall in vultures in India was due to a medicine.
+पक्ष्यांना हानी करणारे DDT ही प्रसिद्ध आहे, पण ते अंड्यांचे कवच पातळ करते. भारतातील गिधाडांची घट औषधामुळे झाली.
+Vultures are nature's cleaners (scavengers). | गिधाडे ही निसर्गाची स्वच्छता करणारी (scavengers). || Vulture breeding centre: Pinjore, Haryana. | गिधाड प्रजनन केंद्र: पिंजोर, हरियाणा. || International Vulture Awareness Day is the first Saturday of September. | आंतरराष्ट्रीय गिधाड जनजागृती दिन सप्टेंबरचा पहिला शनिवार.
+#P14-16|14|1
+Which group contains <b>only</b> birds that cannot fly?
+कोणत्या गटात <b>फक्त</b> उडू न शकणारे पक्षी आहेत?
+Ostrich, kiwi, penguin|Emu, duck, kiwi|Penguin, swan, ostrich|Peacock, emu, rhea
+शहामृग, किवी, पेंग्विन|इमू, बदक, किवी|पेंग्विन, हंस, शहामृग|मोर, इमू, रिया
+The ostrich, kiwi and penguin cannot fly. In option 2 the duck, in option 3 the swan and in option 4 the peacock can fly.
+शहामृग, किवी आणि पेंग्विन उडू शकत नाहीत. पर्याय 2 मधील बदक, 3 मधील हंस आणि 4 मधील मोर उडू शकतात.
+Ostrich, emu, rhea, kiwi (शहामृग, इमू, रिया, किवी): Ratites | flat breastbone without keel || Penguin (पेंग्विन): Wings changed into flippers | swims || Peacock (मोर): Flies short distances
+The peacock is mostly seen walking, so many think it does not fly. It flies up to trees to rest at night.
+मोर बहुतेक चालताना दिसतो, म्हणून तो उडत नाही असे वाटते. रात्री विश्रांतीसाठी तो झाडावर उडून बसतो.
+The dodo of Mauritius, also flightless, died out in the 17th century. | मॉरिशसचा न उडणारा डोडो 17 व्या शतकात नामशेष झाला. || The emu is the national bird of Australia. | इमू हा ऑस्ट्रेलियाचा राष्ट्रीय पक्षी. || The emperor penguin is the largest penguin. | एम्परर पेंग्विन हा सर्वात मोठा पेंग्विन.
+#P14-17|14|3
+The dental formula of an adult human is:
+प्रौढ माणसाचे दंतसूत्र कोणते?
+2123 / 2122|2120 / 2120|2123 / 2123|3143 / 3143
+=
+Each half jaw has 2 incisors, 1 canine, 2 premolars and 3 molars, that is 8 teeth. Upper and lower, left and right: 8 × 4 = 32.
+अर्ध्या जबड्यात 2 पटाशीचे, 1 सुळा, 2 उपदाढा आणि 3 दाढा, म्हणजे 8 दात. वर-खाली, डावी-उजवी: 8 × 4 = 32.
+Incisor (पटाशीचे दात): Cutting | 8 || Canine (सुळे): Tearing | 4 || Premolar (उपदाढा): Crushing | 8 || Molar (दाढा): Grinding | 12
+Milk teeth have no premolars: 2102 / 2102, in all 20. The question asks for the adult.
+दुधाच्या दातांत उपदाढा नसतात: 2102 / 2102, एकूण 20. प्रश्न प्रौढ माणसाचा आहे.
+Enamel is the hardest substance in the body. | दंतवल्क (enamel) हा शरीरातील सर्वात कठीण पदार्थ. || Elephant tusks are its upper incisors. | हत्तीचे सुळे म्हणजे त्याचे वरचे पटाशीचे दात. || Rats have incisors that keep growing. | उंदराचे पटाशीचे दात सतत वाढतात.
+#P14-18|14|2
+Which disease is <b>not</b> spread mainly by birds or mammals to humans?
+कोणता रोग मुख्यतः पक्षी किंवा सस्तन प्राण्यांपासून माणसाला <b>होत नाही</b>?
+Rabies|Cholera|Avian influenza|Leptospirosis
+रेबीज|कॉलरा|बर्ड फ्लू|लेप्टोस्पायरोसिस
+Cholera spreads through water and food soiled with human waste. Rabies comes from the bite of dogs and other mammals, bird flu from birds, and leptospirosis from the urine of rats.
+कॉलरा मानवी विष्ठेने दूषित झालेल्या पाण्यातून आणि अन्नातून पसरतो. रेबीज कुत्रा आणि इतर सस्तनांच्या चाव्यातून, बर्ड फ्लू पक्ष्यांपासून, लेप्टोस्पायरोसिस उंदराच्या मूत्रातून.
+Rabies (रेबीज): Dog, bat | virus || Bird flu (बर्ड फ्लू): Poultry | virus H5N1 || Leptospirosis (लेप्टोस्पायरोसिस): Rat urine in flood water | bacteria || Cholera (कॉलरा): Water | bacteria
+Leptospirosis is also linked with water, so it is confused with cholera. The germ in that water comes from rats.
+लेप्टोस्पायरोसिसही पाण्याशी जोडलेला असल्याने कॉलराशी गोंधळ होतो. त्या पाण्यातील जंतू उंदरांपासून येतो.
+Diseases that pass from animals to humans are called zoonotic. | प्राण्यांपासून माणसाला होणाऱ्या रोगांना zoonotic म्हणतात. || Plague spreads by rat fleas. | प्लेग उंदरावरील पिसवांमुळे पसरतो. || "One Health" joins human, animal and environmental health. | "One Health" मानवी, प्राणी आणि पर्यावरणीय आरोग्य एकत्र पाहते.
+#P14-19|14|4
+Which is the correct order from the larger group to the smaller for the tiger?
+वाघासाठी मोठ्या गटाकडून लहान गटाकडे योग्य क्रम कोणता?
+Mammalia, Chordata, Carnivora, Felidae|Chordata, Carnivora, Mammalia, Felidae|Felidae, Carnivora, Mammalia, Chordata|Chordata, Mammalia, Carnivora, Felidae
+=
+Phylum Chordata, class Mammalia, order Carnivora, family Felidae, genus <i>Panthera</i>, species <i>tigris</i>.
+संघ Chordata, वर्ग Mammalia, गण Carnivora, कुल Felidae, प्रजाती <i>Panthera</i>, जाती <i>tigris</i>.
+Chordata (कॉर्डाटा): Phylum || Mammalia (सस्तन): Class || Carnivora (कार्निव्होरा): Order || Felidae (फेलिडी): Family | cats
+Option 3 is the correct order turned round, from small to large.
+पर्याय 3 हा योग्य क्रम उलटा, लहानाकडून मोठ्याकडे दिला आहे.
+Memory line: King Philip Came Over For Good Soup. | लक्षात ठेवा: King Philip Came Over For Good Soup (Kingdom ते Species). || Human family is Hominidae; order is Primates. | माणसाचे कुल Hominidae; गण Primates. || Dogs belong to the family Canidae. | कुत्रा Canidae कुलात येतो.
+#P14-20|14|3
+Which mammal has scales and is protected in Maharashtra's Konkan as "khavle manjar"?
+कोकणात "खवले मांजर" म्हणून ओळखला जाणारा, खवले असलेला सस्तन प्राणी कोणता?
+Porcupine|Armadillo|Pangolin|Hedgehog
+साळिंदर|आर्माडिलो|पँगोलिन|हेजहॉग
+The pangolin is covered with overlapping scales made of keratin. It has no teeth; it takes ants and termites with a long sticky tongue. When in danger it rolls into a ball.
+पँगोलिनचे शरीर केराटिनच्या एकावर एक खवल्यांनी झाकलेले असते. त्याला दात नसतात; लांब चिकट जिभेने तो मुंग्या आणि वाळवी खातो. धोका दिसल्यास तो चेंडूसारखा गुंडाळून घेतो.
+Pangolin (खवले मांजर): Keratin scales | no teeth || Porcupine (साळिंदर): Long quills | a rodent || Armadillo (आर्माडिलो): Bony plates | America || Hedgehog (हेजहॉग): Short spines | eats insects
+The armadillo also has armour and rolls up. But its cover is of bone, and it is not found in India.
+आर्माडिलोलाही कवच असते आणि तो गुंडाळतो. पण त्याचे कवच हाडाचे असते आणि तो भारतात आढळत नाही.
+The Indian pangolin is <i>Manis crassicaudata</i>. | भारतीय खवले मांजर <i>Manis crassicaudata</i>. || It is in Schedule I of the Wildlife Protection Act, 1972. | ते वन्यजीव संरक्षण कायदा, 1972 च्या अनुसूची I मध्ये आहे. || World Pangolin Day is the third Saturday of February. | जागतिक पँगोलिन दिन फेब्रुवारीचा तिसरा शनिवार.

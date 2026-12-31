@@ -266,6 +266,7 @@ def main():
     by = {t: [q for q in qs if q['t'] == t] for t in T}
     years = sorted({q['y'] for q in qs})
     ps = load_practice(); pby = {t: [p for p in ps if p['t'] == t] for t in T}
+    for q in qs + ps: explain(q)  # stop on a bad line before any page is touched
     os.makedirs('practice', exist_ok=True)
     for f in glob.glob('practice/*.html'): os.remove(f)
     def tabs(t, cur):
