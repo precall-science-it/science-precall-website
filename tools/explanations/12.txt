@@ -1,0 +1,322 @@
+#B26-72
+Sea cucumber (<i>Holothuria</i>) is an echinoderm with spiny skin. Sea pen, blue coral and sea fan are colonies of coelenterates.
+Sea cucumber (<i>Holothuria</i>) हा कंटकचर्मी (Echinodermata). Sea pen, blue coral, sea fan या coelenterata च्या वसाहती.
+Coelenterata (सिलेंटरेटा): Sea pen <i>Pennatula</i> | sea fan <i>Gorgonia</i> | sea anemone | blue coral <i>Heliopora</i> || Echinodermata (कंटकचर्मी): Starfish, sea urchin, sea cucumber, sea lily, brittle star
+All names begin with "sea". Cucumber, star, lily and urchin are of the spiny group.
+सर्व नावे "sea" ने. Cucumber, star, lily, urchin कंटकचर्मींत.
+Echinoderms live only in the sea. | कंटकचर्मी फक्त समुद्रात. || They have a water vascular system and tube feet. | त्यांच्यात जल-अभिसरण संस्था आणि नलिकापाद. || Sea anemone lives with the hermit crab. | Sea anemone आणि hermit crab यांचे सहजीवन.
+#MB25-77
+Class Hexactinellida, the glass sponges, has six-rayed (triaxon) spicules of silica. An example is Venus' flower basket (<i>Euplectella</i>).
+Hexactinellida (glass sponges) वर्गात सिलिकाच्या सहा टोकांच्या (triaxon) कंटिका. उदा. Venus' flower basket (<i>Euplectella</i>).
+Calcarea (कॅल्केरिया): Calcium carbonate spicules | <i>Sycon</i> || Hexactinellida (हेक्झॅक्टिनेलिडा): Six-rayed silica | <i>Euplectella</i> || Demospongia (डेमोस्पंजिया): Spongin fibres, silica not six-rayed | <i>Spongilla</i>, bath sponge
+Demospongia also has silica. "Six-rayed" and "hexa" fit each other.
+Demospongia मध्येही सिलिका. "सहा टोके" म्हणजे "hexa".
+Sponges have pores (ostia) and a canal system. | स्पंजांना छिद्रे (ostia) आणि canal system. || <i>Spongilla</i> lives in fresh water. | <i>Spongilla</i> गोड्या पाण्यात. || Sponges are at the cellular level. | स्पंजांची रचना पेशी स्तरावर.
+#MB25-79
+Platyhelminthes are flatworms, Coelenterata have a hollow gut, Echinodermata a spiny skin and Mollusca a soft body. So a-iii, b-iv, c-ii, d-i.
+Platyhelminthes चपटे कृमी, Coelenterata पोकळ देहगुहा, Echinodermata काटेरी त्वचा, Mollusca मृदू शरीर. म्हणून a-iii, b-iv, c-ii, d-i.
+Platy (प्लॅटी): Flat || Coel (सील): Hollow || Echino (एकायनो): Spiny || Mollis (मॉलिस): Soft || Annulus (ॲन्युलस): Ring || Arthro (आर्थ्रो): Joint || Porus (पोरस): Pore
+The names themselves are the answers. Learn the root words.
+नावांतच उत्तर. मूळ शब्द पाठ करा.
+Mollusca are studied in malacology. | Mollusca चा अभ्यास malacology. || Worms are studied in helminthology. | कृमींचा अभ्यास helminthology. || Cnidaria is the newer name of Coelenterata. | Coelenterata चे नवीन नाव Cnidaria.
+#MC25-77
+<i>Obelia</i> grows as a fine, furry colony on rocks and weeds of the sea, so it is called sea fur.
+<i>Obelia</i> समुद्रातील खडक, शैवालांवर लवेसारखी वसाहत बनवते, म्हणून "sea fur".
+<i>Obelia</i> (ओबेलिया): Sea fur || <i>Physalia</i> (फायसेलिया): Portuguese man of war || <i>Pennatula</i> (पेनॅट्युला): Sea pen || <i>Aurelia</i> (ऑरेलिया): Jellyfish || <i>Adamsia</i> (ॲडमसिया): Sea anemone || <i>Meandrina</i> (मिअँड्रिना): Brain coral
+<i>Physalia</i> has long threads, but its name is Portuguese man of war.
+<i>Physalia</i> ला लांब तंतू, पण तिचे नाव Portuguese man of war.
+<i>Obelia</i> has polyp and medusa forms. | <i>Obelia</i> मध्ये polyp आणि medusa दोन्ही. || <i>Hydra</i> has only the polyp form. | <i>Hydra</i> मध्ये फक्त polyp. || Asked again in Group C 2021. | गट क 2021 मध्येही <i>Obelia</i>.
+#MC25-79
+The stinging capsules (nematocysts) of <i>Hydra</i> have hypnotoxin, which stuns small prey.
+<i>Hydra</i> च्या दंशपेशीतील (nematocyst) hypnotoxin लहान भक्ष्याला बधिर करते.
+Hypnotoxin (हिप्नोटॉक्सिन): <i>Hydra</i> || Haematin (हेमॅटिन): Part of blood pigment || Venom (व्हेनम): Snake, scorpion || Hirudin (हिरुडिन): Leech | stops clotting
+"Toxin" and "venom" are general words. The exact name is asked.
+"Toxin", "venom" सामान्य शब्द. नेमके नाव विचारले.
+Nematocysts are in cells called cnidoblasts. | Nematocyst हे cnidoblast पेशींत. || They are most on the tentacles. | ते स्पर्शकांवर सर्वाधिक. || Asked in Group B 2024 too. | गट ब 2024 मध्येही.
+#B25-72
+<i>Dentalium</i> is the tusk shell, a mollusc of class Scaphopoda with a shell open at both ends.
+<i>Dentalium</i> म्हणजे tusk shell, Scaphopoda वर्गातील mollusc; कवच दोन्ही टोकांना उघडे.
+Gastropoda (गॅस्ट्रोपोडा): Snail <i>Pila</i> || Bivalvia (बायव्हाल्व्हिया): Mussel, oyster || Cephalopoda (सेफॅलोपोडा): Octopus, <i>Sepia</i>, <i>Loligo</i> || Scaphopoda (स्कॅफोपोडा): <i>Dentalium</i> || Polyplacophora (पॉलिप्लॅकोफोरा): <i>Chiton</i>
+It looks like a tooth or tube, so worms (Annelida) come to mind. The shell makes it a mollusc.
+दातासारखा किंवा नळीसारखा, म्हणून कृमी वाटतो. कवचावरून mollusc.
+Dens means tooth. | Dens म्हणजे दात. || Pearls come from the oyster <i>Pinctada</i>. | मोती <i>Pinctada</i> शिंपल्यातून. || <i>Neopilina</i> is a living fossil mollusc. | <i>Neopilina</i> हा जिवंत जीवाश्म.
+#C25-72
+In the colonies of some cnidarians, phyllozooids (bracts) are leaf-like zooids which cover and protect the others.
+काही cnidaria च्या वसाहतीत phyllozooid (bract) हे पानासारखे असून इतरांना झाकून रक्षण करतात.
+Gastrozooid or trophozooid (पोषक): Feeding || Dactylozooid (स्पर्शक): Defence, feeling || Gonozooid (जनन): Reproduction || Phyllozooid (आवरक): Cover || Pneumatophore (तरंड): Float
+Dactylozooids also defend, but by stinging. "Protective cover" is the phyllozooid.
+Dactylozooid ही संरक्षण करतात, पण दंशाने. "आवरण" म्हणजे phyllozooid.
+Phyllon means leaf. | Phyllon म्हणजे पान. || <i>Physalia</i> and <i>Halistemma</i> show such division of labour. | <i>Physalia</i>, <i>Halistemma</i> मध्ये असे श्रमविभाजन. || Many forms in a species is polymorphism. | एकाच जातीत अनेक रूपे म्हणजे polymorphism.
+#MB24-78
+Octopus, <i>Pila</i> and <i>Sepia</i> are all molluscs. <i>Asterias</i> (starfish) and <i>Holothuria</i> (sea cucumber) are echinoderms.
+Octopus, <i>Pila</i>, <i>Sepia</i> सर्व molluscs. <i>Asterias</i> (तारामासा), <i>Holothuria</i> (sea cucumber) कंटकचर्मी.
+Mollusca (मृदुकाय): <i>Pila</i>, Octopus, <i>Sepia</i>, <i>Loligo</i> || Echinodermata (कंटकचर्मी): <i>Asterias</i>, <i>Holothuria</i>, <i>Echinus</i>, <i>Antedon</i> || <i>Sepia</i> (सेपिया): Cuttlefish | not a fish
+Find the echinoderm in each option and strike it off.
+प्रत्येक पर्यायातील कंटकचर्मी शोधून बाद करा.
+Octopus has 8 arms, <i>Sepia</i> and <i>Loligo</i> 10. | Octopus ला 8, <i>Sepia</i>, <i>Loligo</i> ला 10 बाहू. || <i>Sepia</i> gives brown ink. | <i>Sepia</i> तपकिरी शाई सोडते. || Octopus has three hearts. | Octopus ला तीन हृदये.
+#MC24-79
+<i>Plasmodium</i>: Protozoa. <i>Hydra</i>: Coelenterata. Butterfly: Arthropoda. Starfish: Echinodermata. So a-ii, b-iv, c-i, d-iii.
+<i>Plasmodium</i>: Protozoa. <i>Hydra</i>: Coelenterata. फुलपाखरू: Arthropoda. तारामासा: Echinodermata. म्हणून a-ii, b-iv, c-i, d-iii.
+Protozoa (आदिजीव): One cell || Coelenterata (सिलेंटरेटा): Two layers || Arthropoda (संधिपाद): Jointed legs || Echinodermata (कंटकचर्मी): Spiny skin
+Starfish has fish in its name. Fish are vertebrates; the starfish has no backbone.
+Starfish मध्ये "fish", पण पाठीचा कणा नाही.
+Starfish can grow a lost arm again. | तारामासा तुटलेला बाहू पुन्हा वाढवतो. || Butterfly has complete metamorphosis: 4 stages. | फुलपाखरात पूर्ण रूपांतरण: 4 अवस्था. || <i>Plasmodium</i> is a sporozoan. | <i>Plasmodium</i> हा sporozoa वर्गाचा.
+#B24-74
+The poison in the nematoblast (cnidoblast) of <i>Hydra</i> is hypnotoxin, a mix of proteins and phenols.
+<i>Hydra</i> च्या nematoblast (cnidoblast) मधील विष hypnotoxin; प्रथिने आणि phenols चे मिश्रण.
+Hypnotoxin (हिप्नोटॉक्सिन): Stuns prey || Glutathione (ग्लुटाथायोन): From wounded prey | starts feeding in Hydra || Malathion (मॅलॅथिऑन): Insecticide
+Glutathione is truly linked with <i>Hydra</i>, as it makes it open the mouth. But it is not the poison.
+Glutathione चा <i>Hydra</i> शी संबंध आहे (तोंड उघडण्यास प्रवृत्त करते), पण ते विष नाही.
+Four kinds of nematocysts are in <i>Hydra</i>. | <i>Hydra</i> मध्ये चार प्रकारचे nematocyst. || A used cnidoblast is not used again. | वापरलेला cnidoblast पुन्हा उपयोगी नाही. || <i>Hydra</i> reproduces by budding. | <i>Hydra</i> कलिकायनाने प्रजनन करते.
+#C24-74
+Indian earthworm: Opisthopora. Cattle leech: Gnathobdellida. Honey bee: Hymenoptera. Bedbug: Hemiptera. So a-ii, b-iii, c-iv, d-i.
+भारतीय गांडूळ: Opisthopora. गुरांची जळू: Gnathobdellida. मधमाशी: Hymenoptera. ढेकूण: Hemiptera. म्हणून a-ii, b-iii, c-iv, d-i.
+Hymenoptera (हायमेनोप्टेरा): Bee, ant, wasp | thin wings || Hemiptera (हेमिप्टेरा): Bedbug, aphid | half wing || Diptera (डिप्टेरा): Fly, mosquito | 2 wings || Lepidoptera (लेपिडोप्टेरा): Butterfly, moth || Coleoptera (कोलिओप्टेरा): Beetle || Orthoptera (ऑर्थोप्टेरा): Grasshopper
+Hemi and Hymeno begin alike. Hymen = membrane (bee), hemi = half (bug).
+Hemi आणि Hymeno सारखे. Hymen = पडदा (मधमाशी), hemi = अर्धा (ढेकूण).
+Indian earthworm is <i>Pheretima posthuma</i>. | भारतीय गांडूळ <i>Pheretima posthuma</i>. || Cattle leech is <i>Hirudinaria granulosa</i>. | गुरांची जळू <i>Hirudinaria granulosa</i>. || Coleoptera is the largest order of animals. | Coleoptera हा सर्वात मोठा गण.
+#R23-44
+Conchology is the study of shells of molluscs. The study of molluscs as animals is malacology.
+Conchology म्हणजे molluscs च्या कवचांचा (शंख-शिंपले) अभ्यास. संपूर्ण प्राण्याचा अभ्यास malacology.
+Conchology (काँकॉलॉजी): Shells || Malacology (मॅलॅकॉलॉजी): Molluscs || Entomology (एन्टोमॉलॉजी): Insects || Helminthology (हेल्मिन्थॉलॉजी): Worms || Ichthyology (इक्थिऑलॉजी): Fish
+Option (2) Mollusca is broader. Conch means shell (shankh).
+पर्याय (2) व्यापक. Conch म्हणजे शंख.
+The mantle makes the shell. | कवच mantle तयार करते. || Shells are of calcium carbonate. | कवच calcium carbonate चे. || Cowrie shells were once used as money. | कवड्या एकेकाळी चलन म्हणून.
+#R23-45
+Mollusca is the second largest phylum (a), is generally bilaterally symmetrical (b) and has a muscular foot (d). They live in the sea, fresh water and land, so (c) is wrong.
+Mollusca दुसरा सर्वात मोठा संघ (a), सहसा द्विपार्श्व सममित (b), स्नायुमय पाद (d). ते समुद्र, गोडे पाणी आणि जमीन सर्वत्र; (c) चूक.
+Largest (सर्वात मोठा): Arthropoda || Second (दुसरा): Mollusca || Body (शरीर): Head, foot, visceral mass, mantle || Rasping organ (खरवडणारा अवयव): Radula || Exception (अपवाद): Snails become twisted (torsion)
+"Only terrestrial" should ring a bell. Words like "only" are mostly wrong.
+"फक्त भूचर" हा शब्द सावध करतो. "Only" असलेली विधाने बहुधा चूक.
+Blood has haemocyanin (copper). | रक्तात haemocyanin (तांबे). || Octopus is the cleverest invertebrate. | Octopus सर्वात हुशार अपृष्ठवंशीय. || Asked in Group B mains 2023 also. | गट ब मुख्य 2023 मध्येही.
+#MB23-53
+All four are true of arthropods: largest phylum, cover of chitin, body in segments and bilateral symmetry. The main mark is jointed legs.
+चारही संधिपादांची वैशिष्ट्ये: सर्वात मोठा संघ, chitin चे आवरण, खंडयुक्त शरीर, द्विपार्श्व सममिती. मुख्य खूण सांधेयुक्त पाय.
+Arthropoda (संधिपाद): About 80 to 90% of all animals || Chitin (कायटिन): Shed in moulting (ecdysis) || Blood (रक्त): Open system | haemolymph || Excretion (उत्सर्जन): Malpighian tubules, green glands
+Segments are also in Annelida, so (c) is doubted. A character may be shared.
+खंड Annelida मध्येही, म्हणून (c) वर शंका. गुणधर्म समान असू शकतो.
+Chitin is also in the cell wall of fungi. | Chitin बुरशीच्या पेशीभित्तिकेतही. || Insects have 3 pairs of legs, spiders 4. | कीटकांना पायांच्या 3, कोळ्यांना 4 जोड्या. || Most breathe by tracheae. | बहुतेक श्वासनलिकांनी (tracheae) श्वसन करतात.
+#MB23-54
+Earthworms move with setae, small bristles in the skin, along with muscles. Parapodia are of <i>Nereis</i>, proglottids of tapeworm and pseudopodia of <i>Amoeba</i>.
+गांडूळ त्वचेतील सूक्ष्म दृढरोम (setae) आणि स्नायूंनी चालते. Parapodia <i>Nereis</i> चे, proglottids पट्टकृमीचे, pseudopodia <i>Amoeba</i> चे.
+Setae (दृढरोम): Earthworm || Parapodia (पार्श्वपाद): <i>Nereis</i> || Pseudopodia (छद्मपाद): <i>Amoeba</i> || Tube feet (नलिकापाद): Starfish || Flagella (कशाभिका): <i>Euglena</i> || Cilia (रोमके): <i>Paramecium</i>
+Proglottids are body pieces of the tapeworm and not organs of movement.
+Proglottid हे पट्टकृमीचे शरीरखंड; चलन अवयव नाहीत.
+Earthworm breathes through moist skin. | गांडूळ ओल्या त्वचेने श्वसन करते. || It has no eyes but senses light. | त्याला डोळे नाहीत, पण प्रकाश जाणवतो. || Leech moves by suckers. | जळू चूषकांनी चालते.
+#MB23-55
+Mollusca is the second largest phylum of invertebrates, after Arthropoda.
+अपृष्ठवंशीयांत Arthropoda नंतर Mollusca दुसरा सर्वात मोठा संघ.
+Arthropoda (संधिपाद): 1st | over 10 lakh species || Mollusca (मृदुकाय): 2nd | about 85,000 || Porifera (रंध्रीय): About 9,000 || Echinodermata (कंटकचर्मी): About 7,000
+Arthropoda is the first option and the largest. Read "second".
+Arthropoda पहिला पर्याय आणि सर्वात मोठा. "दुसरा" हा शब्द वाचा.
+Insecta is the largest class. | Insecta हा सर्वात मोठा वर्ग. || Mollusca is the largest marine phylum. | समुद्रातील सर्वात मोठा संघ Mollusca. || Same fact in Rajyaseva 2023. | राज्यसेवा 2023 मध्येही हाच मुद्दा.
+#MC23-77
+In arthropods blood flows in open spaces (haemocoel) and bathes the organs: an open system. Annelids, cyclostomes and fishes have closed vessels.
+संधिपादांत रक्त मोकळ्या पोकळ्यांत (haemocoel) वाहते: मुक्त रक्ताभिसरण. Annelida, cyclostomata, मासे यांत बंदिस्त.
+Open (मुक्त): Arthropoda, most Mollusca || Closed (बंदिस्त): Annelida, Cephalopoda, all vertebrates || Cockroach heart (झुरळाचे हृदय): 13 chambers || Haemolymph (हिमोलिम्फ): No oxygen work in insects
+Earthworm is a small animal without backbone, but its blood is in closed vessels.
+गांडूळ लहान, पण त्याचे रक्त बंदिस्त वाहिन्यांत.
+Octopus is a mollusc with closed system. | Octopus हा बंदिस्त अभिसरणाचा mollusc. || Closed system gives higher pressure. | बंदिस्त अभिसरणात दाब जास्त. || Insects carry oxygen by tracheae, not blood. | कीटक ऑक्सिजन श्वासनलिकांतून नेतात, रक्तातून नाही.
+#B23-71
+In sponges the archaeocytes, cells that can become any other cell, form the gametes in the normal way. Choanocytes may also form sperms in some sponges, but the key gives archaeocytes.
+स्पंजात archaeocytes या कोणत्याही पेशीत बदलू शकणाऱ्या पेशी युग्मके बनवतात. काही स्पंजात choanocytes ही शुक्रपेशी बनवतात, पण सूचीत archaeocytes.
+Archaeocyte (आर्किओसाइट): Totipotent | gametes, buds || Choanocyte (कोॲनोसाइट): Collar cell | food, water flow || Myocyte (मायोसाइट): Opens and closes osculum || Pinacocyte (पिनॅकोसाइट): Outer cover || Scleroblast (स्क्लेरोब्लास्ट): Spicules
+Choanocyte is the most famous cell of sponges. Its main work is feeding.
+Choanocyte सर्वात प्रसिद्ध; मुख्य कार्य पोषण.
+Gemmules are inner buds of freshwater sponges. | Gemmule हे गोड्या पाण्यातील स्पंजाच्या आंतरकलिका. || Digestion is inside cells only. | पचन फक्त पेशींच्या आत. || Sponges have no nerves or muscles. | स्पंजांना चेता, स्नायू नाहीत.
+#R22-46
+From large to small: Kingdom, Phylum, Class, Order, Family, Genus, Species.
+मोठ्याकडून लहानाकडे: सृष्टी, संघ, वर्ग, गण, कुल, प्रजाती, जाती.
+Kingdom (सृष्टी): Largest || Species (जाती): Smallest, basic unit || Plants (वनस्पती): Division in place of phylum || Human (मानव): Chordata, Mammalia, Primates, Hominidae, <i>Homo sapiens</i>
+Option (1) goes upward but puts order before class and family. A rising order would be species, genus, family, order.
+पर्याय (1) चढत्या क्रमाचा, पण गण आणि कुल चुकीच्या जागी.
+Learn: King Philip Came Over For Good Soup. | सूत्र: King Philip Came Over For Good Soup. || Linnaeus is the father of taxonomy. | वर्गीकरणाचे जनक Linnaeus. || Whittaker gave five kingdoms (1969). | पाच सृष्टी Whittaker (1969).
+#B22-78
+In the jellyfish <i>Aurelia</i> the egg gives a planula. It settles as hydratuba, becomes scyphistoma, which divides (strobilation) into ephyra larvae, and these grow into the adult.
+<i>Aurelia</i> जेलीफिशमध्ये अंड्यापासून planula; तो स्थिरावून hydratuba, मग scyphistoma, त्याचे विभाजन (strobilation) होऊन ephyra, आणि ते प्रौढ होतात.
+Planula (प्लॅन्युला): Ciliated, swims || Hydratuba (हायड्राट्युबा): Fixed young polyp || Scyphistoma (सायफिस्टोमा): Grown polyp || Ephyra (एफायरा): Free young jellyfish
+Begin with planula and end with ephyra. Only option (1) has both in place.
+Planula ने सुरुवात, ephyra ने शेवट. फक्त पर्याय (1) तसा.
+<i>Aurelia</i> is the moon jelly. | <i>Aurelia</i> म्हणजे moon jelly. || Jellyfish is about 95 to 99% water. | जेलीफिशमध्ये सुमारे 95 ते 99% पाणी. || Larva of starfish is bipinnaria. | तारामाशाची डिंभ bipinnaria.
+#C22-78
+<i>Heteronereis</i> is the breeding form of <i>Nereis</i>. Its hind part with gonads is the epitoke, the front part without them the atoke.
+<i>Heteronereis</i> हे <i>Nereis</i> चे प्रजननरूप. जननग्रंथी असलेला मागील भाग epitoke, नसलेला पुढील भाग atoke.
+Epitoke (एपिटोक): Hind | with gonads || Atoke (ॲटोक): Front | without gonads || Epitoky (एपिटोकी): This change of form || <i>Nereis</i> (नेरीस): Ragworm, clamworm
+"A" means without: atoke is without gonads. This decides between the two.
+"A" म्हणजे नसलेला: atoke मध्ये जननग्रंथी नाहीत.
+They swarm at the surface to breed. | प्रजननासाठी ते थव्याने पृष्ठभागावर येतात. || Palolo worm does so by the moon. | Palolo worm चंद्राच्या कलेनुसार असे करतो. || <i>Nereis</i> larva is trochophore. | <i>Nereis</i> ची डिंभ trochophore.
+#B21-62
+<i>Amoeba</i> is a single cell without tissues (a), among the simplest animals (b), and moves with pseudopodia (c). Pore-bearing animals are sponges, so (d) is wrong.
+<i>Amoeba</i> एकपेशीय, ऊती नाहीत (a), अतिशय साधा प्राणी (b), छद्मपादांनी चालतो (c). छिद्रधारी म्हणजे स्पंज; (d) चूक.
+<i>Amoeba</i> (अमिबा): Pseudopodia || <i>Paramecium</i> (पॅरामेशियम): Cilia || <i>Euglena</i> (युग्लीना): Flagella | plant-animal || <i>Plasmodium</i> (प्लाझ्मोडियम): No organ of movement || Porifera (रंध्रीय): Pores
+Option (2) has a and c but leaves (b). Look for the longest true set.
+पर्याय (2) मध्ये (b) नाही. सर्वात पूर्ण बरोबर संच निवडा.
+Contractile vacuole throws out extra water. | Contractile vacuole जादा पाणी बाहेर टाकते. || <i>Entamoeba histolytica</i> causes dysentery. | <i>Entamoeba histolytica</i> मुळे आमांश. || <i>Amoeba</i> was found by Rösel (1755). | <i>Amoeba</i> चा शोध Rösel (1755).
+#C21-77
+<i>Obelia</i> lives in the sea, fixed on rocks, as a colony with many forms of zooids, and its polyp and medusa forms take turns. Option (4) has all these.
+<i>Obelia</i> समुद्रात, खडकांना चिकटून, अनेक रूपांच्या वसाहतीत; polyp आणि medusa अवस्था आलटून-पालटून. पर्याय (4) मध्ये सर्व.
+Polyp (पॉलिप): Asexual | fixed || Medusa (मेड्युसा): Sexual | swims || Metagenesis (मेटाजेनेसिस): Both diploid | <i>Obelia</i> || Plants (वनस्पती): Alternation is haploid and diploid
+The other options are true but not full. The words "best applicable" ask for the fullest.
+इतर पर्याय खरे पण अपूर्ण. "Best applicable" म्हणजे सर्वात पूर्ण.
+Both stages of <i>Obelia</i> are diploid, so some call it metagenesis. | <i>Obelia</i> च्या दोन्ही अवस्था द्विगुणित, म्हणून metagenesis. || It is trimorphic: gastrozooid, blastostyle, medusa. | ती त्रिरूपी: gastrozooid, blastostyle, medusa. || Sea fur is its common name. | सामान्य नाव sea fur.
+#C21-78
+<i>Peripatus</i>, the walking worm, has 14 to 43 pairs of stumpy legs, as the species differ.
+<i>Peripatus</i> (walking worm) मध्ये जातीनुसार 14 ते 43 जोड्या बोथट पाय.
+<i>Peripatus</i> (पेरिपॅटस): Onychophora | link of Annelida and Arthropoda || Centipede (गोम): 1 pair per segment || Millipede (पैसा): 2 pairs per segment || Insect (कीटक): 3 pairs
+The number is uncommon, so it must be learnt: 14 to 43.
+आकडा अपरिचित, पाठच करावा: 14 ते 43.
+Annelid features: soft body, nephridia. | Annelida गुण: मऊ शरीर, nephridia. || Arthropod features: tracheae, haemocoel. | Arthropoda गुण: tracheae, haemocoel. || It is a living fossil. | तो जिवंत जीवाश्म.
+#C21-79
+Burmeister gave the genus name <i>Periplaneta</i> in 1838. Linnaeus had earlier named the American cockroach under <i>Blatta</i> (1758).
+<i>Periplaneta</i> हे प्रजाती नाव Burmeister यांनी 1838 मध्ये दिले. Linnaeus यांनी आधी (1758) अमेरिकन झुरळाला <i>Blatta</i> मध्ये ठेवले होते.
+<i>Periplaneta americana</i> (पेरिप्लॅनेटा): Species name by Linnaeus | genus by Burmeister || <i>Blatta orientalis</i> (ब्लाटा): Oriental cockroach || <i>Blattella germanica</i> (ब्लाटेला): German cockroach
+Linnaeus 1758 is the usual answer for names of animals. The genus here is later.
+प्राण्यांच्या नावांसाठी Linnaeus 1758 नेहमीचे उत्तर. येथे प्रजाती नंतरची.
+Cockroach has 3 pairs of legs and 2 pairs of wings. | झुरळाला पायांच्या 3, पंखांच्या 2 जोड्या. || Its egg case (ootheca) has 14 to 16 eggs. | त्याच्या अंडकोशात (ootheca) 14 ते 16 अंडी. || Young ones are nymphs. | पिल्ले म्हणजे nymph.
+#R20-87
+The colossal squid (<i>Mesonychoteuthis hamiltoni</i>) is the heaviest invertebrate, about 495 kg. The giant squid is longer but lighter.
+Colossal squid (<i>Mesonychoteuthis hamiltoni</i>) सर्वात जड अपृष्ठवंशीय, सुमारे 495 kg. Giant squid लांब पण हलका.
+Colossal squid (कोलोसल स्क्विड): Heaviest || Giant squid (जायंट स्क्विड): <i>Architeuthis</i> | longer || Cuttlefish (कटलफिश): <i>Sepia</i> || Largest animal (सर्वात मोठा प्राणी): Blue whale
+Older books say giant squid. By weight the record is now with the colossal squid, and the key follows it.
+जुनी पुस्तके giant squid म्हणतात. वजनानुसार आता colossal squid; सूची तेच मानते.
+It has the largest eyes of all animals. | सर्व प्राण्यांत त्याचे डोळे सर्वात मोठे. || It lives in the Antarctic sea. | तो अंटार्क्टिक समुद्रात. || All are cephalopod molluscs. | सर्व cephalopod molluscs.
+#B19-77
+Flatworms are flat, have three germ layers (triploblastic) and no body cavity (acoelomate).
+चपटे कृमी: शरीर चपटे, तीन जननस्तर (triploblastic), देहगुहा नाही (acoelomate).
+Diploblastic (द्विस्तरीय): Porifera, Coelenterata || Acoelomate (अदेहगुहा): Platyhelminthes || Pseudocoelomate (आभासी): Nematoda || Coelomate (देहगुहायुक्त): Annelida onwards
+"Flat" is in every option. Decide by layers first and then the cavity.
+"चपटे" सर्वत्र. आधी स्तर, मग देहगुहा पाहा.
+Examples: <i>Planaria</i>, liver fluke, tapeworm. | उदा. <i>Planaria</i>, liver fluke, पट्टकृमी. || They excrete by flame cells. | उत्सर्जन flame cells ने. || Most are hermaphrodite. | बहुतेक उभयलिंगी.
+#B19-78
+Binary fission is asexual: one <i>Amoeba</i> divides into two. So only one parent is needed.
+द्विविभाजन अलैंगिक: एका <i>Amoeba</i> चे दोन. म्हणून एकच जनक.
+Asexual (अलैंगिक): One parent | same as parent || Sexual (लैंगिक): Two parents mostly | variety || Fission (विभाजन): <i>Amoeba</i>, bacteria || Budding (कलिकायन): <i>Hydra</i>, yeast
+Binary means two, but these are the daughters and not the parents.
+Binary म्हणजे दोन, पण ती संतती; जनक नाही.
+The parent itself ends, so <i>Amoeba</i> is called immortal. | जनक उरत नाही, म्हणून <i>Amoeba</i> ला अमर म्हणतात. || <i>Plasmodium</i> has multiple fission. | <i>Plasmodium</i> मध्ये बहुविभाजन. || In bad times <i>Amoeba</i> forms a cyst. | प्रतिकूल काळात <i>Amoeba</i> कोष (cyst) बनवते.
+#C19-78
+Malpighian tubules are the excretory organs of the cockroach. Likewise the earthworm has nephridia.
+Malpighian नलिका हे झुरळाचे उत्सर्जन अवयव. तसे गांडुळाचे nephridia.
+Cockroach (झुरळ): Malpighian tubules | uric acid || Earthworm (गांडूळ): Nephridia | urea, ammonia || Flatworm (चपटे कृमी): Flame cells || Prawn (कोळंबी): Green glands || Scorpion (विंचू): Coxal glands || Man (मानव): Kidney
+Typhlosole and clitellum are also of the earthworm, but for absorption and cocoon making.
+Typhlosole, clitellum ही गांडुळाचेच, पण शोषण आणि कोष निर्मितीसाठी.
+Clitellum is at segments 14 to 16. | Clitellum खंड 14 ते 16 मध्ये. || Malpighian tubules open where midgut and hindgut join. | Malpighian नलिका मध्य-पश्च आतड्याच्या संगमावर. || <i>Amoeba</i> removes waste by diffusion. | <i>Amoeba</i> विसरणाने उत्सर्जन करते.
+#C19-79
+All vertebrates are chordates, so (a) is right. Ostrich and penguin do not fly, many insects are not parasites, and octopus has no outer shell.
+सर्व पृष्ठवंशीय हे chordates; (a) बरोबर. शहामृग, पेंग्विन उडत नाहीत; अनेक कीटक परजीवी नाहीत; octopus ला बाह्य कवच नाही.
+Vertebrate (पृष्ठवंशीय): Notochord becomes backbone || Chordate but not vertebrate (फक्त chordate): <i>Amphioxus</i>, <i>Herdmania</i> || Flightless birds (न उडणारे पक्षी): Ostrich, emu, kiwi, penguin || No shell (कवच नाही): Octopus, slug
+"All" makes a statement easy to break. One exception is enough.
+"सर्व" असलेले विधान एका अपवादाने चूक ठरते.
+Not all chordates are vertebrates. | सर्व chordates पृष्ठवंशीय नसतात. || Honey bee and silkworm are useful insects. | मधमाशी, रेशीमकिडा उपयोगी कीटक. || <i>Sepia</i> has an inner shell (cuttlebone). | <i>Sepia</i> मध्ये आंतरिक कवच (cuttlebone).
+#B18-78
+<i>Fasciola hepatica</i> is the liver fluke (b) and <i>Nereis chilkaensis</i> the ragworm (d). <i>Taenia solium</i> is the pork tapeworm and <i>Ancylostoma</i> the hookworm; (a) and (c) are exchanged.
+<i>Fasciola hepatica</i> म्हणजे liver fluke (b), <i>Nereis chilkaensis</i> ragworm (d). <i>Taenia solium</i> पट्टकृमी, <i>Ancylostoma</i> अंकुशकृमी; (a), (c) मध्ये नावे उलट.
+<i>Taenia</i> (टीनिया): Tapeworm | pork || <i>Ancylostoma</i> (अँकिलोस्टोमा): Hookworm | through bare feet || <i>Ascaris</i> (ॲस्कॅरिस): Roundworm || <i>Wuchereria</i> (वुचेरेरिया): Filaria || <i>Enterobius</i> (एन्टेरोबियस): Pinworm
+Two names are swapped on purpose. If (a) is wrong, (c) is wrong too.
+दोन नावे मुद्दाम बदलली. (a) चूक तर (c) ही चूक.
+Hookworm causes anaemia. | अंकुशकृमीमुळे ॲनिमिया. || Cysts of tapeworm in the brain cause fits. | पट्टकृमीच्या cyst मेंदूत गेल्यास फिट्स. || Chilka is a lake of Odisha. | चिलिका हे ओडिशातील सरोवर.
+#C18-52
+Organs first appear in Platyhelminthes. Protozoa are at the cell level, Porifera at the cellular level and Coelenterata at the tissue level.
+अवयव प्रथम Platyhelminthes मध्ये. Protozoa जीवद्रव्य स्तर, Porifera पेशी स्तर, Coelenterata ऊती स्तर.
+Protoplasmic (जीवद्रव्य स्तर): Protozoa || Cellular (पेशी स्तर): Porifera || Tissue (ऊती स्तर): Coelenterata || Organ (अवयव स्तर): Platyhelminthes || Organ system (संस्था स्तर): Nematoda onwards
+<i>Hydra</i> has a mouth and tentacles, which look like organs. It is only at the tissue level.
+<i>Hydra</i> ला तोंड, स्पर्शक असल्याने अवयव वाटतात; ती ऊती स्तरावर.
+Complete food canal first appears in Nematoda. | पूर्ण अन्ननलिका प्रथम Nematoda मध्ये. || True segments first appear in Annelida. | खरी खंडरचना प्रथम Annelida मध्ये. || <i>Planaria</i> shows great regeneration. | <i>Planaria</i> मध्ये पुनरुद्भवन क्षमता मोठी.
+#C18-53
+The abdomen of the cockroach has 10 terga (upper plates) and 9 sterna (lower plates).
+झुरळाच्या उदरात 10 terga (वरच्या पट्ट्या) आणि 9 sterna (खालच्या पट्ट्या).
+Tergum (टर्गम): Upper | 10 || Sternum (स्टर्नम): Lower | 9 || Pleura (प्लुरा): Side || Visible in female (मादीत दिसणाऱ्या): 7 sterna || Anal styles (ॲनल स्टाइल): Only in male
+10-10 looks natural as there are 10 segments. The 10th sternum is not there.
+10 खंड म्हणून 10-10 वाटते. दहावा sternum नसतो.
+Anal cerci are in both sexes. | Anal cerci नर-मादी दोघांत. || Cockroach has 10 pairs of spiracles. | झुरळाला श्वसनरंध्रांच्या 10 जोड्या. || Eye gives a mosaic vision. | डोळ्यातून mosaic दृष्टी.
+#R17-61
+<i>Pholas</i> (rock borer), <i>Pila</i> and cuttlefish are all molluscs. The other groups mix phyla.
+<i>Pholas</i> (खडक पोखरणारा), <i>Pila</i>, cuttlefish सर्व molluscs. इतर गटांत वेगवेगळे संघ.
+Sea-fan, sea-pen (सी-फॅन, सी-पेन): Coelenterata || Sea-star (सी-स्टार): Echinodermata || Silverfish (सिल्व्हरफिश): Insect || Acornworm (एकॉर्नवर्म): Hemichordata || Clamworm (क्लॅमवर्म): Annelida
+Names have the same word: sea, fish, worm. Same name does not mean same group.
+नावांत समान शब्द: sea, fish, worm. नाव सारखे म्हणजे गट सारखा नाही.
+Acornworm is <i>Balanoglossus</i>. | Acornworm म्हणजे <i>Balanoglossus</i>. || <i>Teredo</i> is the shipworm, a mollusc. | <i>Teredo</i> म्हणजे shipworm, mollusc. || Jellyfish, starfish, silverfish are not fish. | Jellyfish, starfish, silverfish मासे नाहीत.
+#B17-79
+Oligochaeta (earthworm) and Hirudinea (leech) have both sexes in one animal. In Polychaeta (<i>Nereis</i>) the sexes are separate.
+Oligochaeta (गांडूळ) आणि Hirudinea (जळू) उभयलिंगी. Polychaeta (<i>Nereis</i>) मध्ये लिंगे वेगळी.
+Polychaeta (पॉलिकीटा): <i>Nereis</i> | many setae | separate sexes || Oligochaeta (ऑलिगोकीटा): Earthworm | few setae || Hirudinea (हिरुडिनिया): Leech | no setae | 33 segments || Archiannelida (आर्किॲनेलिडा): <i>Polygordius</i>
+Three options have Polychaeta or Archiannelida. Strike those off.
+तीन पर्यायांत Polychaeta किंवा Archiannelida. ते बाद करा.
+Two earthworms still exchange sperms. | तरीही दोन गांडुळे शुक्रपेशींची देवाणघेवाण करतात. || Leech gives hirudin. | जळू hirudin सोडते. || Both have a clitellum. | दोघांत clitellum असते.
+#I16-79
+<i>Plasmodium</i>, which causes malaria, is a one-celled animal of phylum Protozoa, class Sporozoa.
+मलेरिया करणारा <i>Plasmodium</i> एकपेशीय; संघ Protozoa, वर्ग Sporozoa.
+<i>Plasmodium</i> (प्लाझ्मोडियम): Malaria || <i>Trypanosoma</i> (ट्रिपॅनोसोमा): Sleeping sickness || <i>Leishmania</i> (लेशमॅनिया): Kala-azar || <i>Entamoeba</i> (एन्टामिबा): Dysentery || <i>Giardia</i> (जिआर्डिया): Diarrhoea
+The mosquito is an arthropod and carries malaria. The cause is <i>Plasmodium</i>.
+डास हा Arthropoda आणि वाहक. कारण <i>Plasmodium</i>.
+Ronald Ross found it in a mosquito in 1897. | Ronald Ross यांनी 1897 मध्ये डासात शोधला. || <i>P. falciparum</i> is the most dangerous. | <i>P. falciparum</i> सर्वात घातक. || World Malaria Day is 25 April. | जागतिक मलेरिया दिन 25 एप्रिल.
+#S16-77
+Leech: Annelida. Octopus: Mollusca. Dogfish: Pisces. <i>Stegosaurus</i>: Reptilia, a dinosaur. So a-iv, b-iii, c-i, d-ii.
+जळू: Annelida. Octopus: Mollusca. Dogfish: Pisces. <i>Stegosaurus</i>: Reptilia (डायनासोर). म्हणून a-iv, b-iii, c-i, d-ii.
+Dogfish (डॉगफिश): Small shark | <i>Scoliodon</i> || Octopus (ऑक्टोपस): Devil fish | mollusc || Leech (जळू): Ringed body || <i>Stegosaurus</i> (स्टेगोसॉरस): Plates on back
+Dogfish is a real fish, unlike starfish or cuttlefish.
+Dogfish खरोखर मासा, starfish किंवा cuttlefish नाहीत.
+Saurus means lizard. | Saurus म्हणजे सरडा. || Dinosaurs died out about 6.6 crore years ago. | डायनासोर सुमारे 6.6 कोटी वर्षांपूर्वी नष्ट. || <i>Rajasaurus</i> fossils were found in Gujarat. | <i>Rajasaurus</i> चे जीवाश्म गुजरातमध्ये.
+#S16-78
+Ciliates such as <i>Paramecium</i> have two nuclei: a large macronucleus for daily work and a small micronucleus for reproduction.
+<i>Paramecium</i> सारख्या ciliates मध्ये दोन केंद्रके: मोठे macronucleus दैनंदिन कार्यासाठी, लहान micronucleus प्रजननासाठी.
+Ciliata (सिलिएटा): <i>Paramecium</i>, <i>Vorticella</i> || Flagellata (फ्लॅजेलाटा): <i>Euglena</i>, <i>Trypanosoma</i> || Sarcodina (सार्कोडिना): <i>Amoeba</i> || Sporozoa (स्पोरोझोआ): <i>Plasmodium</i> | parasites
+The classes are named after movement; the nucleus point is extra. Two nuclei: Ciliata.
+वर्ग चलनावरून; केंद्रकाचा मुद्दा वेगळा. दोन केंद्रके: Ciliata.
+<i>Paramecium</i> is the slipper animalcule. | <i>Paramecium</i> म्हणजे slipper animalcule. || It shows conjugation. | त्यात संयुग्मन होते. || <i>Balantidium coli</i> is a ciliate parasite of man. | <i>Balantidium coli</i> हा मानवातील ciliate परजीवी.
+#S16-79
+Gastropods (snails) have a single-valved, mostly coiled shell. Mussels and oysters have two valves.
+Gastropoda (गोगलगाय) मध्ये एकझडपी, बहुधा गुंडाळलेले कवच. शिंपल्यांना दोन झडपा.
+Gastropoda (गॅस्ट्रोपोडा): One valve | univalve || Pelecypoda (पेलेसिपोडा): Two | bivalve || <i>Chiton</i> (कायटॉन): Eight plates || <i>Octopus</i> (ऑक्टोपस): None
+Double is for bivalves. Think of a conch: one piece.
+दुहेरी म्हणजे bivalve. शंख आठवा: एकच तुकडा.
+Gastropod means stomach-foot. | Gastropod म्हणजे पोट-पाय. || A slug is a snail without shell. | Slug म्हणजे कवच नसलेली गोगलगाय. || <i>Pila</i> has an operculum to close the shell. | <i>Pila</i> ला कवच बंद करणारे operculum.
+#A15-77
+The silverfish (<i>Lepisma</i>) is a wingless insect. It eats the starch and glue of old books and clothes.
+Silverfish (<i>Lepisma</i>, कसर) हा पंखहीन कीटक. जुन्या पुस्तकांतील, कपड्यांतील खळ आणि डिंक खातो.
+Silverfish (सिल्व्हरफिश): Insect | order Thysanura || Jellyfish (जेलीफिश): Coelenterate || Starfish (स्टारफिश): Echinoderm || Cuttlefish (कटलफिश): Mollusc || Real fish (खरे मासे): Flying fish, dogfish, sea horse
+The name takes us to rocks, algae and fishes. It is not of water at all.
+नावामुळे खडक, शैवाल, मासे आठवतात. तो पाण्यात राहतच नाही.
+It has no metamorphosis (ametabolous). | त्यात रूपांतरण नाही (ametabolous). || Naphthalene balls keep it away. | डांबर गोळ्यांनी दूर राहतो. || It can live long without food. | तो अन्नाशिवाय बराच काळ जगतो.
+#S15-80
+The adult starfish can be cut into equal halves along five lines, so it has radial symmetry. Frog and fish are bilateral.
+प्रौढ तारामासा पाच रेषांवर समान भागांत कापता येतो: अरीय सममिती. बेडूक, मासा द्विपार्श्व.
+Radial (अरीय): Starfish adult, <i>Hydra</i>, jellyfish || Bilateral (द्विपार्श्व): Frog, fish, man, insect || Asymmetrical (असममित): <i>Amoeba</i>, most sponges, <i>Pila</i>
+<i>Pila</i> has a coiled body and shows no clear symmetry. It is the near trap.
+<i>Pila</i> चे शरीर गुंडाळलेले; स्पष्ट सममिती नाही.
+The larva of starfish is bilateral. | तारामाशाची डिंभ द्विपार्श्व. || It is called pentamerous symmetry. | याला पंचअरीय सममिती म्हणतात. || Starfish pushes its stomach out to eat. | तारामासा जठर बाहेर काढून खातो.
+#S15-81
+Two pairs of antennae, eyes on stalks and gills are marks of Crustacea. The crab is one of them.
+शृंगिकांच्या दोन जोड्या, देठावरील डोळे, कल्ले ही Crustacea ची लक्षणे. खेकडा त्यातील.
+Crustacea (कवचधारी): 2 pairs antennae | gills | crab, prawn || Insecta (कीटक): 1 pair | 3 pairs legs | butterfly || Myriapoda (बहुपाद): 1 pair | centipede || Arachnida (अष्टपाद): No antennae | 4 pairs legs | scorpion, spider
+Butterfly also has compound eyes, but not on stalks, and it has no gills.
+फुलपाखरालाही संयुक्त डोळे, पण देठावर नाहीत; कल्लेही नाहीत.
+Crab has 5 pairs of legs: Decapoda. | खेकड्याला पायांच्या 5 जोड्या: Decapoda. || Prawn has 19 pairs of appendages. | कोळंबीला 19 जोड्या उपांगे. || Barnacles are also crustaceans. | Barnacle ही crustacean.
+#A14-78
+The spider has 8 legs and 2 body parts, so it is an arachnid. Insects have 6 legs and 3 parts.
+कोळ्याला 8 पाय आणि शरीराचे 2 भाग; तो arachnid. कीटकांना 6 पाय, 3 भाग.
+Insect (कीटक): 6 legs | head, thorax, abdomen | antennae || Arachnid (अष्टपाद): 8 legs | 2 parts | no antennae || Examples (उदाहरणे): Spider, scorpion, tick, mite
+The bed bug has no wings, so it is doubted. It has 6 legs and is an insect.
+ढेकणाला पंख नाहीत म्हणून शंका. त्याला 6 पाय, तो कीटक.
+Spider silk is a protein. | कोळ्याचे जाळे प्रथिनाचे. || Spiders breathe by book lungs. | कोळी book lungs ने श्वसन करतात. || Crab and prawn are not insects either. | खेकडा, कोळंबीही कीटक नाहीत.
+#A13-79
+The earthworm's body has rings (segments), so it belongs to Annelida.
+गांडुळाचे शरीर वलयांकित, म्हणून संघ Annelida.
+Annelida (वलयी): Earthworm, leech, <i>Nereis</i> || Nematoda (सूत्रकृमी): Round, no rings | <i>Ascaris</i> || Platyhelminthes (चपटे कृमी): Tapeworm || Segments (खंड): 100 to 120 in earthworm
+Worm is not a phylum. There are flat, round and ringed worms.
+"कृमी" हा संघ नाही. चपटे, गोल आणि वलयी वेगळे.
+Darwin called it the ploughman of nature. | डार्विन यांनी त्याला निसर्गाचा नांगरणारा म्हटले. || <i>Eisenia fetida</i> is used for vermicompost. | गांडूळखतासाठी <i>Eisenia fetida</i>. || Its blood has haemoglobin in plasma. | त्याच्या रक्तद्रवात हिमोग्लोबिन.
+#S13-80
+Scorpions give birth to living young ones, so they are viviparous. The mother carries them on her back.
+विंचू जिवंत पिल्लांना जन्म देतो, म्हणून जरायुज (viviparous). आई पिल्लांना पाठीवर वाहते.
+Oviparous (अंडज): Cockroach, spider, birds || Viviparous (जरायुज): Scorpion, mammals || Ovoviviparous (अंडजरायुज): Many sharks, some vipers || Scorpion (विंचू): Arachnid | 8 legs
+Nearly all arthropods lay eggs, so (1) is natural. The scorpion is the exception.
+जवळजवळ सर्व संधिपाद अंडी घालतात; विंचू अपवाद.
+Scorpions glow under ultraviolet light. | विंचू अतिनील प्रकाशात चमकतो. || The sting is at the end of the tail (telson). | नांगी शेपटीच्या टोकाला (telson). || Dr Himmatrao Bawaskar of Mahad worked on its treatment. | महाडचे डॉ. हिम्मतराव बावसकर यांनी विंचूदंशावर उपचार शोधला.
+#S11-29
+The snail has a soft body with a shell and a muscular foot, so it is a mollusc.
+गोगलगाईचे शरीर मऊ, कवच आणि स्नायुमय पाद; म्हणून Mollusca.
+Mollusca (मृदुकाय): Snail, octopus, mussel || Arthropoda (संधिपाद): Joint legs || Echinodermata (कंटकचर्मी): Spines, only sea || Nematoda (सूत्रकृमी): Round worms
+It has a hard cover like a crab, but no jointed legs.
+खेकड्यासारखे कठीण कवच, पण सांधेयुक्त पाय नाहीत.
+Giant African snail harms crops. | आफ्रिकन गोगलगाय पिकांचे नुकसान करते. || Metaldehyde bait kills snails. | गोगलगायींसाठी metaldehyde आमिष. || Snail carries the fluke of schistosomiasis. | गोगलगाय schistosomiasis चा वाहक.

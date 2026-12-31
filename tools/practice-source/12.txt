@@ -1,0 +1,220 @@
+#P12-1|12|3
+Match the phylum with its special structure:<br>(a) Porifera (b) Coelenterata (c) Platyhelminthes (d) Echinodermata<br>(i) Flame cells (ii) Tube feet (iii) Choanocytes (iv) Cnidoblasts
+संघ आणि वैशिष्ट्यपूर्ण रचना जुळवा:<br>(a) Porifera (b) Coelenterata (c) Platyhelminthes (d) Echinodermata<br>(i) Flame cells (ii) नलिकापाद (iii) Choanocytes (iv) Cnidoblasts
+a-iv, b-iii, c-i, d-ii|a-iii, b-i, c-iv, d-ii|a-iii, b-iv, c-i, d-ii|a-iii, b-iv, c-ii, d-i
+=
+Sponges have collar cells (choanocytes), coelenterates stinging cells (cnidoblasts), flatworms flame cells and echinoderms tube feet.
+स्पंजात choanocytes, coelenterata मध्ये दंशपेशी (cnidoblasts), चपट्या कृमींत flame cells, कंटकचर्मींत नलिकापाद.
+Choanocyte (कोॲनोसाइट): Water current, food || Cnidoblast (निडोब्लास्ट): Defence, prey || Flame cell (ज्योत पेशी): Excretion || Tube feet (नलिकापाद): Movement || Radula (रॅड्युला): Mollusca | scraping
+Choanocyte and cnidoblast both begin with C. "Knide" means nettle, so it stings.
+दोन्ही C ने सुरू. "Knide" म्हणजे खाजकुइली: दंश.
+These cells are found in no other phylum. | या पेशी इतर संघांत नसतात. || Ctenophora have comb plates. | Ctenophora मध्ये comb plates. || Annelida have nephridia. | Annelida मध्ये nephridia.
+#P12-2|12|1
+Which is an insect?
+कीटक कोणता?
+Termite|Tick|Scorpion|Prawn
+वाळवी|गोचीड|विंचू|कोळंबी
+The termite has six legs and three body parts. Tick and scorpion have eight legs (Arachnida) and prawn is a crustacean.
+वाळवीला सहा पाय, शरीराचे तीन भाग. गोचीड, विंचू यांना आठ पाय (Arachnida); कोळंबी crustacean.
+Insecta (कीटक): 6 legs || Arachnida (अष्टपाद): 8 legs || Crustacea (कवचधारी): 10 or more | gills || Chilopoda, Diplopoda (बहुपाद): Many
+A tick is small and sucks blood like a bug. Count its legs: eight.
+गोचीड ढेकणासारखे रक्त पिते, पण पाय आठ.
+Kyasanur forest disease spreads by ticks. | Kyasanur forest disease गोचिडीमुळे. || Termites live in colonies with a queen. | वाळवी राणीसह वसाहतीत. || Insects are the only invertebrates that fly. | अपृष्ठवंशीयांत फक्त कीटक उडतात.
+#P12-3|12|4
+Consider the statements:<br>(a) Sponges are the simplest many-celled animals.<br>(b) Tapeworm has no digestive system.<br>(c) <i>Ascaris</i> has separate male and female.<br>Which are correct?
+विधानांचा विचार करा:<br>(a) स्पंज हे सर्वात साधे बहुपेशीय प्राणी.<br>(b) पट्टकृमीला पचनसंस्था नसते.<br>(c) <i>Ascaris</i> मध्ये नर-मादी वेगळे.<br>कोणती बरोबर?
+(a) only|(a) and (b)|(b) and (c)|(a), (b) and (c)
+फक्त (a)|(a) आणि (b)|(b) आणि (c)|(a), (b) आणि (c)
+Sponges have cells but no tissues. The tapeworm takes digested food through its skin, so it needs no gut. In <i>Ascaris</i> the female is longer and the male has a curved tail.
+स्पंजांत पेशी आहेत, ऊती नाहीत. पट्टकृमी त्वचेतून पचलेले अन्न घेतो, म्हणून अन्ननलिका नाही. <i>Ascaris</i> मध्ये मादी लांब, नराची शेपटी वाकडी.
+Tapeworm (पट्टकृमी): No gut | hermaphrodite || <i>Ascaris</i> (जंत): Full gut | separate sexes || Sponge (स्पंज): Pores | no organs
+An animal without a gut seems impossible. A parasite living in digested food can do so.
+पचनसंस्थेशिवाय प्राणी अशक्य वाटतो. पचलेल्या अन्नात राहणाऱ्या परजीवीला शक्य.
+Tapeworm may be 3 to 5 m long. | पट्टकृमी 3 ते 5 m लांब. || <i>Ascaris</i> spreads by eggs on dirty hands. | <i>Ascaris</i> अस्वच्छ हातांतील अंड्यांमुळे. || Albendazole kills these worms. | Albendazole ने कृमी मरतात.
+#P12-4|12|2
+Metamorphosis of the butterfly takes place in which order?
+फुलपाखराचे रूपांतरण कोणत्या क्रमाने होते?
+Egg, pupa, larva, adult|Egg, larva, pupa, adult|Larva, egg, pupa, adult|Egg, nymph, pupa, adult
+अंडे, कोश, अळी, प्रौढ|अंडे, अळी, कोश, प्रौढ|अळी, अंडे, कोश, प्रौढ|अंडे, nymph, कोश, प्रौढ
+Egg gives a caterpillar (larva), which feeds and becomes a chrysalis (pupa), from which the adult comes out. This is complete metamorphosis.
+अंड्यातून अळी, ती खाऊन कोश (pupa) बनवते, त्यातून प्रौढ. हे पूर्ण रूपांतरण.
+Complete (पूर्ण): Butterfly, housefly, mosquito, bee | 4 stages || Incomplete (अपूर्ण): Cockroach, grasshopper | egg, nymph, adult || None (नाही): Silverfish
+A nymph and a pupa never come in the same insect.
+Nymph आणि pupa एकाच कीटकात कधीच नसतात.
+Larva does the harm to crops. | पिकांचे नुकसान अळी करते. || Silk is got from the cocoon of the silkworm. | रेशीम कोशातून मिळते. || Blue Mormon is the State butterfly of Maharashtra. | Blue Mormon (निलवंत) महाराष्ट्राचे राज्य फुलपाखरू.
+#P12-5|12|1
+Assertion (A): Earthworms come out on the soil in heavy rain.<br>Reason (R): Earthworms breathe through moist skin and get less air in soil filled with water.
+विधान (A): मुसळधार पावसात गांडुळे जमिनीवर येतात.<br>कारण (R): गांडुळे ओल्या त्वचेने श्वसन करतात आणि पाणी भरलेल्या मातीत हवा कमी मिळते.
+Both are true and (R) explains (A)|Both are true but (R) does not explain (A)|(A) is true, (R) is false|(A) is false, (R) is true
+दोन्ही बरोबर आणि (R) हे (A) चे स्पष्टीकरण|दोन्ही बरोबर पण (R) हे (A) चे स्पष्टीकरण नाही|(A) बरोबर, (R) चूक|(A) चूक, (R) बरोबर
+Water fills the air gaps of soil. As the earthworm has no lungs and takes oxygen through its skin, it comes up for air.
+पाणी मातीतील हवेच्या जागा भरते. फुप्फुसे नसल्याने आणि त्वचेने ऑक्सिजन घेत असल्याने गांडूळ वर येते.
+Skin (त्वचा): Earthworm, leech, frog too || Trachea (श्वासनलिका): Insects || Gills (कल्ले): Prawn, fish || Book lungs (पुस्तकी फुप्फुसे): Scorpion, spider || Body surface (शरीर पृष्ठ): <i>Amoeba</i>
+If the skin dries, the earthworm dies. So it avoids sunlight.
+त्वचा कोरडी झाल्यास गांडूळ मरते; म्हणून ते ऊन टाळते.
+Its castings are rich manure. | त्याची विष्ठा उत्तम खत. || It has no ears but feels vibration. | त्याला कान नाहीत, पण कंपने जाणवतात. || The first bait of anglers is the earthworm. | गळाला आमिष म्हणून गांडूळ वापरतात.
+#P12-6|12|4
+Which parasite reaches man through half-cooked pork?
+अर्धवट शिजलेल्या डुकराच्या मांसातून माणसात येणारा परजीवी कोणता?
+<i>Ascaris</i>|<i>Ancylostoma</i>|<i>Wuchereria</i>|<i>Taenia solium</i>
+=
+The larva (cysticercus) of <i>Taenia solium</i> lives in the muscles of the pig. If the meat is not well cooked, it grows into a tapeworm in man.
+<i>Taenia solium</i> ची डिंभ (cysticercus) डुकराच्या स्नायूंत. मांस नीट न शिजल्यास माणसात पट्टकृमी वाढतो.
+<i>Taenia solium</i> (टीनिया सोलियम): Pork || <i>Taenia saginata</i> (टीनिया सॅजिनाटा): Beef || <i>Ascaris</i> (ॲस्कॅरिस): Dirty food || <i>Ancylostoma</i> (अँकिलोस्टोमा): Bare feet || <i>Wuchereria</i> (वुचेरेरिया): <i>Culex</i> bite
+Match each worm with its way in: food, foot or mosquito.
+प्रत्येक कृमीचा प्रवेशमार्ग लक्षात ठेवा: अन्न, पाय, डास.
+Pig is the intermediate host. | डुक्कर हा मध्यस्थ पोषिता. || Head of tapeworm is the scolex with hooks. | पट्टकृमीचे डोके scolex, त्यावर आकडे. || Filaria makes the legs swell: elephantiasis. | Filaria मुळे पाय सुजतात: हत्तीरोग.
+#P12-7|12|2
+The number of legs of a spider is:
+कोळ्याला पाय किती?
+6|8|10|12
+=
+Spiders are arachnids with four pairs of legs, that is, eight.
+कोळी arachnid; पायांच्या चार जोड्या म्हणजे आठ.
+6 (6): Insects || 8 (8): Spider, scorpion, tick, mite || 10 (10): Crab, prawn || 1 pair a segment (खंडाला 1 जोडी): Centipede || 2 pairs a segment (खंडाला 2 जोड्या): Millipede
+6 is marked as the spider is thought to be an insect.
+कोळ्याला कीटक समजून 6 निवडतात.
+Most spiders have 8 simple eyes. | बहुतेक कोळ्यांना 8 साधे डोळे. || Study of spiders is arachnology. | कोळ्यांचा अभ्यास arachnology. || Female black widow may eat the male. | Black widow ची मादी नराला खाऊ शकते.
+#P12-8|12|3
+Which of these is <b>not</b> a mollusc?
+Mollusca <b>नसलेला</b> कोणता?
+Octopus|Oyster|Sea urchin|Snail
+ऑक्टोपस|शिंपला|सी अर्चिन|गोगलगाय
+The sea urchin has a spiny skin and is an echinoderm. The other three are soft-bodied molluscs.
+सी अर्चिनची त्वचा काटेरी; तो कंटकचर्मी. इतर तीन मृदुकाय.
+Mollusca (मृदुकाय): Snail, oyster, octopus, squid || Echinodermata (कंटकचर्मी): Sea urchin, starfish, sea cucumber || Cuttlefish (कटलफिश): Mollusc
+Octopus has no shell outside, so it is suspected. It is a cephalopod mollusc.
+Octopus ला बाह्य कवच नाही म्हणून शंका. तो cephalopod mollusc.
+Sea urchin's mouth part is Aristotle's lantern. | सी अर्चिनचे मुखांग Aristotle's lantern. || Echinoderms are nearest to chordates. | कंटकचर्मी chordates च्या सर्वात जवळचे. || Oysters clean sea water. | शिंपले समुद्राचे पाणी स्वच्छ करतात.
+#P12-9|12|1
+Which insect gives us lac?
+लाख (lac) देणारा कीटक कोणता?
+<i>Laccifer (Kerria) lacca</i>|<i>Bombyx mori</i>|<i>Apis indica</i>|<i>Periplaneta americana</i>
+=
+The lac insect lives on kusum, palas and ber trees and gives out a resin, lac, used in bangles, varnish and sealing.
+लाखेचा कीटक कुसुम, पळस, बोर यांवर राहून राळेसारखी लाख स्रवतो; बांगड्या, varnish, सीलसाठी.
+Lac (लाख): <i>Kerria lacca</i> || Silk (रेशीम): <i>Bombyx mori</i> | mulberry || Honey (मध): <i>Apis indica</i> || Cochineal dye (कोचिनील रंग): <i>Dactylopius</i> || Cockroach (झुरळ): <i>Periplaneta</i>
+<i>Bombyx</i> and <i>Apis</i> are also useful insects. See what each gives.
+<i>Bombyx</i>, <i>Apis</i> ही उपयोगी. प्रत्येक काय देतो ते पाहा.
+Jharkhand leads in lac. | लाख उत्पादनात झारखंड आघाडीवर. || Gondia and Gadchiroli also produce it. | गोंदिया, गडचिरोलीतही उत्पादन. || Shellac is purified lac. | Shellac म्हणजे शुद्ध लाख.
+#P12-10|12|2
+Division of labour with a queen, workers and drones is seen in:
+राणी, कामकरी आणि नर असे श्रमविभाजन कोणात?
+cockroach|honey bee|housefly|grasshopper
+झुरळ|मधमाशी|घरमाशी|नाकतोडा
+A hive has one queen that lays eggs, thousands of workers (sterile females) that gather food, and some drones (males).
+पोळ्यात अंडी घालणारी एक राणी, अन्न गोळा करणाऱ्या हजारो कामकरी (वंध्य माद्या), काही नर (drones).
+Queen (राणी): 2n | fed on royal jelly || Worker (कामकरी): 2n | sterile female || Drone (नर): n | from unfertilised egg || Dance (नृत्य): Karl von Frisch | tells place of food
+Workers are thought to be male. They are female and only they sting.
+कामकरी नर वाटतात; त्या माद्या असतात आणि त्याच डंख करतात.
+Honey has mostly glucose and fructose. | मधात मुख्यतः glucose आणि fructose. || World Bee Day is 20 May. | जागतिक मधमाशी दिन 20 मे. || Manghar in Satara is India's first honey village. | साताऱ्यातील मांघर हे भारतातील पहिले मधाचे गाव.
+#P12-11|12|4
+A connecting link between Annelida and Arthropoda is:
+Annelida आणि Arthropoda यांना जोडणारा दुवा कोणता?
+<i>Balanoglossus</i>|<i>Euglena</i>|<i>Archaeopteryx</i>|<i>Peripatus</i>
+=
+<i>Peripatus</i> has a soft ringed body with nephridia like annelids, and claws, tracheae and haemocoel like arthropods.
+<i>Peripatus</i> मध्ये annelida सारखे मऊ शरीर, nephridia आणि arthropoda सारखे नखर, tracheae, haemocoel.
+<i>Peripatus</i> (पेरिपॅटस): Annelida + Arthropoda || <i>Archaeopteryx</i> (आर्किऑप्टेरिक्स): Reptile + bird || <i>Euglena</i> (युग्लीना): Plant + animal || <i>Balanoglossus</i> (बॅलॅनोग्लॉसस): Non-chordate + chordate || <i>Neopilina</i> (निओपिलिना): Annelida + Mollusca || Platypus (प्लॅटिपस): Reptile + mammal
+All four options are links. The pair in the question decides.
+चारही पर्याय जोडणारे दुवे. प्रश्नातील जोडी निर्णायक.
+<i>Archaeopteryx</i> is known from fossils of Germany. | <i>Archaeopteryx</i> चे जीवाश्म जर्मनीत. || Viruses link the living and non-living. | विषाणू सजीव-निर्जीव दुवा. || <i>Proterospongia</i> links Protozoa and Porifera. | <i>Proterospongia</i>: Protozoa + Porifera.
+#P12-12|12|3
+Coral reefs are made by animals of phylum:
+प्रवाळ खडक कोणत्या संघातील प्राणी तयार करतात?
+Mollusca|Porifera|Coelenterata|Echinodermata
+=
+Coral polyps are tiny coelenterates that build cups of calcium carbonate. Lakhs of them together form a reef.
+प्रवाळ polyp हे लहान coelenterates; calcium carbonate चे कप बनवतात. लाखो मिळून प्रवाळ खडक.
+Fringing reef (किनारी): Near shore | Gulf of Mannar || Barrier reef (रोधक): Away from shore | Great Barrier Reef || Atoll (कंकणाकृती): Ring | Lakshadweep || Red coral (पोवळे): <i>Corallium</i>
+Shell is made by molluscs too, of the same calcium carbonate. Reefs are of corals.
+Mollusca चे कवचही calcium carbonate चे. खडक मात्र प्रवाळांचे.
+Heat drives out the algae: coral bleaching. | उष्णतेने शैवाल निघून जाते: coral bleaching. || These algae are zooxanthellae. | हे शैवाल zooxanthellae. || Reefs are the rainforests of the sea. | प्रवाळ खडक म्हणजे समुद्रातील वर्षावने.
+#P12-13|12|2
+Arrange the phyla from simple to complex:
+संघ साध्याकडून जटिलतेकडे लावा:
+Porifera, Protozoa, Annelida, Coelenterata|Protozoa, Porifera, Coelenterata, Annelida|Protozoa, Coelenterata, Porifera, Annelida|Annelida, Coelenterata, Porifera, Protozoa
+=
+Protozoa have one cell, Porifera many cells without tissues, Coelenterata tissues, and Annelida organ systems with a true body cavity.
+Protozoa एकपेशीय, Porifera बहुपेशीय पण ऊती नाहीत, Coelenterata ऊती, Annelida अवयव संस्था आणि खरी देहगुहा.
+Full order (पूर्ण क्रम): Protozoa, Porifera, Coelenterata, Ctenophora, Platyhelminthes, Nematoda, Annelida, Arthropoda, Mollusca, Echinodermata, Hemichordata || Last level (सर्वोच्च स्तर): Organ system
+Porifera and Coelenterata change places in option (3). Sponges have no tissue, so they come first.
+पर्याय (3) मध्ये Porifera-Coelenterata उलट. स्पंजांत ऊती नाहीत, म्हणून आधी.
+Learn: the first letters P P C C P N A A M E H. | सूत्र: पहिली अक्षरे P P C C P N A A M E H. || The body cavity is the coelom. | देहगुहा म्हणजे coelom. || Echinoderms are higher but live only in the sea. | कंटकचर्मी उच्च, पण फक्त समुद्रात.
+#P12-14|12|1
+The blood of a cockroach is colourless because it has no:
+झुरळाचे रक्त रंगहीन असते, कारण त्यात नसते:
+haemoglobin|water|white cells|salts
+हिमोग्लोबिन|पाणी|श्वेत पेशी|क्षार
+Cockroach blood (haemolymph) has plasma and white cells but no pigment for oxygen. Oxygen goes directly to the cells by tracheae.
+झुरळाच्या रक्तात (haemolymph) plasma आणि श्वेत पेशी, पण ऑक्सिजन वाहणारे रंगद्रव्य नाही. ऑक्सिजन tracheae मधून थेट पेशींत.
+Cockroach (झुरळ): White blood | tracheae || Earthworm (गांडूळ): Red | haemoglobin in plasma || Prawn, octopus (कोळंबी, ऑक्टोपस): Blue | haemocyanin || Man (मानव): Red | haemoglobin in cells
+Red blood is not needed when the air tubes reach each cell.
+हवा थेट पेशींत पोहोचत असल्याने लाल रक्ताची गरज नाही.
+Cockroach's heart has 13 chambers. | झुरळाच्या हृदयाला 13 कप्पे. || It can live a week without its head. | डोक्याशिवाय ते आठवडाभर जगू शकते. || Spiracles are holes for air. | Spiracles म्हणजे हवेची छिद्रे.
+#P12-15|12|4
+Which pair of animal and larva is <b>wrong</b>?
+प्राणी आणि डिंभाची कोणती जोडी <b>चूक</b>?
+Jellyfish: planula|Butterfly: caterpillar|Mosquito: wriggler|Housefly: nymph
+जेलीफिश: planula|फुलपाखरू: caterpillar|डास: wriggler|घरमाशी: nymph
+The larva of the housefly is a maggot. A nymph is the young of a cockroach or grasshopper.
+घरमाशीची डिंभ म्हणजे maggot. Nymph हे झुरळ, नाकतोड्याचे पिल्लू.
+Maggot (मॅगॉट): Housefly || Caterpillar (सुरवंट): Butterfly || Wriggler (विगलर): Mosquito || Grub (ग्रब): Beetle || Tadpole (बेंडकुळी): Frog || Nymph (निम्फ): Cockroach
+Housefly has a pupa stage, so it cannot have a nymph.
+घरमाशीत pupa असतो, म्हणून nymph नसतो.
+Pupa of mosquito is the tumbler. | डासाचा pupa म्हणजे tumbler. || White grub harms sugarcane. | हुमणी (white grub) उसाचे नुकसान करते. || Gambusia fish eats wrigglers. | गप्पी मासे डासांच्या अळ्या खातात.
+#P12-16|12|3
+The animal known as "Portuguese man of war" is:
+"Portuguese man of war" म्हणजे कोणता प्राणी?
+<i>Aurelia</i>|<i>Hydra</i>|<i>Physalia</i>|<i>Sepia</i>
+=
+<i>Physalia</i> is a floating colony of coelenterates with a blue air bag and long stinging threads. It comes to Mumbai's beaches in the monsoon.
+<i>Physalia</i> ही निळ्या हवेच्या पिशवीसह तरंगणारी coelenterata वसाहत; लांब दंशतंतू. पावसाळ्यात मुंबईच्या किनाऱ्यावर येते.
+<i>Physalia</i> (फायसेलिया): Colony | painful sting || <i>Aurelia</i> (ऑरेलिया): Jellyfish | single animal || <i>Velella</i> (व्हेलेला): By-the-wind sailor || <i>Sepia</i> (सेपिया): Cuttlefish
+It looks like a jellyfish but is a colony of many zooids.
+जेलीफिशसारखी दिसते, पण ती अनेक zooids ची वसाहत.
+It shows high polymorphism. | तिच्यात बहुरूपता जास्त. || Blue bottle is its other name. | दुसरे नाव blue bottle. || Do not touch it even when it is dead. | मृत असली तरी स्पर्श करू नये.
+#P12-17|12|1
+Malpighian tubules of insects do the work of:
+कीटकांतील Malpighian नलिका कोणते कार्य करतात?
+excretion|respiration|digestion|circulation
+उत्सर्जन|श्वसन|पचन|रक्ताभिसरण
+They take waste from the blood and send uric acid into the gut, from where it goes out nearly dry. This saves water.
+त्या रक्तातील टाकाऊ घेऊन uric acid आतड्यात सोडतात; ते जवळजवळ कोरडे बाहेर पडते. पाणी वाचते.
+Uric acid (यूरिक आम्ल): Insects, birds, reptiles || Urea (युरिया): Man, frog || Ammonia (अमोनिया): Fish, <i>Hydra</i> || Malpighi (मॅल्पिघी): Italian scientist | tubules, layer of skin
+Malpighian body is of the kidney and Malpighian layer of the skin. In insects it is the tubule.
+Malpighian body मूत्रपिंडात, Malpighian layer त्वचेत. कीटकांत नलिका.
+Spiders also have these tubules. | कोळ्यांतही या नलिका. || Prawn has green glands. | कोळंबीत green glands. || They are named after Marcello Malpighi. | नाव Marcello Malpighi यांच्यावरून.
+#P12-18|12|2
+Which disease and carrier pair is correct?
+रोग आणि वाहकाची बरोबर जोडी कोणती?
+Malaria: <i>Culex</i>|Kala-azar: sand fly|Plague: housefly|Sleeping sickness: bedbug
+मलेरिया: <i>Culex</i>|काला आजार: sand fly|प्लेग: घरमाशी|Sleeping sickness: ढेकूण
+Kala-azar spreads by the sand fly. Malaria spreads by female <i>Anopheles</i>, plague by the rat flea and sleeping sickness by the tsetse fly.
+काला आजार sand fly मुळे. मलेरिया <i>Anopheles</i> मादी, प्लेग उंदरावरील पिसू, sleeping sickness tsetse माशी.
+<i>Anopheles</i> (ॲनॉफेलिस): Malaria || <i>Aedes</i> (एडिस): Dengue, chikungunya, Zika || <i>Culex</i> (क्युलेक्स): Filaria, Japanese encephalitis || Rat flea (पिसू): Plague || Tsetse fly (त्से त्से): Sleeping sickness
+Three mosquitoes, three sets of diseases. Learn them as a table.
+तीन डास, तीन रोगगट. तक्ता पाठ करा.
+Housefly spreads cholera and typhoid. | घरमाशी कॉलरा, विषमज्वर पसरवते. || <i>Aedes</i> bites by day. | <i>Aedes</i> दिवसा चावतो. || Male mosquitoes do not bite. | नर डास चावत नाहीत.
+#P12-19|12|4
+Pearls are formed in an oyster when:
+शिंपल्यात मोती कधी तयार होतो?
+it lays an egg|sea salt dries in it|it eats algae|nacre is laid round a foreign particle
+तो अंडे घालतो|त्यात मीठ सुकते|तो शैवाल खातो|बाह्य कणाभोवती nacre चे थर बसतात
+When a grain or parasite enters between shell and mantle, the mantle covers it with layer after layer of nacre (calcium carbonate). This becomes a pearl.
+कवच आणि mantle यांमध्ये कण किंवा परजीवी शिरल्यास mantle त्यावर nacre (calcium carbonate) चे थर चढवते; मोती बनतो.
+Nacre (नेकर): Mother of pearl | aragonite || Pearl oyster (मोत्याचा शिंपला): <i>Pinctada</i> || Culture pearl (संवर्धित मोती): Bead put by man | Mikimoto || Formula (सूत्र): CaCO₃
+A pearl is not an egg or a stone from the sea bed. It is the oyster's defence.
+मोती हे अंडे किंवा दगड नाही; तो शिंपल्याचा बचाव.
+Vinegar dissolves pearls. | व्हिनेगरमध्ये मोती विरघळतात. || Gulf of Mannar is known for pearls. | मन्नारचे आखात मोत्यांसाठी प्रसिद्ध. || Pearl culture is part of the blue economy. | मोती संवर्धन हा नील अर्थव्यवस्थेचा भाग.
+#P12-20|12|3
+A tapeworm, a roundworm and an earthworm belong to:
+पट्टकृमी, गोलकृमी आणि गांडूळ कोणत्या संघात?
+the same phylum|two phyla|three different phyla|phylum Arthropoda
+एकाच संघात|दोन संघांत|तीन वेगळ्या संघांत|Arthropoda संघात
+Tapeworm is in Platyhelminthes, roundworm (<i>Ascaris</i>) in Nematoda and earthworm in Annelida.
+पट्टकृमी Platyhelminthes, गोलकृमी (<i>Ascaris</i>) Nematoda, गांडूळ Annelida.
+Platyhelminthes (चपटे कृमी): No cavity || Nematoda (गोलकृमी): False cavity || Annelida (वलयी): True cavity | segments || Hemichordata (अर्धमेरुदंडी): Acornworm
+All are called worms. The word tells only the shape.
+सर्वांना "worm" म्हणतात; तो शब्द फक्त आकार सांगतो.
+Silkworm and armyworm are larvae of insects. | Silkworm, armyworm या कीटकांच्या अळ्या. || Ringworm is a fungal disease. | Ringworm हा बुरशीजन्य रोग. || Shipworm is a mollusc. | Shipworm हा mollusc.
