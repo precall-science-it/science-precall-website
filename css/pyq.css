@@ -100,3 +100,15 @@
 .expl li { margin-bottom: .3rem; }
 .expl p + p { margin-top: .45rem; }
 .lang-mr .expl .sep, .lang-en .expl .sep { display: none; }
+
+.t-topic { display: block; }
+.t-top { display: flex; gap: .85rem; align-items: baseline; }
+.t-top .t-name span { display: block; font-weight: 400; }
+.t-links { display: flex; gap: .5rem; flex-wrap: wrap; margin-top: .8rem; }
+.notes h2 { margin: 2rem 0 .8rem; color: var(--s); font-size: 1.35rem; }
+.notes h3 { margin: 1.4rem 0 .5rem; font-size: 1.1rem; }
+.notes p, .notes li { line-height: 1.75; color: var(--text); }
+.notes ul, .notes ol { padding-left: 1.3rem; list-style: revert; margin: .5rem 0 1rem; }
+.notes table { width: 100%; border-collapse: collapse; display: block; overflow-x: auto; margin: 1rem 0; }
+.notes th, .notes td { border: 1px solid var(--border); padding: .5rem .7rem; text-align: left; vertical-align: top; }
+.notes svg, .notes img { max-width: 100%; height: auto; }

@@ -13,7 +13,9 @@ Input:  tools/pyq-source/*.txt, five lines per question:
           exam trap English, exam trap Marathi, three FYQ points (English | Marathi || ...)
         tools/practice-source/NN.txt, our own practice questions: the five question lines (ids PNN-1...)
           followed by the same six explanation lines
-Output: practice/NN-*.html and pyq/NN-*.html, data/pyqs.json (used by the search box). Do not edit these by hand.
+        tools/notes-source/NN.html (optional), the study notes of topic NN as an HTML fragment. Wrap English in
+          class="en" and Marathi in class="mr" lang="mr" so the language switch works. No file = no Notes button.
+Output: topics.html, notes/NN-*.html, practice/NN-*.html and pyq/NN-*.html, data/pyqs.json (used by the search box). Do not edit these by hand.
 """
 import glob, html, json, os, re, sys
 
@@ -269,10 +271,10 @@ def main():
     for q in qs + ps: explain(q)  # stop on a bad line before any page is touched
     os.makedirs('practice', exist_ok=True)
     for f in glob.glob('practice/*.html'): os.remove(f)
+    notes = {t: open(f, encoding='utf8').read() for t in T if os.path.exists(f := f'tools/notes-source/{t:02d}.html')}
     def tabs(t, cur):
-        if not pby[t[0]]: return ''
         a = lambda k, d, n: f'<a{" aria-current=page" if cur == k else ""} href="../{d}/{slug(t)}.html">{n}</a>'
-        return f'<div class="q-tabs">{a("pyq", "pyq", f"PYQs ({len(by[t[0]])})")}{a("prac", "practice", f"Practice MCQs ({len(pby[t[0]])})")}</div>'
+        return f'<div class="q-tabs">{a("notes", "notes", "Notes") if t[0] in notes else ""}{a("pyq", "pyq", f"PYQs ({len(by[t[0]])})")}{a("prac", "practice", f"Practice MCQs ({len(pby[t[0]])})")}</div>'
     for t in TOPICS:
         Q = by[t[0]]; s = S[t[1]]
         flt = ''.join(f'<button type="button" class="filter-btn{" active" if g=="all" else ""}" data-g="{g}">{en} ({len(Q) if g=="all" else sum(q["g"]==g for q in Q)})</button>'
@@ -331,6 +333,60 @@ def main():
         open(f'practice/{slug(t)}.html', 'w', encoding='utf8').write(page(
             f'{t[2]} practice MCQs: MPSC Science | Science PreCall',
             f'{len(Q)} practice MCQs on {t[2]} ({t[3]}) with detailed explanations, in Marathi and English.', body, '../', False))
+    if notes: os.makedirs('notes', exist_ok=True)
+    for f in glob.glob('notes/*.html'): os.remove(f)
+    for t in TOPICS:
+        if t[0] not in notes: continue
+        s = S[t[1]]
+        body = f'''  <div class="page-header">
+    <div class="container"><div class="page-header-content">
+      <div class="breadcrumb"><a href="../index.html">Home</a><span>›</span><a href="../topics.html">Topics</a><span>›</span><span>{s[1]}</span></div>
+      <h1>{t[2]}: notes</h1>
+      <p><span lang="mr">{t[3]}</span> · From the Science PreCall book</p>
+    </div></div>
+  </div>
+  <section class="section pyq-page subj-{t[1]}">
+    <div class="container pyq-narrow">
+      {tabs(t, 'notes')}
+      <div class="pyq-bar">{LANG}</div>
+      <div class="notes">
+{notes[t[0]]}
+      </div>
+{CTA}
+    </div>
+  </section>'''
+        open(f'notes/{slug(t)}.html', 'w', encoding='utf8').write(page(
+            f'{t[2]} notes: MPSC Science | Science PreCall', f'{t[2]} ({t[3]}): MPSC science notes in Marathi and English.', body, '../', False))
+
+    tc = ''
+    for sid, en, mr, ic in SUBJECTS:
+        ts = [t for t in TOPICS if t[1] == sid]
+        tc += f'''      <div class="subj subj-{sid}" data-s="{sid}">
+        <div class="subj-h"><span class="subj-i">{ic}</span><h2>{en} <small lang="mr">{mr}</small></h2><span class="subj-n">{len(ts)} topics</span></div>
+        <div class="t-grid">
+''' + ''.join(f'''          <div class="t-card t-topic"><div class="t-top"><span class="t-no">{t[0]}</span><h3 class="t-name"><strong>{t[2]}</strong><span lang="mr">{t[3]}</span></h3></div>
+            <div class="t-links">{f'<a class="btn btn-sm btn-primary" href="notes/{slug(t)}.html">Notes</a>' if t[0] in notes else ''}<a class="btn btn-sm btn-outline-primary" href="pyq/{slug(t)}.html">PYQs ({len(by[t[0]])})</a><a class="btn btn-sm btn-outline-primary" href="practice/{slug(t)}.html">Practice ({len(pby[t[0]])})</a></div></div>
+''' for t in ts) + '        </div>\n      </div>\n'
+    flt = '<button type="button" class="filter-btn active" data-s="all">All</button>' + ''.join(
+        f'<button type="button" class="filter-btn" data-s="{i}">{n}</button>' for i, n, _, _ in SUBJECTS)
+    body = f'''  <div class="page-header">
+    <div class="container"><div class="page-header-content">
+      <div class="breadcrumb"><a href="index.html">Home</a><span>›</span><span>Topics</span></div>
+      <h1>📚 Science Topics</h1>
+      <p>MPSC General Science in 24 topics: Physics, Chemistry, Zoology, Botany, Health and environment.</p>
+    </div></div>
+  </div>
+  <section class="section pyq-page">
+    <div class="container" id="topicList">
+      <div class="pyq-bar"><label class="search-box pyq-search"><span class="search-icon">🔍</span><input id="tSearch" type="search" placeholder="Search topics, for example: heat, रक्त" autocomplete="off" aria-label="Search topics" /></label></div>
+      <div class="pyq-filters" id="tFilters">{flt}</div>
+{tc}      <p id="tNone" hidden>No topic matches your search.</p>
+{CTA}
+    </div>
+  </section>'''
+    open('topics.html', 'w', encoding='utf8').write(page('24 MPSC Science topics | Science PreCall',
+        'All 24 MPSC General Science topics with previous year questions and practice MCQs, in Marathi and English.', body, '', False))
+
     pl = ''.join(f'''          <a class="t-card" href="practice/{slug(t)}.html"><span class="t-no">{t[0]}</span><span class="t-name"><strong>{t[2]}</strong><span lang="mr">{t[3]}</span></span><span class="t-n">{len(pby[t[0]])}</span></a>
 ''' for t in TOPICS if pby[t[0]])
     h = open('practice-mcq.html', encoding='utf8').read()

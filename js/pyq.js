@@ -46,6 +46,31 @@
     document.querySelectorAll('#list .q').forEach(q => { q.hidden = b.dataset.g !== 'all' && q.dataset.g !== b.dataset.g; });
   });
 
+  // Topics page: search by name and filter by subject
+  const tl = $('#topicList');
+  if (tl) {
+    let subj = 'all';
+    const run = () => {
+      const w = $('#tSearch').value.trim().toLowerCase();
+      let n = 0;
+      tl.querySelectorAll('.subj').forEach(s => {
+        let k = 0;
+        s.querySelectorAll('.t-card').forEach(c => { const ok = c.querySelector('.t-name').textContent.toLowerCase().includes(w); c.hidden = !ok; if (ok) k++; });
+        s.hidden = !k || (subj !== 'all' && s.dataset.s !== subj);
+        if (!s.hidden) n++;
+      });
+      $('#tNone').hidden = n > 0;
+    };
+    $('#tSearch').addEventListener('input', run);
+    $('#tFilters').addEventListener('click', e => {
+      const b = e.target.closest('.filter-btn');
+      if (!b) return;
+      subj = b.dataset.s;
+      tl.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('active', x === b));
+      run();
+    });
+  }
+
   const input = $('#search');
   if (!input) return;
   const results = $('#results'), topics = $('#topics');
