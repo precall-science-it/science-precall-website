@@ -9,6 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@600;700;800&amp;family=Mukta:wght@400;600;700&amp;display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/rooms.css" />
   <link rel="stylesheet" href="../css/pyq.css" />
 </head>
 <body class="page-body lang-both" data-up="../">
@@ -48,16 +49,22 @@
     <a href="../original-papers.html">Original Papers</a>
     <a href="../about-mentor.html">About Mentor</a>
   </div>
-  <div class="page-header g-physics" data-shape="heat">
-    <div class="container"><div class="page-header-content">
+  <canvas id="lab" aria-hidden="true"></canvas>
+  <section class="room top g-physics">
+    <div class="in">
       <div class="breadcrumb"><a href="../index.html">Home</a><span>›</span><a href="../practice-mcq.html">Practice MCQ</a><span>›</span><span>Physics</span></div>
-      <h1>Heat: practice MCQs</h1>
-      <p><span lang="mr">उष्णता</span> · 20 new questions in the MPSC pattern, written by Science PreCall. These are not previous year questions.</p>
-    </div></div>
-  </div>
-  <section class="section pyq-page subj-physics">
+      <h1><span class="mega" lang="mr" style="--w:2.73">उष्णता</span> <span class="en">Heat: practice MCQs</span></h1>
+      <p><span lang="mr">उष्णता</span>. 20 new questions in the MPSC pattern, written by Science PreCall. These are not previous year questions.</p>
+      <div class="obj" data-obj="heat"><img src="../img/lab/heat.webp" alt="" width="600" height="600" /></div>
+      <ul class="tabs" style="--n:3">
+        <li><a href="../notes/04-heat.html"><b>नोट्स</b><strong>Notes</strong> <span>from the book</span></a></li>
+        <li><a href="../pyq/04-heat.html"><b>28</b><strong>PYQs</strong> <span>asked by MPSC</span></a></li>
+        <li><a aria-current=page href="../practice/04-heat.html"><b>20</b><strong>Practice</strong> <span>new MCQs</span></a></li>
+      </ul>
+    </div>
+  </section>
+  <section class="sheet pyq-page subj-physics">
     <div class="container pyq-narrow">
-      <div class="q-tabs"><a href="../notes/04-heat.html">Notes</a><a href="../pyq/04-heat.html">PYQs (28)</a><a aria-current=page href="../practice/04-heat.html">Practice MCQs (20)</a></div>
       <div class="pyq-bar">
         <div class="lang-switch" role="group" aria-label="Question language">
           <button type="button" data-lang="mr">मराठी</button><button type="button" data-lang="en">English</button><button type="button" data-lang="both">Both</button>
@@ -193,6 +200,14 @@
       </div>
     </div>
   </section>
+  <section class="room next g-physics">
+    <div class="in">
+      <p class="kick"><span lang="mr">पुढचा विषय</span> · Next topic</p>
+      <h2><span class="mega fit" lang="mr" style="--w:2.73">विद्युत</span> <span class="en">Electricity and magnetism</span></h2>
+      <div class="obj" data-obj="electricity"><img src="../img/lab/electricity.webp" alt="" width="600" height="600" loading="lazy" /></div>
+      <div class="hero-actions"><a class="btn btn-sun btn-lg" href="05-electricity-and-magnetism.html">Electricity and magnetism →</a><a class="btn btn-outline btn-lg" href="03-light-and-the-eye.html">← Light and the eye</a></div>
+    </div>
+  </section>
   <footer>
     <div class="container">
       <div class="footer-grid">
@@ -235,8 +250,8 @@
       </div>
     </div>
   </footer>
-  <script src="../js/matter.js"></script>
   <script src="../js/main.js"></script>
   <script src="../js/pyq.js"></script>
+  <script src="../js/lab.js" async onload="startLab()"></script>
 </body>
 </html>

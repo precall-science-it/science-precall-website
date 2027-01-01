@@ -1,23 +1,9 @@
-/* The 3D objects of the home page. Every element with data-obj="atom" is a slot: its object is drawn over it and moves with it.
+/* The 3D objects of all pages. Every element with data-obj="atom" is a slot: its object is drawn over it and moves with it.
+   A slot with data-live shows its picture until it has the class "live" (js/main.js sets it on the card in use).
    Build: cd tools/lab && npm install && npm run build  (writes js/lab.js) */
-import {
-  WebGLRenderer, Scene, PerspectiveCamera, Group, Mesh, InstancedMesh, Object3D, Color, Vector3, Vector2, Quaternion, DoubleSide, BackSide,
-  SphereGeometry, TorusGeometry, CylinderGeometry, CapsuleGeometry, LatheGeometry, ExtrudeGeometry, TubeGeometry, BoxGeometry, PlaneGeometry, Shape,
-  CatmullRomCurve3, MeshPhysicalMaterial, MeshStandardMaterial, MeshBasicMaterial, DirectionalLight, PMREMGenerator, CanvasTexture, BufferAttribute,
-  NeutralToneMapping, SRGBColorSpace,
-} from 'three';
-
-const { PI, sin, cos, sqrt, abs, max, min, random: R } = Math, TAU = PI * 2, GOLD = PI * (3 - sqrt(5));
-const SUN = '#ffd000', WHITE = '#f4f6ff';
-const clamp = (v, a = 0, b = 1) => min(b, max(a, v)), ease = t => 1 - (1 - t) ** 3;
-const spring = t => t >= 1 ? 1 : 1 - Math.exp(-5.5 * t) * cos(9 * t);
-const gloss = (color, o) => new MeshPhysicalMaterial({ color, roughness: .32, clearcoat: 1, clearcoatRoughness: .08, ...o });
-const metal = (color, o) => new MeshStandardMaterial({ color, metalness: 1, roughness: .12, ...o });
-const ball = (r, m, seg = 40) => new Mesh(new SphereGeometry(r, seg, seg * .7 | 0), m);
-const rod = (a, b, r, m) => { const d = new Vector3().subVectors(b, a), c = new Mesh(new CylinderGeometry(r, r, d.length(), 14), m); c.position.copy(a).addScaledVector(d, .5); c.quaternion.setFromUnitVectors(new Vector3(0, 1, 0), d.normalize()); return c; };
-const v = (x, y, z = 0) => new Vector3(x, y, z);
-const fib = (i, n) => { const y = 1 - 2 * (i + .5) / n, r = sqrt(1 - y * y); return v(r * cos(GOLD * i), y, r * sin(GOLD * i)); };
-const tube = (pts, r, m, seg = 40) => new Mesh(new TubeGeometry(new CatmullRomCurve3(pts), seg, r, 12), m);
+import { WebGLRenderer, Scene, PerspectiveCamera, Group, Mesh, InstancedMesh, Object3D, Color, Vector2, Quaternion, DoubleSide, BackSide, SphereGeometry, TorusGeometry, CylinderGeometry, CapsuleGeometry, LatheGeometry, ExtrudeGeometry, PlaneGeometry, Shape, MeshPhysicalMaterial, MeshBasicMaterial, DirectionalLight, PMREMGenerator, CanvasTexture, BufferAttribute, NeutralToneMapping, SRGBColorSpace } from 'three';
+import { PI, sin, cos, sqrt, abs, max, min, R, TAU, GOLD, SUN, WHITE, clamp, ease, spring, gloss, metal, ball, rod, v, fib, tube, lerp, slab, petal } from './kit.js';
+import { MORE } from './objects.js';
 
 /* Each maker returns a Group about 2 units tall, with tick(t, open, poke). open runs 0-1 as the object arrives; poke is 1 just after a tap. */
 const MAKE = {
@@ -115,10 +101,7 @@ const MAKE = {
     return g;
   },
 };
-const lerp = (a, b, t) => a + (b - a) * t;
-function slab(w, h, r) { const s = new Shape(), x = -w / 2, y = -h / 2; s.moveTo(x + r, y); s.lineTo(x + w - r, y); s.quadraticCurveTo(x + w, y, x + w, y + r); s.lineTo(x + w, y + h - r); s.quadraticCurveTo(x + w, y + h, x + w - r, y + h); s.lineTo(x + r, y + h); s.quadraticCurveTo(x, y + h, x, y + h - r); s.lineTo(x, y + r); s.quadraticCurveTo(x, y, x + r, y); return s; }
-// a petal or leaf: grows up the y axis from 0, with a cupped middle and a tip that bends back
-function petal(L, W) { const g = new PlaneGeometry(1, 1, 8, 18), p = g.attributes.position; for (let i = 0; i < p.count; i++) { const u = p.getX(i) * 2, f = p.getY(i) + .5, w = W * sin(PI * f ** .72) ** .8 * (1 - f * .12) + .004; p.setXYZ(i, u * w, f * L, u * u * w * .5 - .1 * L * f * f + .02 * sin(f * 3)); } g.computeVertexNormals(); return g; }
+Object.assign(MAKE, MORE);
 
 /* A photo studio for the reflections: a dim room with bright soft boxes */
 function studio(r) {
@@ -137,7 +120,7 @@ window.Lab = function (cv, { slots, still, ratio } = {}) {
   let dpr = ratio || min(devicePixelRatio || 1, innerWidth < 760 ? 1.6 : 1.75);
   const scene = new Scene(), cam = new PerspectiveCamera(18, 1, .1, 60), DIST = 12, sun = new DirectionalLight('#ffffff', 1.9); sun.position.set(-3, 5, 6); scene.add(sun); scene.environment = studio(r); cam.position.z = DIST;
   const dot = document.createElement('canvas'); dot.width = dot.height = 128; const x = dot.getContext('2d'), gr = x.createRadialGradient(64, 64, 0, 64, 64, 64); gr.addColorStop(0, 'rgba(0,0,0,.62)'); gr.addColorStop(.5, 'rgba(0,0,0,.24)'); gr.addColorStop(1, 'rgba(0,0,0,0)'); x.fillStyle = gr; x.fillRect(0, 0, 128, 128); const shadeTex = new CanvasTexture(dot);
-  const items = (slots || [...document.querySelectorAll('[data-obj]')]).map(el => ({ el, kind: el.dataset.obj, open: calm ? 1 : 0, poke: 0, drag: 0, vx: 0, lx: 0, tilt: 0 }));
+  const items = (slots || [...document.querySelectorAll('[data-obj]')]).map(el => ({ el, kind: el.dataset.obj, card: !still && 'live' in el.dataset, open: calm ? 1 : 'live' in el.dataset ? .3 : 0, poke: 0, drag: 0, vx: 0, lx: 0, tilt: 0 }));
   const build = it => { it.g = new Group(); it.o = MAKE[it.kind](); it.g.add(it.o); it.w = new Group(); it.w.add(it.g); it.s = new Mesh(new PlaneGeometry(2.3, .5), new MeshBasicMaterial({ map: shadeTex, transparent: true, depthWrite: false, opacity: .75 })); it.s.position.set(0, -1.24, -.6); it.s.renderOrder = -1; it.w.add(it.s); it.w.visible = false; scene.add(it.w); };
   const ptr = { x: 0, y: 0, X: 0, Y: 0 }; let T = 1.2, last = 0, raf = 0, W = 0, H = 0, slow = 0;
   const size = () => { const w = cv.clientWidth, h = cv.clientHeight; if (w !== W || h !== H) { W = w; H = h; r.setPixelRatio(dpr); r.setSize(w, h, false); cam.aspect = w / h; cam.updateProjectionMatrix(); } };
@@ -145,8 +128,8 @@ window.Lab = function (cv, { slots, still, ratio } = {}) {
     size(); T += dt; const top = cv.getBoundingClientRect().top, vh = 2 * DIST * Math.tan(cam.fov * PI / 360), u = vh / H; let any = false;
     ptr.x = lerp(ptr.x, ptr.X, min(1, dt * 4)); ptr.y = lerp(ptr.y, ptr.Y, min(1, dt * 4));
     for (const it of items) {
-      const b = it.el.getBoundingClientRect(), y = b.top - top + b.height / 2, seen = b.bottom - top > -60 && b.top - top < H + 60 && b.width > 0;
-      if (!seen) { if (it.w) it.w.visible = false; if (!calm) it.open = 0; continue; }
+      const b = it.el.getBoundingClientRect(), y = b.top - top + b.height / 2, seen = (!it.card || it.el.classList.contains('live')) && b.bottom - top > -60 && b.top - top < H + 60 && b.width > 0;
+      if (!seen) { if (it.w) it.w.visible = false; if (!calm) it.open = it.card ? .3 : 0; continue; }
       if (!it.w) build(it); any = true; it.w.visible = true;
       if (!calm && y < H * .94) it.open = min(1, it.open + dt / 1.5);
       it.poke = max(0, it.poke - dt / 1.1); if (!it.hold) { it.drag += it.vx * dt; it.vx *= Math.exp(-dt * 2.4); if (abs(it.vx) < .3) it.drag = lerp(it.drag, Math.round(it.drag / TAU) * TAU, min(1, dt * 1.6)); }
@@ -165,7 +148,7 @@ window.Lab = function (cv, { slots, still, ratio } = {}) {
   addEventListener('scroll', kick, { passive: true }); addEventListener('resize', kick); document.addEventListener('visibilitychange', kick);
   cv.addEventListener('webglcontextlost', e => { e.preventDefault(); document.documentElement.classList.remove('lab-on'); });
   if (matchMedia('(hover: hover)').matches) addEventListener('pointermove', e => { ptr.X = e.clientX / innerWidth * 2 - 1; ptr.Y = e.clientY / innerHeight * 2 - 1; }, { passive: true });
-  if (!calm) items.forEach(it => { // drag to turn, tap to set it off
+  if (!calm) items.forEach(it => { if (it.card) return; // drag to turn, tap to set it off
     let moved = 0; it.el.addEventListener('pointerdown', e => { it.hold = true; it.lx = e.clientX; moved = 0; it.el.setPointerCapture(e.pointerId); });
     it.el.addEventListener('pointermove', e => { if (!it.hold) return; const d = e.clientX - it.lx; it.lx = e.clientX; moved += abs(d); it.drag += d * .011; it.vx = lerp(it.vx, d * .011 / .016, .4); });
     const end = e => { if (!it.hold) return; it.hold = false; if (moved < 6 && e.type === 'pointerup') { it.poke = 1; it.vx = 0; } kick(); }; it.el.addEventListener('pointerup', end); it.el.addEventListener('pointercancel', end);

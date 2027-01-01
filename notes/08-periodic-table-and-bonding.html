@@ -9,6 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@600;700;800&amp;family=Mukta:wght@400;600;700&amp;display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/rooms.css" />
   <link rel="stylesheet" href="../css/pyq.css" />
 </head>
 <body class="page-body lang-both" data-up="../">
@@ -48,16 +49,22 @@
     <a href="../original-papers.html">Original Papers</a>
     <a href="../about-mentor.html">About Mentor</a>
   </div>
-  <div class="page-header g-chemistry" data-shape="table">
-    <div class="container"><div class="page-header-content">
+  <canvas id="lab" aria-hidden="true"></canvas>
+  <section class="room top g-chemistry">
+    <div class="in">
       <div class="breadcrumb"><a href="../index.html">Home</a><span>›</span><a href="../topics.html">Topics</a><span>›</span><span>Chemistry</span></div>
-      <h1>Periodic table and bonding: notes</h1>
-      <p><span lang="mr">आवर्तसारणी आणि बंध</span> · Science PreCall General Science, Volume 1</p>
-    </div></div>
-  </div>
-  <section class="section pyq-page subj-chemistry">
+      <h1><span class="mega" lang="mr" style="--w:4.95">आवर्तसारणी</span> <span class="en">Periodic table and bonding: notes</span></h1>
+      <p><span lang="mr">आवर्तसारणी आणि बंध</span>. From Science PreCall General Science, Volume 1.</p>
+      <div class="obj" data-obj="table"><img src="../img/lab/table.webp" alt="" width="600" height="600" /></div>
+      <ul class="tabs" style="--n:3">
+        <li><a aria-current=page href="../notes/08-periodic-table-and-bonding.html"><b>नोट्स</b><strong>Notes</strong> <span>from the book</span></a></li>
+        <li><a href="../pyq/08-periodic-table-and-bonding.html"><b>36</b><strong>PYQs</strong> <span>asked by MPSC</span></a></li>
+        <li><a href="../practice/08-periodic-table-and-bonding.html"><b>20</b><strong>Practice</strong> <span>new MCQs</span></a></li>
+      </ul>
+    </div>
+  </section>
+  <section class="sheet pyq-page subj-chemistry">
     <div class="container pyq-narrow">
-      <div class="q-tabs"><a aria-current=page href="../notes/08-periodic-table-and-bonding.html">Notes</a><a href="../pyq/08-periodic-table-and-bonding.html">PYQs (36)</a><a href="../practice/08-periodic-table-and-bonding.html">Practice MCQs (20)</a></div>
       <div class="notes" lang="mr">
 <details class="n-toc" open><summary>Contents · अनुक्रमणिका (27)</summary><ol><li><a href="#s1">Periodic Table</a></li><li><a href="#s2">Historical Development</a></li><li><a href="#s3">Modern Periodic Law</a></li><li><a href="#s4">Structure of the Periodic Table</a></li><li><a href="#s5">Important Groups</a></li><li><a href="#s6">Periods and Electronic Configuration</a></li><li><a href="#s7">Periodic Properties</a></li><li><a href="#s8">Classification of Elements</a></li><li><a href="#s9">Exam Traps and Exceptions</a></li><li><a href="#s10">Periodic Table — Revision</a></li><li><a href="#s11">Chemical Bonding and Chemical Reactions</a></li><li><a href="#s12">Chemical Bonding</a></li><li><a href="#s13">Valence Electrons and Lewis Structures</a></li><li><a href="#s14">Ionic Bonding</a></li><li><a href="#s15">Covalent Bonding</a></li><li><a href="#s16">Coordinate Covalent Bond</a></li><li><a href="#s17">Types of Bonding Compared</a></li><li><a href="#s18">Intermolecular Forces</a></li><li><a href="#s19">Chemical Reactions</a></li><li><a href="#s20">Balancing Chemical Equations</a></li><li><a href="#s21">Types of Chemical Reactions</a></li><li><a href="#s22">Oxidation and Reduction</a></li><li><a href="#s23">Energy Changes in Reactions</a></li><li><a href="#s24">Reversible and Irreversible Reactions</a></li><li><a href="#s25">Reaction Rate and Catalysts</a></li><li><a href="#s26">Exam Traps and Confusions</a></li><li><a href="#s27">Bonding and Reactions — Revision</a></li></ol></details>
 <h2 id="s1" class="n-ch"><span lang="en">Periodic Table</span><small>आवर्त सारणी</small></h2>
@@ -274,7 +281,14 @@
         <div class="pyq-cta-btns"><a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=co.rogers.nctku" target="_blank" rel="noopener">Get the app</a>
         <a class="btn btn-outline-primary" href="https://t.me/sciencePreCall2" target="_blank" rel="noopener">Join Telegram</a></div>
       </div>
-      <div class="pyq-nav"><a class="btn btn-outline-primary" href="07-structure-of-the-atom.html">← Structure of the atom</a><a class="btn btn-primary" href="09-metals-ores-and-alloys.html">Metals, ores and alloys →</a></div>
+    </div>
+  </section>
+  <section class="room next g-chemistry">
+    <div class="in">
+      <p class="kick"><span lang="mr">पुढचा विषय</span> · Next topic</p>
+      <h2><span class="mega fit" lang="mr" style="--w:1.73">धातू</span> <span class="en">Metals, ores and alloys</span></h2>
+      <div class="obj" data-obj="metals"><img src="../img/lab/metals.webp" alt="" width="600" height="600" loading="lazy" /></div>
+      <div class="hero-actions"><a class="btn btn-sun btn-lg" href="09-metals-ores-and-alloys.html">Metals, ores and alloys →</a><a class="btn btn-outline btn-lg" href="07-structure-of-the-atom.html">← Structure of the atom</a></div>
     </div>
   </section>
   <footer>
@@ -319,8 +333,8 @@
       </div>
     </div>
   </footer>
-  <script src="../js/matter.js"></script>
   <script src="../js/main.js"></script>
   <script src="../js/pyq.js"></script>
+  <script src="../js/lab.js" async onload="startLab()"></script>
 </body>
 </html>

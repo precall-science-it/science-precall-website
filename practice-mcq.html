@@ -6,6 +6,7 @@
   <title>Practice MCQ — Science PreCall</title>
   <meta name="description" content="Interactive MCQ practice for MPSC General Science with instant feedback and score tracking." />
   <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/rooms.css" />
   <link rel="stylesheet" href="css/pyq.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@600;700;800&family=Mukta:wght@400;600;700&display=swap" rel="stylesheet" />
@@ -49,67 +50,99 @@
     <a href="about-mentor.html">About Mentor</a>
   </div>
 
-  <!-- Page Header -->
-  <div class="page-header" data-shape="=?">
-    <div class="container">
-      <div class="page-header-content">
-        <div class="breadcrumb">
-          <a href="index.html">Home</a><span>›</span><span>Practice MCQ</span>
-        </div>
-        <h1>Practice MCQ</h1>
-        <p>Test your knowledge with randomised questions, instant feedback, and detailed explanations.</p>
-      </div>
-    </div>
-  </div>
+  <canvas id="lab" aria-hidden="true"></canvas>
 
-  <section class="section pyq-page">
-    <div class="container">
-      <div class="subj-h"><h2>Topic-wise MCQs with detailed explanations</h2></div>
-      <p style="margin-bottom: 1rem;">20 new questions per topic in the MPSC pattern, in Marathi and English. All 24 topics are ready, each with a full explanation.</p>
-      <div class="t-grid">
-        <!--practice-->
-          <a class="t-card subj-physics" href="practice/01-motion-force-and-energy.html"><span class="t-pic"><img src="img/topics/01.webp" alt="" width="180" height="180" loading="lazy" /></span><span class="t-name"><strong>Motion, force and energy</strong><span lang="mr">गती, बल आणि ऊर्जा</span></span><span class="t-n">20</span></a>
-          <a class="t-card subj-physics" href="practice/02-sound.html"><span class="t-pic"><img src="img/topics/02.webp" alt="" width="180" height="180" loading="lazy" /></span><span class="t-name"><strong>Sound</strong><span lang="mr">ध्वनी</span></span><span class="t-n">20</span></a>
-          <a class="t-card subj-physics" href="practice/03-light-and-the-eye.html"><span class="t-pic"><img src="img/topics/03.webp" alt="" width="180" height="180" loading="lazy" /></span><span class="t-name"><strong>Light and the eye</strong><span lang="mr">प्रकाश आणि डोळा</span></span><span class="t-n">20</span></a>
-          <a class="t-card subj-physics" href="practice/04-heat.html"><span class="t-pic"><img src="img/topics/04.webp" alt="" width="180" height="180" loading="lazy" /></span><span class="t-name"><strong>Heat</strong><span lang="mr">उष्णता</span></span><span class="t-n">20</span></a>
-          <a class="t-card subj-physics" href="practice/05-electricity-and-magnetism.html"><span class="t-pic"><img src="img/topics/05.webp" alt="" width="180" height="180" loading="lazy" /></span><span class="t-name"><strong>Electricity and magnetism</strong><span lang="mr">विद्युत आणि चुंबकत्व</span></span><span class="t-n">20</span></a>
-          <a class="t-card subj-physics" href="practice/06-radiation-and-nuclear-energy.html"><span class="t-pic"><img src="img/topics/06.webp" alt="" width="180" height="180" loading="lazy" /></span><span class="t-name"><strong>Radiation and nuclear energy</strong><span lang="mr">किरणोत्सर्ग आणि अणुऊर्जा</span></span><span class="t-n">20</span></a>
-          <a class="t-card subj-chemistry" href="practice/07-structure-of-the-atom.html"><span class="t-pic"><img src="img/topics/07.webp" alt="" width="180" height="180" loading="lazy" /></span><span class="t-name"><strong>Structure of the atom</strong><span lang="mr">अणूची रचना</span></span><span class="t-n">20</span></a>
-          <a class="t-card subj-chemistry" href="practice/08-periodic-table-and-bonding.html"><span class="t-pic"><img src="img/topics/08.webp" alt="" width="180" height="180" loading="lazy" /></span><span class="t-name"><strong>Periodic table and bonding</strong><span lang="mr">आवर्तसारणी आणि बंध</span></span><span class="t-n">20</span></a>
-          <a class="t-card subj-chemistry" href="practice/09-metals-ores-and-alloys.html"><span class="t-pic"><img src="img/topics/09.webp" alt="" width="180" height="180" loading="lazy" /></span><span class="t-name"><strong>Metals, ores and alloys</strong><span lang="mr">धातू, धातुके आणि संमिश्रे</span></span><span class="t-n">20</span></a>
-          <a class="t-card subj-chemistry" href="practice/10-acids-bases-salts-and-water.html"><span class="t-pic"><img src="img/topics/10.webp" alt="" width="180" height="180" loading="lazy" /></span><span class="t-name"><strong>Acids, bases, salts and water</strong><span lang="mr">आम्ल, आम्लारी, क्षार आणि पाणी</span></span><span class="t-n">20</span></a>
-          <a class="t-card subj-chemistry" href="practice/11-carbon-and-everyday-chemistry.html"><span class="t-pic"><img src="img/topics/11.webp" alt="" width="180" height="180" loading="lazy" /></span><span class="t-name"><strong>Carbon and everyday chemistry</strong><span lang="mr">कार्बन आणि दैनंदिन रसायनशास्त्र</span></span><span class="t-n">20</span></a>
-          <a class="t-card subj-zoology" href="practice/12-animals-without-a-backbone.html"><span class="t-pic"><img src="img/topics/12.webp" alt="" width="180" height="180" loading="lazy" /></span><span class="t-name"><strong>Animals without a backbone</strong><span lang="mr">अपृष्ठवंशीय प्राणी</span></span><span class="t-n">20</span></a>
-          <a class="t-card subj-zoology" href="practice/13-fish-amphibians-and-reptiles.html"><span class="t-pic"><img src="img/topics/13.webp" alt="" width="180" height="180" loading="lazy" /></span><span class="t-name"><strong>Fish, amphibians and reptiles</strong><span lang="mr">मासे, उभयचर आणि सरीसृप</span></span><span class="t-n">20</span></a>
-          <a class="t-card subj-zoology" href="practice/14-birds-and-mammals.html"><span class="t-pic"><img src="img/topics/14.webp" alt="" width="180" height="180" loading="lazy" /></span><span class="t-name"><strong>Birds and mammals</strong><span lang="mr">पक्षी आणि सस्तन प्राणी</span></span><span class="t-n">20</span></a>
-          <a class="t-card subj-zoology" href="practice/15-blood-heart-glands-and-nerves.html"><span class="t-pic"><img src="img/topics/15.webp" alt="" width="180" height="180" loading="lazy" /></span><span class="t-name"><strong>Blood, heart, glands and nerves</strong><span lang="mr">रक्त, हृदय, ग्रंथी आणि मज्जासंस्था</span></span><span class="t-n">20</span></a>
-          <a class="t-card subj-zoology" href="practice/16-digestion-excretion-and-the-cell.html"><span class="t-pic"><img src="img/topics/16.webp" alt="" width="180" height="180" loading="lazy" /></span><span class="t-name"><strong>Digestion, excretion and the cell</strong><span lang="mr">पचन, उत्सर्जन आणि पेशी</span></span><span class="t-n">20</span></a>
-          <a class="t-card subj-botany" href="practice/17-plant-groups-and-classification.html"><span class="t-pic"><img src="img/topics/17.webp" alt="" width="180" height="180" loading="lazy" /></span><span class="t-name"><strong>Plant groups and classification</strong><span lang="mr">वनस्पतींचे गट आणि वर्गीकरण</span></span><span class="t-n">20</span></a>
-          <a class="t-card subj-botany" href="practice/18-plant-parts-food-and-hormones.html"><span class="t-pic"><img src="img/topics/18.webp" alt="" width="180" height="180" loading="lazy" /></span><span class="t-name"><strong>Plant parts, food and hormones</strong><span lang="mr">वनस्पतीचे भाग, अन्न आणि संप्रेरके</span></span><span class="t-n">20</span></a>
-          <a class="t-card subj-botany" href="practice/19-soil-nutrients-and-biofertilisers.html"><span class="t-pic"><img src="img/topics/19.webp" alt="" width="180" height="180" loading="lazy" /></span><span class="t-name"><strong>Soil, nutrients and biofertilisers</strong><span lang="mr">माती, पोषकद्रव्ये आणि जैविक खते</span></span><span class="t-n">20</span></a>
-          <a class="t-card subj-botany" href="practice/20-crop-diseases-and-pests.html"><span class="t-pic"><img src="img/topics/20.webp" alt="" width="180" height="180" loading="lazy" /></span><span class="t-name"><strong>Crop diseases and pests</strong><span lang="mr">पिकांचे रोग आणि कीड</span></span><span class="t-n">20</span></a>
-          <a class="t-card subj-health" href="practice/21-vitamins-and-nutrition.html"><span class="t-pic"><img src="img/topics/21.webp" alt="" width="180" height="180" loading="lazy" /></span><span class="t-name"><strong>Vitamins and nutrition</strong><span lang="mr">जीवनसत्त्वे आणि पोषण</span></span><span class="t-n">20</span></a>
-          <a class="t-card subj-health" href="practice/22-diseases-and-how-they-spread.html"><span class="t-pic"><img src="img/topics/22.webp" alt="" width="180" height="180" loading="lazy" /></span><span class="t-name"><strong>Diseases and how they spread</strong><span lang="mr">रोग आणि त्यांचा प्रसार</span></span><span class="t-n">20</span></a>
-          <a class="t-card subj-health" href="practice/23-vaccines-and-public-health.html"><span class="t-pic"><img src="img/topics/23.webp" alt="" width="180" height="180" loading="lazy" /></span><span class="t-name"><strong>Vaccines and public health</strong><span lang="mr">लसी आणि सार्वजनिक आरोग्य</span></span><span class="t-n">20</span></a>
-          <a class="t-card subj-health" href="practice/24-environment-and-ecology.html"><span class="t-pic"><img src="img/topics/24.webp" alt="" width="180" height="180" loading="lazy" /></span><span class="t-name"><strong>Environment and ecology</strong><span lang="mr">पर्यावरण आणि परिसंस्था</span></span><span class="t-n">20</span></a>
-        <!--/practice-->
-      </div>
+  <!-- Page Header -->
+  <section class="room top ">
+    <div class="in">
+      <div class="breadcrumb"><a href="index.html">Home</a><span>›</span><span>Practice MCQ</span></div>
+      <h1><span class="mega" lang="mr" style="--w:2.37">सराव</span> <span class="en">Practice MCQs</span></h1>
+      <p>480 new questions in the MPSC pattern, 20 for each topic, in Marathi and English, each with a full explanation.</p>
+      <div class="obj" data-obj="pencil"><img src="img/lab/pencil.webp" alt="" width="600" height="600" /></div>
+      <div class="tools"><div class="hero-actions"><a href="#topics" class="btn btn-sun btn-lg">Choose a topic</a><a href="#mcq-section" class="btn btn-white btn-lg">Quick mixed quiz</a></div></div>
     </div>
   </section>
 
-  <section class="section" id="mcq-section">
-    <div class="container" style="max-width: 760px;">
+  <!-- One room per subject. Generated by tools/build_pyqs.py -->
+  <div id="topics">
+  <!--practice-->
+  <section class="room subj g-physics" data-s="physics">
+    <div class="in wide">
+      <h2><span class="mega fit" lang="mr" style="--w:4.97">भौतिकशास्त्र</span> <span class="en">Physics</span></h2>
+      <p>120 practice questions in 6 topics</p>
+      <div class="cards" data-n="6">
+        <a class="t-card" href="practice/01-motion-force-and-energy.html" data-n="20"><span class="t-num">20<small>questions</small></span><div class="obj" data-obj="cradle" data-live><img src="img/lab/cradle.webp" alt="" width="600" height="600" loading="lazy" /></div><span class="t-name"><strong lang="mr">गती, बल आणि ऊर्जा</strong><span>Motion, force and energy</span></span></a>
+        <a class="t-card" href="practice/02-sound.html" data-n="20"><span class="t-num">20<small>questions</small></span><div class="obj" data-obj="sound" data-live><img src="img/lab/sound.webp" alt="" width="600" height="600" loading="lazy" /></div><span class="t-name"><strong lang="mr">ध्वनी</strong><span>Sound</span></span></a>
+        <a class="t-card" href="practice/03-light-and-the-eye.html" data-n="20"><span class="t-num">20<small>questions</small></span><div class="obj" data-obj="light" data-live><img src="img/lab/light.webp" alt="" width="600" height="600" loading="lazy" /></div><span class="t-name"><strong lang="mr">प्रकाश आणि डोळा</strong><span>Light and the eye</span></span></a>
+        <a class="t-card" href="practice/04-heat.html" data-n="20"><span class="t-num">20<small>questions</small></span><div class="obj" data-obj="heat" data-live><img src="img/lab/heat.webp" alt="" width="600" height="600" loading="lazy" /></div><span class="t-name"><strong lang="mr">उष्णता</strong><span>Heat</span></span></a>
+        <a class="t-card" href="practice/05-electricity-and-magnetism.html" data-n="20"><span class="t-num">20<small>questions</small></span><div class="obj" data-obj="electricity" data-live><img src="img/lab/electricity.webp" alt="" width="600" height="600" loading="lazy" /></div><span class="t-name"><strong lang="mr">विद्युत आणि चुंबकत्व</strong><span>Electricity and magnetism</span></span></a>
+        <a class="t-card" href="practice/06-radiation-and-nuclear-energy.html" data-n="20"><span class="t-num">20<small>questions</small></span><div class="obj" data-obj="radiation" data-live><img src="img/lab/radiation.webp" alt="" width="600" height="600" loading="lazy" /></div><span class="t-name"><strong lang="mr">किरणोत्सर्ग आणि अणुऊर्जा</strong><span>Radiation and nuclear energy</span></span></a>
+      </div>
+    </div>
+  </section>
+  <section class="room subj g-chemistry" data-s="chemistry">
+    <div class="in wide">
+      <h2><span class="mega fit" lang="mr" style="--w:5.31">रसायनशास्त्र</span> <span class="en">Chemistry</span></h2>
+      <p>100 practice questions in 5 topics</p>
+      <div class="cards" data-n="5">
+        <a class="t-card" href="practice/07-structure-of-the-atom.html" data-n="20"><span class="t-num">20<small>questions</small></span><div class="obj" data-obj="atom" data-live><img src="img/lab/atom.webp" alt="" width="600" height="600" loading="lazy" /></div><span class="t-name"><strong lang="mr">अणूची रचना</strong><span>Structure of the atom</span></span></a>
+        <a class="t-card" href="practice/08-periodic-table-and-bonding.html" data-n="20"><span class="t-num">20<small>questions</small></span><div class="obj" data-obj="table" data-live><img src="img/lab/table.webp" alt="" width="600" height="600" loading="lazy" /></div><span class="t-name"><strong lang="mr">आवर्तसारणी आणि बंध</strong><span>Periodic table and bonding</span></span></a>
+        <a class="t-card" href="practice/09-metals-ores-and-alloys.html" data-n="20"><span class="t-num">20<small>questions</small></span><div class="obj" data-obj="metals" data-live><img src="img/lab/metals.webp" alt="" width="600" height="600" loading="lazy" /></div><span class="t-name"><strong lang="mr">धातू, धातुके आणि संमिश्रे</strong><span>Metals, ores and alloys</span></span></a>
+        <a class="t-card" href="practice/10-acids-bases-salts-and-water.html" data-n="20"><span class="t-num">20<small>questions</small></span><div class="obj" data-obj="flask" data-live><img src="img/lab/flask.webp" alt="" width="600" height="600" loading="lazy" /></div><span class="t-name"><strong lang="mr">आम्ल, आम्लारी, क्षार आणि पाणी</strong><span>Acids, bases, salts and water</span></span></a>
+        <a class="t-card" href="practice/11-carbon-and-everyday-chemistry.html" data-n="20"><span class="t-num">20<small>questions</small></span><div class="obj" data-obj="carbon" data-live><img src="img/lab/carbon.webp" alt="" width="600" height="600" loading="lazy" /></div><span class="t-name"><strong lang="mr">कार्बन आणि दैनंदिन रसायनशास्त्र</strong><span>Carbon and everyday chemistry</span></span></a>
+      </div>
+    </div>
+  </section>
+  <section class="room subj g-zoology" data-s="zoology">
+    <div class="in wide">
+      <h2><span class="mega fit" lang="mr" style="--w:4.69">प्राणीशास्त्र</span> <span class="en">Zoology</span></h2>
+      <p>100 practice questions in 5 topics</p>
+      <div class="cards" data-n="5">
+        <a class="t-card" href="practice/12-animals-without-a-backbone.html" data-n="20"><span class="t-num">20<small>questions</small></span><div class="obj" data-obj="butterfly" data-live><img src="img/lab/butterfly.webp" alt="" width="600" height="600" loading="lazy" /></div><span class="t-name"><strong lang="mr">अपृष्ठवंशीय प्राणी</strong><span>Animals without a backbone</span></span></a>
+        <a class="t-card" href="practice/13-fish-amphibians-and-reptiles.html" data-n="20"><span class="t-num">20<small>questions</small></span><div class="obj" data-obj="fish" data-live><img src="img/lab/fish.webp" alt="" width="600" height="600" loading="lazy" /></div><span class="t-name"><strong lang="mr">मासे, उभयचर आणि सरीसृप</strong><span>Fish, amphibians and reptiles</span></span></a>
+        <a class="t-card" href="practice/14-birds-and-mammals.html" data-n="20"><span class="t-num">20<small>questions</small></span><div class="obj" data-obj="bird" data-live><img src="img/lab/bird.webp" alt="" width="600" height="600" loading="lazy" /></div><span class="t-name"><strong lang="mr">पक्षी आणि सस्तन प्राणी</strong><span>Birds and mammals</span></span></a>
+        <a class="t-card" href="practice/15-blood-heart-glands-and-nerves.html" data-n="20"><span class="t-num">20<small>questions</small></span><div class="obj" data-obj="heart" data-live><img src="img/lab/heart.webp" alt="" width="600" height="600" loading="lazy" /></div><span class="t-name"><strong lang="mr">रक्त, हृदय, ग्रंथी आणि मज्जासंस्था</strong><span>Blood, heart, glands and nerves</span></span></a>
+        <a class="t-card" href="practice/16-digestion-excretion-and-the-cell.html" data-n="20"><span class="t-num">20<small>questions</small></span><div class="obj" data-obj="cell" data-live><img src="img/lab/cell.webp" alt="" width="600" height="600" loading="lazy" /></div><span class="t-name"><strong lang="mr">पचन, उत्सर्जन आणि पेशी</strong><span>Digestion, excretion and the cell</span></span></a>
+      </div>
+    </div>
+  </section>
+  <section class="room subj g-botany" data-s="botany">
+    <div class="in wide">
+      <h2><span class="mega fit" lang="mr" style="--w:5.67">वनस्पतीशास्त्र</span> <span class="en">Botany</span></h2>
+      <p>80 practice questions in 4 topics</p>
+      <div class="cards" data-n="4">
+        <a class="t-card" href="practice/17-plant-groups-and-classification.html" data-n="20"><span class="t-num">20<small>questions</small></span><div class="obj" data-obj="fern" data-live><img src="img/lab/fern.webp" alt="" width="600" height="600" loading="lazy" /></div><span class="t-name"><strong lang="mr">वनस्पतींचे गट आणि वर्गीकरण</strong><span>Plant groups and classification</span></span></a>
+        <a class="t-card" href="practice/18-plant-parts-food-and-hormones.html" data-n="20"><span class="t-num">20<small>questions</small></span><div class="obj" data-obj="flower" data-live><img src="img/lab/flower.webp" alt="" width="600" height="600" loading="lazy" /></div><span class="t-name"><strong lang="mr">वनस्पतीचे भाग, अन्न आणि संप्रेरके</strong><span>Plant parts, food and hormones</span></span></a>
+        <a class="t-card" href="practice/19-soil-nutrients-and-biofertilisers.html" data-n="20"><span class="t-num">20<small>questions</small></span><div class="obj" data-obj="soil" data-live><img src="img/lab/soil.webp" alt="" width="600" height="600" loading="lazy" /></div><span class="t-name"><strong lang="mr">माती, पोषकद्रव्ये आणि जैविक खते</strong><span>Soil, nutrients and biofertilisers</span></span></a>
+        <a class="t-card" href="practice/20-crop-diseases-and-pests.html" data-n="20"><span class="t-num">20<small>questions</small></span><div class="obj" data-obj="wheat" data-live><img src="img/lab/wheat.webp" alt="" width="600" height="600" loading="lazy" /></div><span class="t-name"><strong lang="mr">पिकांचे रोग आणि कीड</strong><span>Crop diseases and pests</span></span></a>
+      </div>
+    </div>
+  </section>
+  <section class="room subj g-health" data-s="health">
+    <div class="in wide">
+      <h2><span class="mega fit" lang="mr" style="--w:9.37">आरोग्य आणि पर्यावरण</span> <span class="en">Health and environment</span></h2>
+      <p>80 practice questions in 4 topics</p>
+      <div class="cards" data-n="4">
+        <a class="t-card" href="practice/21-vitamins-and-nutrition.html" data-n="20"><span class="t-num">20<small>questions</small></span><div class="obj" data-obj="vitamins" data-live><img src="img/lab/vitamins.webp" alt="" width="600" height="600" loading="lazy" /></div><span class="t-name"><strong lang="mr">जीवनसत्त्वे आणि पोषण</strong><span>Vitamins and nutrition</span></span></a>
+        <a class="t-card" href="practice/22-diseases-and-how-they-spread.html" data-n="20"><span class="t-num">20<small>questions</small></span><div class="obj" data-obj="virus" data-live><img src="img/lab/virus.webp" alt="" width="600" height="600" loading="lazy" /></div><span class="t-name"><strong lang="mr">रोग आणि त्यांचा प्रसार</strong><span>Diseases and how they spread</span></span></a>
+        <a class="t-card" href="practice/23-vaccines-and-public-health.html" data-n="20"><span class="t-num">20<small>questions</small></span><div class="obj" data-obj="vaccine" data-live><img src="img/lab/vaccine.webp" alt="" width="600" height="600" loading="lazy" /></div><span class="t-name"><strong lang="mr">लसी आणि सार्वजनिक आरोग्य</strong><span>Vaccines and public health</span></span></a>
+        <a class="t-card" href="practice/24-environment-and-ecology.html" data-n="20"><span class="t-num">20<small>questions</small></span><div class="obj" data-obj="earth" data-live><img src="img/lab/earth.webp" alt="" width="600" height="600" loading="lazy" /></div><span class="t-name"><strong lang="mr">पर्यावरण आणि परिसंस्था</strong><span>Environment and ecology</span></span></a>
+      </div>
+    </div>
+  </section>
+  <!--/practice-->
+  </div>
+
+  <section class="sheet" id="mcq-section">
+    <div class="container" style="max-width: 860px;">
 
       <!-- Quiz Setup -->
       <div id="quiz-setup">
-        <div class="card" style="text-align: center; padding: 2.5rem;">
-                    <h2 style="margin-bottom: 0.5rem;">Ready to Test Yourself?</h2>
-          <p style="margin-bottom: 2rem;">Select a topic and start your MPSC General Science quiz. Questions are randomised for every session.</p>
-
-          <div style="display: flex; flex-direction: column; gap: 1rem; max-width: 400px; margin: 0 auto 2rem;">
-            <div style="text-align: left;">
-              <label style="font-size: 0.88rem; font-weight: 600; color: var(--text-muted); display: block; margin-bottom: 0.4rem;">Select Topic</label>
-              <select id="topicFilter" style="width: 100%; padding: 0.65rem 1rem; border-radius: var(--radius-sm); border: 2px solid var(--border); background: var(--bg-card); color: var(--text); font-size: 0.95rem; cursor: pointer; outline: none;">
+        <div class="quiz">
+          <h2><span lang="mr">झटपट चाचणी</span> <small>Quick mixed quiz</small></h2>
+          <p>Pick a topic and the number of questions. They come in a new order every time, from a set of 28, with the answer and the reason straight away.</p>
+          <div class="quiz-set">
+            <label>Topic <select id="topicFilter">
                 <option value="all">All Topics (Mixed)</option>
                 <option value="Light">Light</option>
                 <option value="Sound">Sound</option>
@@ -120,53 +153,14 @@
                 <option value="Plant Diseases">Plant Diseases</option>
                 <option value="Human Body">Human Body Systems</option>
                 <option value="Nutrition">Nutrition</option>
-              </select>
-            </div>
-            <div style="text-align: left;">
-              <label style="font-size: 0.88rem; font-weight: 600; color: var(--text-muted); display: block; margin-bottom: 0.4rem;">Number of Questions</label>
-              <select id="numQuestions" style="width: 100%; padding: 0.65rem 1rem; border-radius: var(--radius-sm); border: 2px solid var(--border); background: var(--bg-card); color: var(--text); font-size: 0.95rem; cursor: pointer; outline: none;">
+              </select></label>
+            <label>Questions <select id="numQuestions">
                 <option value="5">5 Questions (Quick)</option>
                 <option value="10" selected>10 Questions (Standard)</option>
                 <option value="15">15 Questions (Extended)</option>
                 <option value="20">20 Questions (Full Test)</option>
-              </select>
-            </div>
-          </div>
-
-          <button class="btn btn-primary btn-lg" id="startQuiz">Start Quiz</button>
-
-          <div style="display: flex; gap: 2rem; justify-content: center; margin-top: 2rem; flex-wrap: wrap;">
-            <div style="text-align: center;">
-              <div style="font-size: 1.4rem; font-weight: 800; color: var(--primary);">28</div>
-              <div style="font-size: 0.78rem; color: var(--text-muted);">Questions Available</div>
-            </div>
-            <div style="text-align: center;">
-              <div style="font-size: 1.4rem; font-weight: 800; color: var(--success);">Instant</div>
-              <div style="font-size: 0.78rem; color: var(--text-muted);">Feedback</div>
-            </div>
-            <div style="text-align: center;">
-              <div style="font-size: 1.4rem; font-weight: 800; color: var(--chemistry);">9</div>
-              <div style="font-size: 0.78rem; color: var(--text-muted);">Topics</div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Tips -->
-        <div class="card mt-3">
-          <h4 style="margin-bottom: 1rem;">Quiz Tips</h4>
-          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem;">
-            <div style="display: flex; align-items: flex-start; gap: 0.6rem;">
-              <p style="font-size: 0.85rem;">Read every option carefully before selecting</p>
-            </div>
-            <div style="display: flex; align-items: flex-start; gap: 0.6rem;">
-              <p style="font-size: 0.85rem;">Read the explanation even for correct answers</p>
-            </div>
-            <div style="display: flex; align-items: flex-start; gap: 0.6rem;">
-              <p style="font-size: 0.85rem;">Eliminate clearly wrong options first</p>
-            </div>
-            <div style="display: flex; align-items: flex-start; gap: 0.6rem;">
-              <p style="font-size: 0.85rem;">Retake quizzes — questions are randomised</p>
-            </div>
+              </select></label>
+            <button type="button" class="btn btn-lg btn-night" id="startQuiz">Start the quiz</button>
           </div>
         </div>
       </div>
@@ -264,13 +258,14 @@
     </div>
   </footer>
 
-  <script src="js/matter.js"></script>
   <script src="js/main.js"></script>
+  <script src="js/pyq.js"></script>
   <script>
     // Wire up numQuestions select
     document.getElementById('numQuestions').addEventListener('change', function() {
       quizState.total = parseInt(this.value);
     });
   </script>
+  <script src="js/lab.js" async onload="startLab()"></script>
 </body>
 </html>

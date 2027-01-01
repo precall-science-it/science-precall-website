@@ -9,6 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@600;700;800&amp;family=Mukta:wght@400;600;700&amp;display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/rooms.css" />
   <link rel="stylesheet" href="css/pyq.css" />
 </head>
 <body class="page-body lang-both" data-up="">
@@ -48,20 +49,19 @@
     <a href="original-papers.html" class="active">Original Papers</a>
     <a href="about-mentor.html">About Mentor</a>
   </div>
+  <canvas id="lab" aria-hidden="true"></canvas>
   <link rel="stylesheet" href="css/papers.css" />
-  <div class="page-header" data-shape="=पेपर">
-    <div class="container">
-      <div class="page-header-content">
-        <div class="breadcrumb"><a href="index.html">Home</a><span>›</span><span>Original Papers</span></div>
-        <h1>Original Papers</h1>
-        <p lang="mr">मूळ प्रश्नपत्रिका आणि अंतिम उत्तरतालिका</p>
-        <p>Complete MPSC question papers with MPSC's final answer keys. Open a year, then open or save the PDF.</p>
-      </div>
-    </div>
-  </div>
-  <section class="section pyq-page pp-page">
-    <div class="container">
+  <section class="room top ">
+    <div class="in">
+      <div class="breadcrumb"><a href="index.html">Home</a><span>›</span><span>Original Papers</span></div>
+      <h1><span class="mega" lang="mr" style="--w:2.07">पेपर</span> <span class="en">Original question papers</span></h1>
+      <p>Complete MPSC question papers with MPSC's final answer keys. Choose the exam, open a year, then open or save the PDF.</p>
+      <div class="obj" data-obj="papers"><img src="img/lab/papers.webp" alt="" width="600" height="600" /></div>
       <nav class="pp-tabs" aria-label="Exam"><a class="pp-tab" href="#rajyaseva">Rajyaseva<span lang="mr">राज्यसेवा</span></a><a class="pp-tab" href="#group-b-c">Combined Group B and C<span lang="mr">संयुक्त गट ब आणि गट क</span></a></nav>
+    </div>
+  </section>
+  <section class="sheet pyq-page pp-page">
+    <div class="container">
       <div class="pp-chips" role="group" aria-label="Stage"><button type="button" data-s="" aria-pressed="true">All</button><button type="button" data-s="prelims" aria-pressed="false">Prelims</button><button type="button" data-s="mains" aria-pressed="false">Mains</button></div>
       <section class="pp-exam" id="rajyaseva"><h2>Rajyaseva <span lang="mr">राज्यसेवा</span></h2><p class="pp-count">409 question papers, 96 final answer keys, 2003 to 2026</p><details class="pp-year" open><summary><span>2026</span></summary><div class="pp-body"><section class="pp-stage" data-stage="prelims"><h3>Prelims | पूर्व परीक्षा</h3><ul class="pp-list"><li><div class="pp-t">Paper 1 – General Studies</div><div class="pp-a"><a class="pp-btn " href="papers/rajyaseva-2026-pre-paper-1-general-studies.pdf" target="_blank" rel="noopener" aria-label="Rajyaseva prelims 2026, Paper 1 – General Studies, question paper">Paper <small>1.7 MB</small></a><a class="pp-btn key" href="papers/rajyaseva-2026-pre-paper-1-general-studies-final-key.pdf" target="_blank" rel="noopener" aria-label="Rajyaseva prelims 2026, Paper 1 – General Studies, final answer key">Final key <small>540 KB</small></a></div></li>
 <li><div class="pp-t">Paper 2 – CSAT</div><div class="pp-a"><a class="pp-btn " href="papers/rajyaseva-2026-pre-paper-2-csat.pdf" target="_blank" rel="noopener" aria-label="Rajyaseva prelims 2026, Paper 2 – CSAT, question paper">Paper <small>2.1 MB</small></a><a class="pp-btn key" href="papers/rajyaseva-2026-pre-paper-2-csat-final-key.pdf" target="_blank" rel="noopener" aria-label="Rajyaseva prelims 2026, Paper 2 – CSAT, final answer key">Final key <small>540 KB</small></a></div></li></ul></section></div></details><details class="pp-year"><summary><span>2025</span></summary><div class="pp-body"><section class="pp-stage" data-stage="prelims"><h3>Prelims | पूर्व परीक्षा</h3><ul class="pp-list"><li><div class="pp-t">Paper 1 – General Studies</div><div class="pp-a"><a class="pp-btn " href="papers/rajyaseva-2025-pre-paper-1-general-studies.pdf" target="_blank" rel="noopener" aria-label="Rajyaseva prelims 2025, Paper 1 – General Studies, question paper">Paper <small>1.5 MB</small></a><a class="pp-btn key" href="papers/rajyaseva-2025-pre-paper-1-general-studies-final-key.pdf" target="_blank" rel="noopener" aria-label="Rajyaseva prelims 2025, Paper 1 – General Studies, final answer key">Final key <small>532 KB</small></a></div></li>
@@ -483,7 +483,7 @@
       ex.forEach(function (e) { e.hidden = e.id !== id; });
       tabs.forEach(function (t) { if (t.hash === '#' + id) t.setAttribute('aria-current', 'true'); else t.removeAttribute('aria-current'); });
     }
-    tabs.forEach(function (t) { t.addEventListener('click', function (e) { e.preventDefault(); history.replaceState(null, '', t.hash); show(); }); });
+    tabs.forEach(function (t) { t.addEventListener('click', function (e) { e.preventDefault(); history.replaceState(null, '', t.hash); show(); document.querySelector('.pp-page').scrollIntoView({ behavior: 'smooth' }); }); });
     addEventListener('hashchange', show);
     chips.forEach(function (c) { c.addEventListener('click', function () {
       chips.forEach(function (x) { x.setAttribute('aria-pressed', x === c); });
@@ -535,8 +535,8 @@
       </div>
     </div>
   </footer>
-  <script src="js/matter.js"></script>
   <script src="js/main.js"></script>
   <script src="js/pyq.js"></script>
+  <script src="js/lab.js" async onload="startLab()"></script>
 </body>
 </html>

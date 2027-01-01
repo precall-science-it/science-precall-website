@@ -1,10 +1,5 @@
-/* Home page: the 3D objects (js/lab.js), the countdown and the question card */
+/* Home page: the countdown and the question card */
 document.documentElement.classList.add('js');
-// js/lab.js calls this once it has loaded; until then, and where 3D is not available, the pictures in img/lab are shown
-function startLab() {
-  const cv = document.getElementById('lab');
-  if (window.Lab && Lab(cv)) document.documentElement.classList.add('lab-on'); else cv.remove();
-}
 (function () {
   const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 

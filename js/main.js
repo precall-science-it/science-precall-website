@@ -316,20 +316,17 @@ function initTabs() {
   });
 }
 
-/* ===== Living page header: the particle drawing named in data-shape (js/matter.js) ===== */
-function initHeader() {
-  const h = document.querySelector('.page-header[data-shape]');
-  if (!h || !window.Matter) return;
-  const cv = document.createElement('canvas'); cv.setAttribute('aria-hidden', 'true'); h.prepend(cv);
-  const word = h.dataset.shape[0] === '=', small = () => innerWidth <= 760;
-  const at = () => { const a = cv.clientWidth / cv.clientHeight; return small() ? [0, -.02, Math.min(.74, a * .8)] : [.52, word ? 0 : -.08, Math.min(word ? .95 : .7, a * .36)]; };
-  const go = () => {
-    const p = at(), m = Matter(cv, { shape: 'dust', x: p[0], y: p[1], s: p[2], n: small() ? 7000 : 13000 });
-    if (!m) { cv.remove(); return; }
-    m.to(h.dataset.shape); addEventListener('resize', () => m.place(...at()));
-  };
-  const f = word && document.fonts ? Promise.race([document.fonts.load('800 60px "Anek Devanagari"', h.dataset.shape), new Promise(r => setTimeout(r, 1500))]) : Promise.resolve();
-  f.then(go, go);
+/* ===== The 3D objects (js/lab.js calls startLab once it has loaded; until then, and without 3D, the pictures in img/lab are shown) ===== */
+function startLab() {
+  const cv = document.getElementById('lab'), lab = window.Lab && Lab(cv);
+  if (!lab) { cv.remove(); return; }
+  document.documentElement.classList.add('lab-on');
+  // Topic cards: the object of the card under the pointer comes alive, or the one in the middle of a phone screen
+  const cards = [...document.querySelectorAll('[data-live]')].map(o => [o.closest('.t-card, li'), o]); let at = null;
+  if (!cards.length || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const wake = o => { if (at === o) return; if (at) at.classList.remove('live'); at = o; if (o) { o.classList.add('live'); lab.kick(); } };
+  if (matchMedia('(hover: hover)').matches) cards.forEach(([c, o]) => { c.addEventListener('pointerenter', () => wake(o)); c.addEventListener('pointerleave', () => wake(null)); c.addEventListener('focusin', () => wake(o)); });
+  else { const io = new IntersectionObserver(es => es.forEach(e => { const o = e.target.querySelector('[data-live]'); if (e.isIntersecting) wake(o); else if (at === o) wake(null); }), { rootMargin: '-45% 0px -50% 0px' }); cards.forEach(([c]) => io.observe(c)); }
 }
 
 /* ===== A small burst of particles around a right answer ===== */
@@ -354,5 +351,4 @@ document.addEventListener('DOMContentLoaded', () => {
   initPYQ();
   initSearch();
   initTabs();
-  initHeader();
 });

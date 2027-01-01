@@ -12,11 +12,10 @@ Official website for Science PreCall – General Science learning platform for M
 
 ## Design
 
-- The home page shows six solid 3D objects (atom, Newton's cradle, flask, butterfly, sunflower, virus). `js/lab.js` is built from `tools/lab/lab.js` with three.js: `cd tools/lab && npm install && npm run build`. Put `data-obj="flask"` on any box to draw one there. Edit the source, never `js/lab.js`.
+- Every page is built from rooms: a full-width colour, a giant Marathi word and a solid 3D object (`css/rooms.css`). There are 30 objects: one for each of the 24 topics and six for the main pages (dna, question, pencil, papers, microscope, bulb). `js/lab.js` is built with three.js from `tools/lab` (`lab.js`, `objects.js`, `kit.js`): `cd tools/lab && npm install && npm run build`. Put `data-obj="flask"` on any box to draw one there, and add `data-live` on a card so it moves only while the card is in use. Edit the source, never `js/lab.js`.
 - `img/lab/*.webp` are still pictures of the same objects, shown until the 3D loads and on phones without WebGL.
 - The design file is in Figma: "Science PreCall website – new design".
-- `js/matter.js` draws the moving particle objects in the headers of all other pages (plain WebGL, no library). Each of the 24 topics has its own drawing; a page header shows one with `data-shape="heart"`, or any word with `data-shape="=विज्ञान"`.
-- `img/topics/NN.webp` are still pictures of the same drawings, used on the topic cards.
+- A new page needs `css/rooms.css`, `<canvas id="lab">`, `js/main.js` and then `js/lab.js` with `onload="startLab()"`. Copy the first section of `topics.html`. The word and object of each topic are in `WORD` and `OBJ` in `tools/build_pyqs.py`.
 - Colours, type and shared components are in `css/style.css`; `css/home.css`, `css/about.css` and `css/pyq.css` hold what is special to those pages.
 - The subject rooms and the sample questions on the home page are written by `python3 tools/build_pyqs.py`.
 

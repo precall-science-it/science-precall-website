@@ -7,7 +7,7 @@ The script stops if a listed file is missing or a file in papers/ is not listed.
 import html, json, os, re, sys
 from itertools import groupby
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from build_pyqs import page, CTA   # build_pyqs also changes to the repository root
+from build_pyqs import page, top, CTA   # build_pyqs also changes to the repository root
 
 ALL = json.load(open('data/papers.json', encoding='utf8'))
 need = {p['file'] + '.pdf' for p in ALL} | {p['file'] + '-final-key.pdf' for p in ALL if p['final_key']}
@@ -54,20 +54,9 @@ for i, (eid, en, mr, test) in enumerate(EXAMS):
     panes += (f'<section class="pp-exam" id="{eid}"><h2>{en} <span lang="mr">{mr}</span></h2>'
               f'<p class="pp-count">{len(ps)} question papers, {sum(p["final_key"] for p in ps)} final answer keys, {ps[-1]["year"]} to {ps[0]["year"]}</p>{"".join(ys)}</section>')
 
-body = f'''  <link rel="stylesheet" href="css/papers.css" />
-  <div class="page-header" data-shape="=पेपर">
+body = '  <link rel="stylesheet" href="css/papers.css" />\n' + top('पेपर', 'Original question papers', "Complete MPSC question papers with MPSC's final answer keys. Choose the exam, open a year, then open or save the PDF.",
+    'papers', '<span>Original Papers</span>', end=f'      <nav class="pp-tabs" aria-label="Exam">{tabs}</nav>\n') + f'''  <section class="sheet pyq-page pp-page">
     <div class="container">
-      <div class="page-header-content">
-        <div class="breadcrumb"><a href="index.html">Home</a><span>›</span><span>Original Papers</span></div>
-        <h1>Original Papers</h1>
-        <p lang="mr">मूळ प्रश्नपत्रिका आणि अंतिम उत्तरतालिका</p>
-        <p>Complete MPSC question papers with MPSC's final answer keys. Open a year, then open or save the PDF.</p>
-      </div>
-    </div>
-  </div>
-  <section class="section pyq-page pp-page">
-    <div class="container">
-      <nav class="pp-tabs" aria-label="Exam">{tabs}</nav>
       <div class="pp-chips" role="group" aria-label="Stage"><button type="button" data-s="" aria-pressed="true">All</button><button type="button" data-s="prelims" aria-pressed="false">Prelims</button><button type="button" data-s="mains" aria-pressed="false">Mains</button></div>
       {panes}
       <p class="pp-src">Question papers and answer keys are published by the Maharashtra Public Service Commission (MPSC). In a key, # marks a question that MPSC cancelled. Check <a href="https://mpsc.gov.in" target="_blank" rel="noopener">mpsc.gov.in</a> for official notices.</p>
@@ -82,7 +71,7 @@ body = f'''  <link rel="stylesheet" href="css/papers.css" />
       ex.forEach(function (e) {{ e.hidden = e.id !== id; }});
       tabs.forEach(function (t) {{ if (t.hash === '#' + id) t.setAttribute('aria-current', 'true'); else t.removeAttribute('aria-current'); }});
     }}
-    tabs.forEach(function (t) {{ t.addEventListener('click', function (e) {{ e.preventDefault(); history.replaceState(null, '', t.hash); show(); }}); }});
+    tabs.forEach(function (t) {{ t.addEventListener('click', function (e) {{ e.preventDefault(); history.replaceState(null, '', t.hash); show(); document.querySelector('.pp-page').scrollIntoView({{ behavior: 'smooth' }}); }}); }});
     addEventListener('hashchange', show);
     chips.forEach(function (c) {{ c.addEventListener('click', function () {{
       chips.forEach(function (x) {{ x.setAttribute('aria-pressed', x === c); }});

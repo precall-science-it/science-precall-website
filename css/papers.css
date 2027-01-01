@@ -1,11 +1,10 @@
 /* Original Papers page */
 .pp-page .container { max-width: 1040px; }
 .pp-page [hidden] { display: none !important; }
-.pp-tabs { display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; margin-bottom: 1.25rem; }
-.pp-tab { display: block; padding: 1.2rem 1.5rem; border-radius: var(--radius-lg); background: var(--bg-soft); color: var(--text); font-family: var(--display); font-size: clamp(1.15rem, 2.6vw, 1.7rem); font-weight: 800; line-height: 1.2; transition: background-color var(--transition), color var(--transition); }
-.pp-tab span { display: block; margin-top: .2rem; font-size: .7em; font-weight: 600; color: var(--text-muted); }
-.pp-tab:hover { color: var(--primary); }
-.pp-tab[aria-current], .pp-tab[aria-current] span { background: var(--blue); color: #fff; }
+.pp-tabs { position: relative; z-index: 2; display: grid; grid-template-columns: 1fr 1fr; gap: .8rem; }
+.pp-tab { display: block; min-height: 120px; padding: 1.2rem 1.4rem; border-radius: 24px; background: color-mix(in srgb, var(--g), #000 34%); color: #fff; font-family: var(--display); font-size: clamp(1.25rem, 2.2vw, 1.8rem); font-weight: 800; line-height: 1.15; text-wrap: balance; transition: background-color .25s, color .25s, transform .35s cubic-bezier(.2, 1.6, .4, 1); }
+.pp-tab span { display: block; margin-top: .3rem; font-size: .66em; font-weight: 600; }
+.pp-tab:hover { background: var(--sun); color: var(--night); transform: translateY(-6px); }
 .pp-chips { display: inline-flex; padding: 3px; border: 1px solid var(--border); border-radius: 100px; margin-bottom: 2.5rem; }
 .pp-chips button { min-height: 44px; padding: .3rem 1.3rem; border-radius: 100px; color: var(--text-muted); font-weight: 600; font-size: 1rem; }
 .pp-chips button[aria-pressed="true"] { background: var(--sun); color: var(--night); }
@@ -36,7 +35,9 @@
 .pp-opt { margin-top: .5rem; } .pp-opt > summary { cursor: pointer; font-weight: 700; padding: .7rem 0; color: var(--primary); }
 .pp-src { font-size: .95rem; margin-top: 2rem; } .pp-src a { text-decoration: underline; }
 @media (max-width: 640px) {
-  .pp-tab { padding: 1rem; border-radius: var(--radius); }
+  .pp-tab { min-height: 104px; padding: 1rem; }
   .pp-list li { flex-direction: column; align-items: stretch; }
   .pp-a { grid-template-columns: 1fr 1fr; }
 }
+.pp-exam h2 { font-size: clamp(2.3rem, 5.6vw, 4.2rem); line-height: 1.1; }
+.pp-year, .pp-year:last-of-type { border: 0; margin-bottom: .8rem; border-radius: 34px; background: var(--bg-soft); padding: .5rem clamp(1.1rem, 3vw, 2rem); }

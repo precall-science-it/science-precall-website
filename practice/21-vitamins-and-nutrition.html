@@ -9,6 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@600;700;800&amp;family=Mukta:wght@400;600;700&amp;display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/rooms.css" />
   <link rel="stylesheet" href="../css/pyq.css" />
 </head>
 <body class="page-body lang-both" data-up="../">
@@ -48,16 +49,22 @@
     <a href="../original-papers.html">Original Papers</a>
     <a href="../about-mentor.html">About Mentor</a>
   </div>
-  <div class="page-header g-health" data-shape="vitamins">
-    <div class="container"><div class="page-header-content">
+  <canvas id="lab" aria-hidden="true"></canvas>
+  <section class="room top g-health">
+    <div class="in">
       <div class="breadcrumb"><a href="../index.html">Home</a><span>›</span><a href="../practice-mcq.html">Practice MCQ</a><span>›</span><span>Health and environment</span></div>
-      <h1>Vitamins and nutrition: practice MCQs</h1>
-      <p><span lang="mr">जीवनसत्त्वे आणि पोषण</span> · 20 new questions in the MPSC pattern, written by Science PreCall. These are not previous year questions.</p>
-    </div></div>
-  </div>
-  <section class="section pyq-page subj-health">
+      <h1><span class="mega" lang="mr" style="--w:4.37">जीवनसत्त्वे</span> <span class="en">Vitamins and nutrition: practice MCQs</span></h1>
+      <p><span lang="mr">जीवनसत्त्वे आणि पोषण</span>. 20 new questions in the MPSC pattern, written by Science PreCall. These are not previous year questions.</p>
+      <div class="obj" data-obj="vitamins"><img src="../img/lab/vitamins.webp" alt="" width="600" height="600" /></div>
+      <ul class="tabs" style="--n:3">
+        <li><a href="../notes/21-vitamins-and-nutrition.html"><b>नोट्स</b><strong>Notes</strong> <span>from the book</span></a></li>
+        <li><a href="../pyq/21-vitamins-and-nutrition.html"><b>36</b><strong>PYQs</strong> <span>asked by MPSC</span></a></li>
+        <li><a aria-current=page href="../practice/21-vitamins-and-nutrition.html"><b>20</b><strong>Practice</strong> <span>new MCQs</span></a></li>
+      </ul>
+    </div>
+  </section>
+  <section class="sheet pyq-page subj-health">
     <div class="container pyq-narrow">
-      <div class="q-tabs"><a href="../notes/21-vitamins-and-nutrition.html">Notes</a><a href="../pyq/21-vitamins-and-nutrition.html">PYQs (36)</a><a aria-current=page href="../practice/21-vitamins-and-nutrition.html">Practice MCQs (20)</a></div>
       <div class="pyq-bar">
         <div class="lang-switch" role="group" aria-label="Question language">
           <button type="button" data-lang="mr">मराठी</button><button type="button" data-lang="en">English</button><button type="button" data-lang="both">Both</button>
@@ -193,6 +200,14 @@
       </div>
     </div>
   </section>
+  <section class="room next g-health">
+    <div class="in">
+      <p class="kick"><span lang="mr">पुढचा विषय</span> · Next topic</p>
+      <h2><span class="mega fit" lang="mr" style="--w:1.73">रोग</span> <span class="en">Diseases and how they spread</span></h2>
+      <div class="obj" data-obj="virus"><img src="../img/lab/virus.webp" alt="" width="600" height="600" loading="lazy" /></div>
+      <div class="hero-actions"><a class="btn btn-sun btn-lg" href="22-diseases-and-how-they-spread.html">Diseases and how they spread →</a><a class="btn btn-outline btn-lg" href="20-crop-diseases-and-pests.html">← Crop diseases and pests</a></div>
+    </div>
+  </section>
   <footer>
     <div class="container">
       <div class="footer-grid">
@@ -235,8 +250,8 @@
       </div>
     </div>
   </footer>
-  <script src="../js/matter.js"></script>
   <script src="../js/main.js"></script>
   <script src="../js/pyq.js"></script>
+  <script src="../js/lab.js" async onload="startLab()"></script>
 </body>
 </html>

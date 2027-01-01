@@ -9,6 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@600;700;800&amp;family=Mukta:wght@400;600;700&amp;display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/rooms.css" />
   <link rel="stylesheet" href="../css/pyq.css" />
 </head>
 <body class="page-body lang-both" data-up="../">
@@ -48,16 +49,22 @@
     <a href="../original-papers.html">Original Papers</a>
     <a href="../about-mentor.html">About Mentor</a>
   </div>
-  <div class="page-header g-zoology" data-shape="cell">
-    <div class="container"><div class="page-header-content">
+  <canvas id="lab" aria-hidden="true"></canvas>
+  <section class="room top g-zoology">
+    <div class="in">
       <div class="breadcrumb"><a href="../index.html">Home</a><span>›</span><a href="../topics.html">Topics</a><span>›</span><span>Zoology</span></div>
-      <h1>Digestion, excretion and the cell: notes</h1>
-      <p><span lang="mr">पचन, उत्सर्जन आणि पेशी</span> · Science PreCall General Science, Volume 1</p>
-    </div></div>
-  </div>
-  <section class="section pyq-page subj-zoology">
+      <h1><span class="mega" lang="mr" style="--w:1.73">पेशी</span> <span class="en">Digestion, excretion and the cell: notes</span></h1>
+      <p><span lang="mr">पचन, उत्सर्जन आणि पेशी</span>. From Science PreCall General Science, Volume 1.</p>
+      <div class="obj" data-obj="cell"><img src="../img/lab/cell.webp" alt="" width="600" height="600" /></div>
+      <ul class="tabs" style="--n:3">
+        <li><a aria-current=page href="../notes/16-digestion-excretion-and-the-cell.html"><b>नोट्स</b><strong>Notes</strong> <span>from the book</span></a></li>
+        <li><a href="../pyq/16-digestion-excretion-and-the-cell.html"><b>57</b><strong>PYQs</strong> <span>asked by MPSC</span></a></li>
+        <li><a href="../practice/16-digestion-excretion-and-the-cell.html"><b>20</b><strong>Practice</strong> <span>new MCQs</span></a></li>
+      </ul>
+    </div>
+  </section>
+  <section class="sheet pyq-page subj-zoology">
     <div class="container pyq-narrow">
-      <div class="q-tabs"><a aria-current=page href="../notes/16-digestion-excretion-and-the-cell.html">Notes</a><a href="../pyq/16-digestion-excretion-and-the-cell.html">PYQs (57)</a><a href="../practice/16-digestion-excretion-and-the-cell.html">Practice MCQs (20)</a></div>
       <div class="notes" lang="mr">
 <details class="n-toc" open><summary>Contents · अनुक्रमणिका (32)</summary><ol><li><a href="#s1">Human Body Systems</a></li><li><a href="#s2">Levels of Organization</a></li><li><a href="#s3">Homeostasis</a></li><li><a href="#s4">Digestive System</a></li><li><a href="#s5">Respiratory System</a></li><li><a href="#s6">Excretory System</a></li><li><a href="#s7">How Body Systems Work Together</a></li><li><a href="#s8">Health, Disease and Prevention</a></li><li><a href="#s9">High-yield Exam Tables</a></li><li><a href="#s10">MPSC Exam Alerts</a></li><li><a href="#s11">Cell Biology, Cell Division, Genetics and Heredity</a></li><li><a href="#s12">Introduction to Cell Biology</a></li><li><a href="#s13">Cell Classification</a></li><li><a href="#s14">Cell Structure and Organelles</a></li><li><a href="#s15">Cell Membrane and Transport</a></li><li><a href="#s16">Cellular Organisation and Processes</a></li><li><a href="#s17">Cell Cycle</a></li><li><a href="#s18">Mitosis</a></li><li><a href="#s19">Meiosis</a></li><li><a href="#s20">Mitosis vs Meiosis</a></li><li><a href="#s21">Errors in Cell Division</a></li><li><a href="#s22">Chromosomes, DNA, RNA and Genes</a></li><li><a href="#s23">Replication and Gene Expression</a></li><li><a href="#s24">Mutations and Genetic Variation</a></li><li><a href="#s25">Introduction to Heredity</a></li><li><a href="#s26">Mendel&#x27;s Laws</a></li><li><a href="#s27">Monohybrid and Dihybrid Crosses</a></li><li><a href="#s28">Non-Mendelian Inheritance</a></li><li><a href="#s29">Sex Determination and Sex-linkage</a></li><li><a href="#s30">Pedigree Analysis</a></li><li><a href="#s31">Master Table · Scientists and Numbers</a></li><li><a href="#s32">MPSC Exam Alerts</a></li></ol></details>
 <h2 id="s1" class="n-ch"><span lang="en">Human Body Systems</span><small>मानवी शरीरसंस्था</small></h2>
@@ -341,7 +348,14 @@
         <div class="pyq-cta-btns"><a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=co.rogers.nctku" target="_blank" rel="noopener">Get the app</a>
         <a class="btn btn-outline-primary" href="https://t.me/sciencePreCall2" target="_blank" rel="noopener">Join Telegram</a></div>
       </div>
-      <div class="pyq-nav"><a class="btn btn-outline-primary" href="15-blood-heart-glands-and-nerves.html">← Blood, heart, glands and nerves</a><a class="btn btn-primary" href="17-plant-groups-and-classification.html">Plant groups and classification →</a></div>
+    </div>
+  </section>
+  <section class="room next g-botany">
+    <div class="in">
+      <p class="kick"><span lang="mr">पुढचा विषय</span> · Next topic</p>
+      <h2><span class="mega fit" lang="mr" style="--w:3.37">वनस्पती</span> <span class="en">Plant groups and classification</span></h2>
+      <div class="obj" data-obj="fern"><img src="../img/lab/fern.webp" alt="" width="600" height="600" loading="lazy" /></div>
+      <div class="hero-actions"><a class="btn btn-sun btn-lg" href="17-plant-groups-and-classification.html">Plant groups and classification →</a><a class="btn btn-outline btn-lg" href="15-blood-heart-glands-and-nerves.html">← Blood, heart, glands and nerves</a></div>
     </div>
   </section>
   <footer>
@@ -386,8 +400,8 @@
       </div>
     </div>
   </footer>
-  <script src="../js/matter.js"></script>
   <script src="../js/main.js"></script>
   <script src="../js/pyq.js"></script>
+  <script src="../js/lab.js" async onload="startLab()"></script>
 </body>
 </html>

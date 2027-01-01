@@ -6,6 +6,7 @@
   <title>Question Bank — Science PreCall</title>
   <meta name="description" content="MPSC General Science exam-pattern questions with detailed answers and explanations." />
   <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/rooms.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@600;700;800&family=Mukta:wght@400;600;700&display=swap" rel="stylesheet" />
 </head>
@@ -48,41 +49,25 @@
     <a href="about-mentor.html">About Mentor</a>
   </div>
 
+  <canvas id="lab" aria-hidden="true"></canvas>
+
   <!-- Page Header -->
-  <div class="page-header" data-shape="table">
-    <div class="container">
-      <div class="page-header-content">
-        <div class="breadcrumb">
-          <a href="index.html">Home</a><span>›</span><span>Question Bank</span>
-        </div>
-        <h1>Exam-Pattern Questions</h1>
-        <p>Exam-pattern questions with full explanations — study, analyse, and master them.</p>
-      </div>
+  <section class="room top ">
+    <div class="in">
+      <div class="breadcrumb"><a href="index.html">Home</a><span>›</span><span>Question Bank</span></div>
+      <h1><span class="mega" lang="mr" style="--w:3.43">प्रश्नसंच</span> <span class="en">Exam-pattern question bank</span></h1>
+      <p>Exam-pattern questions with full explanations: study, analyse and master them.</p>
+      <div class="obj" data-obj="bulb"><img src="img/lab/bulb.webp" alt="" width="600" height="600" /></div>
+      <ul class="tabs" style="--n:3">
+        <li><div><b>14</b><strong>Questions</strong> <span>in the MPSC pattern</span></div></li>
+        <li><div><b>8</b><strong>Topics</strong> <span>from light to nutrition</span></div></li>
+        <li><div><b>100%</b><strong>Explained</strong> <span>every answer</span></div></li>
+      </ul>
     </div>
-  </div>
+  </section>
 
-  <section class="section">
-    <div class="container">
-
-      <!-- Stats row -->
-      <div class="grid grid-4 mb-3">
-        <div class="card text-center" style="padding: 1.25rem;">
-          <div style="font-size: 1.8rem; font-weight: 800; color: var(--primary);">14</div>
-          <div style="font-size: 0.82rem; color: var(--text-muted);">Total Questions</div>
-        </div>
-        <div class="card text-center" style="padding: 1.25rem;">
-          <div style="font-size: 1.8rem; font-weight: 800; color: var(--success);">8</div>
-          <div style="font-size: 0.82rem; color: var(--text-muted);">Topics Covered</div>
-        </div>
-        <div class="card text-center" style="padding: 1.25rem;">
-          <div style="font-size: 1.8rem; font-weight: 800; color: var(--chemistry);">MPSC</div>
-          <div style="font-size: 0.82rem; color: var(--text-muted);">Exam Pattern</div>
-        </div>
-        <div class="card text-center" style="padding: 1.25rem;">
-          <div style="font-size: 1.8rem; font-weight: 800; color: var(--secondary);">100%</div>
-          <div style="font-size: 0.82rem; color: var(--text-muted);">With Explanations</div>
-        </div>
-      </div>
+  <section class="sheet">
+    <div class="container" style="max-width: 900px;">
 
       <!-- Filters -->
       <div style="display: flex; gap: 1rem; flex-wrap: wrap; align-items: flex-start; margin-bottom: 1.5rem;">
@@ -440,7 +425,7 @@
     </div>
   </footer>
 
-  <script src="js/matter.js"></script>
   <script src="js/main.js"></script>
+  <script src="js/lab.js" async onload="startLab()"></script>
 </body>
 </html>

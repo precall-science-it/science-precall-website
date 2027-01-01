@@ -1,7 +1,7 @@
 {
   "name": "science-precall-lab",
   "private": true,
-  "description": "Source of js/lab.js, the 3D objects on the home page",
+  "description": "Source of js/lab.js, the 3D objects on all pages",
   "scripts": { "build": "esbuild lab.js --bundle --minify --format=iife --target=es2019 --outfile=../../js/lab.js" },
   "devDependencies": { "esbuild": "0.25.0", "three": "0.170.0" }
 }

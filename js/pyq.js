@@ -19,27 +19,11 @@
   // Progress of each question page, kept in this browser only: { 'pyq/02-sound': { 'R26-52': 1 (right) or 0 } }
   let prog = {}; try { prog = JSON.parse(store.get('sp-progress')) || {}; } catch (e) { /* start fresh */ }
   const here = (location.pathname.match(/(pyq|practice)\/[\w-]+(?=\.html)/) || [''])[0];
-  document.querySelectorAll('.t-card a[href], a.t-card').forEach(a => {
-    const k = a.getAttribute('href').replace('.html', ''), n = +(a.textContent.match(/(\d+)\)?\s*$/) || [])[1], got = Object.keys(prog[k] || {}).length;
+  document.querySelectorAll('a[data-n]').forEach(a => {
+    const k = a.getAttribute('href').replace('.html', ''), n = +a.dataset.n, got = Object.keys(prog[k] || {}).length;
     if (!got || !n) return;
     a.style.setProperty('--p', Math.min(100, got / n * 100) + '%'); a.classList.add('has-p'); a.title = `${got} of ${n} answered`;
   });
-
-  // Topic tiles come alive: one shared particle canvas moves to the tile under the pointer, or the one in the middle of a phone screen
-  const tiles = [...document.querySelectorAll('.t-topic[data-shape]')];
-  if (tiles.length && window.Matter && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    let m = null, cv = null, at = null;
-    const wake = t => {
-      if (at === t) return;
-      if (at) at.classList.remove('live');
-      at = t; if (!t) return;
-      if (!cv) { cv = document.createElement('canvas'); cv.setAttribute('aria-hidden', 'true'); }
-      t.querySelector('.t-pic').append(cv); t.classList.add('live');
-      if (!m) m = Matter(cv, { shape: t.dataset.shape, s: .8, n: 6500, dot: 1.7 }); else m.to(t.dataset.shape);
-    };
-    if (matchMedia('(hover: hover)').matches) tiles.forEach(t => { t.addEventListener('pointerenter', () => wake(t)); t.addEventListener('focusin', () => wake(t)); });
-    else { const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) wake(e.target); }), { rootMargin: '-40% 0px -45% 0px' }); tiles.forEach(t => io.observe(t)); }
-  }
 
   let done = 0, right = 0;
   const reveal = q => { const o = q.querySelector(`.opt[data-i="${q.dataset.a}"]`); if (o) o.classList.add('ok'); };
@@ -86,6 +70,7 @@
         if (!s.hidden) n++;
       });
       $('#tNone').hidden = n > 0;
+      body.classList.toggle('searching', !!w);
     };
     $('#tSearch').addEventListener('input', run);
     $('#tFilters').addEventListener('click', e => {
@@ -94,6 +79,7 @@
       subj = b.dataset.s;
       tl.querySelectorAll('.filter-btn').forEach(x => x.classList.toggle('active', x === b));
       run();
+      tl.scrollIntoView({ behavior: 'smooth' });
     });
   }
 
@@ -114,7 +100,8 @@
 
   function show() {
     const words = input.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
-    if (words.join('').length < 2) { results.hidden = true; topics.hidden = false; return; }
+    const on = words.join('').length > 1; body.classList.toggle('searching', on);
+    if (!on) { results.hidden = true; topics.hidden = false; return; }
     topics.hidden = true; results.hidden = false;
     if (!data) {
       results.innerHTML = '<p class="res-h">Loading questions…</p>';

@@ -9,6 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@600;700;800&amp;family=Mukta:wght@400;600;700&amp;display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/rooms.css" />
   <link rel="stylesheet" href="css/pyq.css" />
 </head>
 <body class="page-body lang-both" data-up="">
@@ -48,73 +49,90 @@
     <a href="original-papers.html">Original Papers</a>
     <a href="about-mentor.html">About Mentor</a>
   </div>
-  <div class="page-header" data-shape="=911">
-    <div class="container"><div class="page-header-content">
+  <canvas id="lab" aria-hidden="true"></canvas>
+  <section class="room top ">
+    <div class="in">
       <div class="breadcrumb"><a href="index.html">Home</a><span>›</span><span>PYQs</span></div>
-      <h1>Topic-wise Science PYQs</h1>
-      <p>911 real MPSC questions from 2011 to 2026, sorted into 24 topics, in Marathi and English, with answers.</p>
-    </div></div>
-  </div>
-  <section class="section pyq-page">
-    <div class="container">
-      <div class="pyq-bar">
-        <label class="search-box pyq-search"><span class="search-icon" aria-hidden="true"></span><input id="search" type="search" placeholder="Search all questions, for example: malaria, ध्वनी" autocomplete="off" aria-label="Search all questions" /></label>
+      <h1><span class="mega" lang="mr" style="--w:2.15">प्रश्न</span> <span class="en">911 real MPSC questions</span></h1>
+      <p>2011 to 2026, sorted into 24 topics, in Marathi and English, with answers.</p>
+      <div class="obj" data-obj="question"><img src="img/lab/question.webp" alt="" width="600" height="600" /></div>
+      <div class="tools">
+        <label class="search-box"><span class="search-icon" aria-hidden="true"></span><input id="search" type="search" placeholder="Search: malaria, ध्वनी" autocomplete="off" aria-label="Search all questions" /></label>
         <div class="lang-switch" role="group" aria-label="Question language">
           <button type="button" data-lang="mr">मराठी</button><button type="button" data-lang="en">English</button><button type="button" data-lang="both">Both</button>
         </div>
       </div>
-      <div id="results" hidden></div>
-      <div id="topics">
-      <div class="subj subj-physics">
-        <div class="subj-h"><h2>Physics <small lang="mr">भौतिकशास्त्र</small></h2><span class="subj-n">255 questions</span></div>
-        <div class="t-grid">
-          <a class="t-card" href="pyq/01-motion-force-and-energy.html"><span class="t-pic"><img src="img/topics/01.webp" alt="" width="180" height="180" loading="lazy" /></span><span class="t-name"><strong>Motion, force and energy</strong><span lang="mr">गती, बल आणि ऊर्जा</span></span><span class="t-n">60</span></a>
-          <a class="t-card" href="pyq/02-sound.html"><span class="t-pic"><img src="img/topics/02.webp" alt="" width="180" height="180" loading="lazy" /></span><span class="t-name"><strong>Sound</strong><span lang="mr">ध्वनी</span></span><span class="t-n">30</span></a>
-          <a class="t-card" href="pyq/03-light-and-the-eye.html"><span class="t-pic"><img src="img/topics/03.webp" alt="" width="180" height="180" loading="lazy" /></span><span class="t-name"><strong>Light and the eye</strong><span lang="mr">प्रकाश आणि डोळा</span></span><span class="t-n">41</span></a>
-          <a class="t-card" href="pyq/04-heat.html"><span class="t-pic"><img src="img/topics/04.webp" alt="" width="180" height="180" loading="lazy" /></span><span class="t-name"><strong>Heat</strong><span lang="mr">उष्णता</span></span><span class="t-n">28</span></a>
-          <a class="t-card" href="pyq/05-electricity-and-magnetism.html"><span class="t-pic"><img src="img/topics/05.webp" alt="" width="180" height="180" loading="lazy" /></span><span class="t-name"><strong>Electricity and magnetism</strong><span lang="mr">विद्युत आणि चुंबकत्व</span></span><span class="t-n">47</span></a>
-          <a class="t-card" href="pyq/06-radiation-and-nuclear-energy.html"><span class="t-pic"><img src="img/topics/06.webp" alt="" width="180" height="180" loading="lazy" /></span><span class="t-name"><strong>Radiation and nuclear energy</strong><span lang="mr">किरणोत्सर्ग आणि अणुऊर्जा</span></span><span class="t-n">49</span></a>
-        </div>
+    </div>
+  </section>
+  <div id="results" class="sheet pyq-page" hidden></div>
+  <div id="topics">
+  <section class="room subj g-physics" data-s="physics">
+    <div class="in wide">
+      <h2><span class="mega fit" lang="mr" style="--w:4.97">भौतिकशास्त्र</span> <span class="en">Physics</span></h2>
+      <p>255 MPSC questions in 6 topics</p>
+      <div class="cards" data-n="6">
+        <a class="t-card" href="pyq/01-motion-force-and-energy.html" data-n="60"><span class="t-num">60<small>questions</small></span><div class="obj" data-obj="cradle" data-live><img src="img/lab/cradle.webp" alt="" width="600" height="600" loading="lazy" /></div><span class="t-name"><strong lang="mr">गती, बल आणि ऊर्जा</strong><span>Motion, force and energy</span></span></a>
+        <a class="t-card" href="pyq/02-sound.html" data-n="30"><span class="t-num">30<small>questions</small></span><div class="obj" data-obj="sound" data-live><img src="img/lab/sound.webp" alt="" width="600" height="600" loading="lazy" /></div><span class="t-name"><strong lang="mr">ध्वनी</strong><span>Sound</span></span></a>
+        <a class="t-card" href="pyq/03-light-and-the-eye.html" data-n="41"><span class="t-num">41<small>questions</small></span><div class="obj" data-obj="light" data-live><img src="img/lab/light.webp" alt="" width="600" height="600" loading="lazy" /></div><span class="t-name"><strong lang="mr">प्रकाश आणि डोळा</strong><span>Light and the eye</span></span></a>
+        <a class="t-card" href="pyq/04-heat.html" data-n="28"><span class="t-num">28<small>questions</small></span><div class="obj" data-obj="heat" data-live><img src="img/lab/heat.webp" alt="" width="600" height="600" loading="lazy" /></div><span class="t-name"><strong lang="mr">उष्णता</strong><span>Heat</span></span></a>
+        <a class="t-card" href="pyq/05-electricity-and-magnetism.html" data-n="47"><span class="t-num">47<small>questions</small></span><div class="obj" data-obj="electricity" data-live><img src="img/lab/electricity.webp" alt="" width="600" height="600" loading="lazy" /></div><span class="t-name"><strong lang="mr">विद्युत आणि चुंबकत्व</strong><span>Electricity and magnetism</span></span></a>
+        <a class="t-card" href="pyq/06-radiation-and-nuclear-energy.html" data-n="49"><span class="t-num">49<small>questions</small></span><div class="obj" data-obj="radiation" data-live><img src="img/lab/radiation.webp" alt="" width="600" height="600" loading="lazy" /></div><span class="t-name"><strong lang="mr">किरणोत्सर्ग आणि अणुऊर्जा</strong><span>Radiation and nuclear energy</span></span></a>
       </div>
-      <div class="subj subj-chemistry">
-        <div class="subj-h"><h2>Chemistry <small lang="mr">रसायनशास्त्र</small></h2><span class="subj-n">189 questions</span></div>
-        <div class="t-grid">
-          <a class="t-card" href="pyq/07-structure-of-the-atom.html"><span class="t-pic"><img src="img/topics/07.webp" alt="" width="180" height="180" loading="lazy" /></span><span class="t-name"><strong>Structure of the atom</strong><span lang="mr">अणूची रचना</span></span><span class="t-n">30</span></a>
-          <a class="t-card" href="pyq/08-periodic-table-and-bonding.html"><span class="t-pic"><img src="img/topics/08.webp" alt="" width="180" height="180" loading="lazy" /></span><span class="t-name"><strong>Periodic table and bonding</strong><span lang="mr">आवर्तसारणी आणि बंध</span></span><span class="t-n">36</span></a>
-          <a class="t-card" href="pyq/09-metals-ores-and-alloys.html"><span class="t-pic"><img src="img/topics/09.webp" alt="" width="180" height="180" loading="lazy" /></span><span class="t-name"><strong>Metals, ores and alloys</strong><span lang="mr">धातू, धातुके आणि संमिश्रे</span></span><span class="t-n">33</span></a>
-          <a class="t-card" href="pyq/10-acids-bases-salts-and-water.html"><span class="t-pic"><img src="img/topics/10.webp" alt="" width="180" height="180" loading="lazy" /></span><span class="t-name"><strong>Acids, bases, salts and water</strong><span lang="mr">आम्ल, आम्लारी, क्षार आणि पाणी</span></span><span class="t-n">24</span></a>
-          <a class="t-card" href="pyq/11-carbon-and-everyday-chemistry.html"><span class="t-pic"><img src="img/topics/11.webp" alt="" width="180" height="180" loading="lazy" /></span><span class="t-name"><strong>Carbon and everyday chemistry</strong><span lang="mr">कार्बन आणि दैनंदिन रसायनशास्त्र</span></span><span class="t-n">66</span></a>
-        </div>
+    </div>
+  </section>
+  <section class="room subj g-chemistry" data-s="chemistry">
+    <div class="in wide">
+      <h2><span class="mega fit" lang="mr" style="--w:5.31">रसायनशास्त्र</span> <span class="en">Chemistry</span></h2>
+      <p>189 MPSC questions in 5 topics</p>
+      <div class="cards" data-n="5">
+        <a class="t-card" href="pyq/07-structure-of-the-atom.html" data-n="30"><span class="t-num">30<small>questions</small></span><div class="obj" data-obj="atom" data-live><img src="img/lab/atom.webp" alt="" width="600" height="600" loading="lazy" /></div><span class="t-name"><strong lang="mr">अणूची रचना</strong><span>Structure of the atom</span></span></a>
+        <a class="t-card" href="pyq/08-periodic-table-and-bonding.html" data-n="36"><span class="t-num">36<small>questions</small></span><div class="obj" data-obj="table" data-live><img src="img/lab/table.webp" alt="" width="600" height="600" loading="lazy" /></div><span class="t-name"><strong lang="mr">आवर्तसारणी आणि बंध</strong><span>Periodic table and bonding</span></span></a>
+        <a class="t-card" href="pyq/09-metals-ores-and-alloys.html" data-n="33"><span class="t-num">33<small>questions</small></span><div class="obj" data-obj="metals" data-live><img src="img/lab/metals.webp" alt="" width="600" height="600" loading="lazy" /></div><span class="t-name"><strong lang="mr">धातू, धातुके आणि संमिश्रे</strong><span>Metals, ores and alloys</span></span></a>
+        <a class="t-card" href="pyq/10-acids-bases-salts-and-water.html" data-n="24"><span class="t-num">24<small>questions</small></span><div class="obj" data-obj="flask" data-live><img src="img/lab/flask.webp" alt="" width="600" height="600" loading="lazy" /></div><span class="t-name"><strong lang="mr">आम्ल, आम्लारी, क्षार आणि पाणी</strong><span>Acids, bases, salts and water</span></span></a>
+        <a class="t-card" href="pyq/11-carbon-and-everyday-chemistry.html" data-n="66"><span class="t-num">66<small>questions</small></span><div class="obj" data-obj="carbon" data-live><img src="img/lab/carbon.webp" alt="" width="600" height="600" loading="lazy" /></div><span class="t-name"><strong lang="mr">कार्बन आणि दैनंदिन रसायनशास्त्र</strong><span>Carbon and everyday chemistry</span></span></a>
       </div>
-      <div class="subj subj-zoology">
-        <div class="subj-h"><h2>Zoology <small lang="mr">प्राणीशास्त्र</small></h2><span class="subj-n">189 questions</span></div>
-        <div class="t-grid">
-          <a class="t-card" href="pyq/12-animals-without-a-backbone.html"><span class="t-pic"><img src="img/topics/12.webp" alt="" width="180" height="180" loading="lazy" /></span><span class="t-name"><strong>Animals without a backbone</strong><span lang="mr">अपृष्ठवंशीय प्राणी</span></span><span class="t-n">46</span></a>
-          <a class="t-card" href="pyq/13-fish-amphibians-and-reptiles.html"><span class="t-pic"><img src="img/topics/13.webp" alt="" width="180" height="180" loading="lazy" /></span><span class="t-name"><strong>Fish, amphibians and reptiles</strong><span lang="mr">मासे, उभयचर आणि सरीसृप</span></span><span class="t-n">25</span></a>
-          <a class="t-card" href="pyq/14-birds-and-mammals.html"><span class="t-pic"><img src="img/topics/14.webp" alt="" width="180" height="180" loading="lazy" /></span><span class="t-name"><strong>Birds and mammals</strong><span lang="mr">पक्षी आणि सस्तन प्राणी</span></span><span class="t-n">15</span></a>
-          <a class="t-card" href="pyq/15-blood-heart-glands-and-nerves.html"><span class="t-pic"><img src="img/topics/15.webp" alt="" width="180" height="180" loading="lazy" /></span><span class="t-name"><strong>Blood, heart, glands and nerves</strong><span lang="mr">रक्त, हृदय, ग्रंथी आणि मज्जासंस्था</span></span><span class="t-n">46</span></a>
-          <a class="t-card" href="pyq/16-digestion-excretion-and-the-cell.html"><span class="t-pic"><img src="img/topics/16.webp" alt="" width="180" height="180" loading="lazy" /></span><span class="t-name"><strong>Digestion, excretion and the cell</strong><span lang="mr">पचन, उत्सर्जन आणि पेशी</span></span><span class="t-n">57</span></a>
-        </div>
+    </div>
+  </section>
+  <section class="room subj g-zoology" data-s="zoology">
+    <div class="in wide">
+      <h2><span class="mega fit" lang="mr" style="--w:4.69">प्राणीशास्त्र</span> <span class="en">Zoology</span></h2>
+      <p>189 MPSC questions in 5 topics</p>
+      <div class="cards" data-n="5">
+        <a class="t-card" href="pyq/12-animals-without-a-backbone.html" data-n="46"><span class="t-num">46<small>questions</small></span><div class="obj" data-obj="butterfly" data-live><img src="img/lab/butterfly.webp" alt="" width="600" height="600" loading="lazy" /></div><span class="t-name"><strong lang="mr">अपृष्ठवंशीय प्राणी</strong><span>Animals without a backbone</span></span></a>
+        <a class="t-card" href="pyq/13-fish-amphibians-and-reptiles.html" data-n="25"><span class="t-num">25<small>questions</small></span><div class="obj" data-obj="fish" data-live><img src="img/lab/fish.webp" alt="" width="600" height="600" loading="lazy" /></div><span class="t-name"><strong lang="mr">मासे, उभयचर आणि सरीसृप</strong><span>Fish, amphibians and reptiles</span></span></a>
+        <a class="t-card" href="pyq/14-birds-and-mammals.html" data-n="15"><span class="t-num">15<small>questions</small></span><div class="obj" data-obj="bird" data-live><img src="img/lab/bird.webp" alt="" width="600" height="600" loading="lazy" /></div><span class="t-name"><strong lang="mr">पक्षी आणि सस्तन प्राणी</strong><span>Birds and mammals</span></span></a>
+        <a class="t-card" href="pyq/15-blood-heart-glands-and-nerves.html" data-n="46"><span class="t-num">46<small>questions</small></span><div class="obj" data-obj="heart" data-live><img src="img/lab/heart.webp" alt="" width="600" height="600" loading="lazy" /></div><span class="t-name"><strong lang="mr">रक्त, हृदय, ग्रंथी आणि मज्जासंस्था</strong><span>Blood, heart, glands and nerves</span></span></a>
+        <a class="t-card" href="pyq/16-digestion-excretion-and-the-cell.html" data-n="57"><span class="t-num">57<small>questions</small></span><div class="obj" data-obj="cell" data-live><img src="img/lab/cell.webp" alt="" width="600" height="600" loading="lazy" /></div><span class="t-name"><strong lang="mr">पचन, उत्सर्जन आणि पेशी</strong><span>Digestion, excretion and the cell</span></span></a>
       </div>
-      <div class="subj subj-botany">
-        <div class="subj-h"><h2>Botany <small lang="mr">वनस्पतीशास्त्र</small></h2><span class="subj-n">147 questions</span></div>
-        <div class="t-grid">
-          <a class="t-card" href="pyq/17-plant-groups-and-classification.html"><span class="t-pic"><img src="img/topics/17.webp" alt="" width="180" height="180" loading="lazy" /></span><span class="t-name"><strong>Plant groups and classification</strong><span lang="mr">वनस्पतींचे गट आणि वर्गीकरण</span></span><span class="t-n">49</span></a>
-          <a class="t-card" href="pyq/18-plant-parts-food-and-hormones.html"><span class="t-pic"><img src="img/topics/18.webp" alt="" width="180" height="180" loading="lazy" /></span><span class="t-name"><strong>Plant parts, food and hormones</strong><span lang="mr">वनस्पतीचे भाग, अन्न आणि संप्रेरके</span></span><span class="t-n">30</span></a>
-          <a class="t-card" href="pyq/19-soil-nutrients-and-biofertilisers.html"><span class="t-pic"><img src="img/topics/19.webp" alt="" width="180" height="180" loading="lazy" /></span><span class="t-name"><strong>Soil, nutrients and biofertilisers</strong><span lang="mr">माती, पोषकद्रव्ये आणि जैविक खते</span></span><span class="t-n">33</span></a>
-          <a class="t-card" href="pyq/20-crop-diseases-and-pests.html"><span class="t-pic"><img src="img/topics/20.webp" alt="" width="180" height="180" loading="lazy" /></span><span class="t-name"><strong>Crop diseases and pests</strong><span lang="mr">पिकांचे रोग आणि कीड</span></span><span class="t-n">35</span></a>
-        </div>
+    </div>
+  </section>
+  <section class="room subj g-botany" data-s="botany">
+    <div class="in wide">
+      <h2><span class="mega fit" lang="mr" style="--w:5.67">वनस्पतीशास्त्र</span> <span class="en">Botany</span></h2>
+      <p>147 MPSC questions in 4 topics</p>
+      <div class="cards" data-n="4">
+        <a class="t-card" href="pyq/17-plant-groups-and-classification.html" data-n="49"><span class="t-num">49<small>questions</small></span><div class="obj" data-obj="fern" data-live><img src="img/lab/fern.webp" alt="" width="600" height="600" loading="lazy" /></div><span class="t-name"><strong lang="mr">वनस्पतींचे गट आणि वर्गीकरण</strong><span>Plant groups and classification</span></span></a>
+        <a class="t-card" href="pyq/18-plant-parts-food-and-hormones.html" data-n="30"><span class="t-num">30<small>questions</small></span><div class="obj" data-obj="flower" data-live><img src="img/lab/flower.webp" alt="" width="600" height="600" loading="lazy" /></div><span class="t-name"><strong lang="mr">वनस्पतीचे भाग, अन्न आणि संप्रेरके</strong><span>Plant parts, food and hormones</span></span></a>
+        <a class="t-card" href="pyq/19-soil-nutrients-and-biofertilisers.html" data-n="33"><span class="t-num">33<small>questions</small></span><div class="obj" data-obj="soil" data-live><img src="img/lab/soil.webp" alt="" width="600" height="600" loading="lazy" /></div><span class="t-name"><strong lang="mr">माती, पोषकद्रव्ये आणि जैविक खते</strong><span>Soil, nutrients and biofertilisers</span></span></a>
+        <a class="t-card" href="pyq/20-crop-diseases-and-pests.html" data-n="35"><span class="t-num">35<small>questions</small></span><div class="obj" data-obj="wheat" data-live><img src="img/lab/wheat.webp" alt="" width="600" height="600" loading="lazy" /></div><span class="t-name"><strong lang="mr">पिकांचे रोग आणि कीड</strong><span>Crop diseases and pests</span></span></a>
       </div>
-      <div class="subj subj-health">
-        <div class="subj-h"><h2>Health and environment <small lang="mr">आरोग्य आणि पर्यावरण</small></h2><span class="subj-n">131 questions</span></div>
-        <div class="t-grid">
-          <a class="t-card" href="pyq/21-vitamins-and-nutrition.html"><span class="t-pic"><img src="img/topics/21.webp" alt="" width="180" height="180" loading="lazy" /></span><span class="t-name"><strong>Vitamins and nutrition</strong><span lang="mr">जीवनसत्त्वे आणि पोषण</span></span><span class="t-n">36</span></a>
-          <a class="t-card" href="pyq/22-diseases-and-how-they-spread.html"><span class="t-pic"><img src="img/topics/22.webp" alt="" width="180" height="180" loading="lazy" /></span><span class="t-name"><strong>Diseases and how they spread</strong><span lang="mr">रोग आणि त्यांचा प्रसार</span></span><span class="t-n">30</span></a>
-          <a class="t-card" href="pyq/23-vaccines-and-public-health.html"><span class="t-pic"><img src="img/topics/23.webp" alt="" width="180" height="180" loading="lazy" /></span><span class="t-name"><strong>Vaccines and public health</strong><span lang="mr">लसी आणि सार्वजनिक आरोग्य</span></span><span class="t-n">19</span></a>
-          <a class="t-card" href="pyq/24-environment-and-ecology.html"><span class="t-pic"><img src="img/topics/24.webp" alt="" width="180" height="180" loading="lazy" /></span><span class="t-name"><strong>Environment and ecology</strong><span lang="mr">पर्यावरण आणि परिसंस्था</span></span><span class="t-n">46</span></a>
-        </div>
+    </div>
+  </section>
+  <section class="room subj g-health" data-s="health">
+    <div class="in wide">
+      <h2><span class="mega fit" lang="mr" style="--w:9.37">आरोग्य आणि पर्यावरण</span> <span class="en">Health and environment</span></h2>
+      <p>131 MPSC questions in 4 topics</p>
+      <div class="cards" data-n="4">
+        <a class="t-card" href="pyq/21-vitamins-and-nutrition.html" data-n="36"><span class="t-num">36<small>questions</small></span><div class="obj" data-obj="vitamins" data-live><img src="img/lab/vitamins.webp" alt="" width="600" height="600" loading="lazy" /></div><span class="t-name"><strong lang="mr">जीवनसत्त्वे आणि पोषण</strong><span>Vitamins and nutrition</span></span></a>
+        <a class="t-card" href="pyq/22-diseases-and-how-they-spread.html" data-n="30"><span class="t-num">30<small>questions</small></span><div class="obj" data-obj="virus" data-live><img src="img/lab/virus.webp" alt="" width="600" height="600" loading="lazy" /></div><span class="t-name"><strong lang="mr">रोग आणि त्यांचा प्रसार</strong><span>Diseases and how they spread</span></span></a>
+        <a class="t-card" href="pyq/23-vaccines-and-public-health.html" data-n="19"><span class="t-num">19<small>questions</small></span><div class="obj" data-obj="vaccine" data-live><img src="img/lab/vaccine.webp" alt="" width="600" height="600" loading="lazy" /></div><span class="t-name"><strong lang="mr">लसी आणि सार्वजनिक आरोग्य</strong><span>Vaccines and public health</span></span></a>
+        <a class="t-card" href="pyq/24-environment-and-ecology.html" data-n="46"><span class="t-num">46<small>questions</small></span><div class="obj" data-obj="earth" data-live><img src="img/lab/earth.webp" alt="" width="600" height="600" loading="lazy" /></div><span class="t-name"><strong lang="mr">पर्यावरण आणि परिसंस्था</strong><span>Environment and ecology</span></span></a>
       </div>
-      </div>
+    </div>
+  </section>
+  </div>
+  <section class="sheet pyq-page">
+    <div class="container">
       <div class="cover">
         <h2>Exams covered</h2>
         <table><tr><th scope="row">Rajyaseva<small lang="mr">राज्यसेवा</small></th><td><span class="ex">Rajyaseva (State Service) Prelims 2026 <b>18</b></span><span class="ex">Rajyaseva (State Service) Prelims 2025 <b>20</b></span><span class="ex">Rajyaseva (State Service) Prelims 2024 <b>20</b></span><span class="ex">Rajyaseva (State Service) Prelims 2023 <b>19</b></span><span class="ex">Rajyaseva (State Service) Prelims 2022 <b>19</b></span><span class="ex">Rajyaseva (State Service) Prelims 2021 <b>15</b></span><span class="ex">Rajyaseva (State Service) Prelims 2020 <b>21</b></span><span class="ex">Rajyaseva (State Service) Prelims 2019 <b>20</b></span><span class="ex">Rajyaseva (State Service) Prelims 2018 <b>25</b></span><span class="ex">Rajyaseva (State Service) Prelims 2017 <b>20</b></span><span class="ex">Rajyaseva (State Service) Prelims 2016 <b>26</b></span><span class="ex">Rajyaseva (State Service) Prelims 2015 <b>19</b></span><span class="ex">Rajyaseva (State Service) Prelims 2014 <b>31</b></span><span class="ex">Rajyaseva (State Service) Prelims 2013 <b>20</b></span><span class="ex">Rajyaseva (State Service) Prelims 2012 <b>30</b></span></td></tr>
@@ -173,8 +191,8 @@
       </div>
     </div>
   </footer>
-  <script src="js/matter.js"></script>
   <script src="js/main.js"></script>
   <script src="js/pyq.js"></script>
+  <script src="js/lab.js" async onload="startLab()"></script>
 </body>
 </html>

@@ -9,6 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@600;700;800&amp;family=Mukta:wght@400;600;700&amp;display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/rooms.css" />
   <link rel="stylesheet" href="../css/pyq.css" />
 </head>
 <body class="page-body lang-both" data-up="../">
@@ -48,16 +49,22 @@
     <a href="../original-papers.html">Original Papers</a>
     <a href="../about-mentor.html">About Mentor</a>
   </div>
-  <div class="page-header g-zoology" data-shape="bird">
-    <div class="container"><div class="page-header-content">
+  <canvas id="lab" aria-hidden="true"></canvas>
+  <section class="room top g-zoology">
+    <div class="in">
       <div class="breadcrumb"><a href="../index.html">Home</a><span>›</span><a href="../topics.html">Topics</a><span>›</span><span>Zoology</span></div>
-      <h1>Birds and mammals: notes</h1>
-      <p><span lang="mr">पक्षी आणि सस्तन प्राणी</span> · Science PreCall General Science, Volume 1</p>
-    </div></div>
-  </div>
-  <section class="section pyq-page subj-zoology">
+      <h1><span class="mega" lang="mr" style="--w:2.09">पक्षी</span> <span class="en">Birds and mammals: notes</span></h1>
+      <p><span lang="mr">पक्षी आणि सस्तन प्राणी</span>. From Science PreCall General Science, Volume 1.</p>
+      <div class="obj" data-obj="bird"><img src="../img/lab/bird.webp" alt="" width="600" height="600" /></div>
+      <ul class="tabs" style="--n:3">
+        <li><a aria-current=page href="../notes/14-birds-and-mammals.html"><b>नोट्स</b><strong>Notes</strong> <span>from the book</span></a></li>
+        <li><a href="../pyq/14-birds-and-mammals.html"><b>15</b><strong>PYQs</strong> <span>asked by MPSC</span></a></li>
+        <li><a href="../practice/14-birds-and-mammals.html"><b>20</b><strong>Practice</strong> <span>new MCQs</span></a></li>
+      </ul>
+    </div>
+  </section>
+  <section class="sheet pyq-page subj-zoology">
     <div class="container pyq-narrow">
-      <div class="q-tabs"><a aria-current=page href="../notes/14-birds-and-mammals.html">Notes</a><a href="../pyq/14-birds-and-mammals.html">PYQs (15)</a><a href="../practice/14-birds-and-mammals.html">Practice MCQs (20)</a></div>
       <div class="notes" lang="mr">
 <details class="n-toc" open><summary>Contents · अनुक्रमणिका (4)</summary><ol><li><a href="#s1">Class Aves</a></li><li><a href="#s2">Class Mammalia</a></li><li><a href="#s3">High-yield Comparison Tables</a></li><li><a href="#s4">MPSC Exam Alerts</a></li></ol></details>
 <h2 id="s1"><span lang="en">Class Aves</span><small>पक्षी</small></h2>
@@ -85,7 +92,14 @@
         <div class="pyq-cta-btns"><a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=co.rogers.nctku" target="_blank" rel="noopener">Get the app</a>
         <a class="btn btn-outline-primary" href="https://t.me/sciencePreCall2" target="_blank" rel="noopener">Join Telegram</a></div>
       </div>
-      <div class="pyq-nav"><a class="btn btn-outline-primary" href="13-fish-amphibians-and-reptiles.html">← Fish, amphibians and reptiles</a><a class="btn btn-primary" href="15-blood-heart-glands-and-nerves.html">Blood, heart, glands and nerves →</a></div>
+    </div>
+  </section>
+  <section class="room next g-zoology">
+    <div class="in">
+      <p class="kick"><span lang="mr">पुढचा विषय</span> · Next topic</p>
+      <h2><span class="mega fit" lang="mr" style="--w:2.07">हृदय</span> <span class="en">Blood, heart, glands and nerves</span></h2>
+      <div class="obj" data-obj="heart"><img src="../img/lab/heart.webp" alt="" width="600" height="600" loading="lazy" /></div>
+      <div class="hero-actions"><a class="btn btn-sun btn-lg" href="15-blood-heart-glands-and-nerves.html">Blood, heart, glands and nerves →</a><a class="btn btn-outline btn-lg" href="13-fish-amphibians-and-reptiles.html">← Fish, amphibians and reptiles</a></div>
     </div>
   </section>
   <footer>
@@ -130,8 +144,8 @@
       </div>
     </div>
   </footer>
-  <script src="../js/matter.js"></script>
   <script src="../js/main.js"></script>
   <script src="../js/pyq.js"></script>
+  <script src="../js/lab.js" async onload="startLab()"></script>
 </body>
 </html>

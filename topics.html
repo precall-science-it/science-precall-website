@@ -9,6 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@600;700;800&amp;family=Mukta:wght@400;600;700&amp;display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/rooms.css" />
   <link rel="stylesheet" href="css/pyq.css" />
 </head>
 <body class="page-body lang-both" data-up="">
@@ -48,90 +49,87 @@
     <a href="original-papers.html">Original Papers</a>
     <a href="about-mentor.html">About Mentor</a>
   </div>
-  <div class="page-header" data-shape="dna">
-    <div class="container"><div class="page-header-content">
+  <canvas id="lab" aria-hidden="true"></canvas>
+  <section class="room top ">
+    <div class="in">
       <div class="breadcrumb"><a href="index.html">Home</a><span>›</span><span>Topics</span></div>
-      <h1>Science topics</h1>
-      <p>MPSC General Science in 24 topics: notes, previous year questions and practice MCQs for each.</p>
-    </div></div>
+      <h1><span class="mega" lang="mr" style="--w:2.37">विषय</span> <span class="en">24 science topics</span></h1>
+      <p>Notes, previous year questions and practice MCQs for every topic in MPSC General Science.</p>
+      <div class="obj" data-obj="dna"><img src="img/lab/dna.webp" alt="" width="600" height="600" /></div>
+      <div class="tools">
+        <label class="search-box"><span class="search-icon" aria-hidden="true"></span><input id="tSearch" type="search" placeholder="Search topics: heat, रक्त" autocomplete="off" aria-label="Search topics" /></label>
+        <div class="pyq-filters" id="tFilters"><button type="button" class="filter-btn active" data-s="all">All</button><button type="button" class="filter-btn" data-s="physics">Physics</button><button type="button" class="filter-btn" data-s="chemistry">Chemistry</button><button type="button" class="filter-btn" data-s="zoology">Zoology</button><button type="button" class="filter-btn" data-s="botany">Botany</button><button type="button" class="filter-btn" data-s="health">Health and environment</button></div>
+      </div>
+    </div>
+  </section>
+  <div id="topicList">
+  <section class="room subj g-physics" data-s="physics">
+    <div class="in wide">
+      <h2><span class="mega fit" lang="mr" style="--w:4.97">भौतिकशास्त्र</span> <span class="en">Physics</span></h2>
+      <p>6 topics</p>
+      <div class="cards" data-n="6">
+        <div class="t-card"><span class="t-num">1</span><div class="obj" data-obj="cradle" data-live><img src="img/lab/cradle.webp" alt="" width="600" height="600" loading="lazy" /></div><span class="t-name"><strong lang="mr">गती, बल आणि ऊर्जा</strong><span>Motion, force and energy</span></span><div class="t-links"><a class="btn btn-sm" href="notes/01-motion-force-and-energy.html">Notes</a><a class="btn btn-sm" href="pyq/01-motion-force-and-energy.html" data-n="60">PYQs (60)</a><a class="btn btn-sm" href="practice/01-motion-force-and-energy.html" data-n="20">Practice (20)</a></div></div>
+        <div class="t-card"><span class="t-num">2</span><div class="obj" data-obj="sound" data-live><img src="img/lab/sound.webp" alt="" width="600" height="600" loading="lazy" /></div><span class="t-name"><strong lang="mr">ध्वनी</strong><span>Sound</span></span><div class="t-links"><a class="btn btn-sm" href="notes/02-sound.html">Notes</a><a class="btn btn-sm" href="pyq/02-sound.html" data-n="30">PYQs (30)</a><a class="btn btn-sm" href="practice/02-sound.html" data-n="20">Practice (20)</a></div></div>
+        <div class="t-card"><span class="t-num">3</span><div class="obj" data-obj="light" data-live><img src="img/lab/light.webp" alt="" width="600" height="600" loading="lazy" /></div><span class="t-name"><strong lang="mr">प्रकाश आणि डोळा</strong><span>Light and the eye</span></span><div class="t-links"><a class="btn btn-sm" href="notes/03-light-and-the-eye.html">Notes</a><a class="btn btn-sm" href="pyq/03-light-and-the-eye.html" data-n="41">PYQs (41)</a><a class="btn btn-sm" href="practice/03-light-and-the-eye.html" data-n="20">Practice (20)</a></div></div>
+        <div class="t-card"><span class="t-num">4</span><div class="obj" data-obj="heat" data-live><img src="img/lab/heat.webp" alt="" width="600" height="600" loading="lazy" /></div><span class="t-name"><strong lang="mr">उष्णता</strong><span>Heat</span></span><div class="t-links"><a class="btn btn-sm" href="notes/04-heat.html">Notes</a><a class="btn btn-sm" href="pyq/04-heat.html" data-n="28">PYQs (28)</a><a class="btn btn-sm" href="practice/04-heat.html" data-n="20">Practice (20)</a></div></div>
+        <div class="t-card"><span class="t-num">5</span><div class="obj" data-obj="electricity" data-live><img src="img/lab/electricity.webp" alt="" width="600" height="600" loading="lazy" /></div><span class="t-name"><strong lang="mr">विद्युत आणि चुंबकत्व</strong><span>Electricity and magnetism</span></span><div class="t-links"><a class="btn btn-sm" href="notes/05-electricity-and-magnetism.html">Notes</a><a class="btn btn-sm" href="pyq/05-electricity-and-magnetism.html" data-n="47">PYQs (47)</a><a class="btn btn-sm" href="practice/05-electricity-and-magnetism.html" data-n="20">Practice (20)</a></div></div>
+        <div class="t-card"><span class="t-num">6</span><div class="obj" data-obj="radiation" data-live><img src="img/lab/radiation.webp" alt="" width="600" height="600" loading="lazy" /></div><span class="t-name"><strong lang="mr">किरणोत्सर्ग आणि अणुऊर्जा</strong><span>Radiation and nuclear energy</span></span><div class="t-links"><a class="btn btn-sm" href="notes/06-radiation-and-nuclear-energy.html">Notes</a><a class="btn btn-sm" href="pyq/06-radiation-and-nuclear-energy.html" data-n="49">PYQs (49)</a><a class="btn btn-sm" href="practice/06-radiation-and-nuclear-energy.html" data-n="20">Practice (20)</a></div></div>
+      </div>
+    </div>
+  </section>
+  <section class="room subj g-chemistry" data-s="chemistry">
+    <div class="in wide">
+      <h2><span class="mega fit" lang="mr" style="--w:5.31">रसायनशास्त्र</span> <span class="en">Chemistry</span></h2>
+      <p>5 topics</p>
+      <div class="cards" data-n="5">
+        <div class="t-card"><span class="t-num">7</span><div class="obj" data-obj="atom" data-live><img src="img/lab/atom.webp" alt="" width="600" height="600" loading="lazy" /></div><span class="t-name"><strong lang="mr">अणूची रचना</strong><span>Structure of the atom</span></span><div class="t-links"><a class="btn btn-sm" href="notes/07-structure-of-the-atom.html">Notes</a><a class="btn btn-sm" href="pyq/07-structure-of-the-atom.html" data-n="30">PYQs (30)</a><a class="btn btn-sm" href="practice/07-structure-of-the-atom.html" data-n="20">Practice (20)</a></div></div>
+        <div class="t-card"><span class="t-num">8</span><div class="obj" data-obj="table" data-live><img src="img/lab/table.webp" alt="" width="600" height="600" loading="lazy" /></div><span class="t-name"><strong lang="mr">आवर्तसारणी आणि बंध</strong><span>Periodic table and bonding</span></span><div class="t-links"><a class="btn btn-sm" href="notes/08-periodic-table-and-bonding.html">Notes</a><a class="btn btn-sm" href="pyq/08-periodic-table-and-bonding.html" data-n="36">PYQs (36)</a><a class="btn btn-sm" href="practice/08-periodic-table-and-bonding.html" data-n="20">Practice (20)</a></div></div>
+        <div class="t-card"><span class="t-num">9</span><div class="obj" data-obj="metals" data-live><img src="img/lab/metals.webp" alt="" width="600" height="600" loading="lazy" /></div><span class="t-name"><strong lang="mr">धातू, धातुके आणि संमिश्रे</strong><span>Metals, ores and alloys</span></span><div class="t-links"><a class="btn btn-sm" href="notes/09-metals-ores-and-alloys.html">Notes</a><a class="btn btn-sm" href="pyq/09-metals-ores-and-alloys.html" data-n="33">PYQs (33)</a><a class="btn btn-sm" href="practice/09-metals-ores-and-alloys.html" data-n="20">Practice (20)</a></div></div>
+        <div class="t-card"><span class="t-num">10</span><div class="obj" data-obj="flask" data-live><img src="img/lab/flask.webp" alt="" width="600" height="600" loading="lazy" /></div><span class="t-name"><strong lang="mr">आम्ल, आम्लारी, क्षार आणि पाणी</strong><span>Acids, bases, salts and water</span></span><div class="t-links"><a class="btn btn-sm" href="notes/10-acids-bases-salts-and-water.html">Notes</a><a class="btn btn-sm" href="pyq/10-acids-bases-salts-and-water.html" data-n="24">PYQs (24)</a><a class="btn btn-sm" href="practice/10-acids-bases-salts-and-water.html" data-n="20">Practice (20)</a></div></div>
+        <div class="t-card"><span class="t-num">11</span><div class="obj" data-obj="carbon" data-live><img src="img/lab/carbon.webp" alt="" width="600" height="600" loading="lazy" /></div><span class="t-name"><strong lang="mr">कार्बन आणि दैनंदिन रसायनशास्त्र</strong><span>Carbon and everyday chemistry</span></span><div class="t-links"><a class="btn btn-sm" href="notes/11-carbon-and-everyday-chemistry.html">Notes</a><a class="btn btn-sm" href="pyq/11-carbon-and-everyday-chemistry.html" data-n="66">PYQs (66)</a><a class="btn btn-sm" href="practice/11-carbon-and-everyday-chemistry.html" data-n="20">Practice (20)</a></div></div>
+      </div>
+    </div>
+  </section>
+  <section class="room subj g-zoology" data-s="zoology">
+    <div class="in wide">
+      <h2><span class="mega fit" lang="mr" style="--w:4.69">प्राणीशास्त्र</span> <span class="en">Zoology</span></h2>
+      <p>5 topics</p>
+      <div class="cards" data-n="5">
+        <div class="t-card"><span class="t-num">12</span><div class="obj" data-obj="butterfly" data-live><img src="img/lab/butterfly.webp" alt="" width="600" height="600" loading="lazy" /></div><span class="t-name"><strong lang="mr">अपृष्ठवंशीय प्राणी</strong><span>Animals without a backbone</span></span><div class="t-links"><a class="btn btn-sm" href="notes/12-animals-without-a-backbone.html">Notes</a><a class="btn btn-sm" href="pyq/12-animals-without-a-backbone.html" data-n="46">PYQs (46)</a><a class="btn btn-sm" href="practice/12-animals-without-a-backbone.html" data-n="20">Practice (20)</a></div></div>
+        <div class="t-card"><span class="t-num">13</span><div class="obj" data-obj="fish" data-live><img src="img/lab/fish.webp" alt="" width="600" height="600" loading="lazy" /></div><span class="t-name"><strong lang="mr">मासे, उभयचर आणि सरीसृप</strong><span>Fish, amphibians and reptiles</span></span><div class="t-links"><a class="btn btn-sm" href="notes/13-fish-amphibians-and-reptiles.html">Notes</a><a class="btn btn-sm" href="pyq/13-fish-amphibians-and-reptiles.html" data-n="25">PYQs (25)</a><a class="btn btn-sm" href="practice/13-fish-amphibians-and-reptiles.html" data-n="20">Practice (20)</a></div></div>
+        <div class="t-card"><span class="t-num">14</span><div class="obj" data-obj="bird" data-live><img src="img/lab/bird.webp" alt="" width="600" height="600" loading="lazy" /></div><span class="t-name"><strong lang="mr">पक्षी आणि सस्तन प्राणी</strong><span>Birds and mammals</span></span><div class="t-links"><a class="btn btn-sm" href="notes/14-birds-and-mammals.html">Notes</a><a class="btn btn-sm" href="pyq/14-birds-and-mammals.html" data-n="15">PYQs (15)</a><a class="btn btn-sm" href="practice/14-birds-and-mammals.html" data-n="20">Practice (20)</a></div></div>
+        <div class="t-card"><span class="t-num">15</span><div class="obj" data-obj="heart" data-live><img src="img/lab/heart.webp" alt="" width="600" height="600" loading="lazy" /></div><span class="t-name"><strong lang="mr">रक्त, हृदय, ग्रंथी आणि मज्जासंस्था</strong><span>Blood, heart, glands and nerves</span></span><div class="t-links"><a class="btn btn-sm" href="notes/15-blood-heart-glands-and-nerves.html">Notes</a><a class="btn btn-sm" href="pyq/15-blood-heart-glands-and-nerves.html" data-n="46">PYQs (46)</a><a class="btn btn-sm" href="practice/15-blood-heart-glands-and-nerves.html" data-n="20">Practice (20)</a></div></div>
+        <div class="t-card"><span class="t-num">16</span><div class="obj" data-obj="cell" data-live><img src="img/lab/cell.webp" alt="" width="600" height="600" loading="lazy" /></div><span class="t-name"><strong lang="mr">पचन, उत्सर्जन आणि पेशी</strong><span>Digestion, excretion and the cell</span></span><div class="t-links"><a class="btn btn-sm" href="notes/16-digestion-excretion-and-the-cell.html">Notes</a><a class="btn btn-sm" href="pyq/16-digestion-excretion-and-the-cell.html" data-n="57">PYQs (57)</a><a class="btn btn-sm" href="practice/16-digestion-excretion-and-the-cell.html" data-n="20">Practice (20)</a></div></div>
+      </div>
+    </div>
+  </section>
+  <section class="room subj g-botany" data-s="botany">
+    <div class="in wide">
+      <h2><span class="mega fit" lang="mr" style="--w:5.67">वनस्पतीशास्त्र</span> <span class="en">Botany</span></h2>
+      <p>4 topics</p>
+      <div class="cards" data-n="4">
+        <div class="t-card"><span class="t-num">17</span><div class="obj" data-obj="fern" data-live><img src="img/lab/fern.webp" alt="" width="600" height="600" loading="lazy" /></div><span class="t-name"><strong lang="mr">वनस्पतींचे गट आणि वर्गीकरण</strong><span>Plant groups and classification</span></span><div class="t-links"><a class="btn btn-sm" href="notes/17-plant-groups-and-classification.html">Notes</a><a class="btn btn-sm" href="pyq/17-plant-groups-and-classification.html" data-n="49">PYQs (49)</a><a class="btn btn-sm" href="practice/17-plant-groups-and-classification.html" data-n="20">Practice (20)</a></div></div>
+        <div class="t-card"><span class="t-num">18</span><div class="obj" data-obj="flower" data-live><img src="img/lab/flower.webp" alt="" width="600" height="600" loading="lazy" /></div><span class="t-name"><strong lang="mr">वनस्पतीचे भाग, अन्न आणि संप्रेरके</strong><span>Plant parts, food and hormones</span></span><div class="t-links"><a class="btn btn-sm" href="notes/18-plant-parts-food-and-hormones.html">Notes</a><a class="btn btn-sm" href="pyq/18-plant-parts-food-and-hormones.html" data-n="30">PYQs (30)</a><a class="btn btn-sm" href="practice/18-plant-parts-food-and-hormones.html" data-n="20">Practice (20)</a></div></div>
+        <div class="t-card"><span class="t-num">19</span><div class="obj" data-obj="soil" data-live><img src="img/lab/soil.webp" alt="" width="600" height="600" loading="lazy" /></div><span class="t-name"><strong lang="mr">माती, पोषकद्रव्ये आणि जैविक खते</strong><span>Soil, nutrients and biofertilisers</span></span><div class="t-links"><a class="btn btn-sm" href="notes/19-soil-nutrients-and-biofertilisers.html">Notes</a><a class="btn btn-sm" href="pyq/19-soil-nutrients-and-biofertilisers.html" data-n="33">PYQs (33)</a><a class="btn btn-sm" href="practice/19-soil-nutrients-and-biofertilisers.html" data-n="20">Practice (20)</a></div></div>
+        <div class="t-card"><span class="t-num">20</span><div class="obj" data-obj="wheat" data-live><img src="img/lab/wheat.webp" alt="" width="600" height="600" loading="lazy" /></div><span class="t-name"><strong lang="mr">पिकांचे रोग आणि कीड</strong><span>Crop diseases and pests</span></span><div class="t-links"><a class="btn btn-sm" href="notes/20-crop-diseases-and-pests.html">Notes</a><a class="btn btn-sm" href="pyq/20-crop-diseases-and-pests.html" data-n="35">PYQs (35)</a><a class="btn btn-sm" href="practice/20-crop-diseases-and-pests.html" data-n="20">Practice (20)</a></div></div>
+      </div>
+    </div>
+  </section>
+  <section class="room subj g-health" data-s="health">
+    <div class="in wide">
+      <h2><span class="mega fit" lang="mr" style="--w:9.37">आरोग्य आणि पर्यावरण</span> <span class="en">Health and environment</span></h2>
+      <p>4 topics</p>
+      <div class="cards" data-n="4">
+        <div class="t-card"><span class="t-num">21</span><div class="obj" data-obj="vitamins" data-live><img src="img/lab/vitamins.webp" alt="" width="600" height="600" loading="lazy" /></div><span class="t-name"><strong lang="mr">जीवनसत्त्वे आणि पोषण</strong><span>Vitamins and nutrition</span></span><div class="t-links"><a class="btn btn-sm" href="notes/21-vitamins-and-nutrition.html">Notes</a><a class="btn btn-sm" href="pyq/21-vitamins-and-nutrition.html" data-n="36">PYQs (36)</a><a class="btn btn-sm" href="practice/21-vitamins-and-nutrition.html" data-n="20">Practice (20)</a></div></div>
+        <div class="t-card"><span class="t-num">22</span><div class="obj" data-obj="virus" data-live><img src="img/lab/virus.webp" alt="" width="600" height="600" loading="lazy" /></div><span class="t-name"><strong lang="mr">रोग आणि त्यांचा प्रसार</strong><span>Diseases and how they spread</span></span><div class="t-links"><a class="btn btn-sm" href="notes/22-diseases-and-how-they-spread.html">Notes</a><a class="btn btn-sm" href="pyq/22-diseases-and-how-they-spread.html" data-n="30">PYQs (30)</a><a class="btn btn-sm" href="practice/22-diseases-and-how-they-spread.html" data-n="20">Practice (20)</a></div></div>
+        <div class="t-card"><span class="t-num">23</span><div class="obj" data-obj="vaccine" data-live><img src="img/lab/vaccine.webp" alt="" width="600" height="600" loading="lazy" /></div><span class="t-name"><strong lang="mr">लसी आणि सार्वजनिक आरोग्य</strong><span>Vaccines and public health</span></span><div class="t-links"><a class="btn btn-sm" href="notes/23-vaccines-and-public-health.html">Notes</a><a class="btn btn-sm" href="pyq/23-vaccines-and-public-health.html" data-n="19">PYQs (19)</a><a class="btn btn-sm" href="practice/23-vaccines-and-public-health.html" data-n="20">Practice (20)</a></div></div>
+        <div class="t-card"><span class="t-num">24</span><div class="obj" data-obj="earth" data-live><img src="img/lab/earth.webp" alt="" width="600" height="600" loading="lazy" /></div><span class="t-name"><strong lang="mr">पर्यावरण आणि परिसंस्था</strong><span>Environment and ecology</span></span><div class="t-links"><a class="btn btn-sm" href="notes/24-environment-and-ecology.html">Notes</a><a class="btn btn-sm" href="pyq/24-environment-and-ecology.html" data-n="46">PYQs (46)</a><a class="btn btn-sm" href="practice/24-environment-and-ecology.html" data-n="20">Practice (20)</a></div></div>
+      </div>
+    </div>
+  </section>
   </div>
-  <section class="section pyq-page">
-    <div class="container" id="topicList">
-      <div class="pyq-bar"><label class="search-box pyq-search"><span class="search-icon" aria-hidden="true"></span><input id="tSearch" type="search" placeholder="Search topics, for example: heat, रक्त" autocomplete="off" aria-label="Search topics" /></label></div>
-      <div class="pyq-filters" id="tFilters"><button type="button" class="filter-btn active" data-s="all">All</button><button type="button" class="filter-btn" data-s="physics">Physics</button><button type="button" class="filter-btn" data-s="chemistry">Chemistry</button><button type="button" class="filter-btn" data-s="zoology">Zoology</button><button type="button" class="filter-btn" data-s="botany">Botany</button><button type="button" class="filter-btn" data-s="health">Health and environment</button></div>
-      <div class="subj subj-physics" data-s="physics">
-        <div class="subj-h"><h2>Physics <small lang="mr">भौतिकशास्त्र</small></h2><span class="subj-n">6 topics</span></div>
-        <div class="t-grid">
-          <div class="t-card t-topic" data-shape="motion"><span class="t-pic"><img src="img/topics/01.webp" alt="" width="180" height="180" loading="lazy" /></span><div class="t-top"><span class="t-no">1</span><h3 class="t-name"><strong>Motion, force and energy</strong><span lang="mr">गती, बल आणि ऊर्जा</span></h3></div>
-            <div class="t-links"><a class="btn btn-sm btn-primary" href="notes/01-motion-force-and-energy.html">Notes</a><a class="btn btn-sm btn-outline-primary" href="pyq/01-motion-force-and-energy.html">PYQs (60)</a><a class="btn btn-sm btn-outline-primary" href="practice/01-motion-force-and-energy.html">Practice (20)</a></div></div>
-          <div class="t-card t-topic" data-shape="sound"><span class="t-pic"><img src="img/topics/02.webp" alt="" width="180" height="180" loading="lazy" /></span><div class="t-top"><span class="t-no">2</span><h3 class="t-name"><strong>Sound</strong><span lang="mr">ध्वनी</span></h3></div>
-            <div class="t-links"><a class="btn btn-sm btn-primary" href="notes/02-sound.html">Notes</a><a class="btn btn-sm btn-outline-primary" href="pyq/02-sound.html">PYQs (30)</a><a class="btn btn-sm btn-outline-primary" href="practice/02-sound.html">Practice (20)</a></div></div>
-          <div class="t-card t-topic" data-shape="light"><span class="t-pic"><img src="img/topics/03.webp" alt="" width="180" height="180" loading="lazy" /></span><div class="t-top"><span class="t-no">3</span><h3 class="t-name"><strong>Light and the eye</strong><span lang="mr">प्रकाश आणि डोळा</span></h3></div>
-            <div class="t-links"><a class="btn btn-sm btn-primary" href="notes/03-light-and-the-eye.html">Notes</a><a class="btn btn-sm btn-outline-primary" href="pyq/03-light-and-the-eye.html">PYQs (41)</a><a class="btn btn-sm btn-outline-primary" href="practice/03-light-and-the-eye.html">Practice (20)</a></div></div>
-          <div class="t-card t-topic" data-shape="heat"><span class="t-pic"><img src="img/topics/04.webp" alt="" width="180" height="180" loading="lazy" /></span><div class="t-top"><span class="t-no">4</span><h3 class="t-name"><strong>Heat</strong><span lang="mr">उष्णता</span></h3></div>
-            <div class="t-links"><a class="btn btn-sm btn-primary" href="notes/04-heat.html">Notes</a><a class="btn btn-sm btn-outline-primary" href="pyq/04-heat.html">PYQs (28)</a><a class="btn btn-sm btn-outline-primary" href="practice/04-heat.html">Practice (20)</a></div></div>
-          <div class="t-card t-topic" data-shape="electricity"><span class="t-pic"><img src="img/topics/05.webp" alt="" width="180" height="180" loading="lazy" /></span><div class="t-top"><span class="t-no">5</span><h3 class="t-name"><strong>Electricity and magnetism</strong><span lang="mr">विद्युत आणि चुंबकत्व</span></h3></div>
-            <div class="t-links"><a class="btn btn-sm btn-primary" href="notes/05-electricity-and-magnetism.html">Notes</a><a class="btn btn-sm btn-outline-primary" href="pyq/05-electricity-and-magnetism.html">PYQs (47)</a><a class="btn btn-sm btn-outline-primary" href="practice/05-electricity-and-magnetism.html">Practice (20)</a></div></div>
-          <div class="t-card t-topic" data-shape="radiation"><span class="t-pic"><img src="img/topics/06.webp" alt="" width="180" height="180" loading="lazy" /></span><div class="t-top"><span class="t-no">6</span><h3 class="t-name"><strong>Radiation and nuclear energy</strong><span lang="mr">किरणोत्सर्ग आणि अणुऊर्जा</span></h3></div>
-            <div class="t-links"><a class="btn btn-sm btn-primary" href="notes/06-radiation-and-nuclear-energy.html">Notes</a><a class="btn btn-sm btn-outline-primary" href="pyq/06-radiation-and-nuclear-energy.html">PYQs (49)</a><a class="btn btn-sm btn-outline-primary" href="practice/06-radiation-and-nuclear-energy.html">Practice (20)</a></div></div>
-        </div>
-      </div>
-      <div class="subj subj-chemistry" data-s="chemistry">
-        <div class="subj-h"><h2>Chemistry <small lang="mr">रसायनशास्त्र</small></h2><span class="subj-n">5 topics</span></div>
-        <div class="t-grid">
-          <div class="t-card t-topic" data-shape="atom"><span class="t-pic"><img src="img/topics/07.webp" alt="" width="180" height="180" loading="lazy" /></span><div class="t-top"><span class="t-no">7</span><h3 class="t-name"><strong>Structure of the atom</strong><span lang="mr">अणूची रचना</span></h3></div>
-            <div class="t-links"><a class="btn btn-sm btn-primary" href="notes/07-structure-of-the-atom.html">Notes</a><a class="btn btn-sm btn-outline-primary" href="pyq/07-structure-of-the-atom.html">PYQs (30)</a><a class="btn btn-sm btn-outline-primary" href="practice/07-structure-of-the-atom.html">Practice (20)</a></div></div>
-          <div class="t-card t-topic" data-shape="table"><span class="t-pic"><img src="img/topics/08.webp" alt="" width="180" height="180" loading="lazy" /></span><div class="t-top"><span class="t-no">8</span><h3 class="t-name"><strong>Periodic table and bonding</strong><span lang="mr">आवर्तसारणी आणि बंध</span></h3></div>
-            <div class="t-links"><a class="btn btn-sm btn-primary" href="notes/08-periodic-table-and-bonding.html">Notes</a><a class="btn btn-sm btn-outline-primary" href="pyq/08-periodic-table-and-bonding.html">PYQs (36)</a><a class="btn btn-sm btn-outline-primary" href="practice/08-periodic-table-and-bonding.html">Practice (20)</a></div></div>
-          <div class="t-card t-topic" data-shape="metals"><span class="t-pic"><img src="img/topics/09.webp" alt="" width="180" height="180" loading="lazy" /></span><div class="t-top"><span class="t-no">9</span><h3 class="t-name"><strong>Metals, ores and alloys</strong><span lang="mr">धातू, धातुके आणि संमिश्रे</span></h3></div>
-            <div class="t-links"><a class="btn btn-sm btn-primary" href="notes/09-metals-ores-and-alloys.html">Notes</a><a class="btn btn-sm btn-outline-primary" href="pyq/09-metals-ores-and-alloys.html">PYQs (33)</a><a class="btn btn-sm btn-outline-primary" href="practice/09-metals-ores-and-alloys.html">Practice (20)</a></div></div>
-          <div class="t-card t-topic" data-shape="acids"><span class="t-pic"><img src="img/topics/10.webp" alt="" width="180" height="180" loading="lazy" /></span><div class="t-top"><span class="t-no">10</span><h3 class="t-name"><strong>Acids, bases, salts and water</strong><span lang="mr">आम्ल, आम्लारी, क्षार आणि पाणी</span></h3></div>
-            <div class="t-links"><a class="btn btn-sm btn-primary" href="notes/10-acids-bases-salts-and-water.html">Notes</a><a class="btn btn-sm btn-outline-primary" href="pyq/10-acids-bases-salts-and-water.html">PYQs (24)</a><a class="btn btn-sm btn-outline-primary" href="practice/10-acids-bases-salts-and-water.html">Practice (20)</a></div></div>
-          <div class="t-card t-topic" data-shape="carbon"><span class="t-pic"><img src="img/topics/11.webp" alt="" width="180" height="180" loading="lazy" /></span><div class="t-top"><span class="t-no">11</span><h3 class="t-name"><strong>Carbon and everyday chemistry</strong><span lang="mr">कार्बन आणि दैनंदिन रसायनशास्त्र</span></h3></div>
-            <div class="t-links"><a class="btn btn-sm btn-primary" href="notes/11-carbon-and-everyday-chemistry.html">Notes</a><a class="btn btn-sm btn-outline-primary" href="pyq/11-carbon-and-everyday-chemistry.html">PYQs (66)</a><a class="btn btn-sm btn-outline-primary" href="practice/11-carbon-and-everyday-chemistry.html">Practice (20)</a></div></div>
-        </div>
-      </div>
-      <div class="subj subj-zoology" data-s="zoology">
-        <div class="subj-h"><h2>Zoology <small lang="mr">प्राणीशास्त्र</small></h2><span class="subj-n">5 topics</span></div>
-        <div class="t-grid">
-          <div class="t-card t-topic" data-shape="butterfly"><span class="t-pic"><img src="img/topics/12.webp" alt="" width="180" height="180" loading="lazy" /></span><div class="t-top"><span class="t-no">12</span><h3 class="t-name"><strong>Animals without a backbone</strong><span lang="mr">अपृष्ठवंशीय प्राणी</span></h3></div>
-            <div class="t-links"><a class="btn btn-sm btn-primary" href="notes/12-animals-without-a-backbone.html">Notes</a><a class="btn btn-sm btn-outline-primary" href="pyq/12-animals-without-a-backbone.html">PYQs (46)</a><a class="btn btn-sm btn-outline-primary" href="practice/12-animals-without-a-backbone.html">Practice (20)</a></div></div>
-          <div class="t-card t-topic" data-shape="fish"><span class="t-pic"><img src="img/topics/13.webp" alt="" width="180" height="180" loading="lazy" /></span><div class="t-top"><span class="t-no">13</span><h3 class="t-name"><strong>Fish, amphibians and reptiles</strong><span lang="mr">मासे, उभयचर आणि सरीसृप</span></h3></div>
-            <div class="t-links"><a class="btn btn-sm btn-primary" href="notes/13-fish-amphibians-and-reptiles.html">Notes</a><a class="btn btn-sm btn-outline-primary" href="pyq/13-fish-amphibians-and-reptiles.html">PYQs (25)</a><a class="btn btn-sm btn-outline-primary" href="practice/13-fish-amphibians-and-reptiles.html">Practice (20)</a></div></div>
-          <div class="t-card t-topic" data-shape="bird"><span class="t-pic"><img src="img/topics/14.webp" alt="" width="180" height="180" loading="lazy" /></span><div class="t-top"><span class="t-no">14</span><h3 class="t-name"><strong>Birds and mammals</strong><span lang="mr">पक्षी आणि सस्तन प्राणी</span></h3></div>
-            <div class="t-links"><a class="btn btn-sm btn-primary" href="notes/14-birds-and-mammals.html">Notes</a><a class="btn btn-sm btn-outline-primary" href="pyq/14-birds-and-mammals.html">PYQs (15)</a><a class="btn btn-sm btn-outline-primary" href="practice/14-birds-and-mammals.html">Practice (20)</a></div></div>
-          <div class="t-card t-topic" data-shape="heart"><span class="t-pic"><img src="img/topics/15.webp" alt="" width="180" height="180" loading="lazy" /></span><div class="t-top"><span class="t-no">15</span><h3 class="t-name"><strong>Blood, heart, glands and nerves</strong><span lang="mr">रक्त, हृदय, ग्रंथी आणि मज्जासंस्था</span></h3></div>
-            <div class="t-links"><a class="btn btn-sm btn-primary" href="notes/15-blood-heart-glands-and-nerves.html">Notes</a><a class="btn btn-sm btn-outline-primary" href="pyq/15-blood-heart-glands-and-nerves.html">PYQs (46)</a><a class="btn btn-sm btn-outline-primary" href="practice/15-blood-heart-glands-and-nerves.html">Practice (20)</a></div></div>
-          <div class="t-card t-topic" data-shape="cell"><span class="t-pic"><img src="img/topics/16.webp" alt="" width="180" height="180" loading="lazy" /></span><div class="t-top"><span class="t-no">16</span><h3 class="t-name"><strong>Digestion, excretion and the cell</strong><span lang="mr">पचन, उत्सर्जन आणि पेशी</span></h3></div>
-            <div class="t-links"><a class="btn btn-sm btn-primary" href="notes/16-digestion-excretion-and-the-cell.html">Notes</a><a class="btn btn-sm btn-outline-primary" href="pyq/16-digestion-excretion-and-the-cell.html">PYQs (57)</a><a class="btn btn-sm btn-outline-primary" href="practice/16-digestion-excretion-and-the-cell.html">Practice (20)</a></div></div>
-        </div>
-      </div>
-      <div class="subj subj-botany" data-s="botany">
-        <div class="subj-h"><h2>Botany <small lang="mr">वनस्पतीशास्त्र</small></h2><span class="subj-n">4 topics</span></div>
-        <div class="t-grid">
-          <div class="t-card t-topic" data-shape="fern"><span class="t-pic"><img src="img/topics/17.webp" alt="" width="180" height="180" loading="lazy" /></span><div class="t-top"><span class="t-no">17</span><h3 class="t-name"><strong>Plant groups and classification</strong><span lang="mr">वनस्पतींचे गट आणि वर्गीकरण</span></h3></div>
-            <div class="t-links"><a class="btn btn-sm btn-primary" href="notes/17-plant-groups-and-classification.html">Notes</a><a class="btn btn-sm btn-outline-primary" href="pyq/17-plant-groups-and-classification.html">PYQs (49)</a><a class="btn btn-sm btn-outline-primary" href="practice/17-plant-groups-and-classification.html">Practice (20)</a></div></div>
-          <div class="t-card t-topic" data-shape="flower"><span class="t-pic"><img src="img/topics/18.webp" alt="" width="180" height="180" loading="lazy" /></span><div class="t-top"><span class="t-no">18</span><h3 class="t-name"><strong>Plant parts, food and hormones</strong><span lang="mr">वनस्पतीचे भाग, अन्न आणि संप्रेरके</span></h3></div>
-            <div class="t-links"><a class="btn btn-sm btn-primary" href="notes/18-plant-parts-food-and-hormones.html">Notes</a><a class="btn btn-sm btn-outline-primary" href="pyq/18-plant-parts-food-and-hormones.html">PYQs (30)</a><a class="btn btn-sm btn-outline-primary" href="practice/18-plant-parts-food-and-hormones.html">Practice (20)</a></div></div>
-          <div class="t-card t-topic" data-shape="soil"><span class="t-pic"><img src="img/topics/19.webp" alt="" width="180" height="180" loading="lazy" /></span><div class="t-top"><span class="t-no">19</span><h3 class="t-name"><strong>Soil, nutrients and biofertilisers</strong><span lang="mr">माती, पोषकद्रव्ये आणि जैविक खते</span></h3></div>
-            <div class="t-links"><a class="btn btn-sm btn-primary" href="notes/19-soil-nutrients-and-biofertilisers.html">Notes</a><a class="btn btn-sm btn-outline-primary" href="pyq/19-soil-nutrients-and-biofertilisers.html">PYQs (33)</a><a class="btn btn-sm btn-outline-primary" href="practice/19-soil-nutrients-and-biofertilisers.html">Practice (20)</a></div></div>
-          <div class="t-card t-topic" data-shape="wheat"><span class="t-pic"><img src="img/topics/20.webp" alt="" width="180" height="180" loading="lazy" /></span><div class="t-top"><span class="t-no">20</span><h3 class="t-name"><strong>Crop diseases and pests</strong><span lang="mr">पिकांचे रोग आणि कीड</span></h3></div>
-            <div class="t-links"><a class="btn btn-sm btn-primary" href="notes/20-crop-diseases-and-pests.html">Notes</a><a class="btn btn-sm btn-outline-primary" href="pyq/20-crop-diseases-and-pests.html">PYQs (35)</a><a class="btn btn-sm btn-outline-primary" href="practice/20-crop-diseases-and-pests.html">Practice (20)</a></div></div>
-        </div>
-      </div>
-      <div class="subj subj-health" data-s="health">
-        <div class="subj-h"><h2>Health and environment <small lang="mr">आरोग्य आणि पर्यावरण</small></h2><span class="subj-n">4 topics</span></div>
-        <div class="t-grid">
-          <div class="t-card t-topic" data-shape="vitamins"><span class="t-pic"><img src="img/topics/21.webp" alt="" width="180" height="180" loading="lazy" /></span><div class="t-top"><span class="t-no">21</span><h3 class="t-name"><strong>Vitamins and nutrition</strong><span lang="mr">जीवनसत्त्वे आणि पोषण</span></h3></div>
-            <div class="t-links"><a class="btn btn-sm btn-primary" href="notes/21-vitamins-and-nutrition.html">Notes</a><a class="btn btn-sm btn-outline-primary" href="pyq/21-vitamins-and-nutrition.html">PYQs (36)</a><a class="btn btn-sm btn-outline-primary" href="practice/21-vitamins-and-nutrition.html">Practice (20)</a></div></div>
-          <div class="t-card t-topic" data-shape="virus"><span class="t-pic"><img src="img/topics/22.webp" alt="" width="180" height="180" loading="lazy" /></span><div class="t-top"><span class="t-no">22</span><h3 class="t-name"><strong>Diseases and how they spread</strong><span lang="mr">रोग आणि त्यांचा प्रसार</span></h3></div>
-            <div class="t-links"><a class="btn btn-sm btn-primary" href="notes/22-diseases-and-how-they-spread.html">Notes</a><a class="btn btn-sm btn-outline-primary" href="pyq/22-diseases-and-how-they-spread.html">PYQs (30)</a><a class="btn btn-sm btn-outline-primary" href="practice/22-diseases-and-how-they-spread.html">Practice (20)</a></div></div>
-          <div class="t-card t-topic" data-shape="vaccine"><span class="t-pic"><img src="img/topics/23.webp" alt="" width="180" height="180" loading="lazy" /></span><div class="t-top"><span class="t-no">23</span><h3 class="t-name"><strong>Vaccines and public health</strong><span lang="mr">लसी आणि सार्वजनिक आरोग्य</span></h3></div>
-            <div class="t-links"><a class="btn btn-sm btn-primary" href="notes/23-vaccines-and-public-health.html">Notes</a><a class="btn btn-sm btn-outline-primary" href="pyq/23-vaccines-and-public-health.html">PYQs (19)</a><a class="btn btn-sm btn-outline-primary" href="practice/23-vaccines-and-public-health.html">Practice (20)</a></div></div>
-          <div class="t-card t-topic" data-shape="earth"><span class="t-pic"><img src="img/topics/24.webp" alt="" width="180" height="180" loading="lazy" /></span><div class="t-top"><span class="t-no">24</span><h3 class="t-name"><strong>Environment and ecology</strong><span lang="mr">पर्यावरण आणि परिसंस्था</span></h3></div>
-            <div class="t-links"><a class="btn btn-sm btn-primary" href="notes/24-environment-and-ecology.html">Notes</a><a class="btn btn-sm btn-outline-primary" href="pyq/24-environment-and-ecology.html">PYQs (46)</a><a class="btn btn-sm btn-outline-primary" href="practice/24-environment-and-ecology.html">Practice (20)</a></div></div>
-        </div>
-      </div>
+  <section class="sheet pyq-page">
+    <div class="container">
       <p id="tNone" hidden>No topic matches your search.</p>
       <div class="pyq-cta">
         <div><strong>Want the concept behind every answer?</strong><p>Full science courses are in the STUDY TOGETHER app. Daily science quizzes are free on Telegram.</p></div>
@@ -182,8 +180,8 @@
       </div>
     </div>
   </footer>
-  <script src="js/matter.js"></script>
   <script src="js/main.js"></script>
   <script src="js/pyq.js"></script>
+  <script src="js/lab.js" async onload="startLab()"></script>
 </body>
 </html>

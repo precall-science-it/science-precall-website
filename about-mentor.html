@@ -6,6 +6,7 @@
   <title>About Mentor — Science PreCall</title>
   <meta name="description" content="Meet Akash Jadhav — Expert MPSC General Science mentor and founder of Science PreCall." />
   <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/rooms.css" />
   <link rel="stylesheet" href="css/about.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@600;700;800&family=Mukta:wght@400;600;700&display=swap" rel="stylesheet" />
@@ -49,20 +50,20 @@
     <a href="about-mentor.html">About Mentor</a>
   </div>
 
-  <!-- Page Header -->
-  <div class="page-header" data-shape="=नमस्कार">
-    <div class="container">
-      <div class="page-header-content">
-        <div class="breadcrumb">
-          <a href="index.html">Home</a><span>›</span><span>About Mentor</span>
-        </div>
-        <h1>About the mentor</h1>
-        <p>The teacher behind Science PreCall.</p>
-      </div>
-    </div>
-  </div>
+  <canvas id="lab" aria-hidden="true"></canvas>
 
-  <section class="ab-intro">
+  <!-- Page Header -->
+  <section class="room top ">
+    <div class="in">
+      <div class="breadcrumb"><a href="index.html">Home</a><span>›</span><span>About Mentor</span></div>
+      <h1><span class="mega" lang="mr" style="--w:3.37">नमस्कार</span> <span class="en">I am Akash Jadhav</span></h1>
+      <p>The teacher behind Science PreCall.</p>
+      <div class="obj" data-obj="microscope"><img src="img/lab/microscope.webp" alt="" width="600" height="600" /></div>
+      <div class="tools"><div class="hero-actions"><a href="topics.html" class="btn btn-sun btn-lg">Read the notes</a><a href="#contact" class="btn btn-white btn-lg">Ask me a question</a></div></div>
+    </div>
+  </section>
+
+  <section class="sheet ab-intro">
     <div class="container">
       <p class="ab-lead">Most aspirants struggle not because they lack intelligence, but because they lack the right resources.</p>
       <div class="ab-text">
@@ -85,7 +86,7 @@
   <section class="section ab-way">
     <div class="container">
       <h2>How I teach</h2>
-      <ol><li><h3>Concept first</h3><p>Build a strong conceptual foundation before moving to MCQs and PYQs.</p></li><li><h3>PYQ analysis</h3><p>Analyse past exam patterns to understand what MPSC actually tests year after year.</p></li><li><h3>Active recall practice</h3><p>Regular MCQ practice with instant feedback to reinforce and retain knowledge.</p></li><li><h3>Memory techniques</h3><p>Mnemonics, tables and visual aids for quick recall during the exam.</p></li></ol>
+      <ol><li><div class="obj" data-obj="bulb" data-live><img src="img/lab/bulb.webp" alt="" width="600" height="600" loading="lazy" /></div><h3>Concept first</h3><p>Build a strong conceptual foundation before moving to MCQs and PYQs.</p></li><li><div class="obj" data-obj="question" data-live><img src="img/lab/question.webp" alt="" width="600" height="600" loading="lazy" /></div><h3>PYQ analysis</h3><p>Analyse past exam patterns to understand what MPSC actually tests year after year.</p></li><li><div class="obj" data-obj="pencil" data-live><img src="img/lab/pencil.webp" alt="" width="600" height="600" loading="lazy" /></div><h3>Active recall practice</h3><p>Regular MCQ practice with instant feedback to reinforce and retain knowledge.</p></li><li><div class="obj" data-obj="table" data-live><img src="img/lab/table.webp" alt="" width="600" height="600" loading="lazy" /></div><h3>Memory techniques</h3><p>Mnemonics, tables and visual aids for quick recall during the exam.</p></li></ol>
     </div>
   </section>
 
@@ -96,17 +97,17 @@
     </div>
   </section>
 
-  <section class="ab-meet">
-    <div class="container">
-      <h2>Questions about your preparation?</h2>
+  <section class="room ab-meet" id="contact">
+    <div class="in">
+      <h2><span class="mega fit" lang="mr" style="--w:2.43">संपर्क</span> <span class="en">Questions about your preparation?</span></h2>
       <dl>
         <div><dt>WhatsApp or phone</dt><dd><a href="https://wa.me/919503562529" target="_blank" rel="noopener">95035 62529</a></dd></div>
         <div><dt>YouTube</dt><dd><a href="https://youtube.com/@scienceprecall" target="_blank" rel="noopener">@scienceprecall</a></dd></div>
         <div><dt>Email</dt><dd>akash@scienceprecall.in</dd></div>
         <div><dt>Location</dt><dd>Maharashtra, India</dd></div>
       </dl>
-      <a href="practice-mcq.html" class="btn btn-lg btn-dark">Practise MCQs</a>
-      <a href="topics.html" class="btn btn-lg btn-line">Read the notes</a>
+      <div class="obj" data-obj="atom"><img src="img/lab/atom.webp" alt="" width="600" height="600" loading="lazy" /></div>
+      <div class="hero-actions"><a href="practice-mcq.html" class="btn btn-lg btn-sun">Practise MCQs</a><a href="topics.html" class="btn btn-lg btn-white">Read the notes</a></div>
     </div>
   </section>
 
@@ -154,7 +155,7 @@
     </div>
   </footer>
 
-  <script src="js/matter.js"></script>
   <script src="js/main.js"></script>
+  <script src="js/lab.js" async onload="startLab()"></script>
 </body>
 </html>
