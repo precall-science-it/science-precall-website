@@ -425,9 +425,105 @@ function initVisitors() {
   if (!document.hidden) start();
 }
 
+/* ===== Login, the first thing a visitor sees (README, Login) =====
+   sheet: web address of the Apps Script in tools/login/Code.gs, which writes each login to Akash's Google Sheet.
+   google: OAuth client ID for "Continue with Google". Empty: only the mobile number is asked.
+   With sheet empty the login is off and the site opens as before. */
+const LOGIN = { sheet: '', google: '' };
+
+function initLogin() {
+  if (!LOGIN.sheet) return;
+  const KEY = 'sp-user';
+  let store = null, user = null;
+  try { localStorage.setItem('sp-t', '1'); localStorage.removeItem('sp-t'); store = localStorage; } catch (e) { /* blocked */ }
+  if (!store) return; // the login could not be remembered and would come back on every page
+  try { user = JSON.parse(store.getItem(KEY)); } catch (e) { /* not ours */ }
+
+  /* Sent once. If the sheet does not answer, the student still gets in and it is sent again on the next page. */
+  const send = () => {
+    if (!user || user.sent) return;
+    const sending = user;
+    fetch(LOGIN.sheet, { method: 'POST', body: JSON.stringify({ mobile: user.mobile, token: user.token, page: location.pathname }) })
+      .then(r => r.json()).then(a => {
+        if (user !== sending) return; // logged out meanwhile
+        if (a.ok || a.final) { user.sent = true; delete user.token; store.setItem(KEY, JSON.stringify(user)); }
+      }).catch(() => { /* next page */ });
+  };
+
+  const foot = document.querySelector('.footer-bottom');
+  const line = document.createElement('p');
+  line.className = 'login-as';
+  line.innerHTML = '<span></span> <button type="button"><span lang="mr">बाहेर पडा</span> <span>Log out</span></button>';
+  line.lastElementChild.addEventListener('click', () => { user = null; store.removeItem(KEY); line.remove(); ask(); });
+  const enter = u => {
+    user = u;
+    store.setItem(KEY, JSON.stringify(user));
+    welcome();
+    send();
+  };
+  const welcome = () => {
+    line.firstElementChild.textContent = user.mobile ? `+91 ${user.mobile.slice(0, 2)}••••••${user.mobile.slice(-2)}` : user.name;
+    if (foot) foot.before(line);
+  };
+
+  const ask = () => {
+    const box = document.createElement('dialog');
+    box.className = 'login';
+    box.setAttribute('aria-labelledby', 'loginTitle');
+    box.innerHTML = `<div class="login-in">
+      <div class="login-hi"><h2 id="loginTitle" lang="mr">नमस्कार</h2>
+        <p><span lang="mr">MPSC सामान्य विज्ञान, मोफत</span> <span>MPSC General Science, free</span></p>
+        <img src="${document.body.dataset.up || ''}img/lab/atom.webp" alt="" width="900" height="900" /></div>
+      <form novalidate>
+        <label for="loginMobile"><span lang="mr">तुमचा मोबाईल नंबर</span> <span>Your mobile number</span></label>
+        <div class="login-no"><b>+91</b><input id="loginMobile" type="tel" inputmode="numeric" autocomplete="tel-national" maxlength="16" aria-describedby="loginErr" required /></div>
+        <p class="login-err" id="loginErr" role="alert"></p>
+        <button class="btn btn-sun btn-lg"><span lang="mr">सुरू करा</span> <span>Start</span></button>
+        <div class="login-g" hidden><p><span lang="mr">किंवा</span> <span>or</span></p><div></div></div>
+        <small><span lang="mr">कोण अभ्यास करत आहे हे कळावे म्हणून Science PreCall तुमचा नंबर किंवा Gmail जतन करते. तो या साइटवर इतर कोणालाही दिसत नाही.</span> <span>Science PreCall saves your number or Gmail to know who is studying here. No other visitor can see it.</span></small>
+      </form></div>`;
+    const input = box.querySelector('input'), err = box.querySelector('.login-err');
+    const done = u => { enter(u); box.close(); };
+    box.addEventListener('cancel', e => e.preventDefault());
+    box.addEventListener('close', () => { if (user) box.remove(); else box.showModal(); }); // a second Esc closes it in some browsers
+    input.addEventListener('input', () => { err.textContent = ''; input.removeAttribute('aria-invalid'); });
+    box.querySelector('form').addEventListener('submit', e => {
+      e.preventDefault();
+      const mobile = input.value.replace(/[०-९]/g, d => '०१२३४५६७८९'.indexOf(d)).replace(/\D/g, '').replace(/^(0091|91|0)(?=\d{10}$)/, '');
+      if (/^[6-9]\d{9}$/.test(mobile)) return done({ mobile });
+      err.innerHTML = '<span lang="mr">10 अंकी मोबाईल नंबर लिहा.</span> <span>Enter a 10-digit mobile number.</span>';
+      input.setAttribute('aria-invalid', 'true');
+      input.focus();
+    });
+    document.body.append(box);
+    box.showModal();
+
+    // Google refuses to sign anyone in inside the Instagram and Facebook apps, so the button is not shown there
+    if (!LOGIN.google || /Instagram|FBAN|FBAV|; wv\)/.test(navigator.userAgent)) return;
+    const ready = () => {
+      const g = box.querySelector('.login-g');
+      google.accounts.id.initialize({ client_id: LOGIN.google, callback: r => {
+        const part = r.credential.split('.')[1].replace(/-/g, '+').replace(/_/g, '/');
+        const who = JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(part), c => c.charCodeAt(0))));
+        done({ name: who.name || who.email, token: r.credential });
+      } });
+      g.hidden = false;
+      google.accounts.id.renderButton(g.lastElementChild, { theme: 'outline', size: 'large', shape: 'pill', text: 'continue_with', width: Math.min(400, Math.floor(g.clientWidth)) });
+    };
+    if (window.google?.accounts) return ready();
+    const s = document.createElement('script');
+    s.src = 'https://accounts.google.com/gsi/client';
+    s.onload = ready;
+    document.head.append(s);
+  };
+
+  if (user && (user.mobile || user.name)) { welcome(); send(); } else ask();
+}
+
 /* ===== Init All ===== */
 document.addEventListener('DOMContentLoaded', () => {
   initTheme();
+  initLogin();
   initOffer();
   initMobileMenu();
   initActiveNav();
