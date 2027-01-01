@@ -8,6 +8,8 @@
 .hero .line { position: relative; z-index: 2; align-self: end; max-width: 11em; font-family: var(--display); font-weight: 800; font-size: clamp(1.9rem, 3.5vw, 3.2rem); line-height: 1.14; text-wrap: balance; }
 .hero .lead { position: relative; z-index: 2; justify-self: end; align-self: end; max-width: 470px; }
 .hero .lead p { font-size: 1.12rem; }
+/* below the buttons, out of the flow, so nothing moves when the number arrives */
+.hero .lead .visitors { position: absolute; top: 100%; left: 0; margin: 1rem 0 0; font-size: .95rem; color: #fff; } .hero .visitors b { font-size: 1.5rem; }
 
 /* Tiles */
 .tiles { position: relative; z-index: 2; margin-top: -44px; padding: clamp(4rem, 8vw, 7rem) 0; border-radius: 44px 44px 0 0; background: var(--bg); }

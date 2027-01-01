@@ -353,6 +353,54 @@ function initOffer() {
   });
 }
 
+/* ===== Visitor count (Abacus, a free counter; README, Visitor count) =====
+   Each browser is counted once, and only on the real site. The number then updates by itself.
+   It is shown only after the service has answered, so if that is down the page looks as if there were no count. */
+function initVisitors() {
+  const API = 'https://abacus.jasoncameron.dev', KEY = 'scienceprecall.in/visitors';
+  const foot = document.querySelector('.footer-bottom');
+  if (!foot || !window.EventSource) return;
+  const spots = [];
+  const show = n => {
+    if (!Number.isFinite(n) || n < 1) return;
+    if (!spots.length) {
+      const box = document.createElement('p');
+      box.className = 'visitors';
+      box.innerHTML = '<i></i><b></b> <span><span lang="mr">आतापर्यंत भेट देणारे</span> <span>visitors so far</span></span>';
+      foot.before(box);
+      spots.push(box);
+      const lead = document.querySelector('.hero .lead');
+      if (lead) spots.push(lead.appendChild(box.cloneNode(true)));
+    }
+    spots.forEach(el => { el.querySelector('b').textContent = n.toLocaleString('en-IN'); });
+  };
+
+  let live = null, fails = 0;
+  const listen = () => {
+    if (live || document.hidden || fails > 2) return;
+    live = new EventSource(`${API}/stream/${KEY}`);
+    live.onmessage = e => { fails = 0; try { show(JSON.parse(e.data).value); } catch (err) { /* not a number */ } };
+    live.onerror = () => { if (++fails > 2) { live.close(); live = null; } };
+  };
+  // no open connection while the tab is in the background
+  document.addEventListener('visibilitychange', () => {
+    if (!document.hidden) return listen();
+    if (live) { live.close(); live = null; }
+  });
+
+  let isNew = false;
+  try {
+    isNew = location.hostname === 'scienceprecall.in' && !navigator.webdriver && !localStorage.getItem('sp-counted');
+    if (isNew) localStorage.setItem('sp-counted', '1');
+  } catch (e) { isNew = false; /* storage blocked: do not count the same person on every page */ }
+  if (!isNew) return listen();
+  fetch(`${API}/hit/${KEY}`)
+    .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(d => show(d.value))
+    .catch(() => { try { localStorage.removeItem('sp-counted'); } catch (e) { /* storage blocked */ } })
+    .finally(listen);
+}
+
 /* ===== Init All ===== */
 document.addEventListener('DOMContentLoaded', () => {
   initTheme();
@@ -363,4 +411,5 @@ document.addEventListener('DOMContentLoaded', () => {
   initPYQ();
   initSearch();
   initTabs();
+  initVisitors();
 });

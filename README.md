@@ -23,6 +23,9 @@ Official website for Science PreCall – General Science learning platform for M
 
 "Science PreCall by Akash Jadhav" lies faintly over every page, on screen and in print. The text and its strength (`fill-opacity`) are in `img/watermark.svg`; the rule is `body::after` at the end of `css/style.css`. The PDFs in `papers/` are MPSC's own and are not marked.
 
+## Visitor count
+`initVisitors` in `js/main.js` adds the count to the footer of every page and to the home page's first screen. The number is kept by [Abacus](https://v2.jasoncameron.dev/abacus), a free service with no account, under `scienceprecall.in/visitors`. Each browser is counted once (`sp-counted` in its storage), only on scienceprecall.in. It started from zero; nothing was added to it. If the service does not answer, no count is shown. Abacus deletes a counter that nobody has opened for 6 months.
+
 ## Snake game
 
 `snake.html` and `data/snake.json` are written by `python3 tools/build_pyqs.py` (`snake_page`): it takes every PYQ whose question and options are short enough to read while playing. The game is `js/snake.js` with `css/snake.css`; the 3D snake is `snake` in `tools/lab/objects.js`. Best scores are kept in the student's own browser.
