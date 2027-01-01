@@ -36,3 +36,8 @@
 .ab-meet dl { grid-area: 2 / 1; position: relative; z-index: 2; grid-template-columns: 1fr 1fr; align-content: start; } .ab-meet .hero-actions { grid-area: 4 / 1; position: relative; z-index: 2; display: flex; flex-wrap: wrap; gap: .7rem; } .ab-meet .obj { grid-area: 1 / 2 / 5 / 3; }
 @media (max-width: 860px) { .ab-meet .obj { order: 5; } } @media (max-width: 560px) { .ab-meet dl { grid-template-columns: 1fr; margin: 1.2rem 0; } .ab-way li { padding-top: 1rem; } }
 @media (max-width: 420px) { .ab-facts .container { gap: 1.6rem; } }
+/* Akash's photo beside the introduction */
+.ab-intro .container { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); align-items: center; }
+.ab-photo { width: 100%; max-width: 480px; height: auto; border-radius: 34px; }
+.ab-intro .ab-lead { font-size: clamp(2.1rem, 4vw, 3.5rem); margin-bottom: 1.6rem; }
+@media (max-width: 900px) { .ab-intro .container { grid-template-columns: minmax(0, 1fr); } .ab-photo { margin-inline: auto; } }
