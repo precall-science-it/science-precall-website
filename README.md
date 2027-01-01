@@ -12,12 +12,16 @@ Official website for Science PreCall – General Science learning platform for M
 
 ## Design
 
-- Every page is built from rooms: a full-width colour, a giant Marathi word and a solid 3D object (`css/rooms.css`). There are 30 objects: one for each of the 24 topics and six for the main pages (dna, question, pencil, papers, microscope, bulb). `js/lab.js` is built with three.js from `tools/lab` (`lab.js`, `objects.js`, `kit.js`): `cd tools/lab && npm install && npm run build`. Put `data-obj="flask"` on any box to draw one there, and add `data-live` on a card so it moves only while the card is in use. Edit the source, never `js/lab.js`.
+- Every page is built from rooms: a full-width colour, a giant Marathi word and a solid 3D object (`css/rooms.css`). There are 31 objects: one for each of the 24 topics and seven for the main pages (dna, question, pencil, papers, microscope, bulb, snake). `js/lab.js` is built with three.js from `tools/lab` (`lab.js`, `objects.js`, `kit.js`): `cd tools/lab && npm install && npm run build`. Put `data-obj="flask"` on any box to draw one there, and add `data-live` on a card so it moves only while the card is in use. Edit the source, never `js/lab.js`.
 - `img/lab/*.webp` are still pictures of the same objects, shown until the 3D loads and on phones without WebGL.
 - The design file is in Figma: "Science PreCall website – new design".
 - A new page needs `css/rooms.css`, `<canvas id="lab">`, `js/main.js` and then `js/lab.js` with `onload="startLab()"`. Copy the first section of `topics.html`. The word and object of each topic are in `WORD` and `OBJ` in `tools/build_pyqs.py`.
 - Colours, type and shared components are in `css/style.css`; `css/home.css`, `css/about.css` and `css/pyq.css` hold what is special to those pages.
 - The subject rooms and the sample questions on the home page are written by `python3 tools/build_pyqs.py`.
+
+## Snake game
+
+`snake.html` and `data/snake.json` are written by `python3 tools/build_pyqs.py` (`snake_page`): it takes every PYQ whose question and options are short enough to read while playing. The game is `js/snake.js` with `css/snake.css`; the 3D snake is `snake` in `tools/lab/objects.js`. Best scores are kept in the student's own browser.
 
 ## Original Papers
 

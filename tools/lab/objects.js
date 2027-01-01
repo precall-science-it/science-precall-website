@@ -275,6 +275,25 @@ export const MORE = {
     return o;
   },
 
+  snake() { // a coiled snake after a red ball: the game page
+    const g = new Group(), n = 260, along = i => (i / (n - 1)) ** 1.45, m = gloss(WHITE), o = new Object3D(), body = new InstancedMesh(new SphereGeometry(1, 26, 18), m, n), yel = new Color(SUN), blu = new Color('#1f49ff'), P = [];
+    for (let i = 0; i < n; i++) body.setColorAt(i, along(i) * 9 % 1 < .24 && i > 20 ? blu : yel); g.add(body);
+    const head = new Group(), sk = gloss(SUN), skull = ball(.25, sk, 40); skull.scale.set(1, .74, 1.22); head.add(skull); const nose = ball(.17, sk, 32); nose.scale.set(1.02, .66, 1); nose.position.set(0, -.03, .22); head.add(nose);
+    for (const k of [-1, 1]) { const e = ball(.088, gloss(WHITE), 26), q = ball(.05, gloss(NIGHT, { roughness: .08 }), 20), h = ball(.016, new MeshBasicMaterial({ color: '#fff' }), 10); e.position.set(k * .145, .125, .13); q.position.set(k * .165, .14, .188); h.position.set(k * .158, .166, .232); const nn = ball(.014, gloss(NIGHT), 10); nn.position.set(k * .055, .03, .375); head.add(e, q, h, nn); }
+    const tg = new Group(), red = gloss(RED); tg.add(rod(v(0, 0, 0), v(0, 0, .2), .014, red), rod(v(0, 0, .2), v(-.05, .015, .29), .011, red), rod(v(0, 0, .2), v(.05, .015, .29), .011, red)); tg.position.set(0, -.07, .34); head.add(tg); g.add(head);
+    const food = new Group(); food.add(ball(.155, gloss(RED), 36)); const st = rod(v(0, .13, 0), v(.03, .25, 0), .014, gloss('#7a4a1e')), lf = new Mesh(petal(.18, .05), gloss('#2fd06a', { side: DoubleSide })); lf.position.set(.02, .2, 0); lf.rotation.z = -1.1; food.add(st, lf); g.add(food);
+    g.tick = (t, open, poke) => {
+      const sw = .1 * sin(t * 1.3), L = clamp(open);
+      for (let i = 0; i < n; i++) { const u = along(i); let x, y, z, r;
+        if (u < .72) { const f = u / .72, a = f * TAU * 2.1 + .5, q = lerp(.92, .5, f); x = q * cos(a); z = q * sin(a); y = -.86 + .5 * f * L + .012 * sin(t * 2 + u * 30); r = lerp(.035, .17, min(1, f * 1.9)); }
+        else { const f = (u - .72) / .28, a = TAU * 2.1 + .5 + f * 1.2, q = .5 * (1 - f) ** 1.2; x = q * cos(a) + sw * f * f + .1 * sin(f * PI); z = q * sin(a) + .2 * f * f; y = lerp(-.36, .42, f ** .9) * L - .6 * (1 - L) * f; r = lerp(.17, .145, f); }
+        o.position.set(x, y, z); o.scale.setScalar(r); o.updateMatrix(); body.setMatrixAt(i, o.matrix); P[i] = o.position.clone(); }
+      body.instanceMatrix.needsUpdate = true; head.position.copy(P[n - 1]).add(v(0, .07, .08 + poke * .22)); head.rotation.set(.08 + .06 * sin(t * 1.1) + poke * .25, .25 * sin(t * .7), sw * .5); tg.scale.z = .25 + .75 * max(0, sin(t * 3.4)) ** .5 + .001;
+      food.position.set(.66 + .05 * sin(t), .58 + .07 * sin(t * 1.7), .35); food.rotation.set(0, t * .6, .15 * sin(t)); food.scale.setScalar(L * (1 - poke) + .001); g.rotation.y = .12 * sin(t * .5);
+    };
+    return g;
+  },
+
   bulb() { // an idea
     const g = new Group(), b = new Group(), P = []; for (let i = 0; i <= 40; i++) { const a = i / 40 * 2.42; P.push([.66 * sin(a) + .001, .36 + .66 * cos(a)]); } P.push([.36, -.3], [.3, -.42], [.29, -.5]); const bk = lathe(P, glass({ side: BackSide, opacity: .26 })), fr = lathe(P, glass({ opacity: .2 })); bk.renderOrder = 1; fr.renderOrder = 3; b.add(bk, fr); const br = metal('#ffcf4a', { roughness: .2 }), pts = []; for (let i = 0; i <= 90; i++) { const f = i / 90; pts.push(v(-.27 + f * .54, .36 + .07 * sin(f * 50) + .1 * sin(f * PI), .07 * cos(f * 50))); } const fil = new MeshBasicMaterial({ color: '#fff0a0' }), coil = tube(pts, .018, fil, 300); b.add(coil); const wire = metal('#dfe6f7'); for (const k of [-1, 1]) b.add(tube([v(k * .07, -.5), v(k * .09, -.15), v(k * .27, .36)], .014, wire, 24)); b.add(at(cyl(.045, .09, .42, glass({ opacity: .5 })), 0, -.3));
     b.add(at(cyl(.29, .27, .4, br, 48), 0, -.7)); for (let i = 0; i < 4; i++) { const r = new Mesh(new TorusGeometry(.285, .035, 12, 50), br); r.rotation.set(PI / 2 + .06, 0, 0); r.position.y = -.56 - i * .1; b.add(r); } b.add(at(cyl(.24, .12, .1, gloss(NIGHT)), 0, -.95), at(ball(.08, metal('#eef2ff')), 0, -1.0)); const glow = new Mesh(new PlaneGeometry(2.3, 2.3), new MeshBasicMaterial({ transparent: true, depthWrite: false, map: print(256, 256, x => { const q = x.createRadialGradient(128, 128, 0, 128, 128, 128); q.addColorStop(0, 'rgba(255,226,110,.95)'); q.addColorStop(.4, 'rgba(255,208,0,.38)'); q.addColorStop(1, 'rgba(255,208,0,0)'); x.fillStyle = q; x.fillRect(0, 0, 256, 256); }) })); glow.position.set(0, .36, -.1); glow.renderOrder = 0; g.add(glow, b);

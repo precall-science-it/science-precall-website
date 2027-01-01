@@ -1,0 +1,49 @@
+/* The snake game: css for snake.html. The game itself (.s-game) covers the whole screen while it is played. */
+.s-best { color: #fff; font-weight: 700; }
+.s-how { display: grid; gap: .8rem; margin: 1.2rem 0 2.4rem; font-size: 1.1rem; } .s-how li { padding-left: 1.5rem; position: relative; } .s-how li::before { content: ''; position: absolute; left: 0; top: .52em; width: .7em; height: .7em; border-radius: 50%; background: var(--sun); }
+body.playing { overflow: hidden; } .playing > :not(.s-game, .sparks) { display: none; }
+
+.s-game { --c1: #7f9bff; --c2: #ff7fa6; --c3: #35d6c6; --c4: #ffa04d; position: fixed; inset: 0; z-index: 2000; display: grid; height: 100dvh; padding: max(.6rem, env(safe-area-inset-top)) .8rem max(.7rem, env(safe-area-inset-bottom)); gap: .6rem; grid-template-rows: auto auto minmax(0, 1fr) auto; background: radial-gradient(90vmax 70vmax at 50% 60%, #14713c, transparent), #084524; color: #fff; touch-action: none; user-select: none; -webkit-user-select: none; overscroll-behavior: none; }
+.s-bar { display: flex; align-items: center; gap: .5rem; } .s-bar .sp { flex: 1; }
+.s-score { font-family: var(--display); font-weight: 800; font-size: 1.75rem; line-height: 1; color: var(--sun); } .s-score { white-space: nowrap; } .s-score small { font-family: 'Mukta', sans-serif; font-size: .95rem; font-weight: 600; color: #fff; }
+.s-lives { display: flex; gap: .3rem; margin-left: .5rem; } .s-lives i { width: 15px; height: 15px; border-radius: 50%; background: var(--sun); } .s-lives i.gone { background: none; box-shadow: inset 0 0 0 2px rgba(255,255,255,.45); }
+.s-bar button { min-width: 44px; min-height: 44px; padding: 0 .9rem; border-radius: 100px; background: rgba(0,0,0,.28); color: #fff; font-weight: 700; font-size: .98rem; } .s-bar button:hover { background: var(--sun); color: var(--night); }
+.s-ask { min-width: 0; } .s-ask .ex { font-size: .88rem; color: #cfe9d8; line-height: 1.3; }
+.s-q { font-family: var(--display); font-weight: 700; font-size: clamp(1.12rem, 4.9vw, 1.35rem); line-height: 1.25; text-wrap: pretty; }
+.s-opts { display: grid; grid-template-columns: 1fr 1fr; gap: .4rem; margin-top: .5rem; list-style: none; }
+.s-opts li { display: flex; align-items: center; gap: .5rem; min-height: 42px; padding: .25rem .6rem .25rem .35rem; border-radius: 16px; background: rgba(0,0,0,.28); font-size: 1rem; font-weight: 600; line-height: 1.18; overflow-wrap: anywhere; }
+.s-opts b { flex: none; display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; color: var(--night); font-family: var(--display); font-weight: 800; font-size: 1.1rem; line-height: 1; padding-top: .16em; }
+.s-opts li:nth-child(1) b { background: var(--c1); } .s-opts li:nth-child(2) b { background: var(--c2); } .s-opts li:nth-child(3) b { background: var(--c3); } .s-opts li:nth-child(4) b { background: var(--c4); }
+.s-opts li.ok { background: var(--sun); color: var(--night); } .s-opts li.no { opacity: .55; text-decoration: line-through; }
+.s-field { position: relative; min-height: 0; min-width: 0; display: grid; place-items: center; } .s-board { position: relative; } .s-board canvas { display: block; width: 100%; height: 100%; border-radius: 20px; }
+.s-hint { position: absolute; left: 50%; bottom: 5%; translate: -50% 0; width: max-content; max-width: 92%; padding: .4rem 1rem; border-radius: 100px; background: #fff; color: var(--night); font-weight: 700; text-align: center; line-height: 1.3; pointer-events: none; } .s-hint.up { bottom: auto; top: 5%; } .s-hint[hidden] { display: none; } .s-hint.good { background: var(--sun); }
+.s-pad { display: none; grid-template-columns: repeat(3, 62px); grid-template-rows: 50px 50px; gap: .35rem; justify-content: center; }
+.s-pad button { border-radius: 18px; background: rgba(0,0,0,.3); display: grid; place-items: center; } .s-pad button:active { background: var(--sun); } .s-pad button::before { content: ''; width: 13px; height: 13px; border: solid #fff; border-width: 4px 0 0 4px; rotate: 45deg; translate: 0 3px; } .s-pad button:active::before { border-color: var(--night); }
+.s-pad [data-d="up"] { grid-column: 2; } .s-pad [data-d="left"] { grid-area: 2 / 1; } .s-pad [data-d="down"] { grid-area: 2 / 2; } .s-pad [data-d="right"] { grid-area: 2 / 3; }
+.s-pad [data-d="left"]::before { rotate: -45deg; translate: 3px 0; } .s-pad [data-d="right"]::before { rotate: 135deg; translate: -3px 0; } .s-pad [data-d="down"]::before { rotate: 225deg; translate: 0 -3px; }
+@media (pointer: coarse) and (min-height: 740px) and (orientation: portrait) { .s-pad { display: grid; } }
+
+/* Messages over the game: wrong answer, pause, end */
+.s-panel { position: absolute; inset: auto 0 0; z-index: 2; max-height: 88%; overflow-y: auto; padding: 1.4rem 1.2rem max(1.3rem, env(safe-area-inset-bottom)); border-radius: 30px 30px 0 0; background: var(--bg); color: var(--text); touch-action: pan-y; } .s-panel[hidden] { display: none; }
+.s-panel h2 { font-size: 1.7rem; margin-bottom: .4rem; } .s-panel p { font-size: 1.06rem; line-height: 1.5; margin-bottom: .6rem; } .s-panel p strong { color: var(--text); }
+.s-panel .big { font-family: var(--display); font-weight: 800; font-size: 4.6rem; line-height: .95; color: var(--primary); } .s-panel .acts { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1rem; }
+.s-miss { display: grid; gap: .5rem; margin-top: .6rem; } .s-miss a { display: block; padding: .7rem .95rem; border-radius: 16px; background: var(--bg-soft); color: var(--text); font-weight: 600; line-height: 1.35; } .s-miss a span { display: block; color: var(--success); }
+.s-shade { position: absolute; inset: 0; z-index: 1; background: rgba(3,20,10,.6); } .s-shade[hidden] { display: none; }
+
+@media (min-width: 861px), (orientation: landscape) and (min-width: 600px) {
+  .s-game { grid-template-columns: min(46%, 430px) minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr); gap: .8rem 2rem; padding-inline: clamp(.8rem, 3vw, 3rem); }
+  .s-bar { grid-column: 1 / -1; } .s-ask { align-self: center; } .s-opts { grid-template-columns: 1fr; gap: .5rem; } .s-pad { display: none; }
+  .s-panel { inset: 50% auto auto 50%; translate: -50% -50%; width: min(560px, 94%); max-height: 92%; border-radius: 30px; padding: 1.8rem; }
+}
+@media (min-width: 861px) and (min-height: 600px) { .s-q { font-size: 1.85rem; } .s-opts { margin-top: 1.1rem; } .s-opts li { min-height: 56px; font-size: 1.2rem; padding-left: .65rem; } .s-ask .ex { font-size: 1rem; margin-bottom: .4rem; } }
+.s-game.classic .s-ask, .s-game.classic .s-lives, .s-game.classic .s-lang { display: none; }
+@media (min-width: 861px), (orientation: landscape) and (min-width: 600px) { .s-game.classic { grid-template-columns: 1fr; } }
+.s-game[hidden] { display: none; }
+.s-game.classic { grid-template-rows: auto minmax(0, 1fr) auto; }
+@media (max-width: 400px) { .s-bar { gap: .35rem; } .s-bar button { padding: 0 .7rem; } .s-lives { margin-left: .2rem; } .s-lives i { width: 13px; height: 13px; } }
+/* On a phone the play buttons are on the first screen */
+@media (max-width: 860px) {
+  .top .obj[data-obj="snake"] { width: min(62vw, 27svh); margin: -2.6rem auto .2rem; } .top #sSubj { flex-wrap: nowrap; overflow-x: auto; margin: 0 -1.1rem; padding: 2px 1.1rem; max-width: 100vw; scrollbar-width: none; } .top #sSubj button { flex: none; }
+  .top .in > .tools { margin-top: .9rem; } .top .hero-actions { margin-top: .2rem; } .top .hero-actions .btn { padding-inline: 1.2rem; }
+}
+@media (max-height: 500px) { .s-hint { font-size: .82rem; padding: .25rem .7rem; } .s-q { font-size: 1.15rem; } }

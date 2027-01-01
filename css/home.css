@@ -31,6 +31,8 @@
 .t-papers { background: var(--night); } .bento a.t-papers.tile strong { color: var(--sun); } .t-papers h3 { color: #fff; } .t-papers p { color: #c6d0f0; }
 [data-theme="dark"] .t-papers { background: var(--blue); } [data-theme="dark"] .t-papers p { color: #fff; }
 
+.bento a.t-snake, .bento a.t-snake:hover { color: #fff; } .t-snake { grid-column: 1 / -1; display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 1rem; background: radial-gradient(30rem 24rem at 82% 40%, #2a9c50, transparent), var(--botany); transition: transform .35s cubic-bezier(.2, 1.6, .4, 1); }
+.t-snake h3 { color: #fff; font-size: clamp(2rem, 5vw, 4.2rem); font-weight: 800; margin-top: 0; } .t-snake p { color: #fff; margin-bottom: 1.1rem; } .t-snake img { width: min(38%, 330px); height: auto; }
 .t-q .q { border: 0; background: none; padding: 0; margin: 0; flex: 1; }
 .t-q .q:hover { box-shadow: none; }
 .t-q .q-text { font-size: 1.35rem; }
@@ -59,6 +61,6 @@
   .hero .line { font-size: clamp(1.8rem, 8.6vw, 2.5rem); max-width: none; margin: 0 0 .6rem; } .hero .lead { justify-self: start; } .hero .lead p { font-size: 1.05rem; line-height: 1.5; } .hero .btn { padding-inline: 1.15rem; min-height: 50px; font-size: 1.02rem; }
   .join .in { padding: 3.4rem 1.1rem 4rem; } .join h2 { font-size: 15vw; } .join .obj { order: 0; }
   .t-q, .t-days, .t-find, .t-notes, .t-prac, .t-papers { grid-area: auto; grid-column: 1 / -1; min-height: 0; border-radius: 28px; }
-  .t-days strong { font-size: 44vw; }
+  .t-snake { border-radius: 28px; } .t-snake img { width: 46%; margin-right: -1rem; } .t-days strong { font-size: 44vw; }
   .bento a.tile strong { font-size: 6rem; }
 }
