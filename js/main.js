@@ -343,7 +343,7 @@ function sparks(el) {
   setTimeout(() => box.remove(), 1250);
 }
 
-/* ===== The offer: goes after the exam day (Indian time), and the app box takes its place ===== */
+/* ===== The revision batch: goes after the exam day (Indian time), and the app box takes its place ===== */
 function initOffer() {
   const today = new Date(Date.now() + 19800000).toISOString().slice(0, 10);
   document.querySelectorAll('.offer-ad').forEach(ad => {
