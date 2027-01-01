@@ -15,7 +15,7 @@
 .tiles .container > p { font-size: 1.15rem; margin-top: .3rem; }
 .bento { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 1.1rem; margin-top: 2.2rem; }
 .tile { border-radius: 34px; padding: clamp(1.3rem, 2.4vw, 2.1rem); overflow: hidden; color: var(--text); }
-.t-q { grid-area: 1 / 1 / 3 / 8; background: var(--bg-soft); display: flex; flex-direction: column; }
+.t-q { grid-column: 1 / 8; grid-row: span 2; background: var(--bg-soft); display: flex; flex-direction: column; }
 .t-days { grid-column: 8 / 13; display: flex; flex-wrap: wrap; align-items: flex-end; gap: 0 1.4rem; background: var(--sun); }
 .t-days strong { font-family: var(--display); font-weight: 800; font-size: clamp(8rem, 18vw, 16rem); line-height: .82; letter-spacing: -.04em; color: var(--night); padding-top: .06em; }
 .t-days p { flex: 1 1 150px; color: var(--night); font-size: 1.08rem; line-height: 1.4; } .t-days b { display: block; font-family: var(--display); font-size: 1.5rem; line-height: 1.2; margin-bottom: .3rem; }
@@ -64,3 +64,12 @@
   .t-snake { border-radius: 28px; } .t-snake img { width: 46%; margin-right: -1rem; } .t-days strong { font-size: 44vw; }
   .bento a.tile strong { font-size: 6rem; }
 }
+
+/* The offer on the home page */
+.h-offer { display: inline-flex; align-items: center; gap: .7rem; margin-top: 1rem; padding: .35rem 1.1rem .35rem .4rem; min-height: 46px; border-radius: 100px; background: rgba(6,16,70,.55); color: #fff; line-height: 1.25; }
+.h-offer b { padding: .3rem .8rem; border-radius: 100px; background: #fff; color: var(--night); font-family: var(--display); font-size: 1.2rem; } .h-offer:hover { background: var(--night); color: #fff; }
+.t-offer { grid-column: 1 / -1; display: flex; align-items: center; gap: clamp(1.4rem, 5vw, 4rem); color: #fff; background: radial-gradient(34rem 26rem at 20% 40%, #4a74ff, transparent), var(--blue); }
+.t-offer img { display: block; width: clamp(150px, 22vw, 270px); height: auto; border-radius: 12px; rotate: -4deg; margin: .8rem; box-shadow: 0 26px 50px -18px rgba(3,10,40,.75); }
+.t-offer h3 { margin-top: 0; font-size: clamp(2rem, 4.6vw, 3.8rem); line-height: 1.1; color: #fff; text-wrap: balance; } .t-offer p { color: #fff; max-width: 34em; } .t-offer .price { margin: 1.2rem 0 0; font-family: var(--display); font-weight: 800; font-size: clamp(3.4rem, 6vw, 5rem); line-height: 1; color: var(--sun); }
+@media (max-width: 860px) { .t-offer { border-radius: 28px; } }
+@media (max-width: 640px) { .t-offer { flex-direction: column; align-items: flex-start; } }

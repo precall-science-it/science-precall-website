@@ -41,7 +41,8 @@ function initMobileMenu() {
 
 /* ===== Active Nav Link ===== */
 function initActiveNav() {
-  const page = location.pathname.split('/').pop() || 'index.html';
+  let page = location.pathname.split('/').pop() || 'index.html';
+  if (!page.includes('.')) page += '.html'; // some hosts leave .html out of the address
   document.querySelectorAll('.nav-links a, .mobile-menu a').forEach(a => {
     const href = a.getAttribute('href');
     if (href === page || (page === '' && href === 'index.html')) {
@@ -342,9 +343,20 @@ function sparks(el) {
   setTimeout(() => box.remove(), 1250);
 }
 
+/* ===== The offer: goes after the exam day (Indian time), and the app box takes its place ===== */
+function initOffer() {
+  const today = new Date(Date.now() + 19800000).toISOString().slice(0, 10);
+  document.querySelectorAll('.offer-ad').forEach(ad => {
+    if (today <= ad.dataset.until) return;
+    if (ad.nextElementSibling?.matches('.pyq-cta[hidden]')) ad.nextElementSibling.hidden = false;
+    ad.remove();
+  });
+}
+
 /* ===== Init All ===== */
 document.addEventListener('DOMContentLoaded', () => {
   initTheme();
+  initOffer();
   initMobileMenu();
   initActiveNav();
   initMCQ();

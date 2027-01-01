@@ -1,0 +1,19 @@
+/* revision-batch.html */
+.cover-pic { grid-area: 2 / 2 / 6 / 3; position: relative; z-index: 2; align-self: end; justify-self: center; margin-bottom: 1rem; }
+.cover-pic img { display: block; width: auto; height: min(66svh, 620px); max-width: 100%; object-fit: contain; border-radius: 14px; rotate: 4deg; box-shadow: 0 30px 60px -20px rgba(3,10,40,.7); }
+.room .price { margin: 0; font-family: var(--display); font-weight: 800; font-size: clamp(4rem, 8vw, 7rem); line-height: .9; color: var(--sun); }
+.offer h2 { font-size: clamp(2.2rem, 5vw, 3.8rem); line-height: 1.15; margin: 4.5rem 0 1rem; } .offer h2:first-child { margin-top: 0; }
+.offer ul, .offer ol { display: grid; gap: 1.1rem; padding: 0; margin: 1.6rem 0; list-style: none; }
+.o-get, .o-how { grid-template-columns: repeat(3, minmax(0, 1fr)); } .o-in { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.o-get li, .o-how li { padding: 1.8rem; border-radius: 34px; background: var(--bg-soft); }
+.o-get b { display: block; font-family: var(--display); font-weight: 800; font-size: clamp(4rem, 8vw, 6.6rem); line-height: .95; letter-spacing: -.03em; color: var(--primary); }
+.o-get h3, .o-how h3 { font-size: 1.6rem; line-height: 1.2; margin: .6rem 0 .3rem; }
+.o-how { counter-reset: n; } .o-how li::before { counter-increment: n; content: counter(n); font-family: var(--display); font-weight: 800; font-size: 3rem; line-height: 1; color: var(--primary); }
+.o-in img { display: block; width: 100%; height: auto; border: 1px solid var(--border); border-radius: 16px; transition: transform .3s; } .o-in a:hover img { transform: translateY(-6px); }
+.o-in strong { display: block; margin-top: .9rem; font-family: var(--display); font-size: 1.35rem; }
+.o-note { font-size: .95rem; }
+@media (max-width: 860px) {
+  .cover-pic { order: 2; align-self: center; margin: .4rem auto 1rem; } .cover-pic img { height: auto; width: min(40vw, 190px); }
+  .o-get, .o-how { grid-template-columns: minmax(0, 1fr); } .o-get li, .o-how li { padding: 1.3rem 1.4rem; border-radius: 28px; }
+  .o-in { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.4rem .9rem; } .offer h2 { margin-top: 3.2rem; }
+}

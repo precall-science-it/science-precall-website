@@ -17,7 +17,7 @@ Input:  tools/pyq-source/*.txt, five lines per question:
           book "Science PreCall General Science, Volume 1". Its figures are in notes/img/. No file = no Notes button.
 Output: topics.html, notes/NN-*.html, practice/NN-*.html and pyq/NN-*.html, data/pyqs.json (used by the search box). Do not edit these by hand.
 """
-import unicodedata, glob, html, json, os, re, sys
+import unicodedata, glob, html, json, os, re, sys, urllib.parse
 
 os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 
@@ -296,7 +296,7 @@ def page(title, desc, body, up, active, own=''):
   </footer>
   <script src="{up}js/main.js"></script>
   <script src="{up}js/pyq.js"></script>{f"""
-  <script src="{up}js/{own}.js"></script>""" if own else ""}
+  <script src="{up}js/{own}.js"></script>""" if own and os.path.exists(f"js/{own}.js") else ""}
   <script src="{up}js/lab.js" async onload="startLab()"></script>
 </body>
 </html>
@@ -305,11 +305,74 @@ def page(title, desc, body, up, active, own=''):
 LANG = '''<div class="lang-switch" role="group" aria-label="Question language">
           <button type="button" data-lang="mr">मराठी</button><button type="button" data-lang="en">English</button><button type="button" data-lang="both">Both</button>
         </div>'''
-CTA = '''      <div class="pyq-cta">
+# The offer on sale: tools/offer.json. Set "on" to false to take it off every page. After "until" js/main.js shows the app box instead.
+OFFER = json.load(open('tools/offer.json', encoding='utf8'))
+BUY = f"https://wa.me/{OFFER['whatsapp']}?text=" + urllib.parse.quote(OFFER['message'].replace('{price}', str(OFFER['price'])))
+PRICE = f"₹{OFFER['price']}"
+
+def buy(cls, text=None):
+    return f'<a class="btn {cls}" href="{BUY}" target="_blank" rel="noopener">{text or f"Buy on WhatsApp, {PRICE}"}</a>'
+
+def cta(up):
+    """The yellow box at the end of every page: the offer while it is on, otherwise the app and Telegram."""
+    if not OFFER['on']: return APP_CTA
+    return f'''      <div class="pyq-cta offer-ad" data-until="{OFFER['until']}">
+        <img src="{up}img/offer/cover.webp" alt="Cover of the One Day revision workbook" width="744" height="1053" loading="lazy" />
+        <div><strong lang="mr">परीक्षेआधी एक संपूर्ण उजळणी</strong><p>One Day revision batch for the Group C prelims on 24 January 2027: all class recordings and the 128-page workbook, for <b>{PRICE}</b>.</p>
+        <div class="pyq-cta-btns">{buy('btn-primary')}<a class="btn btn-outline-primary" href="{up}revision-batch.html">See what is inside</a></div></div>
+      </div>
+''' + APP_CTA.replace('class="pyq-cta"', 'class="pyq-cta" hidden')
+
+APP_CTA = '''      <div class="pyq-cta">
         <div><strong>Want the concept behind every answer?</strong><p>Full science courses are in the STUDY TOGETHER app. Daily science quizzes are free on Telegram.</p></div>
         <div class="pyq-cta-btns"><a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=co.rogers.nctku" target="_blank" rel="noopener">Get the app</a>
         <a class="btn btn-outline-primary" href="https://t.me/sciencePreCall2" target="_blank" rel="noopener">Join Telegram</a></div>
       </div>'''
+
+def offer_page():
+    """revision-batch.html"""
+    if not OFFER['on']:
+        if os.path.exists('revision-batch.html'): os.remove('revision-batch.html')
+        return
+    head = top('उजळणी', 'One Day revision batch', 'Recordings of the full batch and the 128-page workbook, for the MPSC Group C prelims on 24 January 2027.',
+               'pencil', '<span>Revision batch</span>', end=f'''      <div class="tools buy">
+        <p class="price">{PRICE}</p>
+        <div class="hero-actions">{buy('btn-sun btn-lg', 'Buy on WhatsApp')}<a class="btn btn-outline btn-lg" href="files/workbook-sample.pdf" target="_blank" rel="noopener">Read 16 pages free</a></div>
+      </div>
+''')
+    head = head.replace(obj('pencil'), '<div class="cover-pic"><img src="img/offer/cover.webp" alt="Cover of the One Day revision workbook, सामान्य विज्ञान" width="744" height="1053" /></div>')
+    shots = ''.join(f'<li><a href="files/workbook-sample.pdf#page={p}" target="_blank" rel="noopener"><img src="img/offer/{f}.webp" alt="Workbook page: {n}" width="744" height="1053" loading="lazy" /></a><strong>{n}</strong><p>{d}</p></li>' for f, p, n, d in (
+        ('must-know', 7, 'Must know', 'Key facts with blanks. Fill them in while you watch the class.'),
+        ('solve', 8, 'Solve', 'Real MPSC questions with the exam and year, then your score.'),
+        ('expected', 10, 'Expected facts', 'What can be asked next around each question.'),
+        ('answers', 15, 'Answers and reasons', 'Every answer comes with a short reason.')))
+    body = head + f'''  <section class="sheet pyq-page offer">
+    <div class="container">
+      <h2 lang="mr">{PRICE} मध्ये काय मिळेल</h2>
+      <ul class="o-get">
+        <li><b>Video</b><h3>All class recordings</h3><p>The One Day batch, taught live by Akash Jadhav in December 2026. Watch it in the STUDY TOGETHER app.</p></li>
+        <li><b>128</b><h3>Workbook pages, as a PDF</h3><p>24 topics in the same five steps, in English and Marathi.</p></li>
+        <li><b>318</b><h3>Real MPSC questions</h3><p>247 from Group B and Group C prelims and 71 from mains, 2016 to 2026, with answers and reasons.</p></li>
+      </ul>
+      <h2 lang="mr">वर्कबुक आतून पहा</h2>
+      <p>These pages are from the free sample. Topics 2 and 15 are complete in it.</p>
+      <ul class="o-in">{shots}</ul>
+      <p><a class="btn btn-outline-primary btn-lg" href="files/workbook-sample.pdf" target="_blank" rel="noopener">Open the free sample (PDF)</a></p>
+      <h2 lang="mr">कसे घ्यायचे</h2>
+      <ol class="o-how">
+        <li><h3>Tap Buy on WhatsApp</h3><p>Your message is already written. Just press send.</p></li>
+        <li><h3>Pay {PRICE} by UPI</h3><p>You get the payment QR code in the chat. Send a screenshot after you pay.</p></li>
+        <li><h3>Start revising</h3><p>You get access to the recordings in the app, and the workbook as a PDF.</p></li>
+      </ol>
+      <div class="pyq-cta">
+        <div><strong lang="mr">24 जानेवारीची तयारी आजपासून</strong><p>All recordings and the 128-page workbook, for <b>{PRICE}</b>. Questions before you buy? Ask on the same WhatsApp number: {OFFER['whatsapp'][2:7]} {OFFER['whatsapp'][7:]}.</p></div>
+        <div class="pyq-cta-btns">{buy('btn-primary btn-lg')}</div>
+      </div>
+      <p class="o-note">These are recordings, not live classes. The workbook is a private study book; it is not published or approved by MPSC.</p>
+    </div>
+  </section>'''
+    open('revision-batch.html', 'w', encoding='utf8').write(page('One Day revision batch for MPSC Group C prelims | Science PreCall',
+        f'Recordings of the One Day science revision batch and the 128-page workbook with 318 real MPSC questions, in Marathi and English, for {PRICE}.', body, '', False, 'offer'))
 
 def card(q, i):
     opts = ''.join(f'<button type="button" class="opt" data-i="{k}"><b>{k}</b><span>{both(e, m)}</span></button>'
@@ -349,7 +412,7 @@ def snake_page(qs, T):
         <li><strong>A wrong bite, or biting yourself,</strong> costs one of three lives. After a wrong bite you see the right answer and the reason.</li>
         <li><strong>The edges are open.</strong> Go out on one side and you come back on the other.</li>
       </ul>
-''' + CTA + '''
+''' + cta('') + '''
     </div>
   </section>'''
     open('snake.html', 'w', encoding='utf8').write(page('Science Snake: a game with real MPSC questions | Science PreCall',
@@ -400,7 +463,7 @@ def main():
       <div class="pyq-filters" id="filters">{flt}</div>
       <div id="list">
 {''.join(card(q, i) for i, q in enumerate(Q, 1))}      </div>
-{CTA}
+{cta('../')}
     </div>
   </section>
 {onward(t, 'pyq', by)}'''
@@ -421,7 +484,7 @@ def main():
       </div>
       <div id="list">
 {''.join(card(q, i) for i, q in enumerate(Q, 1))}      </div>
-{CTA}
+{cta('../')}
     </div>
   </section>
 {onward(t, 'practice', [x for x in T if pby[x]])}'''
@@ -439,7 +502,7 @@ def main():
       <div class="notes" lang="mr">
 {notes[t[0]]}
       </div>
-{CTA}
+{cta('../')}
     </div>
   </section>
 {onward(t, 'notes', notes)}'''
@@ -457,7 +520,7 @@ def main():
   <section class="sheet pyq-page">
     <div class="container">
       <p id="tNone" hidden>No topic matches your search.</p>
-{CTA}
+{cta('')}
     </div>
   </section>'''
     open('topics.html', 'w', encoding='utf8').write(page('24 MPSC Science topics | Science PreCall',
@@ -489,7 +552,7 @@ def main():
         <table>{rows}</table>
         <p>Answers follow MPSC's final answer keys, and questions MPSC cancelled are left out. ASO Prelims 2015 is the one exception: its final key was not available to us. Year means the year in the exam's name; some papers were held a little later. Found a mistake? <a href="https://t.me/sciencePreCall2" target="_blank" rel="noopener">Tell us on Telegram</a>.</p>
       </div>
-{CTA}
+{cta('')}
     </div>
   </section>'''
     open('pyq.html', 'w', encoding='utf8').write(page('Topic-wise MPSC Science PYQs with answers | Science PreCall',
@@ -498,6 +561,7 @@ def main():
                'q': [[q['id'], q['x'], q['t'], q['a'], q['q'][0], q['q'][1], q['o'][0], 0 if q['o'][0] == q['o'][1] else q['o'][1]] for q in qs]},
               open('data/pyqs.json', 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':'))
     snake_page(qs, T)
+    offer_page()
     # keep the question count on the home page in step
     h = open('index.html', encoding='utf8').read()
     h = re.sub(r'(<!--pyq-->)\d+', rf'\g<1>{len(qs)}', h)
@@ -513,6 +577,10 @@ def main():
       <ul style="--n:{len(ts)}">
 ''' + ''.join(f'''        <li><a href="{'notes' if t[0] in notes else 'pyq'}/{slug(t)}.html"><b title="MPSC questions">{len(by[t[0]])}</b><strong lang="mr">{t[3]}</strong> <span>{t[2]}</span></a></li>
 ''' for t in ts) + '      </ul>\n    </div>\n  </section>\n'
+    line = f'<a class="h-offer offer-ad" data-until="{OFFER["until"]}" href="revision-batch.html"><b>{PRICE}</b> <span>Group C revision batch: recordings and workbook</span></a>' if OFFER['on'] else ''
+    tile = f'''<div class="tile t-offer offer-ad" data-until="{OFFER["until"]}"><a href="revision-batch.html"><img src="img/offer/cover.webp" alt="Cover of the One Day revision workbook" width="744" height="1053" loading="lazy" /></a><div><h3><span lang="mr">24 जानेवारीआधी संपूर्ण उजळणी</span></h3><p>One Day revision batch for Group C prelims: all class recordings and the 128-page workbook.</p><p class="price">{PRICE}</p><div class="hero-actions">{buy('btn-sun btn-lg', 'Buy on WhatsApp')}<a class="btn btn-outline btn-lg" href="revision-batch.html">See what is inside</a></div></div></div>''' if OFFER['on'] else ''
+    for mark, x in (('offer-line', line), ('offer-tile', tile)):
+        h = re.sub(rf'(<!--{mark}-->).*?(<!--/{mark}-->)', lambda m: m[1] + x + m[2], h, flags=re.S)
     h = re.sub(r'(<!--chapters-->).*?(<!--/chapters-->)', lambda m: f'{m[1]}\n{ch}  {m[2]}', h, flags=re.S)
     Q = {q['id']: q for q in qs}; lv = ''
     for n, i in enumerate(LIVE, 1):

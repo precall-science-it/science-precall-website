@@ -7,7 +7,7 @@ The script stops if a listed file is missing or a file in papers/ is not listed.
 import html, json, os, re, sys
 from itertools import groupby
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from build_pyqs import page, top, CTA   # build_pyqs also changes to the repository root
+from build_pyqs import page, top, cta   # build_pyqs also changes to the repository root
 
 ALL = json.load(open('data/papers.json', encoding='utf8'))
 need = {p['file'] + '.pdf' for p in ALL} | {p['file'] + '-final-key.pdf' for p in ALL if p['final_key']}
@@ -60,7 +60,7 @@ body = '  <link rel="stylesheet" href="css/papers.css" />\n' + top('पेपर
       <div class="pp-chips" role="group" aria-label="Stage"><button type="button" data-s="" aria-pressed="true">All</button><button type="button" data-s="prelims" aria-pressed="false">Prelims</button><button type="button" data-s="mains" aria-pressed="false">Mains</button></div>
       {panes}
       <p class="pp-src">Question papers and answer keys are published by the Maharashtra Public Service Commission (MPSC). In a key, # marks a question that MPSC cancelled. Check <a href="https://mpsc.gov.in" target="_blank" rel="noopener">mpsc.gov.in</a> for official notices.</p>
-{CTA}
+{cta('')}
     </div>
   </section>
   <script>

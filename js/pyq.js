@@ -18,7 +18,7 @@
 
   // Progress of each question page, kept in this browser only: { 'pyq/02-sound': { 'R26-52': 1 (right) or 0 } }
   let prog = {}; try { prog = JSON.parse(store.get('sp-progress')) || {}; } catch (e) { /* start fresh */ }
-  const here = (location.pathname.match(/(pyq|practice)\/[\w-]+(?=\.html)/) || [''])[0];
+  const here = (location.pathname.match(/(pyq|practice)\/[\w-]+/) || [''])[0];
   document.querySelectorAll('a[data-n]').forEach(a => {
     const k = a.getAttribute('href').replace('.html', ''), n = +a.dataset.n, got = Object.keys(prog[k] || {}).length;
     if (!got || !n) return;

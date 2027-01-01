@@ -26,3 +26,7 @@ Official website for Science PreCall – General Science learning platform for M
 ## Original Papers
 
 `original-papers.html` is generated from `data/papers.json`; the PDFs are in `papers/`. To add a paper, put `<file>.pdf` and `<file>-final-key.pdf` in `papers/`, add one line to `data/papers.json` and run `python3 tools/build_papers.py`. Set `final_key` to true only when the key itself says its answers are final (अंतिम). Keep scans under about 10 MB.
+
+## The offer on sale
+
+`revision-batch.html`, the offer on the home page and the yellow box at the end of the topic pages all come from `tools/offer.json` (price, WhatsApp number, the message a buyer sends, last day). Change it, then run `python3 tools/build_pyqs.py` and `python3 tools/build_papers.py`. Set `on` to false to take the offer off every page. After the `until` day the offer on other pages disappears by itself and the app box returns. `files/workbook-sample.pdf` is the free sample without its old admission page.
