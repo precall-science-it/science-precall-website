@@ -19,6 +19,10 @@ Official website for Science PreCall – General Science learning platform for M
 - Colours, type and shared components are in `css/style.css`; `css/home.css`, `css/about.css` and `css/pyq.css` hold what is special to those pages.
 - The subject rooms and the sample questions on the home page are written by `python3 tools/build_pyqs.py`.
 
+## Watermark
+
+"Science PreCall by Akash Jadhav" lies faintly over every page, on screen and in print. The text and its strength (`fill-opacity`) are in `img/watermark.svg`; the rule is `body::after` at the end of `css/style.css`. The PDFs in `papers/` are MPSC's own and are not marked.
+
 ## Snake game
 
 `snake.html` and `data/snake.json` are written by `python3 tools/build_pyqs.py` (`snake_page`): it takes every PYQ whose question and options are short enough to read while playing. The game is `js/snake.js` with `css/snake.css`; the 3D snake is `snake` in `tools/lab/objects.js`. Best scores are kept in the student's own browser.

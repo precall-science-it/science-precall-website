@@ -395,3 +395,7 @@ select { font: inherit; min-height: 50px; }
 .sheet > .container > .pyq-filters .filter-btn { min-height: 46px; } .sheet > .container > .pyq-filters .filter-btn.active { background: var(--sun); border-color: var(--sun); color: #0b1536; }
 .results-card { border: 0 !important; border-radius: 34px; }
 @media (max-width: 700px) { .quiz-set { grid-template-columns: 1fr; } }
+
+/* ===== Watermark: "Science PreCall by Akash Jadhav" on every page, never in the way of taps or selection ===== */
+body::after { content: ''; position: fixed; inset: 0; z-index: 900; pointer-events: none; background: url(../img/watermark.svg) 50% 0 / 400px 280px; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+@media (max-width: 700px) { body::after { background-size: 340px 238px; } }
