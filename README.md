@@ -23,8 +23,11 @@ Official website for Science PreCall – General Science learning platform for M
 
 "Science PreCall by Akash Jadhav" lies faintly over every page, on screen and in print. The text and its strength (`fill-opacity`) are in `img/watermark.svg`; the rule is `body::after` at the end of `css/style.css`. The PDFs in `papers/` are MPSC's own and are not marked.
 
-## Visitor count
-`initVisitors` in `js/main.js` adds the count to the footer of every page and to the home page's first screen. The number is kept by [Abacus](https://v2.jasoncameron.dev/abacus), a free service with no account, under `scienceprecall.in/visitors`. Each browser is counted once (`sp-counted` in its storage), only on scienceprecall.in. It started from zero; nothing was added to it. If the service does not answer, no count is shown. Abacus deletes a counter that nobody has opened for 6 months.
+## Visitor counts
+`initVisitors` in `js/main.js` adds two numbers to the footer of every page. They are kept by [Abacus](https://v2.jasoncameron.dev/abacus), a free service with no account, under `scienceprecall.in/visitors` and `scienceprecall.in/beats`. Only scienceprecall.in adds to them, and nothing was added by hand.
+- Total visitors: each browser once (`sp-counted` in its storage), from zero on the day it went live.
+- Online now: browsers that had the site open on screen in the last 20 seconds. Each one adds 1 to `beats` every 20 seconds, and the page shows how much `beats` rose in that time. It shows "…" for the first 20 seconds.
+If the service does not answer, nothing is shown. Abacus deletes a counter that nobody has opened for 6 months.
 
 ## Snake game
 

@@ -353,52 +353,76 @@ function initOffer() {
   });
 }
 
-/* ===== Visitor count (Abacus, a free counter; README, Visitor count) =====
-   Each browser is counted once, and only on the real site. The number then updates by itself.
-   It is shown only after the service has answered, so if that is down the page looks as if there were no count. */
+/* ===== Visitor counts in the footer (Abacus, a free counter; README, Visitor counts) =====
+   Total: each browser is counted once.
+   Online now: every browser with the site open on screen adds 1 to a second counter every BEAT ms,
+   so the rise of that counter over the last BEAT ms is the number of browsers on the site.
+   Only the real site adds to the counters. If the service does not answer, nothing is shown. */
 function initVisitors() {
-  const API = 'https://abacus.jasoncameron.dev', KEY = 'scienceprecall.in/visitors';
+  const API = 'https://abacus.jasoncameron.dev', SPACE = 'scienceprecall.in', BEAT = 20000;
   const foot = document.querySelector('.footer-bottom');
   if (!foot || !window.EventSource) return;
-  const spots = [];
-  const show = n => {
-    if (!Number.isFinite(n) || n < 1) return;
-    if (!spots.length) {
-      const box = document.createElement('p');
-      box.className = 'visitors';
-      box.innerHTML = '<i></i><b></b> <span><span lang="mr">आतापर्यंत भेट देणारे</span> <span>visitors so far</span></span>';
-      foot.before(box);
-      spots.push(box);
-      const lead = document.querySelector('.hero .lead');
-      if (lead) spots.push(lead.appendChild(box.cloneNode(true)));
-    }
-    spots.forEach(el => { el.querySelector('b').textContent = n.toLocaleString('en-IN'); });
+  const box = document.createElement('div');
+  box.className = 'visitors';
+  box.hidden = true;
+  box.innerHTML = '<p><b></b> <span><span lang="mr">एकूण भेट देणारे</span> <span>Total visitors</span></span></p>'
+    + '<p class="now"><b></b> <span><span lang="mr">आत्ता ऑनलाइन</span> <span>Online now</span></span></p>';
+  foot.before(box);
+  const [total, now] = box.children;
+  const show = (el, n) => { el.firstElementChild.textContent = typeof n === 'number' ? n.toLocaleString('en-IN') : n; };
+
+  // storage can be blocked: then this browser is not counted, as it would count again on every page
+  let store = null;
+  try { localStorage.setItem('sp-t', '1'); localStorage.removeItem('sp-t'); store = localStorage; } catch (e) { /* blocked */ }
+  const counts = store && location.hostname === SPACE && !navigator.webdriver;
+  const hit = (key, mark, value) => {
+    const old = store.getItem(mark);
+    store.setItem(mark, value);
+    return fetch(`${API}/hit/${SPACE}/${key}`).then(r => { if (!r.ok) throw new Error(r.status); })
+      .catch(() => { if (old === null) store.removeItem(mark); else store.setItem(mark, old); });
   };
 
-  let live = null, fails = 0;
-  const listen = () => {
-    if (live || document.hidden || fails > 2) return;
-    live = new EventSource(`${API}/stream/${KEY}`);
-    live.onmessage = e => { fails = 0; try { show(JSON.parse(e.data).value); } catch (err) { /* not a number */ } };
-    live.onerror = () => { if (++fails > 2) { live.close(); live = null; } };
-  };
-  // no open connection while the tab is in the background
-  document.addEventListener('visibilitychange', () => {
-    if (!document.hidden) return listen();
-    if (live) { live.close(); live = null; }
-  });
-
-  let isNew = false;
+  /* the counter's values over time, kept from page to page so the count need not start again */
+  let seen = [];
   try {
-    isNew = location.hostname === 'scienceprecall.in' && !navigator.webdriver && !localStorage.getItem('sp-counted');
-    if (isNew) localStorage.setItem('sp-counted', '1');
-  } catch (e) { isNew = false; /* storage blocked: do not count the same person on every page */ }
-  if (!isNew) return listen();
-  fetch(`${API}/hit/${KEY}`)
-    .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
-    .then(d => show(d.value))
-    .catch(() => { try { localStorage.removeItem('sp-counted'); } catch (e) { /* storage blocked */ } })
-    .finally(listen);
+    const kept = JSON.parse(sessionStorage.getItem('sp-seen'));
+    if (kept && Date.now() - kept.at < 8000) seen = kept.seen;
+  } catch (e) { /* blocked or empty */ }
+  const keep = () => {
+    if (seen.length) try { sessionStorage.setItem('sp-seen', JSON.stringify({ at: Date.now(), seen })); } catch (e) { /* blocked */ }
+  };
+  const online = () => {
+    if (!seen.length) { now.hidden = true; return; }
+    const from = Date.now() - BEAT;
+    while (seen.length > 1 && seen[1][0] <= from) seen.shift();
+    now.hidden = false;
+    if (seen[0][0] > from) show(now, '…');                                  // still counting
+    else show(now, Math.max(seen[seen.length - 1][1] - seen[0][1], counts ? 1 : 0));
+  };
+
+  /* one open connection per counter, and none while the tab is in the background */
+  const streams = {
+    visitors: { on: n => { box.hidden = false; show(total, n); }, off() {} },
+    beats: { on: n => { seen.push([Date.now(), n]); online(); }, off() { seen = []; online(); } },
+  };
+  const open = key => {
+    const s = streams[key];
+    if (s.es || s.fails > 2) return;
+    s.es = new EventSource(`${API}/stream/${SPACE}/${key}`);
+    s.es.onmessage = e => { s.fails = 0; try { const n = JSON.parse(e.data).value; if (n > 0) s.on(n); } catch (err) { /* not a number */ } };
+    s.es.onerror = () => { s.fails = (s.fails || 0) + 1; s.off(); if (s.fails > 2) { s.es.close(); s.es = null; } };
+  };
+  const beat = () => {
+    if (counts && !document.hidden && Math.abs(Date.now() - store.getItem('sp-beat')) >= BEAT) hit('beats', 'sp-beat', Date.now());
+  };
+  const start = () => { Object.keys(streams).forEach(open); beat(); };
+  document.addEventListener('visibilitychange', () => {
+    if (!document.hidden) return start();
+    Object.values(streams).forEach(s => { if (s.es) { s.es.close(); s.es = null; } s.off(); });
+  });
+  setInterval(() => { if (!document.hidden) { beat(); online(); keep(); } }, 1000);
+  if (counts && !store.getItem('sp-counted')) hit('visitors', 'sp-counted', '1');
+  if (!document.hidden) start();
 }
 
 /* ===== Init All ===== */
