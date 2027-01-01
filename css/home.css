@@ -67,7 +67,7 @@
 
 /* The offer on the home page */
 .h-offer { display: inline-flex; align-items: center; gap: .7rem; margin-top: 1rem; padding: .35rem 1.1rem .35rem .4rem; min-height: 46px; border-radius: 100px; background: rgba(6,16,70,.55); color: #fff; line-height: 1.25; }
-.h-offer b { padding: .3rem .8rem; border-radius: 100px; background: #fff; color: var(--night); font-family: var(--display); font-size: 1.2rem; } .h-offer:hover { background: var(--night); color: #fff; }
+.h-offer b { white-space: nowrap; padding: .3rem .8rem; border-radius: 100px; background: #fff; color: var(--night); font-family: var(--display); font-size: 1.2rem; } .h-offer:hover { background: var(--night); color: #fff; }
 .t-offer { grid-column: 1 / -1; display: flex; align-items: center; gap: clamp(1.4rem, 5vw, 4rem); color: #fff; background: radial-gradient(34rem 26rem at 20% 40%, #4a74ff, transparent), var(--blue); }
 .t-offer img { display: block; width: clamp(150px, 22vw, 270px); height: auto; border-radius: 12px; rotate: -4deg; margin: .8rem; box-shadow: 0 26px 50px -18px rgba(3,10,40,.75); }
 .t-offer h3 { margin-top: 0; font-size: clamp(2rem, 4.6vw, 3.8rem); line-height: 1.1; color: #fff; text-wrap: balance; } .t-offer p { color: #fff; max-width: 34em; }

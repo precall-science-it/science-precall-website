@@ -9,7 +9,7 @@
 .o-get h3 { font-size: 1.6rem; line-height: 1.2; margin: .6rem 0 .3rem; }
 .o-in img { display: block; width: 100%; height: auto; border: 1px solid var(--border); border-radius: 16px; transition: transform .3s; } .o-in a:hover img { transform: translateY(-6px); }
 .o-in strong { display: block; margin-top: .9rem; font-family: var(--display); font-size: 1.35rem; }
-.o-note { font-size: .95rem; }
+.o-note { margin-top: 1.6rem; font-size: .95rem; }
 @media (max-width: 860px) {
   .cover-pic { order: 2; align-self: center; margin: .4rem auto 1rem; } .cover-pic img { height: auto; width: min(40vw, 190px); }
   .o-get { grid-template-columns: minmax(0, 1fr); } .o-get li { padding: 1.3rem 1.4rem; border-radius: 28px; }

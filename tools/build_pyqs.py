@@ -561,7 +561,7 @@ def main():
       <ul style="--n:{len(ts)}">
 ''' + ''.join(f'''        <li><a href="{'notes' if t[0] in notes else 'pyq'}/{slug(t)}.html"><b title="MPSC questions">{len(by[t[0]])}</b><strong lang="mr">{t[3]}</strong> <span>{t[2]}</span></a></li>
 ''' for t in ts) + '      </ul>\n    </div>\n  </section>\n'
-    line = f'<a class="h-offer offer-ad" data-until="{OFFER["until"]}" href="revision-batch.html"><b>24 Jan</b> <span>Group C revision batch: recordings and workbook</span></a>' if OFFER['on'] else ''
+    line = f'<a class="h-offer offer-ad" data-until="{OFFER["until"]}" href="revision-batch.html"><b lang="mr">गट क</b> <span>Revision batch for the 24 January exam</span></a>' if OFFER['on'] else ''
     tile = f'''<div class="tile t-offer offer-ad" data-until="{OFFER["until"]}"><a href="revision-batch.html"><img src="img/offer/cover.webp" alt="Cover of the One Day revision workbook" width="744" height="1053" loading="lazy" /></a><div><h3><span lang="mr">24 जानेवारीआधी संपूर्ण उजळणी</span></h3><p>One Day revision batch for Group C prelims: class recordings and a 128-page workbook.</p><div class="hero-actions"><a class="btn btn-sun btn-lg" href="revision-batch.html">See what is inside</a></div></div></div>''' if OFFER['on'] else ''
     for mark, x in (('offer-line', line), ('offer-tile', tile)):
         h = re.sub(rf'(<!--{mark}-->).*?(<!--/{mark}-->)', lambda m: m[1] + x + m[2], h, flags=re.S)
