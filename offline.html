@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>No internet | Science PreCall</title>
+  <meta name="description" content="This page needs the internet." />
+  <link rel="stylesheet" href="/css/style.css" />
+  <link rel="stylesheet" href="/css/rooms.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@600;700;800&family=Mukta:wght@400;600;700&display=swap" rel="stylesheet" />
+</head>
+<body class="page-body">
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="/index.html" class="nav-brand">
+        <div class="nav-logo">SP</div>
+        <div>
+          <span class="nav-brand-text">Science PreCall</span>
+          <span class="nav-brand-sub">MPSC General Science</span>
+        </div>
+      </a>
+      <div class="nav-links">
+        <a href="/index.html">Home</a>
+        <a href="/topics.html">Topics</a>
+        <a href="/pyq.html">PYQs</a>
+        <a href="/pyq-bank.html">Question Bank</a>
+        <a href="/practice-mcq.html">Practice MCQ</a>
+        <a href="/snake.html">Snake Game</a>
+        <a href="/original-papers.html">Original Papers</a>
+        <a href="/about-mentor.html">About Mentor</a>
+      </div>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" title="Dark or light" aria-label="Dark or light"></button>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="/index.html">Home</a>
+    <a href="/topics.html">Topics</a>
+    <a href="/pyq.html">PYQs</a>
+    <a href="/pyq-bank.html">Question Bank</a>
+    <a href="/practice-mcq.html">Practice MCQ</a>
+    <a href="/snake.html">Snake Game</a>
+    <a href="/original-papers.html">Original Papers</a>
+    <a href="/about-mentor.html">About Mentor</a>
+  </div>
+
+  <canvas id="lab" aria-hidden="true"></canvas>
+
+  <section class="room top ">
+    <div class="in">
+      <div class="breadcrumb"><a href="/index.html">Home</a><span>›</span><span>No internet</span></div>
+      <h1><span class="mega" lang="mr" style="--w:5.4">इंटरनेट नाही</span> <span class="en">You are offline</span></h1>
+      <p>Pages you have already saved still open.</p>
+      <div class="obj" data-obj="bulb"><img src="/img/lab/bulb.webp" alt="" width="600" height="600" /></div>
+    </div>
+  </section>
+
+  <section class="sheet">
+    <div class="container" style="max-width:820px">
+      <p style="font-size:1.2rem" lang="mr">हे पान अजून तुमच्या फोनवर जतन झालेले नाही. इंटरनेट सुरू झाल्यावर पुन्हा उघडा.</p>
+      <p style="font-size:1.2rem">This page is not saved on your phone yet. Open it again when you are online.</p>
+      <p style="margin-top:1.2rem"><a href="/topics.html" class="btn btn-sun btn-lg">Go to saved topics</a></p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <div class="footer-logo">SP</div>
+            <span class="footer-brand-name">Science PreCall</span>
+          </div>
+          <p class="footer-desc">Your dedicated MPSC General Science preparation platform. Founded by Akash Jadhav.</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="/index.html">Home</a></li>
+            <li><a href="/topics.html">Topics</a></li>
+            <li><a href="/pyq.html">Topic-wise PYQs</a></li>
+            <li><a href="/pyq-bank.html">Question Bank</a></li>
+            <li><a href="/practice-mcq.html">Practice MCQ</a></li>
+            <li><a href="/snake.html">Snake Game</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="/original-papers.html">Original Papers</a></li>
+            <li><a href="/about-mentor.html">About Mentor</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Join Us</h4>
+          <ul>
+            <li><a href="https://play.google.com/store/apps/details?id=co.rogers.nctku" target="_blank" rel="noopener">STUDY TOGETHER App</a></li>
+            <li><a href="https://t.me/sciencePreCall2" target="_blank" rel="noopener">Telegram Channel</a></li>
+            <li><a href="https://youtube.com/@scienceprecall" target="_blank" rel="noopener">YouTube Channel</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Science PreCall. Crafted by Akash Jadhav.</span>
+        <span>Built for MPSC aspirants</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/main.js"></script>
+  <script src="/js/lab.js" async onload="startLab()"></script>
+</body>
+</html>

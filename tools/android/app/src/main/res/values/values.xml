@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Science PreCall</string>
+    <string name="asset_statements" translatable="false">[{ \"relation\": [\"delegate_permission/common.handle_all_urls\"], \"target\": { \"namespace\": \"web\", \"site\": \"https://scienceprecall.in\" } }]</string>
+    <color name="blue">#1238c9</color>
+    <color name="white">#ffffff</color>
+    <style name="Launch" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/blue</item>
+    </style>
+</resources>

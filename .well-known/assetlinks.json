@@ -1,0 +1,10 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.scienceprecall.app",
+    "sha256_cert_fingerprints": [
+      "85:57:B8:D3:9C:E6:8D:F8:CA:F4:79:63:7A:BF:85:86:CC:DF:9F:87:6E:B6:FB:7A:4A:D7:0E:62:D2:0A:5E:EE"
+    ]
+  }
+}]

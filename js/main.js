@@ -425,6 +425,54 @@ function initVisitors() {
   if (!document.hidden) start();
 }
 
+/* ===== The app (README, "The app"): install, offline copies, and a tab bar when the site runs as an app ===== */
+function initApp() {
+  const root = new URL('..', document.querySelector('script[src$="js/main.js"]').src).href;
+  const add = (tag, attrs) => { const el = document.createElement(tag); Object.assign(el, attrs); document.head.append(el); };
+  add('link', { rel: 'manifest', href: root + 'manifest.webmanifest' });
+  add('link', { rel: 'icon', type: 'image/png', href: root + 'img/app/icon-192.png' });
+  add('link', { rel: 'apple-touch-icon', href: root + 'img/app/icon-192.png' });
+  add('meta', { name: 'theme-color', content: '#1238c9' });
+
+  const foot = document.querySelector('.footer-bottom');
+  if (foot) foot.insertAdjacentHTML('beforeend', `<span class="foot-legal">Independent study platform, not connected with MPSC or the government. <a href="${root}privacy.html">Privacy and disclaimer</a></span>`);
+
+  // An "Install app" line in the menu, in browsers that can install it
+  addEventListener('beforeinstallprompt', e => {
+    e.preventDefault();
+    const menu = document.getElementById('mobileMenu');
+    if (!menu || menu.querySelector('.install')) return;
+    const b = document.createElement('button');
+    b.type = 'button'; b.className = 'install'; b.textContent = 'Install this app';
+    b.addEventListener('click', () => { b.remove(); e.prompt(); });
+    menu.append(b);
+  });
+
+  const inApp = matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+  if (inApp) {
+    document.documentElement.classList.add('in-app');
+    const icon = {
+      home: '<path d="M4 11 12 4l8 7v9h-5v-6H9v6H4z"/>', topics: '<path d="M4 5h7v6H4zM13 5h7v6h-7zM4 13h7v6H4zM13 13h7v6h-7z"/>',
+      pyq: '<path d="M6 3h9l4 4v14H6zM9 11h7M9 15h7"/>', practice: '<path d="m4 12 5 5L20 6"/>', papers: '<path d="M8 3h12v14H8zM8 7H4v14h12v-4"/>',
+    };
+    const here = location.pathname.slice(new URL(root).pathname.length);
+    const tabs = [['home', 'index.html', 'Home', /^(index\.html)?$/], ['topics', 'topics.html', 'Topics', /^(topics\.html|notes\/)/], ['pyq', 'pyq.html', 'PYQs', /^(pyq\.html|pyq-bank|pyq\/)/],
+      ['practice', 'practice-mcq.html', 'Practice', /^practice/], ['papers', 'original-papers.html', 'Papers', /^original/]];
+    const bar = document.createElement('nav');
+    bar.className = 'app-bar'; bar.setAttribute('aria-label', 'App');
+    bar.innerHTML = tabs.map(([i, h, n, at]) => `<a href="${root}${h}"${at.test(here) ? ' aria-current="page"' : ''}><svg viewBox="0 0 24 24" aria-hidden="true">${icon[i]}</svg>${n}</a>`).join('');
+    document.body.append(bar);
+  }
+
+  if (!('serviceWorker' in navigator)) return;
+  addEventListener('load', () => navigator.serviceWorker.register(root + 'sw.js').then(() => navigator.serviceWorker.ready).then(reg => {
+    if (!inApp || !navigator.onLine) return;
+    try { if (Date.now() - localStorage.getItem('sp-kept') < 864e5) return; } catch (e) { return; }
+    navigator.serviceWorker.addEventListener('message', e => { if (e.data === 'topics-kept') try { localStorage.setItem('sp-kept', Date.now()); } catch (err) { /* blocked */ } });
+    reg.active.postMessage('keep-topics');
+  }).catch(() => { /* the site works without it */ }));
+}
+
 /* ===== Init All ===== */
 document.addEventListener('DOMContentLoaded', () => {
   initTheme();
@@ -436,4 +484,5 @@ document.addEventListener('DOMContentLoaded', () => {
   initSearch();
   initTabs();
   initVisitors();
+  initApp();
 });

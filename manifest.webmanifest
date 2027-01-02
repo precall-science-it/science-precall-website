@@ -1,0 +1,23 @@
+{
+  "id": "/index.html",
+  "name": "Science PreCall",
+  "short_name": "Science PreCall",
+  "description": "MPSC General Science in 24 topics: free notes, previous year questions and practice MCQs in Marathi and English, by Akash Jadhav.",
+  "start_url": "index.html",
+  "scope": "./",
+  "display": "standalone",
+  "lang": "en-IN",
+  "background_color": "#1238c9",
+  "theme_color": "#1238c9",
+  "categories": ["education"],
+  "icons": [
+    { "src": "img/app/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "img/app/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "img/app/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Practice MCQ", "url": "practice-mcq.html" },
+    { "name": "Topic-wise PYQs", "url": "pyq.html" },
+    { "name": "Snake Game", "url": "snake.html" }
+  ]
+}

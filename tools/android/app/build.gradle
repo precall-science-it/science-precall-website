@@ -1,0 +1,27 @@
+plugins { id 'com.android.application' }
+
+// The signing key is not in this repository. Give its place with SP_KEYSTORE and its password with SP_KEY_PASSWORD.
+def keystore = System.getenv('SP_KEYSTORE')
+
+android {
+    namespace 'com.scienceprecall.app'
+    compileSdk 36
+    defaultConfig {
+        applicationId 'com.scienceprecall.app'
+        minSdk 24
+        targetSdk 36
+        versionCode 1        // add 1 for every new upload to the Play Store
+        versionName '1.0'
+    }
+    signingConfigs {
+        release {
+            if (keystore) {
+                storeFile file(keystore); keyAlias 'scienceprecall'
+                storePassword System.getenv('SP_KEY_PASSWORD'); keyPassword System.getenv('SP_KEY_PASSWORD')
+            }
+        }
+    }
+    buildTypes { release { minifyEnabled true; shrinkResources true; if (keystore) signingConfig signingConfigs.release } }
+}
+
+dependencies { implementation 'com.google.androidbrowserhelper:androidbrowserhelper:2.8.0' }
