@@ -425,7 +425,7 @@ function initVisitors() {
   if (!document.hidden) start();
 }
 
-/* ===== The app (README, "The app"): install, offline copies, and a tab bar when the site runs as an app ===== */
+/* ===== The app (README, "The app"): install, offline copies, and the tab bar at the bottom ===== */
 function initApp() {
   const root = new URL('..', document.querySelector('script[src$="js/main.js"]').src).href;
   const add = (tag, attrs) => { const el = document.createElement(tag); Object.assign(el, attrs); document.head.append(el); };
@@ -449,20 +449,18 @@ function initApp() {
   });
 
   const inApp = matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
-  if (inApp) {
-    document.documentElement.classList.add('in-app');
-    const icon = {
-      home: '<path d="M4 11 12 4l8 7v9h-5v-6H9v6H4z"/>', topics: '<path d="M4 5h7v6H4zM13 5h7v6h-7zM4 13h7v6H4zM13 13h7v6h-7z"/>',
-      pyq: '<path d="M6 3h9l4 4v14H6zM9 11h7M9 15h7"/>', practice: '<path d="m4 12 5 5L20 6"/>', papers: '<path d="M8 3h12v14H8zM8 7H4v14h12v-4"/>',
-    };
-    const here = location.pathname.slice(new URL(root).pathname.length);
-    const tabs = [['home', 'index.html', 'Home', /^(index\.html)?$/], ['topics', 'topics.html', 'Topics', /^(topics\.html|notes\/)/], ['pyq', 'pyq.html', 'PYQs', /^(pyq\.html|pyq-bank|pyq\/)/],
-      ['practice', 'practice-mcq.html', 'Practice', /^practice/], ['papers', 'original-papers.html', 'Papers', /^original/]];
-    const bar = document.createElement('nav');
-    bar.className = 'app-bar'; bar.setAttribute('aria-label', 'App');
-    bar.innerHTML = tabs.map(([i, h, n, at]) => `<a href="${root}${h}"${at.test(here) ? ' aria-current="page"' : ''}><svg viewBox="0 0 24 24" aria-hidden="true">${icon[i]}</svg>${n}</a>`).join('');
-    document.body.append(bar);
-  }
+  if (inApp) document.documentElement.classList.add('in-app');
+  const icon = {
+    home: '<path d="M4 11 12 4l8 7v9h-5v-6H9v6H4z"/>', topics: '<path d="M4 5h7v6H4zM13 5h7v6h-7zM4 13h7v6H4zM13 13h7v6h-7z"/>',
+    pyq: '<path d="M6 3h9l4 4v14H6zM9 11h7M9 15h7"/>', snake: '<path d="M4 19h10a3.5 3.5 0 0 0 0-7h-4a3.5 3.5 0 0 1 0-7h8M18 5h.01M18 3.5a1.5 1.5 0 0 1 2 1.5 1.5 1.5 0 0 1-2 1.5"/>', papers: '<path d="M8 3h12v14H8zM8 7H4v14h12v-4"/>',
+  };
+  const here = location.pathname.slice(new URL(root).pathname.length);
+  const tabs = [['home', 'index.html', 'Home', /^(index\.html)?$/], ['topics', 'topics.html', 'Topics', /^(topics\.html|notes\/)/], ['pyq', 'pyq.html', 'PYQs', /^(pyq\.html|pyq-bank|pyq\/)/],
+    ['snake', 'snake.html', 'Snake Game', /^snake/], ['papers', 'original-papers.html', 'Papers', /^original/]];
+  const bar = document.createElement('nav');
+  bar.className = 'app-bar'; bar.setAttribute('aria-label', 'App');
+  bar.innerHTML = tabs.map(([i, h, n, at]) => `<a href="${root}${h}"${at.test(here) ? ' aria-current="page"' : ''}><svg viewBox="0 0 24 24" aria-hidden="true">${icon[i]}</svg>${n}</a>`).join('');
+  document.body.append(bar);
 
   if (!('serviceWorker' in navigator)) return;
   addEventListener('load', () => navigator.serviceWorker.register(root + 'sw.js').then(() => navigator.serviceWorker.ready).then(reg => {

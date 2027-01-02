@@ -46,6 +46,6 @@ Every page has a strip with the website and WhatsApp number. After adding a pape
 ## The app
 
 The website is also an app. It can be installed from the browser, and `tools/android` is an Android app that shows the same website full screen (a Trusted Web Activity), so everything published here appears in the app with no update.
-- `manifest.webmanifest`, `img/app/` (icons), `sw.js` (offline copies), `offline.html`, `privacy.html` (the Play Store asks for it). `initApp` in `js/main.js` adds the tab bar at the bottom in the app, and keeps all topic pages on the phone once a day. To add a main page or a stylesheet, add it to `CORE` in `sw.js`.
+- `manifest.webmanifest`, `img/app/` (icons), `sw.js` (offline copies), `offline.html`, `privacy.html` (the Play Store asks for it). `initApp` in `js/main.js` adds the tab bar at the bottom (in the app, and on the website up to 1080 px wide), and keeps all topic pages on the phone once a day. To add a main page or a stylesheet, add it to `CORE` in `sw.js`.
 - `.well-known/assetlinks.json` proves that the app and the site belong together. Without it the app shows an address bar. After the first upload to the Play Store, add Google's own fingerprint (Play Console, App signing) beside the one there. `.nojekyll` makes GitHub publish that folder; do not delete it.
 - Build: `cd tools/android`, set `ANDROID_HOME`, `SP_KEYSTORE` and `SP_KEY_PASSWORD`, add 1 to `versionCode`, then `gradle assembleRelease bundleRelease`. The signing key is never in this repository.
